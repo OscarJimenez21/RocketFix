@@ -108,6 +108,12 @@
   "fotos/galeria/adata35c-of2.jpg",
   "fotos/galeria/adata35c-of3.jpg"
  ],
+ "adata65": [
+  "fotos/galeria/adata65-of1.jpg",
+  "fotos/galeria/adata65-of2.jpg",
+  "fotos/galeria/adata65-of3.jpg",
+  "fotos/galeria/adata65-of4.jpg"
+ ],
  "adata65d": [
   "fotos/galeria/adata65d-2.jpg",
   "fotos/galeria/adata65d-b1.jpg",
@@ -467,6 +473,10 @@
   "fotos/galeria/h5d-of5.jpg",
   "fotos/galeria/h5d-of6.jpg"
  ],
+ "h600e": [
+  "fotos/galeria/h600e-2.jpg",
+  "fotos/galeria/h600e-3.jpg"
+ ],
  "hchoice10t": [
   "fotos/galeria/hchoice10t-2.jpg",
   "fotos/galeria/hchoice10t-3.jpg"
@@ -649,6 +659,10 @@
   "fotos/galeria/hplay10a-3.jpg",
   "fotos/galeria/hplay10a-4.jpg"
  ],
+ "hplay20a": [
+  "fotos/galeria/hplay20a-2.jpg",
+  "fotos/galeria/hplay20a-3.jpg"
+ ],
  "hpprobook440g10": [
   "fotos/galeria/hpprobook440g10-2.jpg",
   "fotos/galeria/hpprobook440g10-3.jpg",
@@ -710,6 +724,11 @@
   "fotos/galeria/hx6e-f4.jpg",
   "fotos/galeria/hx6e-f5.jpg",
   "fotos/galeria/hx6e-f6.jpg"
+ ],
+ "hx7d": [
+  "fotos/galeria/hx7d-2.jpg",
+  "fotos/galeria/hx7d-3.jpg",
+  "fotos/galeria/hx7d-4.jpg"
  ],
  "hx8d": [
   "fotos/galeria/hx8d-2.jpg",
@@ -923,12 +942,6 @@
  "itela200": [
   "fotos/galeria/itela200-2.jpg"
  ],
- "ixpad30e": [
-  "fotos/galeria/ixpad30e-2.jpg",
-  "fotos/galeria/ixpad30e-3.jpg",
-  "fotos/galeria/ixpad30e-b1.jpg",
-  "fotos/galeria/ixpad30e-b2.jpg"
- ],
  "jblbb4": [
   "fotos/galeria/jblbb4-2.jpg",
   "fotos/galeria/jblbb4-3.jpg",
@@ -941,12 +954,6 @@
   "fotos/galeria/jblcharge6-3.jpg",
   "fotos/galeria/jblcharge6-4.jpg",
   "fotos/galeria/jblcharge6-b1.jpg"
- ],
- "jblclip4": [
-  "fotos/galeria/jblclip4-2.jpg",
-  "fotos/galeria/jblclip4-3.jpg",
-  "fotos/galeria/jblclip4-4.jpg",
-  "fotos/galeria/jblclip4-b1.jpg"
  ],
  "jblclip5": [
   "fotos/galeria/jblclip5-2.jpg",
@@ -961,11 +968,10 @@
   "fotos/galeria/jblflip7-a4.jpg",
   "fotos/galeria/jblflip7-a5.jpg"
  ],
- "jblgrip": [
-  "fotos/galeria/jblgrip-2.jpg",
-  "fotos/galeria/jblgrip-3.jpg",
-  "fotos/galeria/jblgrip-4.jpg",
-  "fotos/galeria/jblgrip-b1.jpg"
+ "jblgo5": [
+  "fotos/galeria/jblgo5-2.jpg",
+  "fotos/galeria/jblgo5-3.jpg",
+  "fotos/galeria/jblgo5-4.jpg"
  ],
  "jbltune730": [
   "fotos/galeria/jbltune730-2.jpg",
@@ -980,10 +986,19 @@
   "fotos/galeria/jbltune780-ml1.jpg",
   "fotos/galeria/jbltune780-ml2.jpg"
  ],
+ "jblxtreme4": [
+  "fotos/galeria/jblxtreme4-2.jpg",
+  "fotos/galeria/jblxtreme4-3.jpg",
+  "fotos/galeria/jblxtreme4-4.jpg"
+ ],
  "kblack3": [
   "fotos/galeria/kblack3-ml1.jpg",
   "fotos/galeria/kblack3-ml2.jpg",
   "fotos/galeria/kblack3-ml3.jpg"
+ ],
+ "kblacke2": [
+  "fotos/galeria/kblacke2-2.jpg",
+  "fotos/galeria/kblacke2-3.jpg"
  ],
  "kblacks": [
   "fotos/galeria/kblacks-2.jpg"
@@ -1201,13 +1216,6 @@
   "fotos/galeria/mbneo-ap2.jpg",
   "fotos/galeria/mbneo-ap3.jpg"
  ],
- "mbpro14m5": [
-  "fotos/galeria/mbpro14m5-ap1.jpg",
-  "fotos/galeria/mbpro14m5-ap2.jpg",
-  "fotos/galeria/mbpro14m5-ap3.jpg",
-  "fotos/galeria/mbpro14m5-ap4.jpg",
-  "fotos/galeria/mbpro14m5-ap5.jpg"
- ],
  "medge50f": [
   "fotos/galeria/medge50f-2.jpg",
   "fotos/galeria/medge50f-3.jpg",
@@ -1418,13 +1426,6 @@
   "fotos/galeria/p10081-m2.jpg",
   "fotos/galeria/p10081-m3.jpg"
  ],
- "p10096": [
-  "fotos/galeria/p10096-2.jpg",
-  "fotos/galeria/p10096-i1.jpg",
-  "fotos/galeria/p10096-i2.jpg",
-  "fotos/galeria/p10096-i3.jpg",
-  "fotos/galeria/p10096-i4.jpg"
- ],
  "p10097": [
   "fotos/galeria/p10097-2.jpg",
   "fotos/galeria/p10097-3.jpg",
@@ -1457,14 +1458,6 @@
   "fotos/galeria/p10109-4.jpg",
   "fotos/galeria/p10109-m1.jpg",
   "fotos/galeria/p10109-m2.jpg"
- ],
- "p10110": [
-  "fotos/galeria/p10110-2.jpg",
-  "fotos/galeria/p10110-3.jpg",
-  "fotos/galeria/p10110-4.jpg",
-  "fotos/galeria/p10110-i1.jpg",
-  "fotos/galeria/p10110-i2.jpg",
-  "fotos/galeria/p10110-i3.jpg"
  ],
  "p10112": [
   "fotos/galeria/p10112-i1.jpg",
@@ -1519,12 +1512,6 @@
   "fotos/galeria/p11168-4.jpg",
   "fotos/galeria/p11168-s1.jpg"
  ],
- "p11169": [
-  "fotos/galeria/p11169-i1.jpg",
-  "fotos/galeria/p11169-i2.jpg",
-  "fotos/galeria/p11169-b1.jpg",
-  "fotos/galeria/p11169-b2.jpg"
- ],
  "p11172": [
   "fotos/galeria/p11172-2.jpg",
   "fotos/galeria/p11172-i1.jpg",
@@ -1547,12 +1534,6 @@
   "fotos/galeria/p11180-b2.jpg",
   "fotos/galeria/p11180-b3.jpg",
   "fotos/galeria/p11180-b4.jpg"
- ],
- "p11181": [
-  "fotos/galeria/p11181-2.jpg",
-  "fotos/galeria/p11181-3.jpg",
-  "fotos/galeria/p11181-4.jpg",
-  "fotos/galeria/p11181-b1.jpg"
  ],
  "p11187": [
   "fotos/galeria/p11187-2.jpg",
@@ -1620,11 +1601,6 @@
   "fotos/galeria/p1129-ml1.jpg",
   "fotos/galeria/p1129-ml2.jpg"
  ],
- "p1131": [
-  "fotos/galeria/p1131-2.jpg",
-  "fotos/galeria/p1131-ml1.jpg",
-  "fotos/galeria/p1131-ml2.jpg"
- ],
  "p1135": [
   "fotos/galeria/p1135-2.jpg",
   "fotos/galeria/p1135-ml1.jpg",
@@ -1659,12 +1635,6 @@
   "fotos/galeria/p12027-i1.jpg",
   "fotos/galeria/p12027-a1.jpg",
   "fotos/galeria/p12027-a2.jpg"
- ],
- "p12107": [
-  "fotos/galeria/p12107-2.jpg",
-  "fotos/galeria/p12107-s1.jpg",
-  "fotos/galeria/p12107-b1.jpg",
-  "fotos/galeria/p12107-b2.jpg"
  ],
  "p12121": [
   "fotos/galeria/p12121-2.jpg",
@@ -1744,12 +1714,6 @@
  "p13221": [
   "fotos/galeria/p13221-b1.jpg"
  ],
- "p13222": [
-  "fotos/galeria/p13222-2.jpg",
-  "fotos/galeria/p13222-i1.jpg",
-  "fotos/galeria/p13222-i2.jpg",
-  "fotos/galeria/p13222-i3.jpg"
- ],
  "p13223": [
   "fotos/galeria/p13223-2.jpg",
   "fotos/galeria/p13223-3.jpg",
@@ -1806,12 +1770,6 @@
   "fotos/galeria/p13258-ml3.jpg",
   "fotos/galeria/p13258-ml4.jpg"
  ],
- "p13263": [
-  "fotos/galeria/p13263-ml1.jpg",
-  "fotos/galeria/p13263-ml2.jpg",
-  "fotos/galeria/p13263-of1.jpg",
-  "fotos/galeria/p13263-of2.jpg"
- ],
  "p13264": [
   "fotos/galeria/p13264-m1.jpg",
   "fotos/galeria/p13264-m2.jpg",
@@ -1859,28 +1817,21 @@
   "fotos/galeria/p14241-b1.jpg",
   "fotos/galeria/p14241-b2.jpg"
  ],
- "p14244": [
-  "fotos/galeria/p14244-2.jpg",
-  "fotos/galeria/p14244-3.jpg",
-  "fotos/galeria/p14244-4.jpg",
-  "fotos/galeria/p14244-of1.jpg",
-  "fotos/galeria/p14244-of2.jpg",
-  "fotos/galeria/p14244-of3.jpg",
-  "fotos/galeria/p14244-of4.jpg",
-  "fotos/galeria/p14244-of5.jpg"
+ "p14243": [
+  "fotos/galeria/p14243-of1.jpg",
+  "fotos/galeria/p14243-of2.jpg",
+  "fotos/galeria/p14243-of3.jpg",
+  "fotos/galeria/p14243-of4.jpg",
+  "fotos/galeria/p14243-of5.jpg",
+  "fotos/galeria/p14243-of6.jpg",
+  "fotos/galeria/p14243-of7.jpg",
+  "fotos/galeria/p14243-of8.jpg"
  ],
  "p14245": [
   "fotos/galeria/p14245-2.jpg",
   "fotos/galeria/p14245-3.jpg",
   "fotos/galeria/p14245-4.jpg",
   "fotos/galeria/p14245-b1.jpg"
- ],
- "p14246": [
-  "fotos/galeria/p14246-2.jpg",
-  "fotos/galeria/p14246-m1.jpg",
-  "fotos/galeria/p14246-a1.jpg",
-  "fotos/galeria/p14246-a2.jpg",
-  "fotos/galeria/p14246-a3.jpg"
  ],
  "p14254": [
   "fotos/galeria/p14254-2.jpg",
@@ -1989,10 +1940,6 @@
   "fotos/galeria/p14280-m1.jpg",
   "fotos/galeria/p14280-m2.jpg"
  ],
- "p14281": [
-  "fotos/galeria/p14281-ml1.jpg",
-  "fotos/galeria/p14281-ml2.jpg"
- ],
  "p15255": [
   "fotos/galeria/p15255-2.jpg",
   "fotos/galeria/p15255-3.jpg",
@@ -2084,14 +2031,6 @@
   "fotos/galeria/p15398-i3.jpg",
   "fotos/galeria/p15398-i4.jpg"
  ],
- "p15403": [
-  "fotos/galeria/p15403-2.jpg",
-  "fotos/galeria/p15403-3.jpg",
-  "fotos/galeria/p15403-4.jpg",
-  "fotos/galeria/p15403-i1.jpg",
-  "fotos/galeria/p15403-i2.jpg",
-  "fotos/galeria/p15403-i3.jpg"
- ],
  "p15405": [
   "fotos/galeria/p15405-3.jpg",
   "fotos/galeria/p15405-i1.jpg",
@@ -2123,11 +2062,10 @@
   "fotos/galeria/p15409-i2.jpg",
   "fotos/galeria/p15409-i3.jpg"
  ],
- "p15412": [
-  "fotos/galeria/p15412-m1.jpg",
-  "fotos/galeria/p15412-m2.jpg",
-  "fotos/galeria/p15412-m3.jpg",
-  "fotos/galeria/p15412-m4.jpg"
+ "p15410": [
+  "fotos/galeria/p15410-2.jpg",
+  "fotos/galeria/p15410-3.jpg",
+  "fotos/galeria/p15410-4.jpg"
  ],
  "p15413": [
   "fotos/galeria/p15413-2.jpg",
@@ -2195,12 +2133,6 @@
   "fotos/galeria/p15433-i2.jpg",
   "fotos/galeria/p15433-i3.jpg"
  ],
- "p15435": [
-  "fotos/galeria/p15435-a1.jpg",
-  "fotos/galeria/p15435-a2.jpg",
-  "fotos/galeria/p15435-a3.jpg",
-  "fotos/galeria/p15435-a4.jpg"
- ],
  "p15436": [
   "fotos/galeria/p15436-2.jpg",
   "fotos/galeria/p15436-b1.jpg",
@@ -2214,12 +2146,6 @@
   "fotos/galeria/p15437-i2.jpg",
   "fotos/galeria/p15437-i3.jpg",
   "fotos/galeria/p15437-i4.jpg"
- ],
- "p15439": [
-  "fotos/galeria/p15439-m1.jpg",
-  "fotos/galeria/p15439-b1.jpg",
-  "fotos/galeria/p15439-b2.jpg",
-  "fotos/galeria/p15439-b3.jpg"
  ],
  "p15440": [
   "fotos/galeria/p15440-a1.jpg",
@@ -2273,13 +2199,6 @@
   "fotos/galeria/p15448-i5.jpg",
   "fotos/galeria/p15448-i6.jpg"
  ],
- "p15449": [
-  "fotos/galeria/p15449-2.jpg",
-  "fotos/galeria/p15449-3.jpg",
-  "fotos/galeria/p15449-b1.jpg",
-  "fotos/galeria/p15449-ml1.jpg",
-  "fotos/galeria/p15449-ml2.jpg"
- ],
  "p15450": [
   "fotos/galeria/p15450-i1.jpg",
   "fotos/galeria/p15450-i2.jpg",
@@ -2292,14 +2211,6 @@
   "fotos/galeria/p15451-a2.jpg",
   "fotos/galeria/p15451-a3.jpg",
   "fotos/galeria/p15451-a4.jpg"
- ],
- "p15452": [
-  "fotos/galeria/p15452-2.jpg",
-  "fotos/galeria/p15452-3.jpg",
-  "fotos/galeria/p15452-i1.jpg",
-  "fotos/galeria/p15452-i2.jpg",
-  "fotos/galeria/p15452-i3.jpg",
-  "fotos/galeria/p15452-i4.jpg"
  ],
  "p15453": [
   "fotos/galeria/p15453-i1.jpg",
@@ -2327,12 +2238,6 @@
   "fotos/galeria/p15458-i3.jpg",
   "fotos/galeria/p15458-of1.jpg"
  ],
- "p15459": [
-  "fotos/galeria/p15459-2.jpg",
-  "fotos/galeria/p15459-3.jpg",
-  "fotos/galeria/p15459-4.jpg",
-  "fotos/galeria/p15459-b1.jpg"
- ],
  "p16205": [
   "fotos/galeria/p16205-2.jpg",
   "fotos/galeria/p16205-3.jpg",
@@ -2345,13 +2250,6 @@
   "fotos/galeria/p16287-4.jpg",
   "fotos/galeria/p16287-a1.jpg",
   "fotos/galeria/p16287-a2.jpg"
- ],
- "p16393": [
-  "fotos/galeria/p16393-m1.jpg",
-  "fotos/galeria/p16393-m2.jpg",
-  "fotos/galeria/p16393-m3.jpg",
-  "fotos/galeria/p16393-m4.jpg",
-  "fotos/galeria/p16393-m5.jpg"
  ],
  "p16428": [
   "fotos/galeria/p16428-2.jpg",
@@ -2366,13 +2264,6 @@
   "fotos/galeria/p16448-a2.jpg",
   "fotos/galeria/p16448-a3.jpg",
   "fotos/galeria/p16448-a4.jpg"
- ],
- "p16480": [
-  "fotos/galeria/p16480-2.jpg",
-  "fotos/galeria/p16480-3.jpg",
-  "fotos/galeria/p16480-4.jpg",
-  "fotos/galeria/p16480-m1.jpg",
-  "fotos/galeria/p16480-m2.jpg"
  ],
  "p16492": [
   "fotos/galeria/p16492-b1.jpg",
@@ -2402,13 +2293,6 @@
   "fotos/galeria/p16513-4.jpg",
   "fotos/galeria/p16513-m1.jpg",
   "fotos/galeria/p16513-m2.jpg"
- ],
- "p16515": [
-  "fotos/galeria/p16515-m1.jpg",
-  "fotos/galeria/p16515-m2.jpg",
-  "fotos/galeria/p16515-m3.jpg",
-  "fotos/galeria/p16515-m4.jpg",
-  "fotos/galeria/p16515-m5.jpg"
  ],
  "p16520": [
   "fotos/galeria/p16520-2.jpg",
@@ -2520,24 +2404,11 @@
   "fotos/galeria/p16569-a1.jpg",
   "fotos/galeria/p16569-a2.jpg"
  ],
- "p16571": [
-  "fotos/galeria/p16571-2.jpg",
-  "fotos/galeria/p16571-3.jpg",
-  "fotos/galeria/p16571-4.jpg",
-  "fotos/galeria/p16571-a1.jpg",
-  "fotos/galeria/p16571-a2.jpg"
- ],
  "p16576": [
   "fotos/galeria/p16576-2.jpg",
   "fotos/galeria/p16576-3.jpg",
   "fotos/galeria/p16576-4.jpg",
   "fotos/galeria/p16576-b1.jpg"
- ],
- "p16577": [
-  "fotos/galeria/p16577-2.jpg",
-  "fotos/galeria/p16577-3.jpg",
-  "fotos/galeria/p16577-4.jpg",
-  "fotos/galeria/p16577-s1.jpg"
  ],
  "p16579": [
   "fotos/galeria/p16579-2.jpg",
@@ -2553,13 +2424,6 @@
   "fotos/galeria/p16588-s1.jpg",
   "fotos/galeria/p16588-s2.jpg",
   "fotos/galeria/p16588-s3.jpg"
- ],
- "p16591": [
-  "fotos/galeria/p16591-m1.jpg",
-  "fotos/galeria/p16591-m2.jpg",
-  "fotos/galeria/p16591-m3.jpg",
-  "fotos/galeria/p16591-m4.jpg",
-  "fotos/galeria/p16591-m5.jpg"
  ],
  "p16592": [
   "fotos/galeria/p16592-m1.jpg",
@@ -2683,20 +2547,6 @@
   "fotos/galeria/p16627-m4.jpg",
   "fotos/galeria/p16627-m5.jpg"
  ],
- "p16628": [
-  "fotos/galeria/p16628-2.jpg",
-  "fotos/galeria/p16628-m1.jpg",
-  "fotos/galeria/p16628-m2.jpg",
-  "fotos/galeria/p16628-m3.jpg",
-  "fotos/galeria/p16628-m4.jpg"
- ],
- "p16633": [
-  "fotos/galeria/p16633-2.jpg",
-  "fotos/galeria/p16633-3.jpg",
-  "fotos/galeria/p16633-m1.jpg",
-  "fotos/galeria/p16633-m2.jpg",
-  "fotos/galeria/p16633-m3.jpg"
- ],
  "p16635": [
   "fotos/galeria/p16635-2.jpg",
   "fotos/galeria/p16635-3.jpg",
@@ -2716,12 +2566,6 @@
   "fotos/galeria/p16642-4.jpg",
   "fotos/galeria/p16642-b1.jpg",
   "fotos/galeria/p16642-b2.jpg"
- ],
- "p18012": [
-  "fotos/galeria/p18012-2.jpg",
-  "fotos/galeria/p18012-3.jpg",
-  "fotos/galeria/p18012-4.jpg",
-  "fotos/galeria/p18012-a1.jpg"
  ],
  "p18030": [
   "fotos/galeria/p18030-3.jpg",
@@ -2876,18 +2720,6 @@
   "fotos/galeria/p19246-4.jpg",
   "fotos/galeria/p19246-a1.jpg"
  ],
- "p19247": [
-  "fotos/galeria/p19247-m1.jpg",
-  "fotos/galeria/p19247-m2.jpg",
-  "fotos/galeria/p19247-a1.jpg",
-  "fotos/galeria/p19247-a2.jpg"
- ],
- "p19249": [
-  "fotos/galeria/p19249-2.jpg",
-  "fotos/galeria/p19249-3.jpg",
-  "fotos/galeria/p19249-4.jpg",
-  "fotos/galeria/p19249-m1.jpg"
- ],
  "p19253": [
   "fotos/galeria/p19253-2.jpg",
   "fotos/galeria/p19253-3.jpg",
@@ -2994,12 +2826,6 @@
   "fotos/galeria/p19291-b2.jpg",
   "fotos/galeria/p19291-b3.jpg"
  ],
- "p19293": [
-  "fotos/galeria/p19293-m1.jpg",
-  "fotos/galeria/p19293-m2.jpg",
-  "fotos/galeria/p19293-m3.jpg",
-  "fotos/galeria/p19293-m4.jpg"
- ],
  "p19296": [
   "fotos/galeria/p19296-2.jpg",
   "fotos/galeria/p19296-3.jpg",
@@ -3019,6 +2845,11 @@
   "fotos/galeria/p19300-b1.jpg",
   "fotos/galeria/p19300-b2.jpg",
   "fotos/galeria/p19300-b3.jpg"
+ ],
+ "p19301": [
+  "fotos/galeria/p19301-of1.jpg",
+  "fotos/galeria/p19301-of2.jpg",
+  "fotos/galeria/p19301-of3.jpg"
  ],
  "p19302": [
   "fotos/galeria/p19302-a1.jpg",
@@ -3159,6 +2990,16 @@
   "fotos/galeria/p20160-m1.jpg",
   "fotos/galeria/p20160-m2.jpg",
   "fotos/galeria/p20160-m3.jpg"
+ ],
+ "p20162": [
+  "fotos/galeria/p20162-of1.jpg",
+  "fotos/galeria/p20162-of2.jpg",
+  "fotos/galeria/p20162-of3.jpg",
+  "fotos/galeria/p20162-of4.jpg",
+  "fotos/galeria/p20162-of5.jpg",
+  "fotos/galeria/p20162-of6.jpg",
+  "fotos/galeria/p20162-of7.jpg",
+  "fotos/galeria/p20162-of8.jpg"
  ],
  "p20186": [
   "fotos/galeria/p20186-2.jpg",
@@ -3334,12 +3175,6 @@
   "fotos/galeria/p20270-b1.jpg",
   "fotos/galeria/p20270-b2.jpg",
   "fotos/galeria/p20270-b3.jpg"
- ],
- "p20271": [
-  "fotos/galeria/p20271-m1.jpg",
-  "fotos/galeria/p20271-b1.jpg",
-  "fotos/galeria/p20271-b2.jpg",
-  "fotos/galeria/p20271-b3.jpg"
  ],
  "p20272": [
   "fotos/galeria/p20272-2.jpg",
@@ -3518,12 +3353,6 @@
   "fotos/galeria/p2104-a1.jpg",
   "fotos/galeria/p2104-a2.jpg"
  ],
- "p21049": [
-  "fotos/galeria/p21049-2.jpg",
-  "fotos/galeria/p21049-3.jpg",
-  "fotos/galeria/p21049-b1.jpg",
-  "fotos/galeria/p21049-b2.jpg"
- ],
  "p21050": [
   "fotos/galeria/p21050-2.jpg",
   "fotos/galeria/p21050-3.jpg",
@@ -3567,12 +3396,6 @@
   "fotos/galeria/p21093-a3.jpg",
   "fotos/galeria/p21093-a4.jpg",
   "fotos/galeria/p21093-a5.jpg"
- ],
- "p21094": [
-  "fotos/galeria/p21094-2.jpg",
-  "fotos/galeria/p21094-3.jpg",
-  "fotos/galeria/p21094-m1.jpg",
-  "fotos/galeria/p21094-m2.jpg"
  ],
  "p21095": [
   "fotos/galeria/p21095-2.jpg",
@@ -3692,24 +3515,11 @@
   "fotos/galeria/p25050-s1.jpg",
   "fotos/galeria/p25050-k1.jpg"
  ],
- "p25052": [
-  "fotos/galeria/p25052-i1.jpg",
-  "fotos/galeria/p25052-i2.jpg",
-  "fotos/galeria/p25052-i3.jpg",
-  "fotos/galeria/p25052-i4.jpg"
- ],
  "p25054": [
   "fotos/galeria/p25054-b1.jpg",
   "fotos/galeria/p25054-b2.jpg",
   "fotos/galeria/p25054-b3.jpg",
   "fotos/galeria/p25054-b4.jpg"
- ],
- "p25061": [
-  "fotos/galeria/p25061-2.jpg",
-  "fotos/galeria/p25061-a1.jpg",
-  "fotos/galeria/p25061-a2.jpg",
-  "fotos/galeria/p25061-a3.jpg",
-  "fotos/galeria/p25061-a4.jpg"
  ],
  "p25063": [
   "fotos/galeria/p25063-2.jpg",
@@ -3729,6 +3539,10 @@
   "fotos/galeria/p25070-a1.jpg",
   "fotos/galeria/p25070-a2.jpg",
   "fotos/galeria/p25070-a3.jpg"
+ ],
+ "p25071": [
+  "fotos/galeria/p25071-of1.jpg",
+  "fotos/galeria/p25071-of2.jpg"
  ],
  "p25073": [
   "fotos/galeria/p25073-b1.jpg",
@@ -3993,13 +3807,6 @@
   "fotos/galeria/p31214-4.jpg",
   "fotos/galeria/p31214-a1.jpg"
  ],
- "p31232": [
-  "fotos/galeria/p31232-2.jpg",
-  "fotos/galeria/p31232-3.jpg",
-  "fotos/galeria/p31232-t1.jpg",
-  "fotos/galeria/p31232-b1.jpg",
-  "fotos/galeria/p31232-b2.jpg"
- ],
  "p31239": [
   "fotos/galeria/p31239-2.jpg",
   "fotos/galeria/p31239-3.jpg",
@@ -4196,19 +4003,17 @@
   "fotos/galeria/p31339-7.jpg",
   "fotos/galeria/p31339-8.jpg"
  ],
- "p31340": [
-  "fotos/galeria/p31340-2.jpg",
-  "fotos/galeria/p31340-3.jpg",
-  "fotos/galeria/p31340-4.jpg",
-  "fotos/galeria/p31340-m1.jpg",
-  "fotos/galeria/p31340-m2.jpg"
- ],
  "p31345": [
   "fotos/galeria/p31345-3.jpg",
   "fotos/galeria/p31345-4.jpg",
   "fotos/galeria/p31345-a1.jpg",
   "fotos/galeria/p31345-a2.jpg",
   "fotos/galeria/p31345-a3.jpg"
+ ],
+ "p31346": [
+  "fotos/galeria/p31346-2.jpg",
+  "fotos/galeria/p31346-3.jpg",
+  "fotos/galeria/p31346-4.jpg"
  ],
  "p31348": [
   "fotos/galeria/p31348-2.jpg",
@@ -4252,6 +4057,14 @@
   "fotos/galeria/p31357-a2.jpg",
   "fotos/galeria/p31357-a3.jpg",
   "fotos/galeria/p31357-b1.jpg"
+ ],
+ "p31358": [
+  "fotos/galeria/p31358-of1.jpg",
+  "fotos/galeria/p31358-of2.jpg",
+  "fotos/galeria/p31358-of3.jpg",
+  "fotos/galeria/p31358-of4.jpg",
+  "fotos/galeria/p31358-of5.jpg",
+  "fotos/galeria/p31358-of6.jpg"
  ],
  "p31359": [
   "fotos/galeria/p31359-b1.jpg",
@@ -4301,23 +4114,26 @@
   "fotos/galeria/p33367-i2.jpg",
   "fotos/galeria/p33367-i3.jpg"
  ],
+ "p33368": [
+  "fotos/galeria/p33368-2.jpg",
+  "fotos/galeria/p33368-3.jpg",
+  "fotos/galeria/p33368-4.jpg"
+ ],
  "p33397": [
   "fotos/galeria/p33397-2.jpg",
   "fotos/galeria/p33397-3.jpg",
   "fotos/galeria/p33397-4.jpg",
   "fotos/galeria/p33397-b1.jpg"
  ],
- "p33402": [
-  "fotos/galeria/p33402-i1.jpg",
-  "fotos/galeria/p33402-i2.jpg",
-  "fotos/galeria/p33402-i3.jpg",
-  "fotos/galeria/p33402-b1.jpg"
- ],
  "p33403": [
   "fotos/galeria/p33403-2.jpg",
   "fotos/galeria/p33403-i1.jpg",
   "fotos/galeria/p33403-i2.jpg",
   "fotos/galeria/p33403-i3.jpg"
+ ],
+ "p33406": [
+  "fotos/galeria/p33406-2.jpg",
+  "fotos/galeria/p33406-3.jpg"
  ],
  "p34148": [
   "fotos/galeria/p34148-2.jpg",
@@ -4406,12 +4222,6 @@
   "fotos/galeria/p34291-i3.jpg",
   "fotos/galeria/p34291-i4.jpg"
  ],
- "p34298": [
-  "fotos/galeria/p34298-2.jpg",
-  "fotos/galeria/p34298-3.jpg",
-  "fotos/galeria/p34298-4.jpg",
-  "fotos/galeria/p34298-i1.jpg"
- ],
  "p34307": [
   "fotos/galeria/p34307-2.jpg",
   "fotos/galeria/p34307-3.jpg",
@@ -4484,12 +4294,6 @@
   "fotos/galeria/p34338-3.jpg",
   "fotos/galeria/p34338-4.jpg"
  ],
- "p3644": [
-  "fotos/galeria/p3644-2.jpg",
-  "fotos/galeria/p3644-3.jpg",
-  "fotos/galeria/p3644-4.jpg",
-  "fotos/galeria/p3644-i1.jpg"
- ],
  "p3645": [
   "fotos/galeria/p3645-2.jpg",
   "fotos/galeria/p3645-3.jpg",
@@ -4512,12 +4316,10 @@
   "fotos/galeria/p3702-ml1.jpg",
   "fotos/galeria/p3702-ml2.jpg"
  ],
- "p3731": [
-  "fotos/galeria/p3731-2.jpg",
-  "fotos/galeria/p3731-3.jpg",
-  "fotos/galeria/p3731-4.jpg",
-  "fotos/galeria/p3731-i1.jpg",
-  "fotos/galeria/p3731-i2.jpg"
+ "p3736": [
+  "fotos/galeria/p3736-2.jpg",
+  "fotos/galeria/p3736-3.jpg",
+  "fotos/galeria/p3736-4.jpg"
  ],
  "p3739": [
   "fotos/galeria/p3739-f1.jpg",
@@ -4525,12 +4327,6 @@
   "fotos/galeria/p3739-f3.jpg",
   "fotos/galeria/p3739-f4.jpg",
   "fotos/galeria/p3739-f5.jpg"
- ],
- "p3740": [
-  "fotos/galeria/p3740-a1.jpg",
-  "fotos/galeria/p3740-a2.jpg",
-  "fotos/galeria/p3740-a3.jpg",
-  "fotos/galeria/p3740-a4.jpg"
  ],
  "p3743": [
   "fotos/galeria/p3743-m1.jpg",
@@ -4613,24 +4409,6 @@
   "fotos/galeria/p3792-i2.jpg",
   "fotos/galeria/p3792-i3.jpg"
  ],
- "p3794": [
-  "fotos/galeria/p3794-2.jpg",
-  "fotos/galeria/p3794-i1.jpg",
-  "fotos/galeria/p3794-i2.jpg",
-  "fotos/galeria/p3794-i3.jpg",
-  "fotos/galeria/p3794-i4.jpg",
-  "fotos/galeria/p3794-i5.jpg"
- ],
- "p4183": [
-  "fotos/galeria/p4183-2.jpg",
-  "fotos/galeria/p4183-3.jpg",
-  "fotos/galeria/p4183-4.jpg",
-  "fotos/galeria/p4183-of1.jpg",
-  "fotos/galeria/p4183-of2.jpg",
-  "fotos/galeria/p4183-of3.jpg",
-  "fotos/galeria/p4183-of4.jpg",
-  "fotos/galeria/p4183-of5.jpg"
- ],
  "p4188": [
   "fotos/galeria/p4188-2.jpg",
   "fotos/galeria/p4188-3.jpg",
@@ -4641,11 +4419,6 @@
  ],
  "p4189": [
   "fotos/galeria/p4189-ml1.jpg"
- ],
- "p44029": [
-  "fotos/galeria/p44029-b1.jpg",
-  "fotos/galeria/p44029-b2.jpg",
-  "fotos/galeria/p44029-b3.jpg"
  ],
  "p45008": [
   "fotos/galeria/p45008-2.jpg",
@@ -4706,13 +4479,6 @@
   "fotos/galeria/p45131b-4.jpg",
   "fotos/galeria/p45131b-t1.jpg"
  ],
- "p45173": [
-  "fotos/galeria/p45173-2.jpg",
-  "fotos/galeria/p45173-3.jpg",
-  "fotos/galeria/p45173-4.jpg",
-  "fotos/galeria/p45173-m1.jpg",
-  "fotos/galeria/p45173-m2.jpg"
- ],
  "p45173b": [
   "fotos/galeria/p45173b-2.jpg",
   "fotos/galeria/p45173b-3.jpg",
@@ -4738,16 +4504,6 @@
   "fotos/galeria/p45340-s2.jpg",
   "fotos/galeria/p45340-a1.jpg",
   "fotos/galeria/p45340-a2.jpg"
- ],
- "p45376": [
-  "fotos/galeria/p45376-2.jpg"
- ],
- "p45392": [
-  "fotos/galeria/p45392-2.jpg",
-  "fotos/galeria/p45392-3.jpg",
-  "fotos/galeria/p45392-t1.jpg",
-  "fotos/galeria/p45392-b1.jpg",
-  "fotos/galeria/p45392-b2.jpg"
  ],
  "p45436": [
   "fotos/galeria/p45436-b1.jpg",
@@ -4930,9 +4686,6 @@
   "fotos/galeria/p45598-a1.jpg",
   "fotos/galeria/p45598-a2.jpg"
  ],
- "p45599": [
-  "fotos/galeria/p45599-2.jpg"
- ],
  "p45601": [
   "fotos/galeria/p45601-2.jpg",
   "fotos/galeria/p45601-3.jpg",
@@ -5111,6 +4864,10 @@
   "fotos/galeria/p45645-k1.jpg",
   "fotos/galeria/p45645-k2.jpg"
  ],
+ "p45648": [
+  "fotos/galeria/p45648-of1.jpg",
+  "fotos/galeria/p45648-of2.jpg"
+ ],
  "p45649": [
   "fotos/galeria/p45649-m1.jpg",
   "fotos/galeria/p45649-m2.jpg",
@@ -5150,14 +4907,6 @@
   "fotos/galeria/p46096-m1.jpg",
   "fotos/galeria/p46096-a1.jpg",
   "fotos/galeria/p46096-b1.jpg"
- ],
- "p46106": [
-  "fotos/galeria/p46106-2.jpg",
-  "fotos/galeria/p46106-i1.jpg",
-  "fotos/galeria/p46106-i2.jpg",
-  "fotos/galeria/p46106-i3.jpg",
-  "fotos/galeria/p46106-i4.jpg",
-  "fotos/galeria/p46106-i5.jpg"
  ],
  "p46110": [
   "fotos/galeria/p46110-2.jpg",
@@ -5224,12 +4973,6 @@
   "fotos/galeria/p47039-i1.jpg",
   "fotos/galeria/p47039-i2.jpg"
  ],
- "p47040": [
-  "fotos/galeria/p47040-2.jpg",
-  "fotos/galeria/p47040-3.jpg",
-  "fotos/galeria/p47040-4.jpg",
-  "fotos/galeria/p47040-ml1.jpg"
- ],
  "p47041": [
   "fotos/galeria/p47041-2.jpg",
   "fotos/galeria/p47041-3.jpg",
@@ -5243,17 +4986,6 @@
  "p5014": [
   "fotos/galeria/p5014-2.jpg",
   "fotos/galeria/p5014-3.jpg"
- ],
- "p51250": [
-  "fotos/galeria/p51250-2.jpg",
-  "fotos/galeria/p51250-3.jpg",
-  "fotos/galeria/p51250-4.jpg"
- ],
- "p51252": [
-  "fotos/galeria/p51252-c1.jpg",
-  "fotos/galeria/p51252-c2.jpg",
-  "fotos/galeria/p51252-c3.jpg",
-  "fotos/galeria/p51252-c4.jpg"
  ],
  "p51254": [
   "fotos/galeria/p51254-s1.jpg"
@@ -5282,24 +5014,6 @@
   "fotos/galeria/p51268-c2.jpg",
   "fotos/galeria/p51268-c3.jpg",
   "fotos/galeria/p51268-c4.jpg"
- ],
- "p51269": [
-  "fotos/galeria/p51269-2.jpg",
-  "fotos/galeria/p51269-3.jpg",
-  "fotos/galeria/p51269-4.jpg",
-  "fotos/galeria/p51269-c1.jpg",
-  "fotos/galeria/p51269-c2.jpg"
- ],
- "p51270": [
-  "fotos/galeria/p51270-2.jpg",
-  "fotos/galeria/p51270-3.jpg",
-  "fotos/galeria/p51270-4.jpg"
- ],
- "p51272": [
-  "fotos/galeria/p51272-c1.jpg",
-  "fotos/galeria/p51272-c2.jpg",
-  "fotos/galeria/p51272-c3.jpg",
-  "fotos/galeria/p51272-c4.jpg"
  ],
  "p51282": [
   "fotos/galeria/p51282-c1.jpg",
@@ -5385,12 +5099,6 @@
   "fotos/galeria/p52383-i4.jpg",
   "fotos/galeria/p52383-i5.jpg"
  ],
- "p52384": [
-  "fotos/galeria/p52384-2.jpg",
-  "fotos/galeria/p52384-3.jpg",
-  "fotos/galeria/p52384-4.jpg",
-  "fotos/galeria/p52384-s1.jpg"
- ],
  "p52387": [
   "fotos/galeria/p52387-2.jpg",
   "fotos/galeria/p52387-3.jpg",
@@ -5417,29 +5125,12 @@
   "fotos/galeria/p52393-m4.jpg",
   "fotos/galeria/p52393-m5.jpg"
  ],
- "p52394": [
-  "fotos/galeria/p52394-m1.jpg",
-  "fotos/galeria/p52394-m2.jpg",
-  "fotos/galeria/p52394-m3.jpg",
-  "fotos/galeria/p52394-m4.jpg",
-  "fotos/galeria/p52394-m5.jpg"
- ],
  "p52395": [
   "fotos/galeria/p52395-1.jpg",
   "fotos/galeria/p52395-2.jpg",
   "fotos/galeria/p52395-3.jpg",
   "fotos/galeria/p52395-t1.jpg",
   "fotos/galeria/p52395-t2.jpg"
- ],
- "p52396": [
-  "fotos/galeria/p52396-2.jpg",
-  "fotos/galeria/p52396-3.jpg",
-  "fotos/galeria/p52396-4.jpg",
-  "fotos/galeria/p52396-of1.jpg",
-  "fotos/galeria/p52396-of2.jpg",
-  "fotos/galeria/p52396-of3.jpg",
-  "fotos/galeria/p52396-of4.jpg",
-  "fotos/galeria/p52396-of5.jpg"
  ],
  "p52397": [
   "fotos/galeria/p52397-2.jpg",
@@ -5449,11 +5140,12 @@
   "fotos/galeria/p52397-i2.jpg",
   "fotos/galeria/p52397-i3.jpg"
  ],
- "p52398": [
-  "fotos/galeria/p52398-3.jpg",
-  "fotos/galeria/p52398-4.jpg",
-  "fotos/galeria/p52398-b1.jpg",
-  "fotos/galeria/p52398-b2.jpg"
+ "p52399": [
+  "fotos/galeria/p52399-of1.jpg",
+  "fotos/galeria/p52399-of2.jpg",
+  "fotos/galeria/p52399-of3.jpg",
+  "fotos/galeria/p52399-of4.jpg",
+  "fotos/galeria/p52399-of5.jpg"
  ],
  "p52401": [
   "fotos/galeria/p52401-2.jpg",
@@ -5533,12 +5225,6 @@
   "fotos/galeria/p5356-of3.jpg",
   "fotos/galeria/p5356-of4.jpg",
   "fotos/galeria/p5356-of5.jpg"
- ],
- "p5359": [
-  "fotos/galeria/p5359-2.jpg",
-  "fotos/galeria/p5359-3.jpg",
-  "fotos/galeria/p5359-b1.jpg",
-  "fotos/galeria/p5359-b2.jpg"
  ],
  "p5360": [
   "fotos/galeria/p5360-b1.jpg",
@@ -5643,22 +5329,6 @@
   "fotos/galeria/p5547-b2.jpg",
   "fotos/galeria/p5547-b3.jpg"
  ],
- "p5550": [
-  "fotos/galeria/p5550-2.jpg",
-  "fotos/galeria/p5550-b1.jpg",
-  "fotos/galeria/p5550-b2.jpg"
- ],
- "p58004": [
-  "fotos/galeria/p58004-2.jpg",
-  "fotos/galeria/p58004-3.jpg",
-  "fotos/galeria/p58004-4.jpg",
-  "fotos/galeria/p58004-5.jpg"
- ],
- "p59013": [
-  "fotos/galeria/p59013-2.jpg",
-  "fotos/galeria/p59013-3.jpg",
-  "fotos/galeria/p59013-4.jpg"
- ],
  "p59014": [
   "fotos/galeria/p59014-2.jpg",
   "fotos/galeria/p59014-3.jpg",
@@ -5728,13 +5398,6 @@
   "fotos/galeria/p61112-b3.jpg",
   "fotos/galeria/p61112-b4.jpg"
  ],
- "p61129": [
-  "fotos/galeria/p61129-2.jpg",
-  "fotos/galeria/p61129-3.jpg",
-  "fotos/galeria/p61129-m1.jpg",
-  "fotos/galeria/p61129-b1.jpg",
-  "fotos/galeria/p61129-b2.jpg"
- ],
  "p61135": [
   "fotos/galeria/p61135-m1.jpg",
   "fotos/galeria/p61135-m2.jpg",
@@ -5761,26 +5424,12 @@
   "fotos/galeria/p61156-b2.jpg",
   "fotos/galeria/p61156-b3.jpg"
  ],
- "p61157": [
-  "fotos/galeria/p61157-m1.jpg",
-  "fotos/galeria/p61157-m2.jpg",
-  "fotos/galeria/p61157-m3.jpg",
-  "fotos/galeria/p61157-m4.jpg",
-  "fotos/galeria/p61157-m5.jpg"
- ],
  "p61159": [
   "fotos/galeria/p61159-m1.jpg",
   "fotos/galeria/p61159-m2.jpg",
   "fotos/galeria/p61159-m3.jpg",
   "fotos/galeria/p61159-m4.jpg",
   "fotos/galeria/p61159-m5.jpg"
- ],
- "p61161": [
-  "fotos/galeria/p61161-2.jpg",
-  "fotos/galeria/p61161-3.jpg",
-  "fotos/galeria/p61161-4.jpg",
-  "fotos/galeria/p61161-a1.jpg",
-  "fotos/galeria/p61161-a2.jpg"
  ],
  "p61174": [
   "fotos/galeria/p61174-3.jpg",
@@ -5813,13 +5462,6 @@
   "fotos/galeria/p61184-4.jpg",
   "fotos/galeria/p61184-m1.jpg",
   "fotos/galeria/p61184-m2.jpg"
- ],
- "p61189": [
-  "fotos/galeria/p61189-2.jpg",
-  "fotos/galeria/p61189-3.jpg",
-  "fotos/galeria/p61189-4.jpg",
-  "fotos/galeria/p61189-b1.jpg",
-  "fotos/galeria/p61189-b2.jpg"
  ],
  "p61197": [
   "fotos/galeria/p61197-m1.jpg",
@@ -5907,12 +5549,6 @@
   "fotos/galeria/p62039-m1.jpg",
   "fotos/galeria/p62039-m2.jpg",
   "fotos/galeria/p62039-m3.jpg"
- ],
- "p62044": [
-  "fotos/galeria/p62044-2.jpg",
-  "fotos/galeria/p62044-3.jpg",
-  "fotos/galeria/p62044-4.jpg",
-  "fotos/galeria/p62044-t1.jpg"
  ],
  "p62046": [
   "fotos/galeria/p62046-2.jpg",
@@ -6011,14 +5647,6 @@
   "fotos/galeria/pococ81p-f2.jpg",
   "fotos/galeria/pococ81p-f3.jpg"
  ],
- "pocof8pro": [
-  "fotos/galeria/pocof8pro-2.jpg",
-  "fotos/galeria/pocof8pro-f1.jpg",
-  "fotos/galeria/pocof8pro-f2.jpg",
-  "fotos/galeria/pocof8pro-f3.jpg",
-  "fotos/galeria/pocof8pro-f4.jpg",
-  "fotos/galeria/pocof8pro-f5.jpg"
- ],
  "pocof9pro": [
   "fotos/galeria/pocof9pro-b1.jpg",
   "fotos/galeria/pocof9pro-b2.jpg",
@@ -6044,6 +5672,10 @@
   "fotos/galeria/pocom8pro-f2.jpg",
   "fotos/galeria/pocom8pro-f3.jpg",
   "fotos/galeria/pocom8pro-f4.jpg"
+ ],
+ "pocox8": [
+  "fotos/galeria/pocox8-2.jpg",
+  "fotos/galeria/pocox8-3.jpg"
  ],
  "pocox8pm": [
   "fotos/galeria/pocox8pm-2.jpg",
@@ -6081,6 +5713,11 @@
   "fotos/galeria/rbuds6p-of3.jpg",
   "fotos/galeria/rbuds6p-of4.jpg",
   "fotos/galeria/rbuds6p-of5.jpg"
+ ],
+ "rbuds8": [
+  "fotos/galeria/rbuds8-2.jpg",
+  "fotos/galeria/rbuds8-3.jpg",
+  "fotos/galeria/rbuds8-4.jpg"
  ],
  "rbuds8a": [
   "fotos/galeria/rbuds8a-a1.jpg",
@@ -6144,6 +5781,16 @@
   "fotos/galeria/rw5lite-t1.jpg",
   "fotos/galeria/rw5lite-t2.jpg"
  ],
+ "rw6active": [
+  "fotos/galeria/rw6active-2.jpg",
+  "fotos/galeria/rw6active-3.jpg",
+  "fotos/galeria/rw6active-4.jpg"
+ ],
+ "rw6lite": [
+  "fotos/galeria/rw6lite-2.jpg",
+  "fotos/galeria/rw6lite-3.jpg",
+  "fotos/galeria/rw6lite-4.jpg"
+ ],
  "sa07": [
   "fotos/galeria/sa07-2.jpg",
   "fotos/galeria/sa07-3.jpg",
@@ -6159,6 +5806,9 @@
   "fotos/galeria/sa17-f2.jpg",
   "fotos/galeria/sa17-f3.jpg",
   "fotos/galeria/sa17-f4.jpg"
+ ],
+ "sa27": [
+  "fotos/galeria/sa27-4.jpg"
  ],
  "sa37": [
   "fotos/galeria/sa37-2.jpg",
@@ -6223,14 +5873,6 @@
   "fotos/galeria/ss25u-f3.jpg",
   "fotos/galeria/ss25u-f4.jpg"
  ],
- "ss26": [
-  "fotos/galeria/ss26-2.jpg",
-  "fotos/galeria/ss26-f1.jpg",
-  "fotos/galeria/ss26-f2.jpg",
-  "fotos/galeria/ss26-f3.jpg",
-  "fotos/galeria/ss26-f4.jpg",
-  "fotos/galeria/ss26-f5.jpg"
- ],
  "ss26fe": [
   "fotos/galeria/ss26fe-2.jpg",
   "fotos/galeria/ss26fe-3.jpg",
@@ -6248,6 +5890,20 @@
   "fotos/galeria/ss26u-f3.jpg",
   "fotos/galeria/ss26u-f4.jpg",
   "fotos/galeria/ss26u-f5.jpg"
+ ],
+ "switch2": [
+  "fotos/galeria/switch2-2.jpg",
+  "fotos/galeria/switch2-3.jpg",
+  "fotos/galeria/switch2-4.jpg"
+ ],
+ "szflip8": [
+  "fotos/galeria/szflip8-of1.jpg",
+  "fotos/galeria/szflip8-of2.jpg",
+  "fotos/galeria/szflip8-of3.jpg",
+  "fotos/galeria/szflip8-of4.jpg",
+  "fotos/galeria/szflip8-of5.jpg",
+  "fotos/galeria/szflip8-of6.jpg",
+  "fotos/galeria/szflip8-of7.jpg"
  ],
  "szfold8": [
   "fotos/galeria/szfold8-2.jpg",
@@ -6344,9 +6000,6 @@
  ],
  "tmegapad": [
   "fotos/galeria/tmegapad-2.jpg"
- ],
- "tpova6": [
-  "fotos/galeria/tpova6-2.jpg"
  ],
  "tpovac2": [
   "fotos/galeria/tpovac2-5.jpg",
@@ -6487,6 +6140,20 @@
   "fotos/galeria/x17u-f3.jpg",
   "fotos/galeria/x17u-f4.jpg",
   "fotos/galeria/x17u-f5.jpg"
+ ],
+ "xband11a": [
+  "fotos/galeria/xband11a-2.jpg",
+  "fotos/galeria/xband11a-3.jpg"
+ ],
+ "xboxss": [
+  "fotos/galeria/xboxss-2.jpg",
+  "fotos/galeria/xboxss-3.jpg"
+ ],
+ "xbt30w": [
+  "fotos/galeria/xbt30w-of1.jpg",
+  "fotos/galeria/xbt30w-of2.jpg",
+  "fotos/galeria/xbt30w-of3.jpg",
+  "fotos/galeria/xbt30w-of4.jpg"
  ],
  "xbtmini": [
   "fotos/galeria/xbtmini-ml1.jpg",
@@ -6640,13 +6307,6 @@
   "fotos/galeria/xrn17pro-f4.jpg",
   "fotos/galeria/xrn17pro-f5.jpg"
  ],
- "xsc4l": [
-  "fotos/galeria/xsc4l-2.jpg",
-  "fotos/galeria/xsc4l-3.jpg",
-  "fotos/galeria/xsc4l-t1.jpg",
-  "fotos/galeria/xsc4l-a1.jpg",
-  "fotos/galeria/xsc4l-a2.jpg"
- ],
  "xsc6": [
   "fotos/galeria/xsc6-2.jpg",
   "fotos/galeria/xsc6-a1.jpg",
@@ -6695,6 +6355,10 @@
   "fotos/galeria/xsparty-a1.jpg",
   "fotos/galeria/xsparty-ml1.jpg"
  ],
+ "xvacs40c": [
+  "fotos/galeria/xvacs40c-2.jpg",
+  "fotos/galeria/xvacs40c-3.jpg"
+ ],
  "zta35e": [
   "fotos/galeria/zta35e-f1.jpg",
   "fotos/galeria/zta35e-f2.jpg",
@@ -6725,6 +6389,11 @@
   "fotos/galeria/zta57pro-f4.jpg",
   "fotos/galeria/zta57pro-f5.jpg"
  ],
+ "zta76": [
+  "fotos/galeria/zta76-2.jpg",
+  "fotos/galeria/zta76-3.jpg",
+  "fotos/galeria/zta76-4.jpg"
+ ],
  "ztev80max": [
   "fotos/galeria/ztev80max-f1.jpg",
   "fotos/galeria/ztev80max-f2.jpg",
@@ -6736,74 +6405,5 @@
   "fotos/galeria/ztev80pro-f2.jpg",
   "fotos/galeria/ztev80pro-f3.jpg",
   "fotos/galeria/ztev80pro-b1.jpg"
- ],
- "szflip8": [
-  "fotos/galeria/szflip8-of1.jpg",
-  "fotos/galeria/szflip8-of2.jpg",
-  "fotos/galeria/szflip8-of3.jpg",
-  "fotos/galeria/szflip8-of4.jpg",
-  "fotos/galeria/szflip8-of5.jpg",
-  "fotos/galeria/szflip8-of6.jpg",
-  "fotos/galeria/szflip8-of7.jpg"
- ],
- "p31358": [
-  "fotos/galeria/p31358-of1.jpg",
-  "fotos/galeria/p31358-of2.jpg",
-  "fotos/galeria/p31358-of3.jpg",
-  "fotos/galeria/p31358-of4.jpg",
-  "fotos/galeria/p31358-of5.jpg",
-  "fotos/galeria/p31358-of6.jpg"
- ],
- "p25071": [
-  "fotos/galeria/p25071-of1.jpg",
-  "fotos/galeria/p25071-of2.jpg"
- ],
- "p52399": [
-  "fotos/galeria/p52399-of1.jpg",
-  "fotos/galeria/p52399-of2.jpg",
-  "fotos/galeria/p52399-of3.jpg",
-  "fotos/galeria/p52399-of4.jpg",
-  "fotos/galeria/p52399-of5.jpg"
- ],
- "xbt30w": [
-  "fotos/galeria/xbt30w-of1.jpg",
-  "fotos/galeria/xbt30w-of2.jpg",
-  "fotos/galeria/xbt30w-of3.jpg",
-  "fotos/galeria/xbt30w-of4.jpg"
- ],
- "adata65": [
-  "fotos/galeria/adata65-of1.jpg",
-  "fotos/galeria/adata65-of2.jpg",
-  "fotos/galeria/adata65-of3.jpg",
-  "fotos/galeria/adata65-of4.jpg"
- ],
- "p14243": [
-  "fotos/galeria/p14243-of1.jpg",
-  "fotos/galeria/p14243-of2.jpg",
-  "fotos/galeria/p14243-of3.jpg",
-  "fotos/galeria/p14243-of4.jpg",
-  "fotos/galeria/p14243-of5.jpg",
-  "fotos/galeria/p14243-of6.jpg",
-  "fotos/galeria/p14243-of7.jpg",
-  "fotos/galeria/p14243-of8.jpg"
- ],
- "p20162": [
-  "fotos/galeria/p20162-of1.jpg",
-  "fotos/galeria/p20162-of2.jpg",
-  "fotos/galeria/p20162-of3.jpg",
-  "fotos/galeria/p20162-of4.jpg",
-  "fotos/galeria/p20162-of5.jpg",
-  "fotos/galeria/p20162-of6.jpg",
-  "fotos/galeria/p20162-of7.jpg",
-  "fotos/galeria/p20162-of8.jpg"
- ],
- "p19301": [
-  "fotos/galeria/p19301-of1.jpg",
-  "fotos/galeria/p19301-of2.jpg",
-  "fotos/galeria/p19301-of3.jpg"
- ],
- "p45648": [
-  "fotos/galeria/p45648-of1.jpg",
-  "fotos/galeria/p45648-of2.jpg"
  ]
 }

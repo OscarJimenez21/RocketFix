@@ -64,8 +64,21 @@ export const enGB = (c: string) => { const [n = "0", u = "GB"] = c.split(" "); r
 /* ---------- Idea 13: filtros en la dirección ----------
    /RocketFix/celulares/?marca=Apple&capacidad=256+GB&orden=menor. Se puede compartir o guardar la búsqueda tal cual.
    Solo se escriben los que no están en su valor de siempre. */
-export interface FiltrosUrl { cat: string; marca: string; cond: string; q: string; orden: string; tope: number | null; capacidad: string; ram: string; cpu: string; pantalla: string; red: string }
-export const FILTROS_VACIOS: FiltrosUrl = { cat: "todos", marca: "todas", cond: "todos", q: "", orden: "rel", tope: null, capacidad: "", ram: "", cpu: "", pantalla: "", red: "" };
+/** piso y tope: rango de precio que escribe la persona (01/12/2026: «desde tal precio hasta tal precio») */
+export interface FiltrosUrl { cat: string; marca: string; cond: string; q: string; orden: string; piso: number | null; tope: number | null; capacidad: string; ram: string; cpu: string; pantalla: string; red: string }
+export const FILTROS_VACIOS: FiltrosUrl = { cat: "todos", marca: "todas", cond: "todos", q: "", orden: "rel", piso: null, tope: null, capacidad: "", ram: "", cpu: "", pantalla: "", red: "" };
+
+/** «$ 1.250.000», «1250000» o «1,2 millones» no: solo dígitos. Vacío o 0 = sin límite */
+export function leerPrecio(texto: string): number | null {
+  const n = Number(texto.replace(/[^\d]/g, ""));
+  return n > 0 ? n : null;
+}
+
+/** ¿El precio está dentro del rango? (si la persona pone el mínimo por encima del máximo, se toman al revés) */
+export function enRango(precio: number, piso: number | null, tope: number | null): boolean {
+  const [a, b] = piso != null && tope != null && piso > tope ? [tope, piso] : [piso, tope];
+  return (a == null || precio >= a) && (b == null || precio <= b);
+}
 const ORDENES = ["rel", "menor", "mayor", "nuevos"];
 
 export function filtrosDeUrl(busqueda: string): Partial<FiltrosUrl> {
@@ -80,6 +93,8 @@ export function filtrosDeUrl(busqueda: string): Partial<FiltrosUrl> {
   if (orden && ORDENES.includes(orden)) r.orden = orden;
   const tope = Number(q.get("hasta"));
   if (q.has("hasta") && Number.isFinite(tope) && tope > 0) r.tope = tope;
+  const piso = Number(q.get("desde"));
+  if (q.has("desde") && Number.isFinite(piso) && piso > 0) r.piso = piso;
   for (const k of ["capacidad", "ram", "cpu", "pantalla", "red"] as const) if (q.has(k)) r[k] = texto(k);
   return r;
 }
@@ -91,6 +106,7 @@ export function urlDeFiltros(f: FiltrosUrl): string {
   if (f.cond !== "todos") q.set("estado", f.cond);
   if (f.q.trim()) q.set("q", f.q.trim());
   if (f.orden !== "rel") q.set("orden", f.orden);
+  if (f.piso != null) q.set("desde", String(f.piso));
   if (f.tope != null) q.set("hasta", String(f.tope));
   for (const k of ["capacidad", "ram", "cpu", "pantalla", "red"] as const) if (f[k]) q.set(k, f[k]);
   const s = q.toString();

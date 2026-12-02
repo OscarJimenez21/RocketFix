@@ -2,14 +2,14 @@
    Los filtros de cada sección se recuerdan mientras la persona navega (ej.: al volver de un producto). */
 import { useEffect, useMemo, useRef, useState } from "react";
 import { CABECERAS, CATEGORIAS, LOGOS_MARCAS, ORDEN_CAT, TEXTO_BUSQUEDA, VISTAS, conPrecioPrimero, deTienda, desde, fechaLlegada, marcasDe } from "../data/catalogo";
-import { FILTROS_VACIOS, capacidades, enGB, filtrosDeUrl, ordenPulgadas, procesadorDe, pulgadasDe, ramDe, rangoPulgadas, tiene5G, urlDeFiltros } from "../lib/filtros";
+import { FILTROS_VACIOS, capacidades, enGB, enRango, filtrosDeUrl, leerPrecio, ordenPulgadas, procesadorDe, pulgadasDe, ramDe, rangoPulgadas, tiene5G, urlDeFiltros } from "../lib/filtros";
 import { tiendaPorVista } from "../data/tiendas";
 import { EncabezadoVista } from "../components/EncabezadoVista";
 import { IconoBuscar, IconoCuadricula, IconoLista, IconoWhatsApp } from "../components/Iconos";
 import { TarjetaProducto } from "../components/TarjetaProducto";
 import { TarjetaCategoria } from "../components/TarjetaCategoria";
 import { activa, reducirMovimiento } from "../lib/animaciones";
-import { dinero, norm, recurso } from "../lib/formato";
+import { norm, recurso } from "../lib/formato";
 import { useMarco } from "../lib/movimiento";
 import { waLink } from "../lib/whatsapp";
 import { CohetePerdido } from "./NoEncontrada";
@@ -17,7 +17,26 @@ import type { Producto, TiendaId } from "../types";
 import { hrefDe } from "../lib/rutas";
 
 const PAGINA = 24;
-interface Filtros { cat: string; marca: string; cond: string; q: string; orden: "rel" | "menor" | "mayor" | "nuevos"; limite: number; tope: number | null; capacidad: string; ram: string; cpu: string; pantalla: string; red: string }
+interface Filtros { cat: string; marca: string; cond: string; q: string; orden: "rel" | "menor" | "mayor" | "nuevos"; limite: number; piso: number | null; tope: number | null; capacidad: string; ram: string; cpu: string; pantalla: string; red: string }
+
+/** 01/12/2026 (usuario): rango de precio que elige la persona, «desde tal precio hasta tal precio». Dos casillas con
+    formato de pesos; el filtro se aplica mientras escribe. Vacío = sin límite. Si pone el mínimo por encima del máximo,
+    se toman al revés (enRango). Antes había solo un control deslizante de precio máximo */
+function CampoPrecio({ etiqueta, valor, ejemplo, cambiar }: { etiqueta: string; valor: number | null; ejemplo: number; cambiar: (v: number | null) => void }) {
+  const [texto, setTexto] = useState(valor ? valor.toLocaleString("es-CO") : "");
+  // Si el valor cambia desde fuera (Quitar filtros, un atajo), la casilla lo muestra
+  const [antes, setAntes] = useState(valor);
+  if (antes !== valor) { setAntes(valor); setTexto(valor ? valor.toLocaleString("es-CO") : ""); }
+  return (
+    <label className="flex min-w-0 flex-1 items-center gap-1.5 rounded border border-linea-fuerte bg-superficie px-2.5 focus-within:border-marca focus-within:ring-2 focus-within:ring-marca/20">
+      <span className="shrink-0 text-xs font-semibold text-tinta-3">{etiqueta} $</span>
+      <input inputMode="numeric" enterKeyHint="done" autoComplete="off" value={texto} placeholder={ejemplo.toLocaleString("es-CO")}
+        aria-label={`Precio ${etiqueta.toLowerCase()} en pesos`}
+        onChange={e => { const v = leerPrecio(e.target.value); setTexto(v ? v.toLocaleString("es-CO") : ""); setAntes(v); cambiar(v); }}
+        className="h-10 w-full min-w-0 bg-transparent text-sm font-semibold tabular-nums text-tinta outline-none placeholder:font-normal placeholder:text-tinta-3" />
+    </label>
+  );
+}
 const recordados: Partial<Record<TiendaId, Filtros>> = {};
 const inicial: Filtros = { ...FILTROS_VACIOS, orden: "rel", limite: PAGINA };
 
@@ -94,12 +113,12 @@ export function Tienda({ vista, tienda }: { vista: string; tienda: TiendaId }) {
   const esCel = tienda === "cel";
   const cats = esCel ? [] : (CATEGORIAS[tienda] ?? []).filter(c => base.some(p => p.categoria === c.id));
   const marcas = marcasDe(base).sort((a, b) => a.localeCompare(b));
-  // Idea 37: precio máximo (control deslizante) entre el más barato y el más caro de la sección
+  // Rango de precio: las casillas muestran de ejemplo el más barato y el más caro de la sección
   const precios = base.filter(p => !p.consultar).map(desde);
   const paso = Math.max(...precios, 0) > 1_000_000 ? 50_000 : 10_000;
   const minimo = precios.length ? redondear(Math.min(...precios), paso, false) : 0;
   const maximo = precios.length ? redondear(Math.max(...precios), paso, true) : 0;
-  const tope = f.tope != null && f.tope < maximo ? f.tope : null;
+  const conPrecio = f.piso != null || f.tope != null;
   const [vistaLista, setVistaLista] = useState<Vista>(vistaGuardada);
   // Mejora: en celular la fila de pastillas se desliza de lado; la elegida se trae a la vista (también al volver a la sección)
   const pastillas = useRef<HTMLDivElement>(null);
@@ -111,7 +130,7 @@ export function Tienda({ vista, tienda }: { vista: string; tienda: TiendaId }) {
     fila.scrollTo({ left: Math.max(0, izq), behavior: reducirMovimiento() ? "auto" : "smooth" });
   }, [f.marca, f.cat]);
   // Mejora: «Quitar filtros» se ofrece en cuanto hay alguno puesto (antes solo cuando no quedaba ningún producto)
-  const conFiltros = f.cat !== inicial.cat || f.marca !== inicial.marca || f.cond !== inicial.cond || f.q.trim() !== "" || f.tope != null || f.orden !== inicial.orden ||
+  const conFiltros = f.cat !== inicial.cat || f.marca !== inicial.marca || f.cond !== inicial.cond || f.q.trim() !== "" || conPrecio || f.orden !== inicial.orden ||
     Boolean(f.capacidad || f.ram || f.cpu || f.pantalla || f.red);
   // Ideas 4, 6, 7 y 29: filtros que salen de los datos de cada producto (solo los que tienen dos valores o más en la sección)
   const extra = useMemo(() => {
@@ -128,7 +147,7 @@ export function Tienda({ vista, tienda }: { vista: string; tienda: TiendaId }) {
   // «Filtros»; a la vista quedan las pastillas, la búsqueda y el orden. Así los productos suben a la primera pantalla.
   // En tableta y computador se ven siempre, como antes. El botón cuenta los filtros puestos que esconde
   const [verFiltros, setVerFiltros] = useState(false);
-  const escondidos = [!esCel ? false : f.cond !== "todos", !esCel && f.marca !== "todas", f.tope != null, f.capacidad, f.ram, f.cpu, f.pantalla, f.red].filter(Boolean).length;
+  const escondidos = [!esCel ? false : f.cond !== "todos", !esCel && f.marca !== "todas", conPrecio, f.capacidad, f.ram, f.cpu, f.pantalla, f.red].filter(Boolean).length;
   const elegirVista = (v: Vista) => { setVistaLista(v); try { localStorage.setItem(CLAVE_VISTA, v); } catch { /* sin almacenamiento */ } };
 
   const visibles = useMemo(() => {
@@ -138,7 +157,7 @@ export function Tienda({ vista, tienda }: { vista: string; tienda: TiendaId }) {
       (f.marca === "todas" || p.marca === f.marca) &&
       (!esCel || f.cond === "todos" || norm(p.estado) === f.cond) &&
       (!q || (TEXTO_BUSQUEDA[p.id] ?? "").includes(q)) &&
-      (f.tope == null || (!p.consultar && desde(p) <= f.tope)) &&
+      ((f.piso == null && f.tope == null) || (!p.consultar && enRango(desde(p), f.piso, f.tope))) &&
       (!f.capacidad || capacidades(p).includes(f.capacidad)) &&
       (!f.ram || `${ramDe(p) ?? ""} GB` === f.ram) &&
       (!f.cpu || procesadorDe(p) === f.cpu) &&
@@ -227,13 +246,16 @@ export function Tienda({ vista, tienda }: { vista: string; tienda: TiendaId }) {
             </label>
           )}
           {maximo > minimo && (
-            <label className="flex min-w-[220px] flex-1 items-center gap-3 text-sm text-tinta-2 sm:max-w-xs">
-              <span className="shrink-0">Hasta</span>
-              <input type="range" min={minimo} max={maximo} step={paso} value={tope ?? maximo}
-                onChange={e => { const v = Number(e.target.value); poner({ tope: v >= maximo ? null : v }); }}
-                aria-valuetext={tope ? `Hasta ${dinero(tope)}` : "Cualquier precio"} className="rango-precio min-w-0 flex-1" />
-              <span className="w-[6.5rem] shrink-0 text-right font-semibold tabular-nums text-tinta">{tope ? dinero(tope) : "Cualquiera"}</span>
-            </label>
+            <div role="group" aria-label="Rango de precio" className="flex w-full min-w-[260px] flex-1 items-center gap-2 text-sm text-tinta-2 sm:w-auto sm:max-w-md">
+              <span className="shrink-0">Precio</span>
+              <CampoPrecio etiqueta="Desde" valor={f.piso} ejemplo={minimo} cambiar={v => poner({ piso: v })} />
+              <span aria-hidden="true" className="shrink-0 text-tinta-3">–</span>
+              <CampoPrecio etiqueta="Hasta" valor={f.tope} ejemplo={maximo} cambiar={v => poner({ tope: v })} />
+              {conPrecio && (
+                <button type="button" onClick={() => poner({ piso: null, tope: null })} aria-label="Quitar el rango de precio"
+                  className="presionable flex h-10 w-10 shrink-0 items-center justify-center rounded text-tinta-2 hover:bg-fondo hover:text-tinta">✕</button>
+              )}
+            </div>
           )}
           </div>
           <label className="ml-auto flex items-center gap-2 text-sm text-tinta-2">Ordenar
