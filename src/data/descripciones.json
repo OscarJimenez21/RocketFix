@@ -95733,7 +95733,8 @@
    ]
   ],
   "distintas": [
-   0
+   0,
+   3
   ],
   "cifras": [
    [
@@ -95755,7 +95756,8 @@
   "destacados": [
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Audífonos: 45mAh. Parámetros de entrada del audífono: 5V⎓100mA."
+    "texto": "Audífonos: 45mAh. Parámetros de entrada del audífono: 5V⎓100mA.",
+    "foto": 3
    },
    {
     "titulo": "Batería de 480 mAh",
@@ -144699,7 +144701,8 @@
   ],
   "distintas": [
    0,
-   1
+   1,
+   2
   ]
  },
  "pocox8": {
@@ -144713,7 +144716,9 @@
   "distintas": [
    0,
    1,
-   2
+   2,
+   6,
+   7
   ]
  },
  "kblacke2": {
@@ -144759,7 +144764,9 @@
   "distintas": [
    0,
    1,
-   2
+   2,
+   4,
+   5
   ]
  },
  "h600e": {
@@ -144767,7 +144774,9 @@
   "distintas": [
    0,
    1,
-   2
+   2,
+   4,
+   5
   ]
  },
  "zta76": {
@@ -144798,7 +144807,11 @@
   "distintas": [
    0,
    1,
-   3
+   3,
+   4,
+   5,
+   6,
+   7
   ]
  },
  "rw6active": {
@@ -144807,7 +144820,9 @@
    0,
    1,
    2,
-   3
+   3,
+   4,
+   5
   ]
  },
  "rw6lite": {
@@ -144816,7 +144831,10 @@
    0,
    1,
    2,
-   3
+   3,
+   4,
+   5,
+   6
   ]
  },
  "xwatchs5": {
@@ -144830,13 +144848,18 @@
   "distintas": [
    0,
    1,
-   2
+   2,
+   3,
+   4,
+   5
   ]
  },
  "xtag": {
   "resumen": "Localizador Xiaomi Tag para encontrar llaves, maletas y objetos personales.",
   "distintas": [
-   0
+   0,
+   1,
+   3
   ]
  },
  "tpovaslim": {
@@ -145129,7 +145152,2233 @@
   "distintas": [
    0,
    1,
+   2,
+   3,
+   5
+  ]
+ },
+ "p2098": {
+  "resumen": "El AMD Ryzen 9 9900X tiene 12 núcleos y 24 hilos con arquitectura Zen 5, y llega hasta 5,6 GHz. Es para quien juega, edita video o trabaja con programas pesados en una plataforma AM5 con memoria DDR5 y PCIe 5.0.",
+  "secciones": [
+   [
+    "Núcleos y velocidad",
+    [
+     [
+      "Núcleos",
+      "12"
+     ],
+     [
+      "Hilos",
+      "24"
+     ],
+     [
+      "Arquitectura",
+      "Zen 5"
+     ],
+     [
+      "Frecuencia base",
+      "4,4 GHz"
+     ],
+     [
+      "Frecuencia máxima (boost)",
+      "Hasta 5,6 GHz"
+     ],
+     [
+      "Desbloqueado para overclock",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Memoria caché",
+    [
+     [
+      "Caché L1",
+      "960 KB"
+     ],
+     [
+      "Caché L2",
+      "12 MB"
+     ],
+     [
+      "Caché L3",
+      "64 MB"
+     ]
+    ]
+   ],
+   [
+    "Plataforma",
+    [
+     [
+      "Socket",
+      "AM5"
+     ],
+     [
+      "Nombre clave",
+      "Granite Ridge"
+     ],
+     [
+      "Proceso de fabricación",
+      "TSMC 4 nm FinFET"
+     ],
+     [
+      "PCI Express",
+      "PCIe 5.0"
+     ],
+     [
+      "Lanzamiento",
+      "Agosto de 2024"
+     ]
+    ]
+   ],
+   [
+    "Memoria RAM",
+    [
+     [
+      "Tipo de memoria",
+      "DDR5"
+     ],
+     [
+      "Canales",
+      "2"
+     ]
+    ]
+   ],
+   [
+    "Energía y temperatura",
+    [
+     [
+      "TDP",
+      "120 W"
+     ],
+     [
+      "Temperatura máxima (Tjmax)",
+      "95 °C"
+     ],
+     [
+      "Disipador incluido",
+      "No"
+     ]
+    ]
+   ],
+   [
+    "Gráficos integrados",
+    [
+     [
+      "Modelo",
+      "AMD Radeon Graphics"
+     ],
+     [
+      "Núcleos gráficos",
+      "2"
+     ],
+     [
+      "Frecuencia",
+      "2200 MHz"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "12",
+    "núcleos",
+    "Y 24 hilos con Zen 5"
+   ],
+   [
+    "5,6",
+    "GHz",
+    "De frecuencia máxima"
+   ],
+   [
+    "64",
+    "MB",
+    "De caché L3"
+   ],
+   [
+    "120",
+    "W",
+    "De TDP"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "12 núcleos Zen 5",
+    "texto": "Doce núcleos y 24 hilos que trabajan desde 4,4 GHz y suben hasta 5,6 GHz, con 64 MB de caché L3 para juegos y programas exigentes."
+   },
+   {
+    "titulo": "Plataforma AM5",
+    "texto": "Usa socket AM5, memoria DDR5 de doble canal y PCIe 5.0. Viene desbloqueado para overclock."
+   },
+   {
+    "titulo": "Gráficos de respaldo",
+    "texto": "Trae gráficos AMD Radeon integrados de 2 núcleos, útiles para dar imagen mientras instalas una tarjeta de video. No incluye disipador."
+   }
+  ],
+  "distintas": [
+   0
+  ]
+ },
+ "p33368": {
+  "resumen": "La ASUS Prime B760M-A AX6 II es una tarjeta madre micro-ATX para procesadores Intel Core de 12.ª, 13.ª y 14.ª generación, con memoria DDR5, tres ranuras M.2 y WiFi 6 con Bluetooth 5.3 integrados.",
+  "secciones": [
+   [
+    "Procesador y chipset",
+    [
+     [
+      "Socket",
+      "LGA 1700"
+     ],
+     [
+      "Procesadores",
+      "Intel Core de 14.ª, 13.ª y 12.ª generación, Pentium Gold y Celeron"
+     ],
+     [
+      "Chipset",
+      "Intel B760"
+     ]
+    ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Ranuras",
+      "4 × DIMM DDR5"
+     ],
+     [
+      "Capacidad máxima",
+      "192 GB"
+     ],
+     [
+      "Velocidad",
+      "Hasta 7200+ MHz (OC)"
+     ],
+     [
+      "Arquitectura",
+      "Doble canal"
+     ],
+     [
+      "Perfiles",
+      "Intel XMP"
+     ]
+    ]
+   ],
+   [
+    "Expansión y almacenamiento",
+    [
+     [
+      "Ranuras PCIe",
+      "2 × PCIe 4.0 x16 (una funciona en x4)"
+     ],
+     [
+      "Ranuras M.2",
+      "3 (Key M, 2242/2260/2280, PCIe 4.0 x4)"
+     ],
+     [
+      "Puertos SATA",
+      "4 × SATA 6 Gb/s"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Red",
+      "Realtek 1 Gb Ethernet"
+     ],
+     [
+      "Inalámbrico",
+      "WiFi 6 (802.11ax) 2,4/5 GHz"
+     ],
+     [
+      "Bluetooth",
+      "5.3"
+     ],
+     [
+      "Audio",
+      "Realtek 7.1 HD"
+     ]
+    ]
+   ],
+   [
+    "Puertos traseros",
+    [
+     [
+      "USB",
+      "2 × USB 10 Gbps tipo A · 4 × USB 2.0"
+     ],
+     [
+      "Video",
+      "1 × DisplayPort · 1 × HDMI"
+     ],
+     [
+      "Otros",
+      "Ethernet · 3 conectores de audio · módulo WiFi"
+     ]
+    ]
+   ],
+   [
+    "Conectores internos",
+    [
+     [
+      "USB frontal",
+      "1 × USB 5 Gbps tipo C · 2 cabezales USB 5 Gbps · 2 cabezales USB 2.0"
+     ],
+     [
+      "Ventiladores",
+      "CPU, CPU OPT, bomba AIO y 3 de chasis (4 pines)"
+     ],
+     [
+      "Energía",
+      "24 pines + 8 pines"
+     ]
+    ]
+   ],
+   [
+    "Formato y BIOS",
+    [
+     [
+      "Formato",
+      "Micro-ATX, 24,4 × 24,4 cm"
+     ],
+     [
+      "BIOS",
+      "128 Mb UEFI AMI"
+     ],
+     [
+      "Sistema operativo",
+      "Windows 11 y Windows 10 de 64 bits"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "2 cables SATA 6 Gb/s",
+   "Antena WiFi ASUS",
+   "Protector de puertos traseros (I/O Shield)",
+   "2 paquetes de tornillos para M.2"
+  ],
+  "cifras": [
+   [
+    "3",
+    "M.2",
+    "Ranuras PCIe 4.0 x4"
+   ],
+   [
+    "192",
+    "GB",
+    "De memoria DDR5 máximo"
+   ],
+   [
+    "6",
+    "WiFi",
+    "Con Bluetooth 5.3"
+   ],
+   [
+    "4",
+    "DIMM",
+    "Ranuras de memoria"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Para Intel de 12.ª a 14.ª",
+    "texto": "Socket LGA 1700 con chipset B760 para procesadores Intel Core de 12.ª, 13.ª y 14.ª generación.",
+    "foto": 1
+   },
+   {
+    "titulo": "Tres ranuras M.2",
+    "texto": "Tres M.2 PCIe 4.0 x4 y cuatro puertos SATA para armar un equipo con mucho almacenamiento rápido.",
+    "foto": 2
+   },
+   {
+    "titulo": "WiFi 6 incluido",
+    "texto": "WiFi 6 y Bluetooth 5.3 integrados, con antena en la caja, además de red cableada de 1 Gb.",
+    "foto": 3
+   }
+  ],
+  "distintas": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "p33406": {
+  "resumen": "La ASUS Prime B860M-A WiFi es una tarjeta madre micro-ATX para procesadores Intel Core Ultra (serie 2), con PCIe 5.0, memoria DDR5 de hasta 256 GB, red de 2,5 Gb y WiFi 6E.",
+  "secciones": [
+   [
+    "Procesador y chipset",
+    [
+     [
+      "Socket",
+      "LGA 1851"
+     ],
+     [
+      "Procesadores",
+      "Intel Core Ultra (serie 2)"
+     ],
+     [
+      "Chipset",
+      "Intel B860"
+     ]
+    ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Ranuras",
+      "4 × DIMM DDR5"
+     ],
+     [
+      "Capacidad máxima",
+      "256 GB"
+     ],
+     [
+      "Velocidad",
+      "Hasta 8666+ MT/s (OC)"
+     ],
+     [
+      "Compatibilidad",
+      "CUDIMM, Intel XMP"
+     ],
+     [
+      "Arquitectura",
+      "Doble canal"
+     ]
+    ]
+   ],
+   [
+    "Expansión y almacenamiento",
+    [
+     [
+      "Ranuras PCIe",
+      "1 × PCIe 5.0 x16 · 1 × PCIe 4.0 x16 (modo x4) · 1 × PCIe 4.0 x1"
+     ],
+     [
+      "Ranuras M.2",
+      "2 (una PCIe 5.0 x4 y una PCIe 4.0 x4)"
+     ],
+     [
+      "Puertos SATA",
+      "4 × SATA 6 Gb/s"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Red",
+      "Realtek 2,5 Gb Ethernet"
+     ],
+     [
+      "Inalámbrico",
+      "WiFi 6E 2×2 (2,4/5/6 GHz)"
+     ],
+     [
+      "Bluetooth",
+      "5.3"
+     ],
+     [
+      "Audio",
+      "Realtek 7.1 HD"
+     ]
+    ]
+   ],
+   [
+    "Puertos traseros",
+    [
+     [
+      "USB",
+      "1 × USB 20 Gbps tipo C (con video DisplayPort) · 1 × USB 10 Gbps · 2 × USB 5 Gbps · 4 × USB 2.0"
+     ],
+     [
+      "Video",
+      "2 × DisplayPort · 1 × HDMI"
+     ],
+     [
+      "Otros",
+      "Ethernet 2,5 Gb · 3 conectores de audio · módulo WiFi"
+     ]
+    ]
+   ],
+   [
+    "Conectores internos",
+    [
+     [
+      "Ventiladores",
+      "CPU, CPU OPT, bomba AIO y 3 de chasis (4 pines)"
+     ],
+     [
+      "Energía",
+      "24 pines + 8 pines"
+     ]
+    ]
+   ],
+   [
+    "Formato y BIOS",
+    [
+     [
+      "Formato",
+      "Micro-ATX, 24,4 × 24,4 cm"
+     ],
+     [
+      "BIOS",
+      "256 Mb UEFI AMI"
+     ],
+     [
+      "Sistema operativo",
+      "Windows 11 y Windows 10 de 64 bits"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "2 cables SATA 6 Gb/s",
+   "Antena ASUS WiFi Q-Antenna",
+   "Paquete de cauchos para M.2",
+   "Paquete de tornillos para M.2",
+   "Guía de inicio rápido"
+  ],
+  "cifras": [
+   [
+    "5.0",
+    "PCIe",
+    "En la ranura de video y un M.2"
+   ],
+   [
+    "256",
+    "GB",
+    "De memoria DDR5 máximo"
+   ],
+   [
+    "2,5",
+    "Gb",
+    "De red cableada"
+   ],
+   [
+    "6E",
+    "WiFi",
+    "Con Bluetooth 5.3"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Para Intel Core Ultra",
+    "texto": "Socket LGA 1851 con chipset B860 para procesadores Intel Core Ultra de la serie 2.",
+    "foto": 1
+   },
+   {
+    "titulo": "PCIe 5.0 donde importa",
+    "texto": "La ranura de la tarjeta de video y el primer M.2 son PCIe 5.0; hay un segundo M.2 PCIe 4.0 y cuatro puertos SATA.",
+    "foto": 2
+   },
+   {
+    "titulo": "Red rápida",
+    "texto": "Ethernet de 2,5 Gb y WiFi 6E con banda de 6 GHz, además de un USB tipo C de 20 Gbps atrás."
+   }
+  ],
+  "distintas": [
+   0,
+   1,
    2
+  ]
+ },
+ "p11155": {
+  "resumen": "La ASUS Prime LC 360 ARGB es una refrigeración líquida con radiador de 360 mm y tres ventiladores ARGB de 120 mm, compatible con sockets Intel y AMD actuales y sincronizable con ASUS Aura Sync.",
+  "secciones": [
+   [
+    "Bloque de agua",
+    [
+     [
+      "Medidas",
+      "65,1 × 60,58 × 68,5 mm"
+     ],
+     [
+      "Placa de contacto",
+      "Cobre"
+     ]
+    ]
+   ],
+   [
+    "Radiador y mangueras",
+    [
+     [
+      "Medidas del radiador",
+      "397 × 120 × 27 mm"
+     ],
+     [
+      "Material",
+      "Aluminio"
+     ],
+     [
+      "Mangueras",
+      "Caucho con malla"
+     ],
+     [
+      "Largo de las mangueras",
+      "400 mm"
+     ]
+    ]
+   ],
+   [
+    "Ventiladores",
+    [
+     [
+      "Cantidad",
+      "3 de 120 mm (integrados)"
+     ],
+     [
+      "Velocidad",
+      "600 – 2200 RPM ± 10 %"
+     ],
+     [
+      "Flujo de aire",
+      "75,7 CFM"
+     ],
+     [
+      "Presión estática",
+      "3,2 mmH2O"
+     ],
+     [
+      "Ruido",
+      "34 dB(A)"
+     ],
+     [
+      "Control",
+      "PWM/DC"
+     ]
+    ]
+   ],
+   [
+    "Compatibilidad",
+    [
+     [
+      "Intel",
+      "LGA 1851, 1700, 1200, 115x"
+     ],
+     [
+      "AMD",
+      "AM5, AM4"
+     ],
+     [
+      "Iluminación",
+      "ARGB, compatible con ASUS Aura Sync"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "360",
+    "mm",
+    "De radiador"
+   ],
+   [
+    "3",
+    "ventiladores",
+    "ARGB de 120 mm"
+   ],
+   [
+    "2200",
+    "RPM",
+    "Velocidad máxima"
+   ],
+   [
+    "34",
+    "dB(A)",
+    "De ruido máximo"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Radiador de 360 mm",
+    "texto": "Radiador de aluminio de 397 × 120 × 27 mm con tres ventiladores de 120 mm que mueven hasta 75,7 CFM."
+   },
+   {
+    "titulo": "Para Intel y AMD",
+    "texto": "Sirve en sockets Intel LGA 1851, 1700, 1200 y 115x, y AMD AM5 y AM4."
+   },
+   {
+    "titulo": "Luces ARGB",
+    "texto": "Iluminación ARGB que se sincroniza con ASUS Aura Sync, con mangueras de caucho con malla de 400 mm."
+   }
+  ],
+  "distintas": [
+   0
+  ]
+ },
+ "p3736": {
+  "resumen": "La Gigabyte GeForce RTX 5060 Ti WindForce 8G tiene 8 GB de memoria GDDR7 y 4.608 núcleos CUDA con arquitectura NVIDIA Blackwell, en un tamaño compacto de 208 mm que cabe en casi cualquier caja.",
+  "secciones": [
+   [
+    "Procesador gráfico",
+    [
+     [
+      "GPU",
+      "NVIDIA GeForce RTX 5060 Ti"
+     ],
+     [
+      "Arquitectura",
+      "NVIDIA Blackwell"
+     ],
+     [
+      "Núcleos CUDA",
+      "4608"
+     ],
+     [
+      "Frecuencia",
+      "2587 MHz (referencia: 2572 MHz)"
+     ]
+    ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Capacidad",
+      "8 GB GDDR7"
+     ],
+     [
+      "Velocidad",
+      "28 Gbps"
+     ],
+     [
+      "Bus",
+      "128 bits"
+     ]
+    ]
+   ],
+   [
+    "Conexiones",
+    [
+     [
+      "Interfaz",
+      "PCI Express 5.0"
+     ],
+     [
+      "Salidas",
+      "3 × DisplayPort 2.1b · 1 × HDMI 2.1b"
+     ],
+     [
+      "Pantallas a la vez",
+      "4"
+     ],
+     [
+      "Resolución máxima",
+      "7680 × 4320"
+     ]
+    ]
+   ],
+   [
+    "Compatibilidad",
+    [
+     [
+      "DirectX",
+      "12"
+     ],
+     [
+      "OpenGL",
+      "4.6"
+     ]
+    ]
+   ],
+   [
+    "Energía y tamaño",
+    [
+     [
+      "Fuente recomendada",
+      "650 W"
+     ],
+     [
+      "Conector",
+      "1 × 8 pines"
+     ],
+     [
+      "Medidas",
+      "208 × 120 × 40 mm"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "Memoria GDDR7"
+   ],
+   [
+    "4.608",
+    "núcleos",
+    "CUDA Blackwell"
+   ],
+   [
+    "4",
+    "pantallas",
+    "Al mismo tiempo, hasta 8K"
+   ],
+   [
+    "208",
+    "mm",
+    "De largo"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Blackwell con GDDR7",
+    "texto": "4.608 núcleos CUDA y 8 GB de GDDR7 a 28 Gbps sobre un bus de 128 bits, con conexión PCIe 5.0.",
+    "foto": 2
+   },
+   {
+    "titulo": "Compacta",
+    "texto": "Mide 208 × 120 × 40 mm, así cabe en cajas pequeñas. Pide una fuente de 650 W y un conector de 8 pines.",
+    "foto": 3
+   },
+   {
+    "titulo": "Cuatro pantallas",
+    "texto": "Tres DisplayPort 2.1b y una HDMI 2.1b, con resolución de hasta 7680 × 4320."
+   }
+  ],
+  "distintas": [
+   0,
+   2,
+   3
+  ]
+ },
+ "p18031": {
+  "resumen": "La UPS Unitec interactiva de 1500 VA y 900 W mantiene encendido tu computador entre 10 y 12 minutos cuando se va la luz, para que guardes tu trabajo y lo apagues sin perder nada.",
+  "secciones": [
+   [
+    "Potencia",
+    [
+     [
+      "Capacidad",
+      "1500 VA"
+     ],
+     [
+      "Potencia real",
+      "900 W"
+     ],
+     [
+      "Factor de potencia",
+      "0,6"
+     ],
+     [
+      "Tipo",
+      "Interactiva"
+     ]
+    ]
+   ],
+   [
+    "Tomas",
+    [
+     [
+      "Total",
+      "6"
+     ],
+     [
+      "Con respaldo de batería",
+      "4 (negras)"
+     ],
+     [
+      "Sin respaldo (bypass)",
+      "2 (blancas)"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Baterías",
+      "2 × 12 V"
+     ],
+     [
+      "Respaldo a plena carga",
+      "10 a 12 minutos"
+     ],
+     [
+      "Tiempo de carga",
+      "6 a 8 horas hasta cerca del 90 %"
+     ],
+     [
+      "Tiempo de transferencia",
+      "2 a 7 ms"
+     ]
+    ]
+   ],
+   [
+    "Otros",
+    [
+     [
+      "Protección de red",
+      "Puerto RJ11 / RJ45"
+     ],
+     [
+      "Conexión al PC",
+      "USB / LPT1"
+     ],
+     [
+      "Indicadores",
+      "LED por función"
+     ],
+     [
+      "Protección",
+      "Fusible con reinicio"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "1500",
+    "VA",
+    "De capacidad"
+   ],
+   [
+    "900",
+    "W",
+    "De potencia real"
+   ],
+   [
+    "6",
+    "tomas",
+    "4 con batería"
+   ],
+   [
+    "12",
+    "min",
+    "De respaldo a plena carga"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Respaldo cuando se va la luz",
+    "texto": "Entre 10 y 12 minutos de batería a plena carga para guardar tu trabajo y apagar el equipo con calma."
+   },
+   {
+    "titulo": "Seis tomas",
+    "texto": "Cuatro tomas con respaldo de batería y dos de solo protección (bypass) para equipos que no necesitan batería."
+   },
+   {
+    "titulo": "Protege también la red",
+    "texto": "Tiene protección para la línea de internet o teléfono (RJ11/RJ45) y fusible con reinicio."
+   }
+  ],
+  "distintas": [
+   0
+  ]
+ },
+ "p15410": {
+  "resumen": "El LG UltraGear 45GX950A-B es un monitor curvo OLED de 45 pulgadas con resolución 5K2K (5120 × 2160), 165 Hz y 0,03 ms de respuesta. Su modo dual baja a WFHD para jugar a 330 Hz.",
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño",
+      "44,5\" (113 cm)"
+     ],
+     [
+      "Panel",
+      "OLED curvo 800R"
+     ],
+     [
+      "Resolución",
+      "5120 × 2160 (5K2K)"
+     ],
+     [
+      "Frecuencia",
+      "165 Hz en 5K2K · 330 Hz en modo dual (WFHD)"
+     ],
+     [
+      "Tiempo de respuesta",
+      "0,03 ms (GtG)"
+     ],
+     [
+      "Ángulo de visión",
+      "178°"
+     ]
+    ]
+   ],
+   [
+    "Imagen y color",
+    [
+     [
+      "Brillo típico",
+      "275 cd/m²"
+     ],
+     [
+      "Contraste típico",
+      "1.500.000:1"
+     ],
+     [
+      "Cobertura de color",
+      "DCI-P3 98,5 % (típica)"
+     ],
+     [
+      "Profundidad de color",
+      "1.070 millones de colores"
+     ],
+     [
+      "HDR",
+      "HDR10"
+     ],
+     [
+      "Sincronización",
+      "NVIDIA G-SYNC compatible · AMD FreeSync Premium Pro"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "HDMI",
+      "2 puertos"
+     ],
+     [
+      "DisplayPort",
+      "1 puerto (2.1 con DSC)"
+     ],
+     [
+      "USB-C",
+      "1 puerto (con datos)"
+     ],
+     [
+      "Audífonos",
+      "Salida de 4 polos (audio + micrófono)"
+     ]
+    ]
+   ],
+   [
+    "Funciones",
+    [
+     [
+      "Pantalla dividida",
+      "2PBP"
+     ],
+     [
+      "Para juego",
+      "Contador de FPS · tecla personalizable · VRR"
+     ],
+     [
+      "Iluminación",
+      "LED RGB hexagonal"
+     ],
+     [
+      "Calibración",
+      "LG Calibration Studio"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Ajustes",
+      "Inclinación, altura y giro"
+     ],
+     [
+      "Montaje en pared",
+      "VESA 100 × 100 mm"
+     ],
+     [
+      "Medidas con base",
+      "991,6 × 545,6–665,6 × 342 mm"
+     ],
+     [
+      "Medidas sin base",
+      "991,6 × 460,7 × 225,5 mm"
+     ],
+     [
+      "Alimentación",
+      "Adaptador externo"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "45",
+    "pulgadas",
+    "OLED curvo 800R"
+   ],
+   [
+    "5K2K",
+    "resolución",
+    "5120 × 2160 píxeles"
+   ],
+   [
+    "330",
+    "Hz",
+    "En modo dual WFHD"
+   ],
+   [
+    "0,03",
+    "ms",
+    "De respuesta"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "OLED de 45 pulgadas",
+    "texto": "Pantalla OLED curva 800R de 5120 × 2160 con contraste de 1.500.000:1 y 98,5 % de DCI-P3.",
+    "foto": 3
+   },
+   {
+    "titulo": "Dos modos de juego",
+    "texto": "165 Hz en resolución 5K2K o 330 Hz en modo dual WFHD, con 0,03 ms de respuesta y G-SYNC / FreeSync Premium Pro."
+   },
+   {
+    "titulo": "Conexiones completas",
+    "texto": "Dos HDMI, DisplayPort 2.1 con DSC, USB-C con datos y salida para audífonos con micrófono."
+   }
+  ],
+  "distintas": [
+   0,
+   3
+  ]
+ },
+ "rheadneo": {
+  "resumen": "Los Redmi Headphones Neo son audífonos de diadema inalámbricos con cancelación de ruido adaptativa de hasta 42 dB, controlador de 40 mm y hasta 72 horas de música con una carga.",
+  "secciones": [
+   [
+    "Sonido",
+    [
+     [
+      "Cancelación de ruido",
+      "Adaptativa, hasta 42 dB"
+     ],
+     [
+      "Controlador",
+      "Dinámico de 40 mm"
+     ],
+     [
+      "Respuesta de frecuencia",
+      "20 Hz – 20 kHz (Bluetooth) · 20 Hz – 40 kHz (USB Audio)"
+     ],
+     [
+      "Impedancia",
+      "32 Ω"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Duración",
+      "Hasta 72 horas (ANC apagado, volumen al 50 %)"
+     ],
+     [
+      "Capacidad",
+      "600 mAh"
+     ],
+     [
+      "Carga",
+      "USB tipo C"
+     ]
+    ]
+   ],
+   [
+    "Conexión",
+    [
+     [
+      "Bluetooth",
+      "5.4"
+     ],
+     [
+      "Protocolos",
+      "BLE, HFP, A2DP, AVRCP"
+     ],
+     [
+      "Alcance",
+      "10 m"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Peso",
+      "263 g"
+     ],
+     [
+      "Medidas",
+      "202 × 183 × 47 mm"
+     ],
+     [
+      "Modelo",
+      "M2546E1"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "Audífonos Redmi Headphones Neo",
+   "Manual de usuario"
+  ],
+  "cifras": [
+   [
+    "42",
+    "dB",
+    "De cancelación de ruido"
+   ],
+   [
+    "72",
+    "horas",
+    "De música con una carga"
+   ],
+   [
+    "40",
+    "mm",
+    "Controlador dinámico"
+   ],
+   [
+    "5.4",
+    "Bluetooth",
+    "Conexión estable"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Silencio a tu alrededor",
+    "texto": "Cancelación de ruido adaptativa de hasta 42 dB con controlador dinámico de 40 mm.",
+    "foto": 1
+   },
+   {
+    "titulo": "Batería de varios días",
+    "texto": "Hasta 72 horas de música con una sola carga (ANC apagado, volumen al 50 %) y carga por USB tipo C.",
+    "foto": 3
+   },
+   {
+    "titulo": "Cómodos y livianos",
+    "texto": "Pesan 263 g y se conectan por Bluetooth 5.4 con alcance de 10 metros.",
+    "foto": 4
+   }
+  ],
+  "distintas": [
+   0,
+   1,
+   3,
+   4,
+   5
+  ]
+ },
+ "xband11": {
+  "resumen": "La Xiaomi Smart Band 11 tiene pantalla AMOLED de 1,72 pulgadas con 1500 nits, cuerpo de aluminio, resistencia al agua 5 ATM y sensores de frecuencia cardíaca y oxígeno en sangre.",
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Tipo",
+      "AMOLED táctil de 1,72\""
+     ],
+     [
+      "Resolución",
+      "212 × 520 píxeles"
+     ],
+     [
+      "Brillo",
+      "Hasta 1500 nits, automático"
+     ]
+    ]
+   ],
+   [
+    "Sensores",
+    [
+     [
+      "Salud",
+      "Frecuencia cardíaca y oxígeno en sangre"
+     ],
+     [
+      "Movimiento",
+      "Acelerómetro, giroscopio y brújula electrónica"
+     ],
+     [
+      "Otros",
+      "Sensor de luz ambiental"
+     ]
+    ]
+   ],
+   [
+    "Batería y carga",
+    [
+     [
+      "Batería",
+      "233 mAh"
+     ],
+     [
+      "Carga",
+      "Magnética, aprox. 90 minutos"
+     ]
+    ]
+   ],
+   [
+    "Resistencia y materiales",
+    [
+     [
+      "Resistencia al agua",
+      "5 ATM"
+     ],
+     [
+      "Cuerpo",
+      "Aleación de aluminio"
+     ],
+     [
+      "Correa",
+      "TPU, para muñecas de 135 a 210 mm"
+     ],
+     [
+      "Peso",
+      "15,58 g (sin correa)"
+     ],
+     [
+      "Medidas",
+      "47,44 × 23,66 × 9,99 mm"
+     ]
+    ]
+   ],
+   [
+    "Conexión",
+    [
+     [
+      "Bluetooth",
+      "5.4"
+     ],
+     [
+      "Compatible con",
+      "Android 8.0 o iOS 14.0 en adelante"
+     ],
+     [
+      "App",
+      "Mi Fitness"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "Pulsera",
+   "Correa",
+   "Cable de carga",
+   "Manual de usuario"
+  ],
+  "cifras": [
+   [
+    "1,72",
+    "pulgadas",
+    "Pantalla AMOLED"
+   ],
+   [
+    "1500",
+    "nits",
+    "De brillo máximo"
+   ],
+   [
+    "5",
+    "ATM",
+    "Resistente al agua"
+   ],
+   [
+    "15,6",
+    "g",
+    "Sin correa"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Pantalla grande y brillante",
+    "texto": "AMOLED de 1,72 pulgadas con 212 × 520 píxeles y hasta 1500 nits, con brillo automático.",
+    "foto": 1
+   },
+   {
+    "titulo": "Para nadar",
+    "texto": "Resistente al agua 5 ATM, para piscina y actividades en aguas poco profundas.",
+    "foto": 2
+   },
+   {
+    "titulo": "Tu salud en la muñeca",
+    "texto": "Mide frecuencia cardíaca y oxígeno en sangre, con giroscopio y brújula electrónica.",
+    "foto": 5
+   }
+  ],
+  "distintas": [
+   0,
+   1,
+   2,
+   5
+  ]
+ },
+ "xpb33": {
+  "resumen": "Power bank Xiaomi de 20000 mAh y 33 W con cable USB-C integrado, más un puerto USB-C y uno USB-A para cargar varios equipos a la vez.",
+  "secciones": [
+   [
+    "Batería",
+    [
+     [
+      "Capacidad",
+      "20000 mAh (7,4 V · 74 Wh)"
+     ],
+     [
+      "Tipo",
+      "Iones de litio"
+     ],
+     [
+      "Capacidad nominal",
+      "12000 mAh (5 V/3 A)"
+     ]
+    ]
+   ],
+   [
+    "Carga",
+    [
+     [
+      "Potencia máxima",
+      "33 W"
+     ],
+     [
+      "Salidas",
+      "Cable USB-C integrado, USB-C y USB-A"
+     ],
+     [
+      "Entradas",
+      "USB-C y cable USB-C integrado"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Medidas",
+      "127 × 70,5 × 30,5 mm"
+     ],
+     [
+      "Modelo",
+      "PB2030MI"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "Power bank",
+   "Manual de usuario"
+  ],
+  "cifras": [
+   [
+    "20000",
+    "mAh",
+    "De capacidad"
+   ],
+   [
+    "33",
+    "W",
+    "De carga rápida"
+   ],
+   [
+    "3",
+    "salidas",
+    "Cable integrado, USB-C y USB-A"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Cable incluido en el cuerpo",
+    "texto": "Trae un cable USB-C integrado, así no tienes que cargar uno aparte.",
+    "foto": 1
+   },
+   {
+    "titulo": "Tres equipos a la vez",
+    "texto": "Carga por el cable integrado, un USB-C y un USB-A, con hasta 33 W."
+   }
+  ],
+  "distintas": [
+   0,
+   1
+  ]
+ },
+ "xpb165": {
+  "resumen": "Power bank Xiaomi de 165 W con cable USB-C integrado: entrega hasta 120 W por el cable y 45 W por el USB-C, suficiente para cargar celulares y portátiles.",
+  "secciones": [
+   [
+    "Carga",
+    [
+     [
+      "Potencia máxima",
+      "165 W (120 W por el cable + 45 W por USB-C)"
+     ],
+     [
+      "Salidas",
+      "Cable USB-C integrado y USB-C"
+     ],
+     [
+      "Entradas",
+      "Cable USB-C integrado y USB-C"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad",
+      "Equivalente a 10000 mAh (4 celdas de 2500 mAh)"
+     ],
+     [
+      "Energía",
+      "36 Wh"
+     ],
+     [
+      "Capacidad nominal",
+      "5500 mAh (5 V/4 A)"
+     ],
+     [
+      "Tipo",
+      "Iones de litio"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Medidas",
+      "143 × 48 × 36 mm"
+     ],
+     [
+      "Modelo",
+      "PB1165M"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "Power bank",
+   "Manual de usuario"
+  ],
+  "cifras": [
+   [
+    "165",
+    "W",
+    "De potencia máxima"
+   ],
+   [
+    "120",
+    "W",
+    "Por el cable integrado"
+   ],
+   [
+    "36",
+    "Wh",
+    "De energía"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Hasta 165 W",
+    "texto": "Entrega 120 W por el cable USB-C integrado y 45 W por el puerto USB-C al mismo tiempo."
+   }
+  ],
+  "distintas": [
+   0
+  ]
+ },
+ "mg77": {
+  "resumen": "El Moto G77 tiene cámara de 108 MP con zoom 3x sin pérdida, pantalla Extreme AMOLED de 6,8 pulgadas a 120 Hz, protección IP64 y batería de 5200 mAh con carga TurboPower de 30 W.",
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Tipo",
+      "Extreme AMOLED de 6,8\""
+     ],
+     [
+      "Frecuencia",
+      "120 Hz"
+     ],
+     [
+      "Protección",
+      "Corning Gorilla Glass 7i"
+     ]
+    ]
+   ],
+   [
+    "Cámara",
+    [
+     [
+      "Principal",
+      "108 MP con zoom 3x sin pérdida de calidad"
+     ],
+     [
+      "Funciones",
+      "Modo retrato y captura automática de sonrisas con moto ai"
+     ]
+    ]
+   ],
+   [
+    "Rendimiento",
+    [
+     [
+      "Procesador",
+      "MediaTek Dimensity 6400"
+     ],
+     [
+      "Memoria RAM",
+      "8 GB"
+     ],
+     [
+      "Almacenamiento",
+      "256 GB"
+     ],
+     [
+      "Red",
+      "5G"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad",
+      "5200 mAh"
+     ],
+     [
+      "Carga",
+      "TurboPower 30 W"
+     ]
+    ]
+   ],
+   [
+    "Resistencia y sonido",
+    [
+     [
+      "Protección",
+      "IP64 y grado militar"
+     ],
+     [
+      "Temperatura de uso",
+      "-20 °C a 60 °C"
+     ],
+     [
+      "Audio",
+      "Parlantes estéreo con Dolby Atmos y Hi-Res"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "108",
+    "MP",
+    "Cámara con zoom 3x"
+   ],
+   [
+    "6,8",
+    "pulgadas",
+    "Extreme AMOLED a 120 Hz"
+   ],
+   [
+    "5200",
+    "mAh",
+    "Con carga de 30 W"
+   ],
+   [
+    "256",
+    "GB",
+    "Con 8 GB de RAM"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "108 MP con zoom 3x",
+    "texto": "La primera cámara de 108 MP con zoom 3x sin pérdida en un moto g, con modo retrato de moto ai.",
+    "foto": 1
+   },
+   {
+    "titulo": "Pantalla más brillante",
+    "texto": "Extreme AMOLED de 6,8 pulgadas a 120 Hz, protegida con Gorilla Glass 7i.",
+    "foto": 3
+   },
+   {
+    "titulo": "Hecho para durar",
+    "texto": "Protección IP64 y grado militar, batería de 5200 mAh y carga TurboPower de 30 W.",
+    "foto": 4
+   }
+  ],
+  "distintas": [
+   0,
+   1,
+   3,
+   4,
+   6
+  ]
+ },
+ "mg17": {
+  "resumen": "El Moto G17 tiene cámara principal Sony LYTIA 600 de 50 MP, cámara frontal de 32 MP, procesador MediaTek Helio G81 Extreme, pantalla Full HD+ y batería de 5200 mAh con carga TurboPower.",
+  "secciones": [
+   [
+    "Cámaras",
+    [
+     [
+      "Principal",
+      "50 MP Sony LYTIA 600"
+     ],
+     [
+      "Ultra gran angular",
+      "5 MP"
+     ],
+     [
+      "Frontal",
+      "32 MP"
+     ]
+    ]
+   ],
+   [
+    "Rendimiento",
+    [
+     [
+      "Procesador",
+      "MediaTek Helio G81 Extreme (8 núcleos)"
+     ],
+     [
+      "Memoria RAM",
+      "4 GB"
+     ],
+     [
+      "Almacenamiento",
+      "256 GB"
+     ]
+    ]
+   ],
+   [
+    "Pantalla y sonido",
+    [
+     [
+      "Pantalla",
+      "Full HD+ con modo de alto brillo"
+     ],
+     [
+      "Protección",
+      "Corning Gorilla Glass 3"
+     ],
+     [
+      "Audio",
+      "Estéreo con Dolby Atmos"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad",
+      "5200 mAh"
+     ],
+     [
+      "Carga",
+      "TurboPower"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Acabado",
+      "Inspirado en cuero"
+     ],
+     [
+      "Funciones",
+      "Circle to Search y Gemini"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "50",
+    "MP",
+    "Sony LYTIA 600"
+   ],
+   [
+    "32",
+    "MP",
+    "Cámara frontal"
+   ],
+   [
+    "5200",
+    "mAh",
+    "De batería"
+   ],
+   [
+    "256",
+    "GB",
+    "Con 4 GB de RAM"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Cámaras de 50 y 32 MP",
+    "texto": "Sensor principal Sony LYTIA 600 de 50 MP, ultra gran angular de 5 MP y la cámara frontal de 32 MP.",
+    "foto": 1
+   },
+   {
+    "titulo": "Batería para todo el día",
+    "texto": "5200 mAh con carga TurboPower y procesador MediaTek Helio G81 Extreme.",
+    "foto": 2
+   },
+   {
+    "titulo": "Acabado tipo cuero",
+    "texto": "Diseño con acabado inspirado en cuero y pantalla Full HD+ protegida con Gorilla Glass 3.",
+    "foto": 3
+   }
+  ],
+  "distintas": [
+   0,
+   1,
+   2,
+   3,
+   5,
+   6
+  ]
+ },
+ "pocof8pro": {
+  "resumen": "El POCO F8 Pro tiene procesador Snapdragon 8 Elite, pantalla AMOLED de 6,59 pulgadas a 120 Hz, cámara principal de 50 MP con teleobjetivo de 50 MP, batería de 6210 mAh con HyperCharge de 100 W y resistencia IP68.",
+  "secciones": [
+   [
+    "Rendimiento",
+    [
+     [
+      "Procesador",
+      "Snapdragon 8 Elite (3 nm, 8 núcleos, hasta 4,32 GHz)"
+     ],
+     [
+      "Memoria RAM",
+      "12 GB LPDDR5X"
+     ],
+     [
+      "Almacenamiento",
+      "256 GB UFS 4.1"
+     ],
+     [
+      "Red",
+      "5G"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Tipo",
+      "AMOLED de 6,59\""
+     ],
+     [
+      "Resolución",
+      "2510 × 1156"
+     ],
+     [
+      "Frecuencia",
+      "Hasta 120 Hz"
+     ],
+     [
+      "Brillo máximo",
+      "3500 nits"
+     ],
+     [
+      "Protección",
+      "Corning Gorilla Glass 7i"
+     ],
+     [
+      "HDR",
+      "HDR10+ y Dolby Vision"
+     ]
+    ]
+   ],
+   [
+    "Cámaras",
+    [
+     [
+      "Principal",
+      "50 MP Light Fusion 800, OIS"
+     ],
+     [
+      "Teleobjetivo",
+      "50 MP (equivalente a 60 mm)"
+     ],
+     [
+      "Ultra gran angular",
+      "8 MP"
+     ],
+     [
+      "Frontal",
+      "20 MP"
+     ],
+     [
+      "Video",
+      "Hasta 8K a 30 fps"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad",
+      "6210 mAh"
+     ],
+     [
+      "Carga",
+      "HyperCharge de 100 W"
+     ],
+     [
+      "Carga inversa",
+      "Hasta 22,5 W"
+     ]
+    ]
+   ],
+   [
+    "Conexión y seguridad",
+    [
+     [
+      "SIM",
+      "Dual (nano SIM y eSIM)"
+     ],
+     [
+      "Wi-Fi",
+      "Wi-Fi 7"
+     ],
+     [
+      "Bluetooth",
+      "5.4"
+     ],
+     [
+      "NFC",
+      "Sí"
+     ],
+     [
+      "Huella",
+      "Ultrasónica en pantalla"
+     ],
+     [
+      "Resistencia",
+      "IP68"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Medidas",
+      "157,49 × 75,25 × 8,0 mm"
+     ],
+     [
+      "Peso",
+      "199 g"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "4,32",
+    "GHz",
+    "Snapdragon 8 Elite"
+   ],
+   [
+    "50",
+    "MP",
+    "Principal y teleobjetivo"
+   ],
+   [
+    "6210",
+    "mAh",
+    "Con carga de 100 W"
+   ],
+   [
+    "IP68",
+    "protección",
+    "Resistente al agua y al polvo"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Snapdragon 8 Elite",
+    "texto": "Procesador de 3 nm hasta 4,32 GHz con 12 GB de RAM LPDDR5X y almacenamiento UFS 4.1.",
+    "foto": 1
+   },
+   {
+    "titulo": "Dos cámaras de 50 MP",
+    "texto": "Principal Light Fusion 800 con OIS y teleobjetivo de 50 MP, más ultra gran angular de 8 MP y video 8K.",
+    "foto": 2
+   },
+   {
+    "titulo": "100 W de carga",
+    "texto": "Batería de 6210 mAh con HyperCharge de 100 W, resistencia IP68 y Wi-Fi 7.",
+    "foto": 3
+   }
+  ],
+  "distintas": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ]
+ },
+ "tpova8p": {
+  "resumen": "El Tecno Pova 8 Pro 5G edición Tonino Lamborghini tiene el diseño de la marca italiana, pantalla AMOLED de 6,78 pulgadas a 144 Hz, procesador MediaTek Dimensity 7400 Ultimate y batería de 6500 mAh con carga de 45 W.",
+  "secciones": [
+   [
+    "Rendimiento",
+    [
+     [
+      "Procesador",
+      "MediaTek Dimensity 7400 Ultimate"
+     ],
+     [
+      "Almacenamiento",
+      "256 GB"
+     ],
+     [
+      "Memoria RAM",
+      "16 GB"
+     ],
+     [
+      "Red",
+      "5G"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Tipo",
+      "AMOLED de 6,78\""
+     ],
+     [
+      "Frecuencia",
+      "144 Hz"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad",
+      "6500 mAh"
+     ],
+     [
+      "Carga",
+      "45 W"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Edición",
+      "Tonino Lamborghini Limited Edition"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "144",
+    "Hz",
+    "Pantalla AMOLED de 6,78\""
+   ],
+   [
+    "6500",
+    "mAh",
+    "Con carga de 45 W"
+   ],
+   [
+    "256",
+    "GB",
+    "Con 16 GB de RAM"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Edición Tonino Lamborghini",
+    "texto": "Diseño especial de la edición limitada Tonino Lamborghini, con el mismo hardware del Pova 8 Pro 5G.",
+    "foto": 1
+   },
+   {
+    "titulo": "Pantalla a 144 Hz",
+    "texto": "AMOLED de 6,78 pulgadas a 144 Hz con procesador MediaTek Dimensity 7400 Ultimate.",
+    "foto": 2
+   },
+   {
+    "titulo": "Batería grande",
+    "texto": "6500 mAh con carga rápida de 45 W.",
+    "foto": 3
+   }
+  ],
+  "distintas": [
+   0,
+   1,
+   2,
+   3
+  ]
+ },
+ "lenideatab": {
+  "resumen": "Lenovo Idea Tab 5G de 11 pulgadas con 128 GB, conexión 5G para SIM y combo con teclado, funda y lápiz.",
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño",
+      "11\" 2.5K"
+     ],
+     [
+      "Frecuencia",
+      "90 Hz"
+     ]
+    ]
+   ],
+   [
+    "Rendimiento",
+    [
+     [
+      "Procesador",
+      "MediaTek Dimensity 6300"
+     ],
+     [
+      "Almacenamiento",
+      "128 GB"
+     ],
+     [
+      "Red",
+      "5G con SIM y WiFi"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad",
+      "7040 mAh"
+     ]
+    ]
+   ],
+   [
+    "Incluye",
+    [
+     [
+      "Accesorios",
+      "Teclado, funda y lápiz"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "11",
+    "pulgadas",
+    "Pantalla 2.5K a 90 Hz"
+   ],
+   [
+    "5G",
+    "red",
+    "Para usar con SIM"
+   ],
+   [
+    "7040",
+    "mAh",
+    "De batería"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Lista para trabajar",
+    "texto": "Viene con teclado, funda y lápiz para escribir, tomar notas y trabajar.",
+    "foto": 2
+   },
+   {
+    "titulo": "Conexión 5G",
+    "texto": "Ranura para SIM con 5G, además de WiFi, con procesador MediaTek Dimensity 6300."
+   }
+  ],
+  "distintas": [
+   0,
+   2
+  ]
+ },
+ "lnv14g5": {
+  "resumen": "Portátil Lenovo V14 G5 de 14 pulgadas con 8 GB de RAM y SSD de 256 GB. El procesador depende del lote: pregúntanos por WhatsApp cuál está disponible.",
+  "secciones": [
+   [
+    "Configuración",
+    [
+     [
+      "Memoria RAM",
+      "8 GB"
+     ],
+     [
+      "Almacenamiento",
+      "SSD 256 GB"
+     ],
+     [
+      "Pantalla",
+      "14\""
+     ],
+     [
+      "Procesador",
+      "Pregúntanos cuál está disponible"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "De RAM"
+   ],
+   [
+    "256",
+    "GB",
+    "SSD"
+   ],
+   [
+    "14",
+    "pulgadas",
+    "Pantalla"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Portátil para trabajo y estudio",
+    "texto": "Lenovo V14 G5 de 14 pulgadas con 8 GB de RAM y SSD de 256 GB.",
+    "foto": 1
+   }
+  ],
+  "distintas": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
   ]
  }
 }

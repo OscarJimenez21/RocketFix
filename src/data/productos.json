@@ -826,6 +826,26 @@
   "linea": "6,59\" · 6.330 mAh · 200 MP"
  },
  {
+  "id": "pocof8pro",
+  "tienda": "cel",
+  "marca": "Xiaomi",
+  "nombre": "POCO F8 Pro",
+  "imagen": "fotos/pocof8pro.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "256 GB",
+   "12 GB RAM",
+   "5G"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1650000
+   }
+  ],
+  "consultar": true
+ },
+ {
   "id": "pocof9u",
   "tienda": "cel",
   "marca": "Xiaomi",
@@ -994,6 +1014,25 @@
   ]
  },
  {
+  "id": "mg77",
+  "tienda": "cel",
+  "marca": "Motorola",
+  "nombre": "Moto G77",
+  "imagen": "fotos/mg77.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "256 GB",
+   "8 GB RAM",
+   "5G"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1000000
+   }
+  ]
+ },
+ {
   "id": "mg06",
   "tienda": "cel",
   "marca": "Motorola",
@@ -1047,6 +1086,24 @@
    {
     "nombre": "",
     "precio": 680000
+   }
+  ]
+ },
+ {
+  "id": "mg17",
+  "tienda": "cel",
+  "marca": "Motorola",
+  "nombre": "Moto G17",
+  "imagen": "fotos/mg17.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "256 GB",
+   "4 GB RAM"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 670000
    }
   ]
  },
@@ -1302,6 +1359,25 @@
    {
     "nombre": "",
     "precio": 1200000
+   }
+  ]
+ },
+ {
+  "id": "tpova8p",
+  "tienda": "cel",
+  "marca": "Tecno",
+  "nombre": "Tecno Pova 8 Pro 5G Tonino Lamborghini",
+  "imagen": "fotos/tpova8p.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "256 GB",
+   "16 GB RAM",
+   "5G"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1600000
    }
   ]
  },
@@ -3054,6 +3130,27 @@
   ]
  },
  {
+  "id": "lenideatab",
+  "tienda": "tab",
+  "categoria": "tablets",
+  "marca": "Lenovo",
+  "nombre": "Lenovo Idea Tab 5G con teclado, funda y lápiz",
+  "imagen": "fotos/lenideatab.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "128 GB",
+   "5G",
+   "Teclado, funda y lápiz"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1100000
+   }
+  ],
+  "consultar": true
+ },
+ {
   "id": "awultra3",
   "tienda": "rel",
   "categoria": "relojes",
@@ -3311,6 +3408,25 @@
    {
     "nombre": "",
     "precio": 220000
+   }
+  ]
+ },
+ {
+  "id": "rheadneo",
+  "tienda": "aud",
+  "categoria": "audio-diadema",
+  "marca": "Xiaomi",
+  "nombre": "Redmi Headphones Neo",
+  "imagen": "fotos/rheadneo.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "ANC 42 dB",
+   "72 h de batería"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 230000
    }
   ]
  },
@@ -4171,6 +4287,44 @@
    {
     "nombre": "",
     "precio": 250000
+   }
+  ]
+ },
+ {
+  "id": "xpb33",
+  "tienda": "acc",
+  "categoria": "powerbank",
+  "marca": "Xiaomi",
+  "nombre": "Power bank Xiaomi 33 W 20000 mAh con cable integrado",
+  "imagen": "fotos/xpb33.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "20000 mAh",
+   "33 W"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 120000
+   }
+  ]
+ },
+ {
+  "id": "xpb165",
+  "tienda": "acc",
+  "categoria": "powerbank",
+  "marca": "Xiaomi",
+  "nombre": "Power bank Xiaomi 165 W 10000 mAh con cable integrado",
+  "imagen": "fotos/xpb165.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "10000 mAh",
+   "165 W"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 180000
    }
   ]
  },
@@ -6280,6 +6434,27 @@
     "precio": 2050000
    }
   ]
+ },
+ {
+  "id": "lnv14g5",
+  "tienda": "pc",
+  "categoria": "portatiles",
+  "marca": "Lenovo",
+  "nombre": "Portátil Lenovo V14 G5 8 GB · SSD 256 GB",
+  "imagen": "fotos/lnv14g5.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "8 GB RAM",
+   "SSD 256 GB",
+   "14\""
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1850000
+   }
+  ],
+  "consultar": true
  },
  {
   "id": "lnslim315ahp10",
@@ -18399,6 +18574,25 @@
    {
     "nombre": "",
     "precio": 130000
+   }
+  ]
+ },
+ {
+  "id": "xband11",
+  "tienda": "rel",
+  "categoria": "manillas",
+  "marca": "Xiaomi",
+  "nombre": "Xiaomi Smart Band 11",
+  "imagen": "fotos/xband11.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "AMOLED 1,72\"",
+   "5 ATM"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 230000
    }
   ]
  },

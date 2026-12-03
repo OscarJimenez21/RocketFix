@@ -1,8 +1,8 @@
 {
  "_nota": "Políticas de la tienda (garantía, retracto y devoluciones, datos personales), redactadas con la Ley 1480 de 2011, la Ley 2439 de 2024 y la Ley 1581 de 2012. Los textos entre llaves se llenan con «datos» (y {whatsapp} y {nombre} con config.json). Mientras un dato esté en null, la página muestra el espacio resaltado como pendiente: no se debe publicar así.",
  "datos": {
-  "titular": { "etiqueta": "nombre o razón social del responsable", "valor": null },
-  "documento": { "etiqueta": "NIT o cédula", "valor": null },
+  "titular": { "etiqueta": "nombre o razón social del responsable", "valor": "ROCKET FIX S.A.S." },
+  "documento": { "etiqueta": "NIT o cédula", "valor": "NIT 902.132.481-8" },
   "direccion": { "etiqueta": "dirección física para notificaciones", "valor": "Calle 19A # 120-09, Bogotá" },
   "correo": { "etiqueta": "correo electrónico", "valor": "administracion@rocketfix.com.co" },
   "plazoNuevos": { "etiqueta": "plazo de garantía de productos nuevos", "valor": "6 meses o 1 año, según el fabricante" },
@@ -127,7 +127,7 @@
      "titulo": "Responsable",
      "bloques": [
       { "lista": [
-       "{titular}, identificado con {documento}.",
+       "{titular}, identificada con {documento}.",
        "Domicilio: {direccion}, Colombia.",
        "Correo: {correo}. WhatsApp: {whatsapp}."
       ] }
