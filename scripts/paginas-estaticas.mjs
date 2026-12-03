@@ -477,7 +477,9 @@ if (process.env.FEED_GOOGLE === "1") {
   const { createHash } = await import("node:crypto");
   const firma = CONFIG.bold?.firmaUrl ? new URL(CONFIG.bold.firmaUrl).origin : "";
   const SCRIPTS = ["https://checkout.bold.co", "https://static.cloudflareinsights.com"];
-  const CONEXIONES = ["https://payments.api.bold.co", "https://*.bold.co", firma, "https://cloudflareinsights.com"].filter(Boolean);
+  // 03/12/2026: servicio de calificaciones (enviar y leer las aprobadas)
+  const resenas = CONFIG.resenas?.url ? new URL(CONFIG.resenas.url).origin : "";
+  const CONEXIONES = ["https://payments.api.bold.co", "https://*.bold.co", firma, resenas, "https://cloudflareinsights.com"].filter(Boolean);
   const todas = [];
   const recorrer = dir => { for (const f of readdirSync(dir, { withFileTypes: true })) { const r = join(dir, f.name); if (f.isDirectory()) recorrer(r); else if (f.name.endsWith(".html")) todas.push(r); } };
   recorrer(DIST);

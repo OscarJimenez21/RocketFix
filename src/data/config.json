@@ -39,6 +39,9 @@
   "llave": "H8Gvn9Zwsy3vw2ev7PEZLytXgYfVcmd9UgRzTV9SbW8",
   "firmaUrl": "https://rocketfix-bold.cuentasrocketfix.workers.dev/"
  },
+ "resenas": {
+  "url": "https://rocketfix-resenas.cuentasrocketfix.workers.dev/"
+ },
  "redes": {
   "instagram": "https://www.instagram.com/rocketfixco/",
   "facebook": "https://www.facebook.com/rocketfixco",

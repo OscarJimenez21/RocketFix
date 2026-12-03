@@ -1,7 +1,9 @@
-/* Calificaciones de clientes (#calificaciones). La página no tiene servidor ni guarda datos: el cliente califica aquí,
-   se abre WhatsApp con su calificación escrita y Rocket Fix la recibe. Solo se publican calificaciones reales que el
-   cliente autorizó: se agregan a src/data/resenas.json con el nombre y la inicial del apellido (nunca teléfono ni correo). */
-import { useId, useRef, useState } from "react";
+/* Calificaciones de clientes (#calificaciones). Desde el 03/12/2026 el formulario las envía al servicio rocketfix-resenas
+   de Cloudflare (CONFIG.resenas.url): llegan como pendientes, Rocket Fix las aprueba en <url>admin y la página muestra las
+   aprobadas (GET <url>publicas) junto con las de src/data/resenas.json. Solo se publican calificaciones reales que el
+   cliente autorizó, con el nombre y la inicial del apellido (nunca teléfono ni correo). Si el servicio no responde,
+   queda el envío por WhatsApp como antes. */
+import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { CONFIG, RESENAS } from "../data/catalogo";
 import { useVisto } from "../lib/enPantalla";
 import { lista } from "../lib/formato";
@@ -14,6 +16,31 @@ import { hrefDe } from "../lib/rutas";
 const PALABRAS = ["", "Muy mala", "Mala", "Regular", "Buena", "Excelente"];
 const TIPOS = ["Compré un producto", "Reparación de computador", "Reparación de celular", "Instalación de cámaras", "Otro"];
 const POR_PAGINA = 6;
+const URL_RESENAS = CONFIG.resenas?.url ?? "";
+
+const esResena = (r: unknown): r is Resena => {
+  const x = r as Resena;
+  return !!x && typeof x.nombre === "string" && typeof x.texto === "string" && Number.isInteger(x.estrellas) && x.estrellas >= 1 && x.estrellas <= 5 && /^\d{4}-\d{2}-\d{2}$/.test(x.fecha ?? "");
+};
+
+/** Calificaciones publicadas: las de resenas.json más las aprobadas en el servicio de Cloudflare (sin repetir) */
+function useResenas(): Resena[] {
+  const [extra, setExtra] = useState<Resena[]>([]);
+  useEffect(() => {
+    if (!URL_RESENAS) return;
+    const c = new AbortController();
+    fetch(`${URL_RESENAS}publicas`, { signal: c.signal })
+      .then(r => (r.ok ? r.json() : []))
+      .then((l: unknown) => { if (Array.isArray(l)) setExtra(l.filter(esResena)); })
+      .catch(() => {});
+    return () => c.abort();
+  }, []);
+  return useMemo(() => {
+    const vistas = new Set<string>(), todas: Resena[] = [];
+    for (const r of [...RESENAS, ...extra]) { const k = `${r.nombre}|${r.fecha}|${r.texto}`; if (!vistas.has(k)) { vistas.add(k); todas.push(r); } }
+    return todas;
+  }, [extra]);
+}
 
 /** 4,8 (una cifra decimal, con coma) o 5 si es entero */
 const numero = (n: number) => (Number.isInteger(n) ? String(n) : n.toLocaleString("es-CO", { minimumFractionDigits: 1, maximumFractionDigits: 1 }));
@@ -40,7 +67,7 @@ export function Estrellas({ valor, className = "h-4 w-4", vacia = "text-linea-fu
 
 /** Promedio y cantidad para la portada; no aparece mientras no haya calificaciones publicadas */
 export function ResumenCalificaciones() {
-  const { total, promedio } = resumen(RESENAS);
+  const { total, promedio } = resumen(useResenas());
   if (!total) return null;
   return (
     <a href={hrefDe("calificaciones")} className="inline-flex items-center gap-2 font-semibold text-white hover:underline">
@@ -78,6 +105,9 @@ function FormularioCalificacion() {
   const [malos, setMalos] = useState<string[]>([]);
   const [intento, setIntento] = useState(0);
   const [enviado, setEnviado] = useState(false);
+  // 03/12/2026: envío directo al servicio de calificaciones (Cloudflare); «web» es una trampa para robots (oculta)
+  const [estado, setEstado] = useState<"" | "enviando" | "ok" | "error" | "limite">("");
+  const [web, setWeb] = useState("");
   const quitar = (id: string) => setMalos(m => m.filter(x => x !== id));
   const marcada = encima || estrellas;
 
@@ -101,11 +131,37 @@ function FormularioCalificacion() {
   // Lo que falta tiembla corto en cada intento de envío
   const clase = (id: string) => `campo ${malos.includes(id) ? "campo-invalido" : ""}${temblor(malos.includes(id), intento)}`;
 
+  const enviar = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (!URL_RESENAS || estado === "enviando" || !validar()) return;
+    setEstado("enviando");
+    try {
+      const r = await fetch(`${URL_RESENAS}enviar`, {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ estrellas, nombre: nombre.trim(), tipo, equipo: equipo.trim(), texto: texto.trim(), publicar, web })
+      });
+      setEstado(r.ok ? "ok" : r.status === 429 ? "limite" : "error");
+    } catch { setEstado("error"); }
+  };
+
+  if (estado === "ok") {
+    return (
+      <div role="status" className="tarjeta self-start p-5 shadow-tarjeta motion-safe:animate-entrar sm:p-7">
+        <h3 className="text-xl font-bold">¡Gracias por calificarnos!</h3>
+        <p className="mt-2 text-sm leading-relaxed text-tinta-2">
+          {publicar ? "Recibimos tu calificación. La revisamos y la publicamos en la página con tu nombre y la inicial de tu apellido." : "Recibimos tu calificación. Es solo para nosotros: no la publicamos."}
+        </p>
+      </div>
+    );
+  }
+
   return (
     <div className="tarjeta self-start p-5 shadow-tarjeta sm:p-7">
       <h3 className="text-xl font-bold">Califica tu experiencia</h3>
       <p className="mt-1.5 text-sm text-tinta-2">¿Compraste o reparaste un equipo con nosotros? Cuéntanos cómo te fue.</p>
-      <form className="mt-5 grid gap-4" noValidate onSubmit={e => e.preventDefault()}>
+      <form className="mt-5 grid gap-4" noValidate onSubmit={enviar}>
+        <input type="text" name="web" tabIndex={-1} autoComplete="off" aria-hidden="true" value={web} onChange={e => setWeb(e.target.value)}
+          className="absolute -left-[9999px] h-px w-px opacity-0" />
         <fieldset>
           <legend className="rotulo">Tu calificación</legend>
           <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
@@ -150,13 +206,24 @@ function FormularioCalificacion() {
         </label>
         <div>
           {malos.length > 0 && <p className="alerta mb-3" role="alert">Completa {lista(malos.map(m => FALTA[m] ?? m))} para enviar.</p>}
-          <a href={waLink(mensaje)} target="_blank" rel="noopener" className="btn btn-wa w-full"
+          {URL_RESENAS && (
+            <>
+              {estado === "error" && <p className="alerta mb-3" role="alert">No pudimos enviar tu calificación. Inténtalo de nuevo o envíala por WhatsApp.</p>}
+              {estado === "limite" && <p className="alerta mb-3" role="alert">Ya recibimos varias calificaciones desde tu conexión. Inténtalo en una hora o envíala por WhatsApp.</p>}
+              <button type="submit" disabled={estado === "enviando"} className="btn btn-marca w-full disabled:opacity-70">
+                <IconoEstrella className="h-5 w-5" />{estado === "enviando" ? "Enviando…" : "Enviar calificación"}
+              </button>
+              <p className="mt-2 text-xs leading-relaxed text-tinta-3">Revisamos cada calificación y solo publicamos las que nos autorizas. Al enviarla aceptas el <a href={hrefDe("datos-personales")} className="enlace">tratamiento de tus datos personales</a>.</p>
+              <p className="mt-4 text-center text-xs text-tinta-3">¿Prefieres WhatsApp?</p>
+            </>
+          )}
+          <a href={waLink(mensaje)} target="_blank" rel="noopener" className={URL_RESENAS ? "btn btn-borde mt-2 w-full" : "btn btn-wa w-full"}
             onClick={e => { if (validar()) setEnviado(true); else e.preventDefault(); }}>
             <IconoWhatsApp />Enviar calificación por WhatsApp
           </a>
           {enviado
             ? <p role="status" className="mt-3 rounded bg-marca-suave px-3 py-2 text-sm text-marca-oscuro motion-safe:animate-entrar"><strong>¡Gracias!</strong> Envía el mensaje que se abrió en WhatsApp para que nos llegue tu calificación.</p>
-            : <p className="mt-2 text-xs leading-relaxed text-tinta-3">Se abre WhatsApp con tu calificación escrita. Revisamos cada calificación y solo publicamos las que nos autorizas. Al enviarla aceptas el <a href={hrefDe("datos-personales")} className="enlace">tratamiento de tus datos personales</a>.</p>}
+            : !URL_RESENAS && <p className="mt-2 text-xs leading-relaxed text-tinta-3">Se abre WhatsApp con tu calificación escrita. Revisamos cada calificación y solo publicamos las que nos autorizas. Al enviarla aceptas el <a href={hrefDe("datos-personales")} className="enlace">tratamiento de tus datos personales</a>.</p>}
         </div>
       </form>
     </div>
@@ -179,7 +246,7 @@ function CalificacionesCorta({ recientes, abrir }: { recientes: Resena[]; abrir:
             <span aria-hidden="true" className="hidden h-12 w-12 shrink-0 items-center justify-center rounded-full bg-acento-suave text-acento sm:flex"><IconoEstrella className="h-6 w-6" /></span>
             <div className="min-w-0">
               <h2 id="t-calificaciones" className="text-xl font-bold sm:text-2xl">¿Compraste o reparaste un equipo con nosotros?</h2>
-              <p className="mt-1.5 text-sm leading-relaxed text-tinta-2">Califica tu experiencia por WhatsApp. Solo publicamos las calificaciones que nos autorizas, con tu nombre y la inicial de tu apellido.</p>
+              <p className="mt-1.5 text-sm leading-relaxed text-tinta-2">Califica tu experiencia {URL_RESENAS ? "aquí mismo" : "por WhatsApp"}. Solo publicamos las calificaciones que nos autorizas, con tu nombre y la inicial de tu apellido.</p>
             </div>
           </div>
           {!abierto && <button type="button" onClick={() => setAbierto(true)} className="btn btn-borde w-full md:w-auto">Calificar mi experiencia</button>}
@@ -196,9 +263,10 @@ function CalificacionesCorta({ recientes, abrir }: { recientes: Resena[]; abrir:
 }
 
 export function Calificaciones({ abrir = false }: { abrir?: boolean }) {
-  const { total, promedio, conteo } = resumen(RESENAS);
+  const resenas = useResenas();
+  const { total, promedio, conteo } = resumen(resenas);
   const [limite, setLimite] = useState(POR_PAGINA);
-  const recientes = [...RESENAS].sort((a, b) => b.fecha.localeCompare(a.fecha));
+  const recientes = [...resenas].sort((a, b) => b.fecha.localeCompare(a.fecha));
   const caja = useRef<HTMLDivElement>(null);
   const visto = useVisto(caja);
 
