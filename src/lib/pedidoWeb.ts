@@ -16,14 +16,31 @@ export const telefonoValido = (t: string) => { const n = telefonoLimpio(t); retu
 export const correoValido = (t: string) => /^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[a-z]{2,}$/i.test(t.trim());
 
 /** Lo que se envía: productos por id, versión (índice) y cantidad; el servicio los vuelve a calcular */
-export function cuerpoPedido(lineas: LineaCarrito[], d: DatosPedido, numero: string, subtotal: number, total: number, codigo?: string) {
+export function cuerpoPedido(lineas: LineaCarrito[], d: DatosPedido, numero: string, subtotal: number, total: number, codigo?: string, boldRef?: string) {
   return {
     numero, nombre: d.nombre.trim(), tel: telefonoLimpio(d.tel ?? ""), correo: (d.correo ?? "").trim(), zona: d.entrega, dir: d.dir.trim(), franja: d.franja ?? "", pago: d.pago, nota: d.nota.trim(),
-    codigo: codigo ?? "", items: lineas.map(l => ({ id: l.producto.id, opcion: l.indice, cantidad: l.cantidad })), subtotal, total
+    codigo: codigo ?? "", items: lineas.map(l => ({ id: l.producto.id, opcion: l.indice, cantidad: l.cantidad })), subtotal, total,
+    // 06/12/2026: con la referencia de Bold, el panel revisa el pago con Bold y marca el pedido como «Pagado» solo
+    ...(boldRef ? { boldRef } : {})
   };
 }
 
 export class PreciosDesactualizados extends Error {}
+
+/** 06/12/2026: «Sigue tu pedido». Con el número y el celular, el panel devuelve en qué va (sin datos personales) */
+export interface Seguimiento {
+  numero: string; estado: string; recibido: string; entrega: string; total: number; envio: number;
+  lineas: { nombre: string; cantidad: number }[]; historial: { estado: string; fecha: string }[];
+  transportadora?: string; guia?: string; pagoBold?: string;
+}
+export class SinPedido extends Error {}
+export async function consultarSeguimiento(numero: string, tel: string): Promise<Seguimiento> {
+  const r = await fetch(`${URL_PANEL}seguimiento`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ numero: numero.trim(), tel: telefonoLimpio(tel) }) });
+  const j = (await r.json().catch(() => ({}))) as Partial<Seguimiento> & { error?: string };
+  if (r.status === 404) throw new SinPedido(j.error || "No encontramos un pedido con ese número y ese celular.");
+  if (!r.ok || !j.estado) throw new Error(j.error || `Error ${r.status}`);
+  return j as Seguimiento;
+}
 
 /** Envía el pedido. Devuelve el número con que quedó guardado */
 export async function enviarPedidoWeb(cuerpo: ReturnType<typeof cuerpoPedido>): Promise<string> {

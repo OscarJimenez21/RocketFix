@@ -300,7 +300,7 @@ export function Carrito() {
     const ref = nuevaReferencia();
     // 05/12/2026: el pedido queda guardado (sin descuentos: Bold cobra el precio completo) y, cuando Bold devuelve al
     // cliente a la tienda, se envía solo al panel de Rocket Fix con la referencia y el comprobante (ver App.tsx, RegresoBold)
-    try { localStorage.setItem(clavePago(ref), JSON.stringify(cuerpoPedido(lineas, { ...datos, pago: `Tarjeta en línea con Bold · referencia ${ref}` }, numero, subtotal, bruto))); } catch { /* sin almacenamiento */ }
+    try { localStorage.setItem(clavePago(ref), JSON.stringify(cuerpoPedido(lineas, { ...datos, pago: `Tarjeta en línea con Bold · referencia ${ref}` }, numero, subtotal, bruto, undefined, ref))); } catch { /* sin almacenamiento */ }
     usado.current = true;
     try {
       const detalle = { items: lineas.map(l => ({ id: l.producto.id, opcion: l.indice, cantidad: l.cantidad })), zona: datos.entrega };

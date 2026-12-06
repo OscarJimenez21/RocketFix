@@ -3,7 +3,7 @@
  "paginas": [
   { "id": "busca-por-uso", "menu": "Busca por uso", "titulo": "Busca por uso", "lead": "¿No sabes qué modelo buscar? Empieza por lo que vas a hacer con el equipo y te mostramos por dónde mirar." },
   { "id": "todas-las-marcas", "menu": "Todas las marcas", "titulo": "Todas las marcas", "lead": "Las marcas que tenemos en la tienda, de la A a la Z, con cuántos productos hay de cada una." },
-  { "id": "sigue-tu-pedido", "menu": "Sigue tu pedido o reparación", "titulo": "Sigue tu pedido o tu reparación", "lead": "Escríbenos el número que te dimos (o tu nombre) y te contamos por WhatsApp en qué va tu pedido o tu equipo." },
+  { "id": "sigue-tu-pedido", "menu": "Sigue tu pedido o reparación", "titulo": "Sigue tu pedido o tu reparación", "lead": "Escribe tu número de pedido y tu celular y mira en qué va. Para reparaciones e instalaciones, escríbenos." },
   { "id": "preguntas-frecuentes", "menu": "Preguntas frecuentes", "titulo": "Preguntas frecuentes", "lead": "Envíos, pagos, estados de los equipos, garantía y servicio técnico. Escribe tu duda para encontrarla más rápido." },
   { "id": "glosario", "menu": "Glosario", "titulo": "Glosario de tecnología", "lead": "Qué significan las palabras y siglas que ves en las fichas: CPO, eSIM, RAM, SSD, Hz y más, explicadas en corto." },
   { "id": "guia-de-originales", "menu": "Cómo saber si un equipo es original", "titulo": "Cómo saber si un equipo es original", "lead": "Revisiones sencillas que puedes hacer tú mismo antes y después de comprar un celular o un computador, en cualquier tienda.",
@@ -85,7 +85,7 @@
   { "tema": "Servicio técnico", "p": "¿Qué debo hacer antes de llevar mi equipo?", "r": "Haz una copia de tus datos, saca la SIM y la memoria, y ten el cargador a mano. La lista completa está en [antes de tu reparación](antes-de-tu-reparacion)." },
   { "tema": "Atención", "p": "¿En qué horario atienden?", "r": "{horario}. Domingos y festivos no atendemos; si nos escribes, te respondemos cuando volvamos a abrir." },
   { "tema": "Atención", "p": "¿Cómo sé que estoy hablando con Rocket Fix?", "r": "Nuestro WhatsApp es el {whatsapp} y en Facebook, Instagram y TikTok somos @rocketfixco. Si alguien te escribe desde otro número diciendo que es Rocket Fix, o te pide pagar por un medio distinto a los que te confirmamos en ese WhatsApp, no pagues: escríbenos primero al {whatsapp} para confirmarlo. Los pagos en línea se hacen solo con Bold, desde el carrito de esta tienda." },
-  { "tema": "Atención", "p": "¿Cómo sé en qué va mi pedido o mi reparación?", "r": "Escríbenos con tu número de pedido o tu nombre desde [sigue tu pedido](sigue-tu-pedido)." },
+  { "tema": "Atención", "p": "¿Cómo sé en qué va mi pedido o mi reparación?", "r": "Entra a [sigue tu pedido](sigue-tu-pedido) con tu número de pedido (empieza por RF) y tu celular. Además, cada vez que tu pedido avanza te llega un correo. Para una reparación, escríbenos desde esa misma página." },
   { "tema": "Datos", "p": "¿Qué hacen con mis datos?", "r": "Solo los usamos para atender tu pedido o tu solicitud. Lee la [política de datos personales](datos-personales)." }
  ],
  "glosario": [

@@ -10,7 +10,8 @@ import { FormularioWhatsApp, type CampoForm } from "../components/FormularioWhat
 import { IconoBuscar, IconoWhatsApp } from "../components/Iconos";
 import { TarjetaProducto } from "../components/TarjetaProducto";
 import { GLOSARIO, PREGUNTAS, USOS, paginaAyuda, plano, rellenar, trozos, type PaginaAyuda } from "../lib/ayuda";
-import { norm, recurso, slug } from "../lib/formato";
+import { dinero, norm, recurso, slug } from "../lib/formato";
+import { SinPedido, consultarSeguimiento, telefonoLimpio, type Seguimiento } from "../lib/pedidoWeb";
 import { hrefDe, hrefMarca } from "../lib/rutas";
 import { waLink } from "../lib/whatsapp";
 import type { Producto, TiendaId } from "../types";
@@ -129,26 +130,104 @@ function TodasLasMarcas() {
   );
 }
 
-/* ---------- Sigue tu pedido o tu reparación ---------- */
+/* ---------- Sigue tu pedido o tu reparación ----------
+   06/12/2026 (usuario): los pedidos de la tienda se consultan aquí mismo con el número y el celular (panel de Rocket Fix);
+   las reparaciones y las instalaciones siguen por WhatsApp. */
 const CAMPOS_SEGUIMIENTO: CampoForm[] = [
-  { id: "tipo", rotulo: "Qué quieres consultar", etiqueta: "Consulta", tipo: "lista", opciones: ["Un pedido de la tienda", "Una reparación", "Una instalación de cámaras"], ancho: "completo" },
-  { id: "numero", rotulo: "Número de pedido o de orden", etiqueta: "Número", opcional: true, placeholder: "Por ejemplo: RF-7K2Q4" },
+  { id: "tipo", rotulo: "Qué quieres consultar", etiqueta: "Consulta", tipo: "lista", opciones: ["Una reparación", "Una instalación de cámaras"], ancho: "completo" },
+  { id: "numero", rotulo: "Número de orden", etiqueta: "Número", opcional: true },
   { id: "nombre", rotulo: "Tu nombre", etiqueta: "Nombre", obligatorio: true, falta: "tu nombre", autocompletar: "name" },
-  { id: "detalle", rotulo: "Algo más que debamos saber", etiqueta: "Detalle", tipo: "area", opcional: true, placeholder: "Fecha en que hiciste el pedido o dejaste el equipo, o qué necesitas" }
+  { id: "detalle", rotulo: "Algo más que debamos saber", etiqueta: "Detalle", tipo: "area", opcional: true, placeholder: "Fecha en que dejaste el equipo o qué necesitas" }
 ];
-function SigueTuPedido() {
+const PASOS_PEDIDO = ["Recibido", "Confirmado", "Pagado", "Enviado", "Entregado"];
+const fechaPedido = (s: string) => new Date(s).toLocaleString("es-CO", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit", timeZone: "America/Bogota" });
+const numeroDeLaDireccion = () => { try { return new URLSearchParams(location.search).get("n")?.toUpperCase().slice(0, 8) ?? ""; } catch { return ""; } };
+
+function EstadoPedido({ s }: { s: Seguimiento }) {
+  const actual = s.estado === "Nuevo" ? "Recibido" : s.estado;
+  const fechaDe = (e: string) => e === "Recibido" ? s.recibido : [...s.historial].reverse().find(h => h.estado === e)?.fecha;
+  const indice = PASOS_PEDIDO.indexOf(actual);
   return (
-    <div className="grid gap-8 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
-      <div className="tarjeta p-5 sm:p-6">
-        <FormularioWhatsApp asunto="saber en qué va mi pedido o mi equipo" campos={CAMPOS_SEGUIMIENTO} boton="Consultar por WhatsApp" />
+    <div className="tarjeta mt-6 p-5 sm:p-6" aria-live="polite">
+      <div className="flex flex-wrap items-baseline justify-between gap-2">
+        <h2 className="font-mono text-xl font-bold tracking-wide text-marca">{s.numero}</h2>
+        <p className="text-sm text-tinta-2">Recibido el {fechaPedido(s.recibido)}</p>
       </div>
-      <div className="text-sm leading-relaxed text-tinta-2">
-        <h2 className="text-lg font-extrabold text-tinta">¿Dónde está mi número?</h2>
-        <p className="mt-2">Los pedidos que se envían desde el carrito llevan un número que empieza por RF. Lo ves en la pantalla de «¡Recibimos tu pedido!» al enviarlo.</p>
-        <p className="mt-2">Si no lo tienes, no hay problema: con tu nombre lo buscamos.</p>
-        <p className="mt-4">Atendemos en el horario que ves al final de la página. Si escribes fuera de ese horario, te respondemos cuando volvamos a abrir.</p>
-      </div>
+      {s.estado === "Cancelado" ? (
+        <p className="mt-4 font-semibold text-red-700">Este pedido fue cancelado. Si tienes una duda, escríbenos.</p>
+      ) : (
+        <ol className="mt-5 grid grid-cols-5 gap-1.5" aria-label="En qué va tu pedido">
+          {PASOS_PEDIDO.map((p, i) => {
+            const listo = i <= indice, f = listo ? fechaDe(p) : undefined;
+            return (
+              <li key={p} aria-current={p === actual ? "step" : undefined} className="text-center">
+                <span className={`block h-1.5 rounded-full ${listo ? "bg-marca" : "bg-linea"}`} />
+                <span className={`mt-2 block text-xs sm:text-sm ${p === actual ? "font-bold text-tinta" : listo ? "text-marca" : "text-tinta-3"}`}>{p}</span>
+                {f && <span className="block text-[11px] text-tinta-3">{fechaPedido(f)}</span>}
+              </li>
+            );
+          })}
+        </ol>
+      )}
+      {(s.transportadora || s.guia) && (
+        <p className="mt-5 rounded bg-fondo px-4 py-3 text-sm">
+          {s.transportadora && <>Va con <strong>{s.transportadora}</strong>{s.guia ? " · " : ""}</>}
+          {s.guia && <>Número de guía: <strong className="font-mono">{s.guia}</strong></>}
+        </p>
+      )}
+      <ul className="mt-5 divide-y divide-linea border-t border-linea text-sm">
+        {s.lineas.map((l, i) => <li key={i} className="py-2">{l.cantidad} × {l.nombre}</li>)}
+      </ul>
+      <p className="mt-3 flex justify-between border-t border-linea pt-3 font-bold"><span>Total</span><span>{dinero(s.total)}</span></p>
     </div>
+  );
+}
+
+function SigueTuPedido() {
+  const [numero, setNumero] = useState(numeroDeLaDireccion);
+  const [tel, setTel] = useState("");
+  const [estado, setEstado] = useState<{ cargando?: boolean; error?: string; s?: Seguimiento }>({});
+  async function consultar(e: React.FormEvent) {
+    e.preventDefault();
+    if (!/^RF-?[2-9A-Z]{5}$/i.test(numero.trim()) || telefonoLimpio(tel).length < 7) { setEstado({ error: "Escribe el número de pedido (empieza por RF) y el celular con el que lo hiciste." }); return; }
+    setEstado({ cargando: true });
+    try { setEstado({ s: await consultarSeguimiento(numero, tel) }); }
+    catch (err) { setEstado({ error: err instanceof SinPedido ? err.message : "No pudimos consultar tu pedido. Revisa tu conexión e inténtalo de nuevo." }); }
+  }
+  return (
+    <>
+      <div className="grid gap-8 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
+        <div>
+          <form onSubmit={consultar} noValidate className="tarjeta grid gap-4 p-5 sm:grid-cols-2 sm:p-6">
+            <div>
+              <label htmlFor="seg-numero" className="rotulo">Número de pedido</label>
+              <input id="seg-numero" className="campo font-mono uppercase" value={numero} onChange={e => setNumero(e.target.value)} placeholder="RF-7K2Q4" autoComplete="off" autoCapitalize="characters" spellCheck={false} enterKeyHint="next" />
+            </div>
+            <div>
+              <label htmlFor="seg-tel" className="rotulo">Tu celular</label>
+              <input id="seg-tel" className="campo" type="tel" inputMode="tel" value={tel} onChange={e => setTel(e.target.value)} placeholder="300 123 4567" autoComplete="tel-national" enterKeyHint="search" />
+            </div>
+            <div className="sm:col-span-2">
+              <button type="submit" className="btn btn-marca w-full sm:w-auto" disabled={estado.cargando}>{estado.cargando ? "Buscando…" : "Ver en qué va mi pedido"}</button>
+              {estado.error && <p role="alert" className="mt-3 text-sm font-semibold text-red-700">{estado.error}</p>}
+            </div>
+          </form>
+          {estado.s && <EstadoPedido s={estado.s} />}
+        </div>
+        <div className="text-sm leading-relaxed text-tinta-2">
+          <h2 className="text-lg font-extrabold text-tinta">¿Dónde está mi número?</h2>
+          <p className="mt-2">Empieza por RF. Lo ves en la pantalla de «¡Recibimos tu pedido!» y en el correo de confirmación que te enviamos.</p>
+          <p className="mt-2">Cada vez que tu pedido avanza (confirmado, pagado, enviado y entregado) también te llega un correo.</p>
+        </div>
+      </div>
+      <section aria-labelledby="t-reparacion" className="mt-12">
+        <h2 id="t-reparacion" className="text-xl font-extrabold">¿Es una reparación o una instalación de cámaras?</h2>
+        <p className="mt-1 text-tinta-2">Escríbenos y te contamos en qué va tu equipo.</p>
+        <div className="tarjeta mt-4 p-5 sm:p-6">
+          <FormularioWhatsApp asunto="saber en qué va mi reparación o mi instalación" campos={CAMPOS_SEGUIMIENTO} boton="Consultar por WhatsApp" />
+        </div>
+      </section>
+    </>
   );
 }
 
