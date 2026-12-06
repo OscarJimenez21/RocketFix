@@ -142,6 +142,8 @@ const CAMPOS_SEGUIMIENTO: CampoForm[] = [
 const PASOS_PEDIDO = ["Recibido", "Confirmado", "Pagado", "Enviado", "Entregado"];
 const fechaPedido = (s: string) => new Date(s).toLocaleString("es-CO", { day: "numeric", month: "short", hour: "numeric", minute: "2-digit", timeZone: "America/Bogota" });
 const numeroDeLaDireccion = () => { try { return new URLSearchParams(location.search).get("n")?.toUpperCase().slice(0, 8) ?? ""; } catch { return ""; } };
+/** Clave del enlace «Seguir mi pedido» de los correos (16 caracteres): con ella el pedido se muestra solo, sin escribir el celular */
+const claveDeLaDireccion = () => { try { const c = new URLSearchParams(location.search).get("c") ?? ""; return /^[0-9a-f]{16}$/.test(c) ? c : ""; } catch { return ""; } };
 
 function EstadoPedido({ s }: { s: Seguimiento }) {
   const actual = s.estado === "Nuevo" ? "Recibido" : s.estado;
@@ -186,7 +188,17 @@ function EstadoPedido({ s }: { s: Seguimiento }) {
 function SigueTuPedido() {
   const [numero, setNumero] = useState(numeroDeLaDireccion);
   const [tel, setTel] = useState("");
-  const [estado, setEstado] = useState<{ cargando?: boolean; error?: string; s?: Seguimiento }>({});
+  // 06/12/2026: desde el enlace del correo (?n=RF-…&c=…) el pedido se consulta solo al abrir la página
+  const [estado, setEstado] = useState<{ cargando?: boolean; error?: string; s?: Seguimiento }>(() => (claveDeLaDireccion() && numeroDeLaDireccion() ? { cargando: true } : {}));
+  useEffect(() => {
+    const c = claveDeLaDireccion(), n = numeroDeLaDireccion();
+    if (!c || !n) return;
+    let vigente = true;
+    consultarSeguimiento(n, "", c)
+      .then(s => { if (vigente) setEstado({ s }); })
+      .catch(err => { if (vigente) setEstado({ error: err instanceof SinPedido ? err.message : "No pudimos consultar tu pedido. Revisa tu conexión e inténtalo de nuevo." }); });
+    return () => { vigente = false; };
+  }, []);
   async function consultar(e: React.FormEvent) {
     e.preventDefault();
     if (!/^RF-?[2-9A-Z]{5}$/i.test(numero.trim()) || telefonoLimpio(tel).length < 7) { setEstado({ error: "Escribe el número de pedido (empieza por RF) y el celular con el que lo hiciste." }); return; }

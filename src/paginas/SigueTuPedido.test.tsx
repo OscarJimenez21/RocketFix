@@ -37,6 +37,23 @@ describe("sigue tu pedido", () => {
     } finally { globalThis.fetch = original; }
   });
 
+  it("desde el enlace del correo (?n=…&c=…) muestra el pedido solo, sin pedir el celular", async () => {
+    const pedidos: Record<string, unknown>[] = [];
+    const original = globalThis.fetch;
+    globalThis.fetch = (async (_u: RequestInfo | URL, o?: RequestInit) => {
+      pedidos.push(JSON.parse(String(o?.body ?? "{}")) as Record<string, unknown>);
+      return new Response(JSON.stringify({ numero: "RF-ABC23", estado: "Confirmado", recibido: "2026-12-06T15:00:00Z", entrega: "Domicilio en Bogotá y alrededores", total: 180000, envio: 15000,
+        lineas: [{ nombre: "JBL Go 5", cantidad: 1 }], historial: [{ estado: "Nuevo", fecha: "2026-12-06T15:00:00Z" }, { estado: "Confirmado", fecha: "2026-12-06T16:00:00Z" }] }), { status: 200 });
+    }) as typeof fetch;
+    history.replaceState(null, "", "/sigue-tu-pedido/?n=RF-ABC23&c=0123456789abcdef");
+    try {
+      render(<Info id="sigue-tu-pedido" />);
+      expect(await screen.findByText("1 × JBL Go 5")).toBeInTheDocument();
+      expect(pedidos[0]).toEqual({ numero: "RF-ABC23", c: "0123456789abcdef" });
+      expect(screen.getByLabelText("Número de pedido")).toHaveValue("RF-ABC23");
+    } finally { globalThis.fetch = original; history.replaceState(null, "", "/"); }
+  });
+
   it("si el número o el celular no coinciden, lo dice sin mostrar nada", async () => {
     const usuario = userEvent.setup();
     const original = globalThis.fetch;

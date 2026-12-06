@@ -34,8 +34,9 @@ export interface Seguimiento {
   transportadora?: string; guia?: string; pagoBold?: string;
 }
 export class SinPedido extends Error {}
-export async function consultarSeguimiento(numero: string, tel: string): Promise<Seguimiento> {
-  const r = await fetch(`${URL_PANEL}seguimiento`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ numero: numero.trim(), tel: telefonoLimpio(tel) }) });
+/** c: la clave del enlace «Seguir mi pedido» de los correos (reemplaza al celular; el celular nunca va en el enlace) */
+export async function consultarSeguimiento(numero: string, tel: string, c?: string): Promise<Seguimiento> {
+  const r = await fetch(`${URL_PANEL}seguimiento`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(c ? { numero: numero.trim(), c } : { numero: numero.trim(), tel: telefonoLimpio(tel) }) });
   const j = (await r.json().catch(() => ({}))) as Partial<Seguimiento> & { error?: string };
   if (r.status === 404) throw new SinPedido(j.error || "No encontramos un pedido con ese número y ese celular.");
   if (!r.ok || !j.estado) throw new Error(j.error || `Error ${r.status}`);
