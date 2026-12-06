@@ -58,34 +58,47 @@ describe("carrito", () => {
     await waitFor(() => expect(abrir).toHaveFocus());
   });
 
-  it("el enlace de WhatsApp lleva el pedido con el total, y no se abre si faltan el nombre o la dirección", async () => {
+  // 05/12/2026 (usuario): el pedido se envía solo por la página al panel de Rocket Fix; ya no hay enlace de WhatsApp
+  it("«Enviar pedido» pide nombre, celular y dirección, y manda al panel los productos con el total", async () => {
     const usuario = userEvent.setup();
-    montar({ [claveLinea(producto.id, 0)]: 1 });
-    await usuario.click(screen.getByRole("button", { name: /abrir carrito/i }));
-    // 05/12/2026: con el panel de pedidos activo, WhatsApp es la segunda opción («O envíalo por WhatsApp»)
-    const enviar = screen.getByRole("link", { name: /por whatsapp/i });
+    const enviados: { url: string; cuerpo: Record<string, unknown> }[] = [];
+    const original = globalThis.fetch;
+    globalThis.fetch = (async (u: RequestInfo | URL, o?: RequestInit) => {
+      enviados.push({ url: String(u), cuerpo: JSON.parse(String(o?.body ?? "{}")) as Record<string, unknown> });
+      return new Response(JSON.stringify({ ok: true, numero: "RF-ABC23" }), { status: 200, headers: { "Content-Type": "application/json" } });
+    }) as typeof fetch;
+    try {
+      montar({ [claveLinea(producto.id, 0)]: 1 });
+      await usuario.click(screen.getByRole("button", { name: /abrir carrito/i }));
+      expect(screen.queryByRole("link", { name: /whatsapp/i })).toBeNull();
+      const enviar = screen.getByRole("button", { name: "Enviar pedido" });
 
-    // Los dos campos obligatorios lo dicen desde el principio
-    expect(screen.getByLabelText("Tu nombre")).toHaveAttribute("aria-required", "true");
-    expect(screen.getByLabelText(/dirección y barrio/i)).toHaveAttribute("aria-required", "true");
+      // Los campos obligatorios lo dicen desde el principio
+      expect(screen.getByLabelText("Tu nombre")).toHaveAttribute("aria-required", "true");
+      expect(screen.getByLabelText(/dirección y barrio/i)).toHaveAttribute("aria-required", "true");
 
-    // Sin datos: avisa qué falta, y los campos marcados apuntan al aviso
-    enviar.addEventListener("click", e => e.preventDefault());
-    await usuario.click(enviar);
-    const aviso = await screen.findByRole("alert");
-    expect(aviso).toHaveTextContent(/completa/i);
-    expect(screen.getByLabelText("Tu nombre")).toHaveAccessibleDescription(aviso.textContent ?? "");
+      // Sin datos: avisa qué falta (también el celular), y los campos marcados apuntan al aviso; no envía nada
+      await usuario.click(enviar);
+      const aviso = await screen.findByRole("alert");
+      expect(aviso).toHaveTextContent(/completa .*tu celular/i);
+      expect(screen.getByLabelText("Tu nombre")).toHaveAccessibleDescription(aviso.textContent ?? "");
+      expect(enviados).toHaveLength(0);
 
-    await usuario.type(screen.getByLabelText("Tu nombre"), "Laura Gómez");
-    await usuario.type(screen.getByLabelText(/dirección y barrio/i), "Calle 1 # 2-3");
-    const destino = new URL(enviar.getAttribute("href") ?? "");
-    expect(destino.origin + destino.pathname).toBe(`https://wa.me/${CONFIG.whatsapp}`);
-    const mensaje = destino.searchParams.get("text") ?? "";
-    const envio = precio >= CONFIG.envios.bogota.gratisDesde ? 0 : CONFIG.envios.bogota.costo;
-    expect(mensaje).toContain(producto.nombre);
-    // 05/12/2026: sin 5 % automático; el total es productos + envío
-    expect(mensaje).toContain(`Total: ${dinero(precio + envio)}`);
-    expect(mensaje).toContain("Nombre: Laura Gómez");
-    expect(mensaje).toContain("Dirección: Calle 1 # 2-3");
+      await usuario.type(screen.getByLabelText("Tu nombre"), "Laura Gómez");
+      await usuario.type(screen.getByLabelText(/tu celular/i), "322 326 2404");
+      await usuario.type(screen.getByLabelText(/dirección y barrio/i), "Calle 1 # 2-3");
+      await usuario.click(enviar);
+      await screen.findByText("¡Recibimos tu pedido!");
+      expect(screen.getByText("RF-ABC23")).toBeInTheDocument();
+      const envio = precio >= CONFIG.envios.bogota.gratisDesde ? 0 : CONFIG.envios.bogota.costo;
+      const c = enviados[0]?.cuerpo ?? {};
+      expect(enviados[0]?.url).toBe(`${CONFIG.resenas?.url}pedido`);
+      expect(c.items).toEqual([{ id: producto.id, opcion: 0, cantidad: 1 }]);
+      expect(c.tel).toBe("3223262404");
+      expect(c.nombre).toBe("Laura Gómez");
+      // Sin 5 % automático: el total es productos + envío
+      expect(c.total).toBe(precio + envio);
+      expect(dinero(Number(c.subtotal))).toBe(dinero(precio));
+    } finally { globalThis.fetch = original; }
   });
 });

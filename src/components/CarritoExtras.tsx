@@ -8,10 +8,8 @@ import { CONFIG, MAS_VENDIDOS, nombreItem, porId } from "../data/catalogo";
 import { activa } from "../lib/animaciones";
 import { dinero } from "../lib/formato";
 import { hrefProducto } from "../lib/rutas";
-import { waLink } from "../lib/whatsapp";
 import type { LineaCarrito, Producto } from "../types";
 import { FotoProducto } from "./FotoProducto";
-import { IconoWhatsApp } from "./Iconos";
 import { Cohete, Logo } from "./Logo";
 import { useVistos } from "../lib/vistos";
 
@@ -40,22 +38,6 @@ export function Sugerencias() {
   );
 }
 
-export function Enviado({ enlace, volver, seguir }: { enlace: string; volver: () => void; seguir: () => void }) {
-  return (
-    <div role="status" className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-3 bg-superficie px-8 text-center motion-safe:animate-entrar">
-      <span aria-hidden="true" className="relative mb-2 flex h-28 w-24 items-end justify-center">
-        <span className={activa(65) ? "pedido-despega" : ""}><Cohete className="h-14 w-14 text-marca" /></span>
-        <span className="absolute bottom-0 h-[3px] w-16 rounded-full bg-linea-fuerte" />
-      </span>
-      <p className="text-xl font-extrabold">Abrimos WhatsApp con tu pedido</p>
-      <p className="text-sm text-tinta-2">Envía el mensaje que se abrió en WhatsApp. Te respondemos para confirmar el total y coordinar la entrega.</p>
-      <a href={enlace} target="_blank" rel="noopener" className="btn btn-wa mt-2 w-full"><IconoWhatsApp />Abrir WhatsApp otra vez</a>
-      <button type="button" onClick={seguir} className="btn btn-borde w-full">Seguir viendo productos</button>
-      <button type="button" onClick={volver} className="enlace-suelto text-sm">Volver a mi pedido</button>
-    </div>
-  );
-}
-
 /** 05/12/2026: pantalla después de enviar el pedido desde la página (sin WhatsApp). El pedido ya quedó guardado en el panel */
 export function Recibido({ numero, tel, seguir }: { numero: string; tel: string; seguir: () => void }) {
   return (
@@ -66,9 +48,8 @@ export function Recibido({ numero, tel, seguir }: { numero: string; tel: string;
       </span>
       <p className="text-xl font-extrabold">¡Recibimos tu pedido!</p>
       <p className="font-mono text-lg font-bold tracking-wide text-marca">{numero}</p>
-      <p className="text-sm text-tinta-2">Te escribimos por WhatsApp al {tel} para confirmar el total, el pago y la entrega. Guarda este número por si necesitas preguntarnos por tu pedido.</p>
+      <p className="text-sm text-tinta-2">Te contactamos al {tel} para confirmar el total, el pago y la entrega. Guarda este número por si necesitas preguntarnos por tu pedido.</p>
       <button type="button" onClick={seguir} className="btn btn-marca mt-2 w-full">Seguir viendo productos</button>
-      <a href={waLink(`Hola ${CONFIG.nombre}, acabo de enviar el pedido ${numero} desde la página.`)} target="_blank" rel="noopener" className="enlace-suelto text-sm">¿Tienes afán? Escríbenos por WhatsApp</a>
     </div>
   );
 }
@@ -108,7 +89,7 @@ export function Cotizacion({ lineas, subtotal, envio, total, entrega, descuentos
           <tr><td colSpan={3} className="pt-2 text-right font-bold">Total</td><td className="pt-2 text-right text-lg font-extrabold tabular-nums">{dinero(total)}</td></tr>
         </tfoot>
       </table>
-      <p className="mt-6 text-xs text-tinta-2">Precios en pesos colombianos. Antes de cualquier pago te confirmamos el total por WhatsApp al {CONFIG.whatsappVisible}.</p>
+      <p className="mt-6 text-xs text-tinta-2">Precios en pesos colombianos. Antes de cualquier pago te confirmamos el total. Pide en rocketfix.com.co.</p>
     </section>,
     document.body
   );

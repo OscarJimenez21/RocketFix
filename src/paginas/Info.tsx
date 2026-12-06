@@ -144,7 +144,7 @@ function SigueTuPedido() {
       </div>
       <div className="text-sm leading-relaxed text-tinta-2">
         <h2 className="text-lg font-extrabold text-tinta">¿Dónde está mi número?</h2>
-        <p className="mt-2">Los pedidos que se envían desde el carrito llevan un número que empieza por RF. Lo ves al inicio del mensaje de WhatsApp con el que hiciste el pedido.</p>
+        <p className="mt-2">Los pedidos que se envían desde el carrito llevan un número que empieza por RF. Lo ves en la pantalla de «¡Recibimos tu pedido!» al enviarlo.</p>
         <p className="mt-2">Si no lo tienes, no hay problema: con tu nombre lo buscamos.</p>
         <p className="mt-4">Atendemos en el horario que ves al final de la página. Si escribes fuera de ese horario, te respondemos cuando volvamos a abrir.</p>
       </div>

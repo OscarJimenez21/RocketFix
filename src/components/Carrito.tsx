@@ -1,5 +1,5 @@
-/* Panel del carrito: productos, entrega, pago, totales con envío y envío del pedido por WhatsApp (o pago con Bold).
-   La página nunca envía el mensaje: abre WhatsApp con el pedido escrito y la persona lo envía. */
+/* Panel del carrito: productos, entrega, pago, totales con envío y envío del pedido (o pago con Bold).
+   Desde el 05/12/2026 (usuario) el pedido llega solo por la página al panel privado de Rocket Fix: ya no hay WhatsApp. */
 import { useEffect, useId, useRef, useState } from "react";
 import { CONFIG, nombreItem } from "../data/catalogo";
 import { useTienda } from "../estado/TiendaContext";
@@ -10,15 +10,14 @@ import { FRANJAS, envioDe, leerDatosPedido, mensajePedido, nuevoNumeroPedido, re
 import { PAGO_BOLD, calcularTotales, pagoConDescuento, revisarCodigo } from "../lib/descuentos";
 import { enlaceCarrito, leerCarritoCompartido } from "../lib/carritoCompartido";
 import { alCambiarPagina, hrefProducto, hrefDe } from "../lib/rutas";
-import { waLink } from "../lib/whatsapp";
 import type { ZonaEntrega } from "../types";
 import { activa } from "../lib/animaciones";
 import { temblor, useMarco } from "../lib/movimiento";
-import { Cotizacion, Enviado, Recibido, Sugerencias } from "./CarritoExtras";
-import { cuerpoPedido, enviarPedidoWeb, pedidoWebActivo, PreciosDesactualizados, telefonoValido } from "../lib/pedidoWeb";
+import { Cotizacion, Recibido, Sugerencias } from "./CarritoExtras";
+import { cuerpoPedido, enviarPedidoWeb, PreciosDesactualizados, telefonoValido } from "../lib/pedidoWeb";
 import { FotoProducto } from "./FotoProducto";
 import { Pesos } from "./Pesos";
-import { IconoCerrar, IconoCheck, IconoImprimir, IconoTarjeta, IconoWhatsApp } from "./Iconos";
+import { IconoCerrar, IconoCheck, IconoImprimir, IconoTarjeta } from "./Iconos";
 import { Cohete } from "./Logo";
 
 /** Cantidad de un producto en el carrito: al sumar, el número nuevo entra desde arriba; al restar, desde abajo */
@@ -36,7 +35,7 @@ function Cantidad({ valor, vivo }: { valor: number; vivo: boolean }) {
 /** Guía corta arriba del carrito: los tres pasos de la compra y en cuál va la persona (el primero ya está hecho porque
     tiene productos). `vez` cuenta las veces que se abre el carrito: el ✓ del primer paso se dibuja en cada apertura */
 function GuiaPasos({ vez }: { vez: number }) {
-  const pasos = ["Arma tu carrito", pedidoWebActivo() ? "Envía tu pedido" : "Envía el pedido por WhatsApp", "Confirmamos y entregamos"];
+  const pasos = ["Arma tu carrito", "Envía tu pedido", "Confirmamos y entregamos"];
   return (
     <ol aria-label="Pasos para comprar" className="grid shrink-0 grid-cols-3 gap-2 border-b border-linea bg-fondo px-4 py-3">
       {pasos.map((t, i) => (
@@ -127,8 +126,6 @@ export function Carrito() {
   const panel = useRef<HTMLDivElement>(null);
   const cerrar = useRef<HTMLButtonElement>(null);
   const id = useId();
-  // Idea 21: pantalla de «listo» después de abrir WhatsApp con el pedido (se quita al cerrar el carrito o al cambiarlo)
-  const [enviado, setEnviado] = useState(false);
   // 26/11/2026: código de descuento (data/codigos.json). `codigo` es el aplicado; `escrito`, lo que va en la casilla
   const [codigo, setCodigo] = useState("");
   const [escrito, setEscrito] = useState("");
@@ -198,7 +195,7 @@ export function Carrito() {
   const [copiado, setCopiado] = useState(0);
   const copiarPedido = async () => {
     try { await navigator.clipboard.writeText(mensaje); setCopiado(n => n + 1); window.setTimeout(() => setCopiado(0), 2200); }
-    catch { avisar("No se pudo copiar. Abre «Ver el mensaje» y cópialo a mano."); }
+    catch { avisar("No se pudo copiar el pedido en este navegador."); }
   };
   // Idea 38: enlace con los productos del carrito (sin datos personales: ni nombre ni dirección)
   const compartirCarrito = async () => {
@@ -242,7 +239,6 @@ export function Carrito() {
   const [lineasAntes, setLineasAntes] = useState(lineas);
   if (lineasAntes !== lineas) {
     setLineasAntes(lineas);
-    setEnviado(false);
     if (!carritoAbierto) {
       const nueva = lineas.find(l => l.cantidad > (cantidades[l.clave] ?? 0));
       if (nueva) setPorResaltar(nueva.clave);
@@ -252,7 +248,7 @@ export function Carrito() {
   const [abiertoAntes, setAbiertoAntes] = useState(carritoAbierto);
   if (abiertoAntes !== carritoAbierto) {
     setAbiertoAntes(carritoAbierto);
-    if (!carritoAbierto) { setEnviado(false); setRecibido(null); }
+    if (!carritoAbierto) setRecibido(null);
     else {
       setAperturas(n => n + 1);
       if (porResaltar) { setResaltada(r => ({ clave: porResaltar, vez: (r?.vez ?? 0) + 1 })); setPorResaltar(null); }
@@ -293,15 +289,16 @@ export function Carrito() {
       vaciar();
     } catch (e) {
       if (e instanceof PreciosDesactualizados) avisar("Algunos precios cambiaron. Recarga la página para ver el total actualizado.", { texto: "Recargar", hacer: () => location.reload() });
-      else avisar("No se pudo enviar el pedido. Inténtalo de nuevo o envíalo por WhatsApp.");
+      else avisar("No se pudo enviar el pedido. Revisa tu conexión e inténtalo de nuevo.");
     } finally { setEnviando(false); }
   }
 
   async function pagarConBold() {
-    if (!validar()) return;
+    if (!validar(true)) return;
     const ref = nuevaReferencia();
-    // El pedido queda guardado para enviarlo por WhatsApp cuando Bold devuelva al cliente a la tienda
-    try { localStorage.setItem(clavePago(ref), mensajePedido(lineas, datos, `En línea con Bold · referencia ${ref}`, numero)); } catch { /* sin almacenamiento */ }
+    // 05/12/2026: el pedido queda guardado (sin descuentos: Bold cobra el precio completo) y, cuando Bold devuelve al
+    // cliente a la tienda, se envía solo al panel de Rocket Fix con la referencia y el comprobante (ver App.tsx, RegresoBold)
+    try { localStorage.setItem(clavePago(ref), JSON.stringify(cuerpoPedido(lineas, { ...datos, pago: `Tarjeta en línea con Bold · referencia ${ref}` }, numero, subtotal, bruto))); } catch { /* sin almacenamiento */ }
     usado.current = true;
     try {
       const detalle = { items: lineas.map(l => ({ id: l.producto.id, opcion: l.indice, cantidad: l.cantidad })), zona: datos.entrega };
@@ -310,7 +307,7 @@ export function Carrito() {
       if (modo === "copiado") avisar(`En Bold escribe el total: ${dinero(bruto)}. Ya lo copiamos para que lo pegues.`);
     } catch (e) {
       if (e instanceof PreciosCambiaron) { avisar("Algunos precios cambiaron. Recarga la página para ver el total actualizado.", { texto: "Recargar", hacer: () => location.reload() }); return; }
-      avisar(`No se pudo abrir el pago en línea. Envíanos el pedido por WhatsApp al ${CONFIG.whatsappVisible}.`);
+      avisar("No se pudo abrir el pago en línea. Elige otra forma de pago y envía tu pedido.");
     }
   }
 
@@ -337,7 +334,7 @@ export function Carrito() {
   const notas = (
     <>
       <p className="text-center text-xs leading-relaxed text-tinta-3">
-        {pedidoWebActivo() ? "Enviar el pedido no es un pago: te escribimos por WhatsApp para confirmar el total, el pago y la entrega." : "Enviar el pedido no es un pago: se abre WhatsApp con el pedido escrito, lo envías y te confirmamos el total y la entrega."}
+        Enviar el pedido no es un pago: te contactamos a tu celular para confirmar el total, el pago y la entrega.
         {/* Idea 47: quién procesa el pago en línea */}
         {boldActivo() && " Si eliges pagar en línea con Bold (tarjeta, cuotas o PSE), el pago lo procesa Bold en su propia ventana y la tienda no ve los datos de tu tarjeta. Pagando con tarjeta no aplican los códigos de descuento."}
       </p>
@@ -485,10 +482,6 @@ export function Carrito() {
                   <label htmlFor={`${id}-nota`} className="rotulo">Nota <span className="opcional">(opcional)</span></label>
                   <input id={`${id}-nota`} name="nota" autoComplete="off" enterKeyHint="done" className="campo" placeholder="Color, si necesitas factura u otra indicación" value={d.nota} onChange={e => poner("nota", e.target.value)} />
                 </div>
-                <details className="desplegable rounded border border-linea bg-superficie">
-                  <summary className="cursor-pointer px-3 py-2.5 text-sm font-semibold text-tinta-2">Ver el mensaje que se va a enviar</summary>
-                  <pre className="whitespace-pre-wrap border-t border-linea px-3 py-3 font-mono text-xs leading-relaxed text-tinta-2">{mensaje}</pre>
-                </details>
                 <div className="flex flex-wrap gap-2">
                   {/* Idea 22: la cotización en una hoja para imprimir o guardar en PDF (con los productos, el envío y el total) */}
                   <button type="button" onClick={imprimirCotizacion} className="btn btn-borde btn-sm"><IconoImprimir className="h-4 w-4" />Imprimir o guardar cotización en PDF</button>
@@ -537,27 +530,23 @@ export function Carrito() {
                 <strong key={vezTotal} className={`font-display text-[28px] tracking-tight tabular-nums ${vezTotal ? "motion-safe:animate-resaltar" : ""}`}><Pesos valor={total} /></strong>
               </div>
               {errores.texto && <p id={`${id}-error`} className="alerta mt-2" role="alert">{errores.texto}</p>}
-              {/* El pedido por WhatsApp es el camino principal: ahí se confirman el total y la entrega antes de cobrar */}
+              {/* «Enviar pedido» (al panel) es el camino principal: al contactar al cliente se confirman el total y la entrega antes de cobrar */}
               <div className="mt-3 grid gap-2">
                 {/* 26/11/2026: el pago con Bold solo aparece si eligen «tarjeta en línea con Bold» (sin descuento). Con efectivo o
                     transferencia no se puede pagar con tarjeta: el pedido va por WhatsApp con el descuento */}
                 {conBold && (
                   <button type="button" onClick={pagarConBold} className="btn btn-marca w-full"><IconoTarjeta />Pagar {dinero(bruto)} con Bold</button>
                 )}
-                {/* 05/12/2026: «Enviar pedido» lo guarda en el panel de Rocket Fix sin pasar por WhatsApp (camino principal) */}
-                {!conBold && pedidoWebActivo() && (
+                {/* 05/12/2026 (usuario): los pedidos llegan solo por la página al panel de Rocket Fix; sin WhatsApp */}
+                {!conBold && (
                   <button type="button" onClick={enviarDesdePagina} disabled={enviando} aria-busy={enviando || undefined} className={`btn btn-marca barrido w-full${listo ? " barrido-enviar" : ""}`}>
                     <Cohete className="h-5 w-5" />{enviando ? "Enviando tu pedido…" : "Enviar pedido"}
                   </button>
                 )}
-                <a href={waLink(mensaje)} target="_blank" rel="noopener" onClick={e => { if (!validar()) e.preventDefault(); else { setEnviado(true); usado.current = true; } }} className={`btn ${conBold || pedidoWebActivo() ? "btn-borde" : "btn-wa"} barrido w-full${listo && !conBold && !pedidoWebActivo() ? " barrido-enviar" : ""}`}>
-                  <IconoWhatsApp />{pedidoWebActivo() && !conBold ? "O envíalo por WhatsApp" : "Enviar pedido por WhatsApp"}
-                </a>
               </div>
               {/* En pantallas anchas y altas (computador, tablet) las notas siguen bajo los botones */}
               <div className="mt-2 hidden sm:[@media(min-height:780px)]:block">{notas}</div>
             </footer>
-            {enviado && <Enviado enlace={waLink(mensaje)} volver={() => setEnviado(false)} seguir={cerrarCarrito} />}
             <Cotizacion lineas={lineas} subtotal={subtotal} envio={envio} total={total} descuentos={descuentos} entrega={nacional ? "Envío a otra ciudad" : "Envío en Bogotá"} />
           </>
         )}

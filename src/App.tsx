@@ -18,7 +18,7 @@ import { clavePago, consultarPagoBold, leerRegresoBold, lineaComprobante, type C
 import { cargarProducto, conReintento, precargarEnReposo } from "./lib/carga";
 import { VERSION_NUEVA } from "./lib/instalar";
 import { claveRuta, tomarPosicion, useRuta } from "./lib/rutas";
-import { waLink } from "./lib/whatsapp";
+import { cuerpoPedido, enviarPedidoWeb } from "./lib/pedidoWeb";
 import { Inicio } from "./paginas/Inicio";
 import { NoEncontrada } from "./paginas/NoEncontrada";
 import { POLITICAS } from "./components/TextoLegal";
@@ -93,31 +93,48 @@ function AvisoVersion() {
   return null;
 }
 
+/** 05/12/2026 (usuario: todo por la página, sin WhatsApp): el pedido que se pagó con Bold quedó guardado en el navegador
+    al abrir el pago; cuando Bold devuelve al cliente (aprobado o en proceso) se envía solo al panel de Rocket Fix con la
+    referencia y el comprobante de Bold. Se envía una sola vez (después se borra lo guardado). */
+const yaEnviados = new Set<string>();
+function pedidoGuardado(ref: string): ReturnType<typeof cuerpoPedido> | null {
+  try {
+    const d: unknown = JSON.parse(localStorage.getItem(clavePago(ref)) || "null");
+    return d && typeof d === "object" && Array.isArray((d as { items?: unknown }).items) ? (d as ReturnType<typeof cuerpoPedido>) : null;
+  } catch { return null; }
+}
 function RegresoBold() {
   const { vaciar } = useTienda();
   const [regreso] = useState(leerRegresoBold);
-  // 14/11/2026: el mensaje de WhatsApp lleva el comprobante que da Bold para ese pago (número de transacción, estado y valor)
-  const [comprobante, setComprobante] = useState<ComprobanteBold | null | "consultando">(regreso ? "consultando" : null);
+  const pagado = regreso?.estado === "approved" || regreso?.estado === "pending";
+  const [envio, setEnvio] = useState<{ estado: "" | "enviando" | "ok" | "error"; numero?: string }>(() => ({ estado: regreso && pagado && pedidoGuardado(regreso.ref) ? "enviando" : "" }));
   useEffect(() => { if (regreso?.estado === "approved") vaciar(); }, [regreso, vaciar]);
   useEffect(() => {
-    if (!regreso) return;
-    let vivo = true;
-    void consultarPagoBold(regreso.boldId ?? regreso.ref).then(c => { if (vivo) setComprobante(c); });
-    return () => { vivo = false; };
-  }, [regreso]);
+    if (!regreso || !pagado || yaEnviados.has(regreso.ref)) return;
+    const cuerpo = pedidoGuardado(regreso.ref);
+    if (!cuerpo) return;
+    yaEnviados.add(regreso.ref);
+    void (async () => {
+      const c: ComprobanteBold | null = await consultarPagoBold(regreso.boldId ?? regreso.ref);
+      const pago = [cuerpo.pago, c ? lineaComprobante(c) : `Bold: ${regreso.estado === "approved" ? "aprobado" : "en proceso"}`].join(" · ");
+      try {
+        const numero = await enviarPedidoWeb({ ...cuerpo, pago });
+        try { localStorage.removeItem(clavePago(regreso.ref)); } catch { /* sin almacenamiento */ }
+        setEnvio({ estado: "ok", numero });
+      } catch { setEnvio({ estado: "error" }); }
+    })();
+  }, [regreso, pagado]);
   if (!regreso) return null;
-  let msg = "";
-  try { msg = localStorage.getItem(clavePago(regreso.ref)) || ""; } catch { /* sin almacenamiento */ }
-  if (msg && comprobante && comprobante !== "consultando") msg = msg.replace(/^(Pago: .*)$/m, `$1\n${lineaComprobante(comprobante)}`);
   const aprobado = regreso.estado === "approved";
   const titulo = aprobado ? "Bold reportó tu pago como aprobado." : regreso.estado === "pending" ? "Tu pago está en proceso." : "El pago no se completó.";
-  const texto = aprobado ? "Envíanos el pedido por WhatsApp: verificamos el pago y coordinamos la entrega." : regreso.estado === "pending" ? "Te avisamos por WhatsApp cuando Bold lo confirme." : "Puedes intentarlo de nuevo desde el carrito o enviarnos el pedido por WhatsApp.";
+  const texto = !pagado ? "Puedes intentarlo de nuevo desde el carrito."
+    : envio.estado === "enviando" ? "Estamos registrando tu pedido…"
+    : envio.estado === "ok" ? `Recibimos tu pedido ${envio.numero}: verificamos el pago y te contactamos para coordinar la entrega.`
+    : envio.estado === "error" ? "No pudimos registrar tu pedido automáticamente: contáctanos con tu referencia y lo registramos."
+    : "Verificamos el pago y te contactamos para coordinar la entrega.";
   return (
     <div role="status" className={aprobado ? "bg-marca-suave" : "bg-acento-suave"}>
-      <p className="contenedor py-3 text-sm"><strong>{titulo}</strong> {texto} Referencia {regreso.ref}.{" "}
-        {msg && (comprobante === "consultando"
-          ? <span className="text-tinta-2">Consultando el comprobante en Bold…</span>
-          : <a className="enlace" href={waLink(msg)} target="_blank" rel="noopener">Enviar el pedido por WhatsApp{comprobante ? " con el comprobante" : ""}</a>)}</p>
+      <p className="contenedor py-3 text-sm"><strong>{titulo}</strong> {texto} Referencia {regreso.ref}.</p>
     </div>
   );
 }

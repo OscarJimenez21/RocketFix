@@ -277,8 +277,8 @@ export default function Producto({ id }: { id: string }) {
               <Versiones producto={p} elegida={i} elegir={j => elegirVersion(p.id, j)} />
             </fieldset>
           )}
-          {/* 20/11/2026 (usuario): las versiones ya no se separan por color; el color se acuerda por WhatsApp */}
-          {CON_COLOR.has(p.tienda) && !p.consultar && <p className={`${p.opciones.length > 1 ? "mt-2" : "mt-4"} text-[13px] text-tinta-3`}>El color lo eliges con nosotros por WhatsApp cuando confirmamos tu pedido.</p>}
+          {/* 20/11/2026 (usuario): las versiones ya no se separan por color; el color se acuerda al confirmar (05/12: pedidos solo por la página) */}
+          {CON_COLOR.has(p.tienda) && !p.consultar && <p className={`${p.opciones.length > 1 ? "mt-2" : "mt-4"} text-[13px] text-tinta-3`}>El color lo eliges con nosotros cuando te contactamos para confirmar tu pedido.</p>}
 
           {p.consultar ? (
             <div className="tarjeta mt-6 p-5">
@@ -292,14 +292,14 @@ export default function Producto({ id }: { id: string }) {
             <div className="tarjeta mt-6 p-5">
               {/* Al cambiar de versión, el precio nuevo entra rodando (la clave lo vuelve a montar) */}
               <Precio valor={o.precio} />
-              <p className="mt-2 text-[13px] text-tinta-3">Precio en pesos colombianos. Pagas en línea con Bold o coordinas el pago por WhatsApp.</p>
+              <p className="mt-2 text-[13px] text-tinta-3">Precio en pesos colombianos. Pagas en línea con Bold, o envías tu pedido y te contactamos para el pago.</p>
               <EnvioGratis precio={o.precio} />
               {/* En tableta la columna es angosta: un botón por renglón (en dos columnas «Agregar al carrito» se partía) */}
               <div className="mt-4 grid gap-2.5 sm:grid-cols-2 md:grid-cols-1 lg:grid-cols-2">
                 {/* barrido-agregar: un destello lo cruza una vez al abrir el producto (animación 21) */}
                 <button ref={boton} type="button" onClick={alAgregar} disabled={tope} className="btn btn-primario barrido barrido-agregar w-full"><EtiquetaAgregar vez={vez} recien={recien} cantidad={q} tope={tope} sufijo=" al carrito" /></button>
                 <button type="button" onClick={comprarAhora} className="btn btn-marca w-full">Comprar ahora</button>
-                <a href={waLink(`Hola ${CONFIG.nombre}, me interesa ${nombreItem(p, o.nombre)} (${dinero(o.precio)}). Quiero comprarlo.${typeof location === "undefined" ? "" : `\n${location.origin}${import.meta.env.BASE_URL}p/${p.id}/`}`)} target="_blank" rel="noopener"
+                <a href={waLink(`Hola ${CONFIG.nombre}, tengo una pregunta sobre ${nombreItem(p, o.nombre)} (${dinero(o.precio)}): ${typeof location === "undefined" ? "" : `\n${location.origin}${import.meta.env.BASE_URL}p/${p.id}/`}`)} target="_blank" rel="noopener"
                   className="btn btn-borde w-full sm:col-span-2 md:col-span-1 lg:col-span-2"><IconoWhatsApp className="h-[18px] w-[18px] text-wa" />Preguntar por WhatsApp</a>
               </div>
               {q > 0 && <p className="mt-3 text-sm font-semibold text-marca"><span key={q} className="inline-block motion-safe:animate-entrar">{q} en el carrito</span> ·<button type="button" onClick={abrirCarrito} className="underline underline-offset-2">Ver carrito</button></p>}

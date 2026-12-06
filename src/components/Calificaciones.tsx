@@ -1,15 +1,14 @@
 /* Calificaciones de clientes (#calificaciones). Desde el 03/12/2026 el formulario las envía al servicio rocketfix-resenas
    de Cloudflare (CONFIG.resenas.url): llegan como pendientes, Rocket Fix las aprueba en <url>admin y la página muestra las
    aprobadas (GET <url>publicas) junto con las de src/data/resenas.json. Solo se publican calificaciones reales que el
-   cliente autorizó, con el nombre y la inicial del apellido (nunca teléfono ni correo). Si el servicio no responde,
-   queda el envío por WhatsApp como antes. */
+   cliente autorizó, con el nombre y la inicial del apellido (nunca teléfono ni correo). Desde el 05/12/2026 (usuario)
+   ya no hay envío por WhatsApp: solo por la página. */
 import { useEffect, useId, useMemo, useRef, useState } from "react";
 import { CONFIG, RESENAS } from "../data/catalogo";
 import { useVisto } from "../lib/enPantalla";
 import { lista } from "../lib/formato";
 import { temblor } from "../lib/movimiento";
-import { waLink } from "../lib/whatsapp";
-import { IconoEstrella, IconoWhatsApp } from "./Iconos";
+import { IconoEstrella } from "./Iconos";
 import type { Resena } from "../types";
 import { hrefDe } from "../lib/rutas";
 
@@ -104,21 +103,11 @@ function FormularioCalificacion() {
   const [publicar, setPublicar] = useState(false);
   const [malos, setMalos] = useState<string[]>([]);
   const [intento, setIntento] = useState(0);
-  const [enviado, setEnviado] = useState(false);
   // 03/12/2026: envío directo al servicio de calificaciones (Cloudflare); «web» es una trampa para robots (oculta)
   const [estado, setEstado] = useState<"" | "enviando" | "ok" | "error" | "limite">("");
   const [web, setWeb] = useState("");
   const quitar = (id: string) => setMalos(m => m.filter(x => x !== id));
   const marcada = encima || estrellas;
-
-  const mensaje = [
-    `Hola ${CONFIG.nombre}, quiero calificar mi experiencia.`, "",
-    `Calificación: ${"★".repeat(estrellas)}${"☆".repeat(5 - estrellas)} (${estrellas} de 5 · ${PALABRAS[estrellas]})`,
-    `Nombre: ${nombre.trim()}`,
-    `Compra o servicio: ${[tipo, equipo.trim()].filter(Boolean).join(" · ")}`,
-    `Comentario: ${texto.trim()}`,
-    `¿La pueden publicar en la página?: ${publicar ? "Sí, con mi nombre y la inicial de mi apellido" : "No, es solo para ustedes"}`
-  ].join("\n");
 
   const FALTA: Record<string, string> = { estrellas: "las estrellas", nombre: "tu nombre", texto: "tu comentario" };
   const validar = () => {
@@ -205,25 +194,14 @@ function FormularioCalificacion() {
           Autorizo a {CONFIG.nombre} a publicar mi calificación en esta página con mi nombre y la inicial de mi apellido.
         </label>
         <div>
+          {/* 05/12/2026 (usuario): las calificaciones llegan solo por la página (panel de Rocket Fix); sin WhatsApp */}
           {malos.length > 0 && <p className="alerta mb-3" role="alert">Completa {lista(malos.map(m => FALTA[m] ?? m))} para enviar.</p>}
-          {URL_RESENAS && (
-            <>
-              {estado === "error" && <p className="alerta mb-3" role="alert">No pudimos enviar tu calificación. Inténtalo de nuevo o envíala por WhatsApp.</p>}
-              {estado === "limite" && <p className="alerta mb-3" role="alert">Ya recibimos varias calificaciones desde tu conexión. Inténtalo en una hora o envíala por WhatsApp.</p>}
-              <button type="submit" disabled={estado === "enviando"} className="btn btn-marca w-full disabled:opacity-70">
-                <IconoEstrella className="h-5 w-5" />{estado === "enviando" ? "Enviando…" : "Enviar calificación"}
-              </button>
-              <p className="mt-2 text-xs leading-relaxed text-tinta-3">Revisamos cada calificación y solo publicamos las que nos autorizas. Al enviarla aceptas el <a href={hrefDe("datos-personales")} className="enlace">tratamiento de tus datos personales</a>.</p>
-              <p className="mt-4 text-center text-xs text-tinta-3">¿Prefieres WhatsApp?</p>
-            </>
-          )}
-          <a href={waLink(mensaje)} target="_blank" rel="noopener" className={URL_RESENAS ? "btn btn-borde mt-2 w-full" : "btn btn-wa w-full"}
-            onClick={e => { if (validar()) setEnviado(true); else e.preventDefault(); }}>
-            <IconoWhatsApp />Enviar calificación por WhatsApp
-          </a>
-          {enviado
-            ? <p role="status" className="mt-3 rounded bg-marca-suave px-3 py-2 text-sm text-marca-oscuro motion-safe:animate-entrar"><strong>¡Gracias!</strong> Envía el mensaje que se abrió en WhatsApp para que nos llegue tu calificación.</p>
-            : !URL_RESENAS && <p className="mt-2 text-xs leading-relaxed text-tinta-3">Se abre WhatsApp con tu calificación escrita. Revisamos cada calificación y solo publicamos las que nos autorizas. Al enviarla aceptas el <a href={hrefDe("datos-personales")} className="enlace">tratamiento de tus datos personales</a>.</p>}
+          {estado === "error" && <p className="alerta mb-3" role="alert">No pudimos enviar tu calificación. Revisa tu conexión e inténtalo de nuevo.</p>}
+          {estado === "limite" && <p className="alerta mb-3" role="alert">Ya recibimos varias calificaciones desde tu conexión. Inténtalo de nuevo en una hora.</p>}
+          <button type="submit" disabled={estado === "enviando"} className="btn btn-marca w-full disabled:opacity-70">
+            <IconoEstrella className="h-5 w-5" />{estado === "enviando" ? "Enviando…" : "Enviar calificación"}
+          </button>
+          <p className="mt-2 text-xs leading-relaxed text-tinta-3">Revisamos cada calificación y solo publicamos las que nos autorizas. Al enviarla aceptas el <a href={hrefDe("datos-personales")} className="enlace">tratamiento de tus datos personales</a>.</p>
         </div>
       </form>
     </div>
@@ -246,7 +224,7 @@ function CalificacionesCorta({ recientes, abrir }: { recientes: Resena[]; abrir:
             <span aria-hidden="true" className="hidden h-12 w-12 shrink-0 items-center justify-center rounded-full bg-acento-suave text-acento sm:flex"><IconoEstrella className="h-6 w-6" /></span>
             <div className="min-w-0">
               <h2 id="t-calificaciones" className="text-xl font-bold sm:text-2xl">¿Compraste o reparaste un equipo con nosotros?</h2>
-              <p className="mt-1.5 text-sm leading-relaxed text-tinta-2">Califica tu experiencia {URL_RESENAS ? "aquí mismo" : "por WhatsApp"}. Solo publicamos las calificaciones que nos autorizas, con tu nombre y la inicial de tu apellido.</p>
+              <p className="mt-1.5 text-sm leading-relaxed text-tinta-2">Califica tu experiencia aquí mismo. Solo publicamos las calificaciones que nos autorizas, con tu nombre y la inicial de tu apellido.</p>
             </div>
           </div>
           {!abierto && <button type="button" onClick={() => setAbierto(true)} className="btn btn-borde w-full md:w-auto">Calificar mi experiencia</button>}

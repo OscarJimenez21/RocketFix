@@ -177,7 +177,7 @@ export function Ventajas() {
 export function ComoComprar() {
   const pasos: [React.ReactNode, string, string][] = [
     [<IconoBolsa key="b" className="h-6 w-6" />, "Arma tu carrito", "Elige la versión de cada equipo y agrégalo. Puedes cambiar las cantidades antes de enviar."],
-    [<IconoWhatsApp key="w" className="h-6 w-6" />, "Envía el pedido por WhatsApp", "El mensaje sale escrito con los productos, el total y la forma de entrega. Enviarlo no es un pago."],
+    [<Cohete key="w" className="h-6 w-6" />, "Envía tu pedido", "Escribe tu nombre, tu celular y la dirección, y toca «Enviar pedido». Nos llega de una vez. Enviarlo no es un pago."],
     [<IconoMoto key="m" className="h-6 w-6" />, "Confirmamos y entregamos", `Te confirmamos el pago y la entrega. En Bogotá y alrededores te lo llevamos el mismo día si pides antes de las ${CONFIG.corteMismoDia}, y puedes pagar contra entrega en pedidos de hasta ${dinero(CONFIG.contraEntregaHasta)}; al resto de Colombia lo enviamos con pago anticipado. Envío gratis en Bogotá desde ${dinero(CONFIG.envios.bogota.gratisDesde)} y al resto del país desde ${dinero(CONFIG.envios.nacional.gratisDesde)}.`]
   ];
   const lista = useRef<HTMLOListElement>(null);
