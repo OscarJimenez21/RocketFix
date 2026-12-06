@@ -80,14 +80,15 @@ describe("carrito", () => {
       // Sin datos: avisa qué falta (también el celular), y los campos marcados apuntan al aviso; no envía nada
       await usuario.click(enviar);
       const aviso = await screen.findByRole("alert");
-      expect(aviso).toHaveTextContent(/completa .*tu celular/i);
+      expect(aviso).toHaveTextContent(/completa .*tu celular.*tu correo/i);
+      expect(screen.getByLabelText(/tu correo/i)).toHaveAttribute("aria-required", "true");
       expect(screen.getByLabelText("Tu nombre")).toHaveAccessibleDescription(aviso.textContent ?? "");
       expect(enviados).toHaveLength(0);
 
       await usuario.type(screen.getByLabelText("Tu nombre"), "Laura Gómez");
       await usuario.type(screen.getByLabelText(/tu celular/i), "322 326 2404");
       await usuario.type(screen.getByLabelText(/dirección y barrio/i), "Calle 1 # 2-3");
-      // El correo es opcional, pero si está mal escrito lo avisa
+      // El correo es obligatorio y, si está mal escrito, lo avisa
       await usuario.type(screen.getByLabelText(/tu correo/i), "laura@gmail");
       await usuario.click(enviar);
       expect(await screen.findByRole("alert")).toHaveTextContent(/correo válido/i);

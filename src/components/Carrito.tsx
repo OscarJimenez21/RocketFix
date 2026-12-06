@@ -269,9 +269,10 @@ export function Carrito() {
 
   /** conTel: el celular es obligatorio solo para enviar el pedido desde la página (por WhatsApp ya llega con el número) */
   function validar(conTel = false) {
-    // El correo es opcional: solo se marca si está escrito y no parece un correo
-    const e = { nombre: !d.nombre.trim(), tel: conTel && !telefonoValido(d.tel ?? ""), correo: Boolean(d.correo?.trim()) && !correoValido(d.correo ?? ""), dir: !d.dir.trim() };
-    const faltan = [e.nombre && "tu nombre", e.tel && "tu celular", e.correo && "un correo válido (o déjalo vacío)", e.dir && (nacional ? "la ciudad y la dirección" : "la dirección de entrega")].filter(Boolean) as string[];
+    // 05/12/2026 (usuario): el correo es obligatorio para que al cliente siempre le llegue la confirmación del pedido
+    const correo = (d.correo ?? "").trim();
+    const e = { nombre: !d.nombre.trim(), tel: conTel && !telefonoValido(d.tel ?? ""), correo: conTel && !correoValido(correo), dir: !d.dir.trim() };
+    const faltan = [e.nombre && "tu nombre", e.tel && "tu celular", e.correo && (correo ? "un correo válido" : "tu correo"), e.dir && (nacional ? "la ciudad y la dirección" : "la dirección de entrega")].filter(Boolean) as string[];
     setErrores({ ...e, texto: faltan.length ? `Completa ${lista(faltan)} para enviar el pedido.` : undefined });
     if (faltan.length) setIntento(n => n + 1);
     if (faltan.length) document.getElementById(`${id}-${e.nombre ? "nombre" : e.tel ? "tel" : e.correo ? "correo" : "dir"}`)?.focus();
@@ -425,11 +426,11 @@ export function Carrito() {
                     aria-invalid={errores.tel || undefined} aria-describedby={[errores.tel && `${id}-error`, `${id}-tel-ayuda`].filter(Boolean).join(" ")} onChange={e => poner("tel", e.target.value)} />
                   <p id={`${id}-tel-ayuda`} className="mt-1.5 text-xs text-tinta-2">Te escribimos a este número para confirmar tu pedido.</p>
                 </div>
-                {/* 05/12/2026 (usuario): correo opcional; ahí le llega al cliente la confirmación con el resumen del pedido */}
+                {/* 05/12/2026 (usuario): correo obligatorio; ahí le llega al cliente la confirmación con el resumen del pedido */}
                 <div>
-                  <label htmlFor={`${id}-correo`} className="rotulo">Tu correo <span className="font-normal text-tinta-3">(opcional)</span></label>
+                  <label htmlFor={`${id}-correo`} className="rotulo">Tu correo</label>
                   <input id={`${id}-correo`} name="correo" type="email" inputMode="email" className={campo("correo")} autoComplete="email" autoCapitalize="none" spellCheck={false} enterKeyHint="next" placeholder="tucorreo@ejemplo.com" value={d.correo ?? ""}
-                    aria-invalid={errores.correo || undefined} aria-describedby={[errores.correo && `${id}-error`, `${id}-correo-ayuda`].filter(Boolean).join(" ")} onChange={e => poner("correo", e.target.value)} />
+                    aria-required="true" aria-invalid={errores.correo || undefined} aria-describedby={[errores.correo && `${id}-error`, `${id}-correo-ayuda`].filter(Boolean).join(" ")} onChange={e => poner("correo", e.target.value)} />
                   <p id={`${id}-correo-ayuda`} className="mt-1.5 text-xs text-tinta-2">Te enviamos ahí la confirmación con el resumen de tu pedido.</p>
                 </div>
                 <fieldset>
