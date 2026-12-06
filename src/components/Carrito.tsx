@@ -160,13 +160,10 @@ export function Carrito() {
   const conDescuento = pagoConDescuento(pago);
   const totales = calcularTotales(subtotal, envio, pago, codigo);
   const total = totales.total;
-  // Lo que se ahorraría pagando en efectivo o transferencia (para decirlo cuando eligen tarjeta)
-  const ahorroSinTarjeta = bruto - calcularTotales(subtotal, envio, "Transferencia", codigo).total;
   const revision = codigo ? revisarCodigo(codigo, subtotal) : null;
   const mensaje = mensajePedido(lineas, datos, undefined, numero, codigo);
   const descuentos = [
     ...(totales.descuentoCodigo ? [{ texto: `Código ${totales.codigo ?? ""}`, valor: totales.descuentoCodigo }] : []),
-    ...(totales.descuentoPago ? [{ texto: "Descuento 5% (efectivo o transferencia)", valor: totales.descuentoPago }] : []),
   ];
   const aplicarCodigo = () => {
     const r = revisarCodigo(escrito, subtotal);
@@ -342,7 +339,7 @@ export function Carrito() {
       <p className="text-center text-xs leading-relaxed text-tinta-3">
         {pedidoWebActivo() ? "Enviar el pedido no es un pago: te escribimos por WhatsApp para confirmar el total, el pago y la entrega." : "Enviar el pedido no es un pago: se abre WhatsApp con el pedido escrito, lo envías y te confirmamos el total y la entrega."}
         {/* Idea 47: quién procesa el pago en línea */}
-        {boldActivo() && " Si eliges pagar en línea con Bold (tarjeta, cuotas o PSE), el pago lo procesa Bold en su propia ventana y la tienda no ve los datos de tu tarjeta. Pagando con tarjeta no aplica el descuento."}
+        {boldActivo() && " Si eliges pagar en línea con Bold (tarjeta, cuotas o PSE), el pago lo procesa Bold en su propia ventana y la tienda no ve los datos de tu tarjeta. Pagando con tarjeta no aplican los códigos de descuento."}
       </p>
       <p className="mt-1.5 text-center text-xs leading-relaxed text-tinta-3">
         Tienes <a href={hrefDe("cambios-y-devoluciones")} className="enlace">derecho de retracto</a> por 5 días hábiles desde la entrega. Al enviar el pedido aceptas el <a href={hrefDe("datos-personales")} className="enlace">tratamiento de tus datos</a>.
@@ -459,10 +456,8 @@ export function Carrito() {
                   {!nacional && sinContraEntrega && (
                     <p className="mt-1.5 text-xs text-tinta-2">El pago contra entrega es para pedidos de hasta {dinero(CONFIG.contraEntregaHasta)}. Para este pedido, el pago es anticipado.</p>
                   )}
-                  {/* 26/11/2026: 5% de descuento pagando en efectivo o transferencia; con tarjeta (contra entrega o Bold) no */}
-                  {conDescuento
-                    ? <p className="mt-1.5 text-xs font-semibold text-marca">Pagando en efectivo o transferencia tienes 5% de descuento: {dinero(totales.descuentoPago)} menos.</p>
-                    : <p className="mt-1.5 text-xs text-tinta-2">Con tarjeta no hay descuento. Pagando en efectivo o transferencia (Bre-B, Daviplata o transferencia bancaria) pagas {dinero(ahorroSinTarjeta)} menos.</p>}
+                  {/* 05/12/2026: ya no hay 5 % automático por efectivo o transferencia; solo códigos (que no valen con tarjeta) */}
+                  {!conDescuento && <p className="mt-1.5 text-xs text-tinta-2">Con tarjeta no aplican los códigos de descuento.</p>}
                 </div>
                 {/* 26/11/2026: códigos de descuento (data/codigos.json); solo valen pagando en efectivo o transferencia */}
                 <div>

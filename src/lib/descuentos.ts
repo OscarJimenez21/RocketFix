@@ -6,7 +6,9 @@
    El código se descuenta de los productos y el 5 % se calcula sobre lo que queda. El envío no tiene descuento. */
 import datos from "../data/codigos.json";
 
-export const DESCUENTO_PAGO = 0.05;
+/* 05/12/2026 (usuario): se QUITA el 5 % automático por pagar en efectivo o transferencia. El 5 % ahora es un código
+   (ROCKETFIX5, en data/codigos.json) que Rocket Fix les da a sus clientes. Los códigos siguen valiendo solo sin tarjeta. */
+export const DESCUENTO_PAGO = 0;
 /** Opción de pago que el carrito agrega cuando Bold está activo */
 export const PAGO_BOLD = "Tarjeta en línea con Bold (crédito a cuotas, débito o PSE)";
 /** Los medios con tarjeta (o Bold) no llevan descuento */

@@ -1,26 +1,31 @@
-/* 26/11/2026: 5 % pagando en efectivo o transferencia, sin descuento con tarjeta, y códigos de descuento */
+/* 26/11/2026: códigos de descuento sin tarjeta. 05/12/2026: sin el 5 % automático; el 5 % es el código ROCKETFIX5 */
 import { describe, expect, it } from "vitest";
 import { CONFIG } from "../data/catalogo";
-import { PAGO_BOLD, calcularTotales, pagoConDescuento, precioConDescuento, revisarCodigo, type Codigo } from "./descuentos";
+import { PAGO_BOLD, calcularTotales, pagoConDescuento, revisarCodigo, type Codigo } from "./descuentos";
 
-describe("5% por efectivo o transferencia", () => {
-  it("aplica a efectivo, Bre-B, Daviplata y transferencia", () => {
+describe("sin descuento automático (05/12/2026)", () => {
+  it("pagando en efectivo o transferencia ya no hay 5 % automático", () => {
+    const t = calcularTotales(1_234_567, 15_000, "Transferencia bancaria");
+    expect(t.descuentoPago).toBe(0);
+    expect(t.total).toBe(1_234_567 + 15_000);
+  });
+  it("los códigos valen con efectivo, Bre-B, Daviplata y transferencia", () => {
     for (const p of [...CONFIG.pagos.bogota, ...CONFIG.pagos.nacional].filter(p => !/tarjeta/i.test(p))) expect(pagoConDescuento(p)).toBe(true);
   });
-  it("no aplica con tarjeta contra entrega ni con Bold", () => {
+  it("con tarjeta contra entrega o con Bold no valen los códigos", () => {
     for (const p of CONFIG.pagos.bogota.filter(p => /tarjeta/i.test(p))) expect(pagoConDescuento(p)).toBe(false);
     expect(pagoConDescuento(PAGO_BOLD)).toBe(false);
-    expect(pagoConDescuento("")).toBe(false);
+    expect(calcularTotales(1_000_000, 0, PAGO_BOLD, "ROCKETFIX5")).toEqual({ descuentoCodigo: 0, descuentoPago: 0, total: 1_000_000 });
   });
-  it("se calcula sobre los productos, no sobre el envío, redondeado a la centena", () => {
-    const t = calcularTotales(1_234_567, 15_000, "Transferencia bancaria");
-    expect(t.descuentoPago).toBe(61_700);
+});
+
+describe("código ROCKETFIX5", () => {
+  it("da el 5 % de los productos (no del envío), con o sin mayúsculas", () => {
+    const t = calcularTotales(1_234_567, 15_000, "Transferencia bancaria", "rocketfix5");
+    expect(t.codigo).toBe("ROCKETFIX5");
+    expect(t.descuentoCodigo).toBe(61_700);
     expect(t.total).toBe(1_234_567 - 61_700 + 15_000);
   });
-  it("con tarjeta el total es el precio completo", () => {
-    expect(calcularTotales(1_000_000, 0, PAGO_BOLD)).toEqual({ descuentoCodigo: 0, descuentoPago: 0, total: 1_000_000 });
-  });
-  it("precio de una tarjeta de producto con el 5%", () => expect(precioConDescuento(1_000_000)).toBe(950_000));
 });
 
 describe("códigos de descuento", () => {
@@ -41,7 +46,7 @@ describe("códigos de descuento", () => {
   it("un valor fijo nunca deja el pedido en negativo", () => {
     expect(revisarCodigo("MENOS50", 30_000, new Date(2026, 11, 5), lista)).toMatchObject({ ok: true, monto: 30_000 });
   });
-  it("mientras no haya códigos publicados, ninguno sirve", () => {
+  it("un código que no está publicado no sirve", () => {
     expect(revisarCodigo("BIENVENIDO", 500_000).ok).toBe(false);
   });
 });
