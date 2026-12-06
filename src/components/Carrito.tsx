@@ -14,7 +14,8 @@ import { waLink } from "../lib/whatsapp";
 import type { ZonaEntrega } from "../types";
 import { activa } from "../lib/animaciones";
 import { temblor, useMarco } from "../lib/movimiento";
-import { Cotizacion, Enviado, Sugerencias } from "./CarritoExtras";
+import { Cotizacion, Enviado, Recibido, Sugerencias } from "./CarritoExtras";
+import { cuerpoPedido, enviarPedidoWeb, pedidoWebActivo, PreciosDesactualizados, telefonoValido } from "../lib/pedidoWeb";
 import { FotoProducto } from "./FotoProducto";
 import { Pesos } from "./Pesos";
 import { IconoCerrar, IconoCheck, IconoImprimir, IconoTarjeta, IconoWhatsApp } from "./Iconos";
@@ -35,7 +36,7 @@ function Cantidad({ valor, vivo }: { valor: number; vivo: boolean }) {
 /** Guía corta arriba del carrito: los tres pasos de la compra y en cuál va la persona (el primero ya está hecho porque
     tiene productos). `vez` cuenta las veces que se abre el carrito: el ✓ del primer paso se dibuja en cada apertura */
 function GuiaPasos({ vez }: { vez: number }) {
-  const pasos = ["Arma tu carrito", "Envía el pedido por WhatsApp", "Confirmamos y entregamos"];
+  const pasos = ["Arma tu carrito", pedidoWebActivo() ? "Envía tu pedido" : "Envía el pedido por WhatsApp", "Confirmamos y entregamos"];
   return (
     <ol aria-label="Pasos para comprar" className="grid shrink-0 grid-cols-3 gap-2 border-b border-linea bg-fondo px-4 py-3">
       {pasos.map((t, i) => (
@@ -117,7 +118,10 @@ export function Carrito() {
       window.setTimeout(() => avisar(`Tienes ${unidades} ${unidades === 1 ? "producto" : "productos"} en tu carrito`, { texto: "Ver carrito", hacer: abrirCarrito }), 1500);
     }
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
-  const [errores, setErrores] = useState<{ nombre?: boolean; dir?: boolean; texto?: string }>({});
+  const [errores, setErrores] = useState<{ nombre?: boolean; tel?: boolean; dir?: boolean; texto?: string }>({});
+  // 05/12/2026: pedido enviado desde la página (sin WhatsApp): número con que quedó guardado y si se está enviando
+  const [recibido, setRecibido] = useState<{ numero: string; tel: string } | null>(null);
+  const [enviando, setEnviando] = useState(false);
   // Envíos con datos faltantes: en cada uno, los campos marcados tiemblan
   const [intento, setIntento] = useState(0);
   const panel = useRef<HTMLDivElement>(null);
@@ -251,7 +255,7 @@ export function Carrito() {
   const [abiertoAntes, setAbiertoAntes] = useState(carritoAbierto);
   if (abiertoAntes !== carritoAbierto) {
     setAbiertoAntes(carritoAbierto);
-    if (!carritoAbierto) setEnviado(false);
+    if (!carritoAbierto) { setEnviado(false); setRecibido(null); }
     else {
       setAperturas(n => n + 1);
       if (porResaltar) { setResaltada(r => ({ clave: porResaltar, vez: (r?.vez ?? 0) + 1 })); setPorResaltar(null); }
@@ -264,19 +268,36 @@ export function Carrito() {
   // Al escribir en un campo que estaba marcado, se quita su marca y el aviso (se vuelve a validar al enviar)
   const poner = <K extends keyof DatosPedido>(k: K, v: DatosPedido[K]) => {
     setD(x => ({ ...x, [k]: v }));
-    if (k === "nombre" || k === "dir") {
-      const campo = k as "nombre" | "dir";
+    if (k === "nombre" || k === "dir" || k === "tel") {
+      const campo = k as "nombre" | "dir" | "tel";
       setErrores(e => (e[campo] ? { ...e, [campo]: false, texto: undefined } : e));
     }
   };
 
-  function validar() {
-    const e = { nombre: !d.nombre.trim(), dir: !d.dir.trim() };
-    const faltan = [e.nombre && "tu nombre", e.dir && (nacional ? "la ciudad y la dirección" : "la dirección de entrega")].filter(Boolean) as string[];
+  /** conTel: el celular es obligatorio solo para enviar el pedido desde la página (por WhatsApp ya llega con el número) */
+  function validar(conTel = false) {
+    const e = { nombre: !d.nombre.trim(), tel: conTel && !telefonoValido(d.tel ?? ""), dir: !d.dir.trim() };
+    const faltan = [e.nombre && "tu nombre", e.tel && "tu celular", e.dir && (nacional ? "la ciudad y la dirección" : "la dirección de entrega")].filter(Boolean) as string[];
     setErrores({ ...e, texto: faltan.length ? `Completa ${lista(faltan)} para enviar el pedido.` : undefined });
     if (faltan.length) setIntento(n => n + 1);
-    if (faltan.length) document.getElementById(`${id}-${e.nombre ? "nombre" : "dir"}`)?.focus();
+    if (faltan.length) document.getElementById(`${id}-${e.nombre ? "nombre" : e.tel ? "tel" : "dir"}`)?.focus();
     return !faltan.length;
+  }
+
+  // 05/12/2026: envía el pedido al panel de Rocket Fix (sin WhatsApp). El servicio vuelve a calcular los precios
+  async function enviarDesdePagina() {
+    if (enviando || !validar(true)) return;
+    setEnviando(true);
+    try {
+      const n = await enviarPedidoWeb(cuerpoPedido(lineas, datos, numero, subtotal, total, codigo));
+      usado.current = true;
+      setRecibido({ numero: n, tel: d.tel ?? "" });
+      // El pedido ya quedó guardado en el panel: el carrito se vacía (la pantalla de «recibido» queda encima)
+      vaciar();
+    } catch (e) {
+      if (e instanceof PreciosDesactualizados) avisar("Algunos precios cambiaron. Recarga la página para ver el total actualizado.", { texto: "Recargar", hacer: () => location.reload() });
+      else avisar("No se pudo enviar el pedido. Inténtalo de nuevo o envíalo por WhatsApp.");
+    } finally { setEnviando(false); }
   }
 
   async function pagarConBold() {
@@ -296,7 +317,7 @@ export function Carrito() {
     }
   }
 
-  const campo = (k: "nombre" | "dir") => `campo ${errores[k] ? "campo-invalido" : ""}${temblor(Boolean(errores[k]), intento)}`;
+  const campo = (k: "nombre" | "dir" | "tel") => `campo ${errores[k] ? "campo-invalido" : ""}${temblor(Boolean(errores[k]), intento)}`;
 
   // Cada vez que cambia el total, se ilumina en verde un instante
   const [cambiosTotal, setCambiosTotal] = useState({ total, n: 0 });
@@ -319,7 +340,7 @@ export function Carrito() {
   const notas = (
     <>
       <p className="text-center text-xs leading-relaxed text-tinta-3">
-        Enviar el pedido no es un pago: se abre WhatsApp con el pedido escrito, lo envías y te confirmamos el total y la entrega.
+        {pedidoWebActivo() ? "Enviar el pedido no es un pago: te escribimos por WhatsApp para confirmar el total, el pago y la entrega." : "Enviar el pedido no es un pago: se abre WhatsApp con el pedido escrito, lo envías y te confirmamos el total y la entrega."}
         {/* Idea 47: quién procesa el pago en línea */}
         {boldActivo() && " Si eliges pagar en línea con Bold (tarjeta, cuotas o PSE), el pago lo procesa Bold en su propia ventana y la tienda no ve los datos de tu tarjeta. Pagando con tarjeta no aplica el descuento."}
       </p>
@@ -352,7 +373,7 @@ export function Carrito() {
               <span className="mt-2.5 h-[3px] w-16 rounded-full bg-linea-fuerte" />
             </span>
             <p className="text-lg font-semibold">Tu carrito está vacío</p>
-            <p className="text-sm text-tinta-2">Agrega celulares, computadores o accesorios y aquí armamos el mensaje para WhatsApp.</p>
+            <p className="text-sm text-tinta-2">Agrega celulares, computadores o accesorios y aquí armamos tu pedido.</p>
             <button type="button" onClick={cerrarCarrito} className="btn btn-borde mt-2">Seguir viendo productos</button>
             {/* Idea 20: tres de los más vendidos para empezar */}
             <Sugerencias />
@@ -402,6 +423,12 @@ export function Carrito() {
                   <label htmlFor={`${id}-nombre`} className="rotulo">Tu nombre</label>
                   <input id={`${id}-nombre`} name="nombre" className={campo("nombre")} autoComplete="name" autoCapitalize="words" enterKeyHint="next" placeholder="Nombre y apellido" value={d.nombre}
                     aria-required="true" aria-invalid={errores.nombre || undefined} aria-describedby={errores.nombre ? `${id}-error` : undefined} onChange={e => poner("nombre", e.target.value)} />
+                </div>
+                <div>
+                  <label htmlFor={`${id}-tel`} className="rotulo">Tu celular (WhatsApp)</label>
+                  <input id={`${id}-tel`} name="celular" type="tel" inputMode="tel" className={campo("tel")} autoComplete="tel-national" enterKeyHint="next" placeholder="300 123 4567" value={d.tel ?? ""}
+                    aria-invalid={errores.tel || undefined} aria-describedby={[errores.tel && `${id}-error`, `${id}-tel-ayuda`].filter(Boolean).join(" ")} onChange={e => poner("tel", e.target.value)} />
+                  <p id={`${id}-tel-ayuda`} className="mt-1.5 text-xs text-tinta-2">Te escribimos a este número para confirmar tu pedido.</p>
                 </div>
                 <fieldset>
                   <legend className="rotulo">Entrega</legend>
@@ -522,8 +549,14 @@ export function Carrito() {
                 {conBold && (
                   <button type="button" onClick={pagarConBold} className="btn btn-marca w-full"><IconoTarjeta />Pagar {dinero(bruto)} con Bold</button>
                 )}
-                <a href={waLink(mensaje)} target="_blank" rel="noopener" onClick={e => { if (!validar()) e.preventDefault(); else { setEnviado(true); usado.current = true; } }} className={`btn ${conBold ? "btn-borde" : "btn-wa"} barrido w-full${listo && !conBold ? " barrido-enviar" : ""}`}>
-                  <IconoWhatsApp />Enviar pedido por WhatsApp
+                {/* 05/12/2026: «Enviar pedido» lo guarda en el panel de Rocket Fix sin pasar por WhatsApp (camino principal) */}
+                {!conBold && pedidoWebActivo() && (
+                  <button type="button" onClick={enviarDesdePagina} disabled={enviando} aria-busy={enviando || undefined} className={`btn btn-marca barrido w-full${listo ? " barrido-enviar" : ""}`}>
+                    <Cohete className="h-5 w-5" />{enviando ? "Enviando tu pedido…" : "Enviar pedido"}
+                  </button>
+                )}
+                <a href={waLink(mensaje)} target="_blank" rel="noopener" onClick={e => { if (!validar()) e.preventDefault(); else { setEnviado(true); usado.current = true; } }} className={`btn ${conBold || pedidoWebActivo() ? "btn-borde" : "btn-wa"} barrido w-full${listo && !conBold && !pedidoWebActivo() ? " barrido-enviar" : ""}`}>
+                  <IconoWhatsApp />{pedidoWebActivo() && !conBold ? "O envíalo por WhatsApp" : "Enviar pedido por WhatsApp"}
                 </a>
               </div>
               {/* En pantallas anchas y altas (computador, tablet) las notas siguen bajo los botones */}
@@ -533,6 +566,8 @@ export function Carrito() {
             <Cotizacion lineas={lineas} subtotal={subtotal} envio={envio} total={total} descuentos={descuentos} entrega={nacional ? "Envío a otra ciudad" : "Envío en Bogotá"} />
           </>
         )}
+        {/* Va fuera de la lista: al enviar el pedido desde la página el carrito se vacía y esta pantalla queda encima */}
+        {recibido && <Recibido numero={recibido.numero} tel={recibido.tel} seguir={cerrarCarrito} />}
       </div>
     </div>
   );

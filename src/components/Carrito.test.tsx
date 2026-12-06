@@ -62,7 +62,8 @@ describe("carrito", () => {
     const usuario = userEvent.setup();
     montar({ [claveLinea(producto.id, 0)]: 1 });
     await usuario.click(screen.getByRole("button", { name: /abrir carrito/i }));
-    const enviar = screen.getByRole("link", { name: /enviar pedido por whatsapp/i });
+    // 05/12/2026: con el panel de pedidos activo, WhatsApp es la segunda opción («O envíalo por WhatsApp»)
+    const enviar = screen.getByRole("link", { name: /por whatsapp/i });
 
     // Los dos campos obligatorios lo dicen desde el principio
     expect(screen.getByLabelText("Tu nombre")).toHaveAttribute("aria-required", "true");

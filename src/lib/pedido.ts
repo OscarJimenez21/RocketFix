@@ -16,6 +16,8 @@ export const reglaEnvio = (zona: ZonaEntrega) => {
 
 export interface DatosPedido {
   nombre: string;
+  /** 05/12/2026: celular del cliente (obligatorio solo para enviar el pedido desde la página, sin WhatsApp) */
+  tel?: string;
   entrega: ZonaEntrega;
   dir: string;
   pago: string;
@@ -34,7 +36,7 @@ export function leerDatosPedido(guardado: string | null): DatosPedido {
     const d: unknown = JSON.parse(guardado || "null");
     if (!d || typeof d !== "object") return vacio;
     const x = d as Record<string, unknown>;
-    return { nombre: texto(x.nombre, 120), entrega: x.entrega === "nacional" ? "nacional" : "bogota", dir: texto(x.dir, 240), pago: texto(x.pago, 120) || vacio.pago, nota: texto(x.nota, 500), ...(FRANJAS.includes(texto(x.franja, 40)) ? { franja: texto(x.franja, 40) } : {}) };
+    return { nombre: texto(x.nombre, 120), ...(texto(x.tel, 20) ? { tel: texto(x.tel, 20) } : {}), entrega: x.entrega === "nacional" ? "nacional" : "bogota", dir: texto(x.dir, 240), pago: texto(x.pago, 120) || vacio.pago, nota: texto(x.nota, 500), ...(FRANJAS.includes(texto(x.franja, 40)) ? { franja: texto(x.franja, 40) } : {}) };
   } catch {
     return vacio;
   }

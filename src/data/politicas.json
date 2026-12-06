@@ -137,7 +137,7 @@
      "titulo": "Qué datos recogemos",
      "bloques": [
       "Solo los que nos das para atender tu compra o tu solicitud de servicio: tu nombre, tu número de WhatsApp, la dirección y la ciudad de entrega, el producto o servicio que te interesa y lo que nos cuentes en la conversación. No pedimos datos sensibles.",
-      "El carrito y los formularios de pedido y de servicio no guardan tus datos en un servidor: arman un mensaje que tú decides enviar por WhatsApp. El carrito queda guardado solo en tu navegador.",
+      "Si envías tu pedido desde la página con el botón «Enviar pedido», guardamos tu nombre, tu celular, la dirección y la ciudad de entrega, los productos, la forma de pago y tu nota en un servicio nuestro alojado en Cloudflare, solo para atender ese pedido. Si lo envías por WhatsApp, o usas los formularios de servicio, no se guarda nada en un servidor: se arma un mensaje que tú decides enviar. El carrito queda guardado solo en tu navegador.",
       "Si calificas tu experiencia desde la página, guardamos tu nombre, tu calificación, tu comentario y qué compraste o qué servicio recibiste en un servicio nuestro alojado en Cloudflare. No guardamos tu teléfono, tu correo ni tu dirección IP. Solo publicamos las calificaciones que nos autorizas, con tu nombre y la inicial de tu apellido, y puedes pedirnos que las borremos.",
       "Los pagos en línea se hacen en la plataforma de Bold, que trata los datos de pago según sus propias políticas.",
       "Para saber cuántas personas visitan la página y qué secciones se ven más, usamos Cloudflare Web Analytics, que cuenta visitas sin cookies y sin identificarte: no conocemos tu nombre, tu número ni nada que diga quién eres."
@@ -159,7 +159,7 @@
     {
      "titulo": "Con quién los compartimos",
      "bloques": [
-      "Solo con quienes intervienen en tu pedido: la empresa de mensajería o transporte que hace la entrega y la plataforma de pagos cuando pagas en línea. Las calificaciones se guardan en Cloudflare, que aloja el servicio. Nuestra atención se hace por WhatsApp, un servicio de Meta. No vendemos tus datos."
+      "Solo con quienes intervienen en tu pedido: la empresa de mensajería o transporte que hace la entrega y la plataforma de pagos cuando pagas en línea. Los pedidos enviados desde la página y las calificaciones se guardan en Cloudflare, que aloja el servicio. Nuestra atención se hace por WhatsApp, un servicio de Meta. No vendemos tus datos."
      ]
     },
     {

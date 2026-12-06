@@ -1,0 +1,33 @@
+/* 05/12/2026: pedido enviado desde la página, sin WhatsApp. Va al servicio de Cloudflare del panel de Rocket Fix
+   (el mismo de las calificaciones, CONFIG.resenas.url + "pedido"), que vuelve a calcular los precios con los publicados
+   y lo guarda para verlo en el panel privado (<url>admin, pestaña Pedidos). */
+import { CONFIG } from "../data/catalogo";
+import type { LineaCarrito } from "../types";
+import type { DatosPedido } from "./pedido";
+
+const URL_PANEL = CONFIG.resenas?.url ?? "";
+/** Hay servicio configurado para recibir pedidos en la página */
+export const pedidoWebActivo = () => Boolean(URL_PANEL);
+
+/** Solo los números del celular; vale con 10 dígitos (celular colombiano) o con indicativo (57 + 10) */
+export const telefonoLimpio = (t: string) => t.replace(/\D/g, "");
+export const telefonoValido = (t: string) => { const n = telefonoLimpio(t); return /^(57)?3\d{9}$/.test(n) || (n.length >= 10 && n.length <= 15); };
+
+/** Lo que se envía: productos por id, versión (índice) y cantidad; el servicio los vuelve a calcular */
+export function cuerpoPedido(lineas: LineaCarrito[], d: DatosPedido, numero: string, subtotal: number, total: number, codigo?: string) {
+  return {
+    numero, nombre: d.nombre.trim(), tel: telefonoLimpio(d.tel ?? ""), zona: d.entrega, dir: d.dir.trim(), franja: d.franja ?? "", pago: d.pago, nota: d.nota.trim(),
+    codigo: codigo ?? "", items: lineas.map(l => ({ id: l.producto.id, opcion: l.indice, cantidad: l.cantidad })), subtotal, total
+  };
+}
+
+export class PreciosDesactualizados extends Error {}
+
+/** Envía el pedido. Devuelve el número con que quedó guardado */
+export async function enviarPedidoWeb(cuerpo: ReturnType<typeof cuerpoPedido>): Promise<string> {
+  const r = await fetch(`${URL_PANEL}pedido`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(cuerpo) });
+  if (r.status === 409) throw new PreciosDesactualizados();
+  const j = (await r.json().catch(() => ({}))) as { ok?: boolean; numero?: string; error?: string };
+  if (!r.ok || !j.ok) throw new Error(j.error || `Error ${r.status}`);
+  return j.numero || cuerpo.numero;
+}
