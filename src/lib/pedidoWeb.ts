@@ -12,11 +12,13 @@ export const pedidoWebActivo = () => Boolean(URL_PANEL);
 /** Solo los números del celular; vale con 10 dígitos (celular colombiano) o con indicativo (57 + 10) */
 export const telefonoLimpio = (t: string) => t.replace(/\D/g, "");
 export const telefonoValido = (t: string) => { const n = telefonoLimpio(t); return /^(57)?3\d{9}$/.test(n) || (n.length >= 10 && n.length <= 15); };
+/** 05/12/2026: el correo es opcional; si lo escriben, debe parecer un correo (el servicio ignora los que no) */
+export const correoValido = (t: string) => /^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[a-z]{2,}$/i.test(t.trim());
 
 /** Lo que se envía: productos por id, versión (índice) y cantidad; el servicio los vuelve a calcular */
 export function cuerpoPedido(lineas: LineaCarrito[], d: DatosPedido, numero: string, subtotal: number, total: number, codigo?: string) {
   return {
-    numero, nombre: d.nombre.trim(), tel: telefonoLimpio(d.tel ?? ""), zona: d.entrega, dir: d.dir.trim(), franja: d.franja ?? "", pago: d.pago, nota: d.nota.trim(),
+    numero, nombre: d.nombre.trim(), tel: telefonoLimpio(d.tel ?? ""), correo: (d.correo ?? "").trim(), zona: d.entrega, dir: d.dir.trim(), franja: d.franja ?? "", pago: d.pago, nota: d.nota.trim(),
     codigo: codigo ?? "", items: lineas.map(l => ({ id: l.producto.id, opcion: l.indice, cantidad: l.cantidad })), subtotal, total
   };
 }

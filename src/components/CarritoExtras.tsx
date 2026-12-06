@@ -39,7 +39,7 @@ export function Sugerencias() {
 }
 
 /** 05/12/2026: pantalla después de enviar el pedido desde la página (sin WhatsApp). El pedido ya quedó guardado en el panel */
-export function Recibido({ numero, tel, seguir }: { numero: string; tel: string; seguir: () => void }) {
+export function Recibido({ numero, tel, correo = "", seguir }: { numero: string; tel: string; correo?: string; seguir: () => void }) {
   return (
     <div role="status" className="absolute inset-0 z-10 flex flex-col items-center justify-center gap-3 bg-superficie px-8 text-center motion-safe:animate-entrar">
       <span aria-hidden="true" className="relative mb-2 flex h-28 w-24 items-end justify-center">
@@ -49,6 +49,7 @@ export function Recibido({ numero, tel, seguir }: { numero: string; tel: string;
       <p className="text-xl font-extrabold">¡Recibimos tu pedido!</p>
       <p className="font-mono text-lg font-bold tracking-wide text-marca">{numero}</p>
       <p className="text-sm text-tinta-2">Te contactamos al {tel} para confirmar el total, el pago y la entrega. Guarda este número por si necesitas preguntarnos por tu pedido.</p>
+      {correo && <p className="text-sm text-tinta-2">También te enviamos el resumen a <strong className="break-all">{correo}</strong>. Si no lo ves, revisa la carpeta de spam.</p>}
       <button type="button" onClick={seguir} className="btn btn-marca mt-2 w-full">Seguir viendo productos</button>
     </div>
   );

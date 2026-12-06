@@ -14,7 +14,7 @@ import type { ZonaEntrega } from "../types";
 import { activa } from "../lib/animaciones";
 import { temblor, useMarco } from "../lib/movimiento";
 import { Cotizacion, Recibido, Sugerencias } from "./CarritoExtras";
-import { cuerpoPedido, enviarPedidoWeb, PreciosDesactualizados, telefonoValido } from "../lib/pedidoWeb";
+import { correoValido, cuerpoPedido, enviarPedidoWeb, PreciosDesactualizados, telefonoValido } from "../lib/pedidoWeb";
 import { FotoProducto } from "./FotoProducto";
 import { Pesos } from "./Pesos";
 import { IconoCerrar, IconoCheck, IconoImprimir, IconoTarjeta } from "./Iconos";
@@ -117,9 +117,9 @@ export function Carrito() {
       window.setTimeout(() => avisar(`Tienes ${unidades} ${unidades === 1 ? "producto" : "productos"} en tu carrito`, { texto: "Ver carrito", hacer: abrirCarrito }), 1500);
     }
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
-  const [errores, setErrores] = useState<{ nombre?: boolean; tel?: boolean; dir?: boolean; texto?: string }>({});
+  const [errores, setErrores] = useState<{ nombre?: boolean; tel?: boolean; correo?: boolean; dir?: boolean; texto?: string }>({});
   // 05/12/2026: pedido enviado desde la página (sin WhatsApp): número con que quedó guardado y si se está enviando
-  const [recibido, setRecibido] = useState<{ numero: string; tel: string } | null>(null);
+  const [recibido, setRecibido] = useState<{ numero: string; tel: string; correo: string } | null>(null);
   const [enviando, setEnviando] = useState(false);
   // Envíos con datos faltantes: en cada uno, los campos marcados tiemblan
   const [intento, setIntento] = useState(0);
@@ -261,19 +261,20 @@ export function Carrito() {
   // Al escribir en un campo que estaba marcado, se quita su marca y el aviso (se vuelve a validar al enviar)
   const poner = <K extends keyof DatosPedido>(k: K, v: DatosPedido[K]) => {
     setD(x => ({ ...x, [k]: v }));
-    if (k === "nombre" || k === "dir" || k === "tel") {
-      const campo = k as "nombre" | "dir" | "tel";
+    if (k === "nombre" || k === "dir" || k === "tel" || k === "correo") {
+      const campo = k as "nombre" | "dir" | "tel" | "correo";
       setErrores(e => (e[campo] ? { ...e, [campo]: false, texto: undefined } : e));
     }
   };
 
   /** conTel: el celular es obligatorio solo para enviar el pedido desde la página (por WhatsApp ya llega con el número) */
   function validar(conTel = false) {
-    const e = { nombre: !d.nombre.trim(), tel: conTel && !telefonoValido(d.tel ?? ""), dir: !d.dir.trim() };
-    const faltan = [e.nombre && "tu nombre", e.tel && "tu celular", e.dir && (nacional ? "la ciudad y la dirección" : "la dirección de entrega")].filter(Boolean) as string[];
+    // El correo es opcional: solo se marca si está escrito y no parece un correo
+    const e = { nombre: !d.nombre.trim(), tel: conTel && !telefonoValido(d.tel ?? ""), correo: Boolean(d.correo?.trim()) && !correoValido(d.correo ?? ""), dir: !d.dir.trim() };
+    const faltan = [e.nombre && "tu nombre", e.tel && "tu celular", e.correo && "un correo válido (o déjalo vacío)", e.dir && (nacional ? "la ciudad y la dirección" : "la dirección de entrega")].filter(Boolean) as string[];
     setErrores({ ...e, texto: faltan.length ? `Completa ${lista(faltan)} para enviar el pedido.` : undefined });
     if (faltan.length) setIntento(n => n + 1);
-    if (faltan.length) document.getElementById(`${id}-${e.nombre ? "nombre" : e.tel ? "tel" : "dir"}`)?.focus();
+    if (faltan.length) document.getElementById(`${id}-${e.nombre ? "nombre" : e.tel ? "tel" : e.correo ? "correo" : "dir"}`)?.focus();
     return !faltan.length;
   }
 
@@ -284,7 +285,7 @@ export function Carrito() {
     try {
       const n = await enviarPedidoWeb(cuerpoPedido(lineas, datos, numero, subtotal, total, codigo));
       usado.current = true;
-      setRecibido({ numero: n, tel: d.tel ?? "" });
+      setRecibido({ numero: n, tel: d.tel ?? "", correo: d.correo?.trim() ?? "" });
       // El pedido ya quedó guardado en el panel: el carrito se vacía (la pantalla de «recibido» queda encima)
       vaciar();
     } catch (e) {
@@ -311,7 +312,7 @@ export function Carrito() {
     }
   }
 
-  const campo = (k: "nombre" | "dir" | "tel") => `campo ${errores[k] ? "campo-invalido" : ""}${temblor(Boolean(errores[k]), intento)}`;
+  const campo = (k: "nombre" | "dir" | "tel" | "correo") => `campo ${errores[k] ? "campo-invalido" : ""}${temblor(Boolean(errores[k]), intento)}`;
 
   // Cada vez que cambia el total, se ilumina en verde un instante
   const [cambiosTotal, setCambiosTotal] = useState({ total, n: 0 });
@@ -423,6 +424,13 @@ export function Carrito() {
                   <input id={`${id}-tel`} name="celular" type="tel" inputMode="tel" className={campo("tel")} autoComplete="tel-national" enterKeyHint="next" placeholder="300 123 4567" value={d.tel ?? ""}
                     aria-invalid={errores.tel || undefined} aria-describedby={[errores.tel && `${id}-error`, `${id}-tel-ayuda`].filter(Boolean).join(" ")} onChange={e => poner("tel", e.target.value)} />
                   <p id={`${id}-tel-ayuda`} className="mt-1.5 text-xs text-tinta-2">Te escribimos a este número para confirmar tu pedido.</p>
+                </div>
+                {/* 05/12/2026 (usuario): correo opcional; ahí le llega al cliente la confirmación con el resumen del pedido */}
+                <div>
+                  <label htmlFor={`${id}-correo`} className="rotulo">Tu correo <span className="font-normal text-tinta-3">(opcional)</span></label>
+                  <input id={`${id}-correo`} name="correo" type="email" inputMode="email" className={campo("correo")} autoComplete="email" autoCapitalize="none" spellCheck={false} enterKeyHint="next" placeholder="tucorreo@ejemplo.com" value={d.correo ?? ""}
+                    aria-invalid={errores.correo || undefined} aria-describedby={[errores.correo && `${id}-error`, `${id}-correo-ayuda`].filter(Boolean).join(" ")} onChange={e => poner("correo", e.target.value)} />
+                  <p id={`${id}-correo-ayuda`} className="mt-1.5 text-xs text-tinta-2">Te enviamos ahí la confirmación con el resumen de tu pedido.</p>
                 </div>
                 <fieldset>
                   <legend className="rotulo">Entrega</legend>
@@ -551,7 +559,7 @@ export function Carrito() {
           </>
         )}
         {/* Va fuera de la lista: al enviar el pedido desde la página el carrito se vacía y esta pantalla queda encima */}
-        {recibido && <Recibido numero={recibido.numero} tel={recibido.tel} seguir={cerrarCarrito} />}
+        {recibido && <Recibido numero={recibido.numero} tel={recibido.tel} correo={recibido.correo} seguir={cerrarCarrito} />}
       </div>
     </div>
   );

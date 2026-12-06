@@ -87,6 +87,12 @@ describe("carrito", () => {
       await usuario.type(screen.getByLabelText("Tu nombre"), "Laura Gómez");
       await usuario.type(screen.getByLabelText(/tu celular/i), "322 326 2404");
       await usuario.type(screen.getByLabelText(/dirección y barrio/i), "Calle 1 # 2-3");
+      // El correo es opcional, pero si está mal escrito lo avisa
+      await usuario.type(screen.getByLabelText(/tu correo/i), "laura@gmail");
+      await usuario.click(enviar);
+      expect(await screen.findByRole("alert")).toHaveTextContent(/correo válido/i);
+      expect(enviados).toHaveLength(0);
+      await usuario.type(screen.getByLabelText(/tu correo/i), ".com");
       await usuario.click(enviar);
       await screen.findByText("¡Recibimos tu pedido!");
       expect(screen.getByText("RF-ABC23")).toBeInTheDocument();
@@ -96,6 +102,8 @@ describe("carrito", () => {
       expect(c.items).toEqual([{ id: producto.id, opcion: 0, cantidad: 1 }]);
       expect(c.tel).toBe("3223262404");
       expect(c.nombre).toBe("Laura Gómez");
+      expect(c.correo).toBe("laura@gmail.com");
+      expect(screen.getByText("laura@gmail.com")).toBeInTheDocument();
       // Sin 5 % automático: el total es productos + envío
       expect(c.total).toBe(precio + envio);
       expect(dinero(Number(c.subtotal))).toBe(dinero(precio));
