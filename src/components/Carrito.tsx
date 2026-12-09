@@ -7,7 +7,7 @@ import { abrirBold, boldActivo, clavePago, nuevaReferencia, PreciosCambiaron } f
 import { dinero, lista } from "../lib/formato";
 import { usePanelModal } from "../lib/panel";
 import { FRANJAS, envioDe, leerDatosPedido, mensajePedido, nuevoNumeroPedido, reglaEnvio, subtotalDe, type DatosPedido } from "../lib/pedido";
-import { PAGO_BOLD, calcularTotales, pagoConDescuento, revisarCodigo } from "../lib/descuentos";
+import { PAGO_BOLD, calcularTotales, envioGratisPorCodigo, pagoConDescuento, revisarCodigo } from "../lib/descuentos";
 import { enlaceCarrito, leerCarritoCompartido } from "../lib/carritoCompartido";
 import { alCambiarPagina, hrefProducto, hrefDe } from "../lib/rutas";
 import type { ZonaEntrega } from "../types";
@@ -143,7 +143,11 @@ export function Carrito() {
 
   const zona = d.entrega;
   const subtotal = subtotalDe(lineas);
-  const envio = envioDe(zona, subtotal);
+  // 08/12/2026: un código de envío gratis (codigos.json, "envioGratis") deja el envío en $0 sin importar el monto,
+  // con cualquier medio de pago (también Bold: el Worker de Bold recibe el código y firma el total sin envío)
+  const envioNormal = envioDe(zona, subtotal);
+  const gratisPorCodigo = envioNormal > 0 && envioGratisPorCodigo(codigo, subtotal);
+  const envio = gratisPorCodigo ? 0 : envioNormal;
   const meta = CONFIG.envios[zona].gratisDesde;
   // Precio completo (sin descuentos): el que cobra Bold y el que decide si se puede pagar contra entrega
   const bruto = subtotal + envio;
@@ -300,10 +304,12 @@ export function Carrito() {
     const ref = nuevaReferencia();
     // 05/12/2026: el pedido queda guardado (sin descuentos: Bold cobra el precio completo) y, cuando Bold devuelve al
     // cliente a la tienda, se envía solo al panel de Rocket Fix con la referencia y el comprobante (ver App.tsx, RegresoBold)
-    try { localStorage.setItem(clavePago(ref), JSON.stringify(cuerpoPedido(lineas, { ...datos, pago: `Tarjeta en línea con Bold · referencia ${ref}` }, numero, subtotal, bruto, undefined, ref))); } catch { /* sin almacenamiento */ }
+    // 08/12/2026: el código solo viaja con Bold si es de envío gratis (los de descuento no valen con tarjeta)
+    const codigoBold = gratisPorCodigo ? codigo : undefined;
+    try { localStorage.setItem(clavePago(ref), JSON.stringify(cuerpoPedido(lineas, { ...datos, pago: `Tarjeta en línea con Bold · referencia ${ref}` }, numero, subtotal, bruto, codigoBold, ref))); } catch { /* sin almacenamiento */ }
     usado.current = true;
     try {
-      const detalle = { items: lineas.map(l => ({ id: l.producto.id, opcion: l.indice, cantidad: l.cantidad })), zona: datos.entrega };
+      const detalle = { items: lineas.map(l => ({ id: l.producto.id, opcion: l.indice, cantidad: l.cantidad })), zona: datos.entrega, ...(codigoBold ? { codigo: codigoBold } : {}) };
       // Con Bold no hay descuento: se cobra el precio completo, el mismo que recalcula y firma el Worker de Bold
       const modo = await abrirBold(ref, bruto, `Pedido ${ref} · Total ${dinero(bruto)}`, detalle);
       if (modo === "copiado") avisar(`En Bold escribe el total: ${dinero(bruto)}. Ya lo copiamos para que lo pegues.`);
@@ -321,7 +327,7 @@ export function Carrito() {
   const vezTotal = cambiosTotal.total !== total ? cambiosTotal.n + 1 : cambiosTotal.n;
 
   // El cohete de la barra de envío gratis va en la punta de la barra (0 a 1)
-  const avance = Math.min(1, subtotal / meta);
+  const avance = gratisPorCodigo ? 1 : Math.min(1, subtotal / meta);
 
   // Animación 27: si la persona quita el último producto con el carrito abierto, el cohete aterriza en su plataforma
   const [aterrizajes, setAterrizajes] = useState({ hay: lineas.length > 0, n: 0 });
@@ -463,14 +469,14 @@ export function Carrito() {
                     <p className="mt-1.5 text-xs text-tinta-2">El pago contra entrega es para pedidos de hasta {dinero(CONFIG.contraEntregaHasta)}. Para este pedido, el pago es anticipado.</p>
                   )}
                   {/* 05/12/2026: ya no hay 5 % automático por efectivo o transferencia; solo códigos (que no valen con tarjeta) */}
-                  {!conDescuento && <p className="mt-1.5 text-xs text-tinta-2">Con tarjeta no aplican los códigos de descuento.</p>}
+                  {!conDescuento && <p className="mt-1.5 text-xs text-tinta-2">Con tarjeta no aplican los códigos de descuento (los de envío gratis sí).</p>}
                 </div>
                 {/* 26/11/2026: códigos de descuento (data/codigos.json); solo valen pagando en efectivo o transferencia */}
                 <div>
                   <label htmlFor={`${id}-codigo`} className="rotulo">Código de descuento <span className="opcional">(opcional)</span></label>
                   {revision?.ok ? (
                     <div className="flex items-center justify-between gap-3 rounded border border-marca/40 bg-marca-suave px-3 py-2.5 text-sm">
-                      <span className="min-w-0"><strong className="font-semibold">{revision.codigo.codigo.toUpperCase()}</strong>{conDescuento ? <> aplicado: {dinero(totales.descuentoCodigo)} menos</> : <> guardado. Aplica pagando en efectivo o transferencia.</>}</span>
+                      <span className="min-w-0"><strong className="font-semibold">{revision.codigo.codigo.toUpperCase()}</strong>{revision.codigo.envioGratis ? <> aplicado: envío gratis</> : conDescuento ? <> aplicado: {dinero(totales.descuentoCodigo)} menos</> : <> guardado. Aplica pagando en efectivo o transferencia.</>}</span>
                       <button type="button" onClick={quitarCodigo} className="shrink-0 text-[13px] font-semibold text-tinta-2 underline-offset-2 hover:text-red-700 hover:underline">Quitar</button>
                     </div>
                   ) : (
@@ -515,7 +521,7 @@ export function Carrito() {
                   <dd key={envio ? "pago" : `gratis-${festejo}`} className={envio ? "" : `origin-right font-semibold text-marca ${festejo ? "motion-safe:animate-latido motion-safe:[animation-delay:200ms]" : ""}`}>{envio ? dinero(envio) : "Gratis"}</dd></div>
               </dl>
               <div className="mt-2">
-                <p key={envio ? "falta" : `gratis-${festejo}`} className={`text-xs ${envio ? "text-tinta-2" : "font-semibold text-marca motion-safe:animate-entrar"}`}>{envio ? `Te faltan ${dinero(meta - subtotal)} para el envío gratis ${nacional ? "a otra ciudad" : "en Bogotá"}.` : `¡Tu pedido tiene envío gratis ${nacional ? "a tu ciudad" : "en Bogotá"}!`}</p>
+                <p key={envio ? "falta" : `gratis-${festejo}`} className={`text-xs ${envio ? "text-tinta-2" : "font-semibold text-marca motion-safe:animate-entrar"}`}>{envio ? `Te faltan ${dinero(meta - subtotal)} para el envío gratis ${nacional ? "a otra ciudad" : "en Bogotá"}.` : `¡Tu pedido tiene envío gratis ${nacional ? "a tu ciudad" : "en Bogotá"}${gratisPorCodigo ? " con tu código" : ""}!`}</p>
                 <div className="relative mt-2.5" aria-hidden="true">
                   <div className="h-1.5 overflow-hidden rounded-full bg-fondo">
                     {/* Se mueve con scaleX (no con el ancho), que no obliga a recalcular la página */}

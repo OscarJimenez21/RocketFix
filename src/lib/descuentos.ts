@@ -14,9 +14,12 @@ export const PAGO_BOLD = "Tarjeta en línea con Bold (crédito a cuotas, débito
 /** Los medios con tarjeta (o Bold) no llevan descuento */
 export const pagoConDescuento = (pago: string) => Boolean(pago) && !/tarjeta|bold/i.test(pago);
 
-export interface Codigo { codigo: string; porcentaje?: number; valor?: number; minimo?: number; desde?: string; hasta?: string }
+/** envioGratis (08/12/2026): el código deja el envío en $0 sin importar el monto y vale con cualquier medio de pago,
+    también con Bold (el Worker de Bold y el del panel tienen la misma lista en CODIGOS_ENVIO_GRATIS) */
+export interface Codigo { codigo: string; porcentaje?: number; valor?: number; envioGratis?: boolean; minimo?: number; desde?: string; hasta?: string }
 export const CODIGOS: Codigo[] = (datos.codigos as unknown[]).filter((c): c is Codigo =>
-  !!c && typeof c === "object" && typeof (c as Codigo).codigo === "string" && (typeof (c as Codigo).porcentaje === "number" || typeof (c as Codigo).valor === "number"));
+  !!c && typeof c === "object" && typeof (c as Codigo).codigo === "string" &&
+  (typeof (c as Codigo).porcentaje === "number" || typeof (c as Codigo).valor === "number" || (c as Codigo).envioGratis === true));
 
 const limpiar = (t: string) => t.trim().toUpperCase().replace(/\s+/g, "");
 const redondear = (n: number) => Math.round(n / 100) * 100;
@@ -33,9 +36,20 @@ export function revisarCodigo(texto: string, subtotal: number, hoy = new Date(),
   const dia = fechaHoy(hoy);
   if ((c.desde && dia < c.desde) || (c.hasta && dia > c.hasta)) return { ok: false, motivo: "Ese código no está vigente hoy." };
   if (c.minimo && subtotal < c.minimo) return { ok: false, motivo: `Ese código es para compras desde $${c.minimo.toLocaleString("es-CO")} en productos.` };
-  const monto = Math.min(subtotal, c.porcentaje ? redondear(subtotal * c.porcentaje / 100) : c.valor ?? 0);
+  const monto = c.envioGratis ? 0 : Math.min(subtotal, c.porcentaje ? redondear(subtotal * c.porcentaje / 100) : c.valor ?? 0);
   return { ok: true, codigo: c, monto };
 }
+
+/** El código aplicado deja el envío gratis (vale con cualquier medio de pago) */
+export function envioGratisPorCodigo(codigo: string | undefined, subtotal: number, hoy = new Date()): boolean {
+  if (!codigo) return false;
+  const r = revisarCodigo(codigo, subtotal, hoy);
+  return r.ok && r.codigo.envioGratis === true;
+}
+
+/** Envío del pedido con el código aplicado: $0 si es un código de envío gratis */
+export const envioConCodigo = (envio: number, codigo: string | undefined, subtotal: number, hoy = new Date()) =>
+  envioGratisPorCodigo(codigo, subtotal, hoy) ? 0 : envio;
 
 export interface Totales { descuentoCodigo: number; codigo?: string; descuentoPago: number; total: number }
 

@@ -1,7 +1,7 @@
 /* 26/11/2026: códigos de descuento sin tarjeta. 05/12/2026: sin el 5 % automático; el 5 % es el código ROCKETFIX5 */
 import { describe, expect, it } from "vitest";
 import { CONFIG } from "../data/catalogo";
-import { PAGO_BOLD, calcularTotales, pagoConDescuento, revisarCodigo, type Codigo } from "./descuentos";
+import { PAGO_BOLD, calcularTotales, envioConCodigo, envioGratisPorCodigo, pagoConDescuento, revisarCodigo, type Codigo } from "./descuentos";
 
 describe("sin descuento automático (05/12/2026)", () => {
   it("pagando en efectivo o transferencia ya no hay 5 % automático", () => {
@@ -25,6 +25,22 @@ describe("código ROCKETFIX5", () => {
     expect(t.codigo).toBe("ROCKETFIX5");
     expect(t.descuentoCodigo).toBe(61_700);
     expect(t.total).toBe(1_234_567 - 61_700 + 15_000);
+  });
+});
+
+describe("código de envío gratis RFENVIOGRATIS (08/12/2026)", () => {
+  it("deja el envío en $0 aunque el pedido no llegue al monto del envío gratis", () => {
+    expect(envioConCodigo(15_000, "rfenviogratis", 12_000)).toBe(0);
+    expect(envioConCodigo(40_000, " RFENVIOGRATIS ", 12_000)).toBe(0);
+  });
+  it("vale también con Bold y no descuenta nada de los productos", () => {
+    expect(envioGratisPorCodigo("RFENVIOGRATIS", 12_000)).toBe(true);
+    expect(calcularTotales(12_000, 0, PAGO_BOLD, "RFENVIOGRATIS").total).toBe(12_000);
+    expect(calcularTotales(12_000, 0, "Transferencia bancaria", "RFENVIOGRATIS")).toMatchObject({ descuentoCodigo: 0, total: 12_000 });
+  });
+  it("sin código o con otro código el envío se cobra", () => {
+    expect(envioConCodigo(15_000, undefined, 12_000)).toBe(15_000);
+    expect(envioConCodigo(15_000, "ROCKETFIX5", 12_000)).toBe(15_000);
   });
 });
 

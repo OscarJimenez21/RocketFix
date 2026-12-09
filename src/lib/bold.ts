@@ -94,6 +94,8 @@ export async function consultarPagoBold(id: string, intentos = 4, espera = 3000)
 export interface DetalleBold {
   items: { id: string; opcion: number; cantidad: number }[];
   zona: ZonaEntrega;
+  /** 08/12/2026: código de envío gratis (el Worker lo revisa con su lista CODIGOS_ENVIO_GRATIS y firma el total sin envío) */
+  codigo?: string;
 }
 
 /** El servicio de firma respondió 409: el total no da con los precios publicados (cambiaron desde que se abrió la página) */

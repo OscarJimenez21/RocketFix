@@ -2,7 +2,7 @@
 import { CONFIG, nombreItem } from "../data/catalogo";
 import type { LineaCarrito, ZonaEntrega } from "../types";
 import { dinero } from "./formato";
-import { PAGO_BOLD, calcularTotales } from "./descuentos";
+import { PAGO_BOLD, calcularTotales, envioConCodigo, envioGratisPorCodigo } from "./descuentos";
 
 export const envioDe = (zona: ZonaEntrega, subtotal: number) => {
   const e = CONFIG.envios[zona];
@@ -63,10 +63,11 @@ export function mensajePedido(lineas: LineaCarrito[], d: DatosPedido, pagoEnLine
   const l = [`Hola ${CONFIG.nombre}, quiero hacer este pedido${numero ? ` (n.º ${numero})` : ""}:`, ""];
   for (const { producto, opcion, cantidad } of lineas) l.push(`• ${cantidad} × ${nombreItem(producto, opcion.nombre)}: ${dinero(opcion.precio * cantidad)}`);
   const s = subtotalDe(lineas);
-  const envio = envioDe(d.entrega, s);
+  const envio = envioConCodigo(envioDe(d.entrega, s), codigo, s);
   const t = calcularTotales(s, envio, pagoEnLinea ? PAGO_BOLD : d.pago, codigo);
   l.push("", `Productos: ${dinero(s)}`);
   if (t.descuentoCodigo) l.push(`Código ${t.codigo}: -${dinero(t.descuentoCodigo)}`);
+  if (envioGratisPorCodigo(codigo, s) && envioDe(d.entrega, s)) l.push(`Código ${codigo?.trim().toUpperCase()}: envío gratis`);
   if (t.descuentoPago) l.push(`Descuento 5% por pago en efectivo o transferencia: -${dinero(t.descuentoPago)}`);
   l.push(`Envío: ${envio ? dinero(envio) : "gratis"}`, `Total: ${dinero(t.total)}`, "", `Nombre: ${d.nombre || "(sin escribir)"}`);
   l.push(`Entrega: ${d.entrega === "bogota" ? "Domicilio en Bogotá y alrededores" : "Envío a otra ciudad"}`);

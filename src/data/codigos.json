@@ -1,6 +1,7 @@
 {
   "_nota": "26/11/2026: códigos de descuento del carrito. Cada código: \"codigo\" (en mayúsculas, sin espacios), \"porcentaje\" (ej. 10) o \"valor\" en pesos (ej. 50000), y opcionales \"minimo\" (compra mínima en productos), \"desde\" y \"hasta\" (fechas AAAA-MM-DD, incluidas) y \"nota\" (para ti, no se muestra). Solo valen pagando en efectivo o transferencia (con tarjeta no). Ejemplo: {\"codigo\": \"BIENVENIDO\", \"porcentaje\": 5, \"minimo\": 300000, \"hasta\": \"2026-12-31\"}",
   "codigos": [
-    { "codigo": "ROCKETFIX5", "porcentaje": 5, "nota": "05/12/2026: código del 5 % que Rocket Fix les da a sus clientes (reemplaza el 5 % automático por efectivo o transferencia)." }
+    { "codigo": "ROCKETFIX5", "porcentaje": 5, "nota": "05/12/2026: código del 5 % que Rocket Fix les da a sus clientes (reemplaza el 5 % automático por efectivo o transferencia)." },
+    { "codigo": "RFENVIOGRATIS", "envioGratis": true, "nota": "08/12/2026: envío gratis sin importar el monto del pedido, con cualquier medio de pago (también Bold). Si se cambia o se quita, cambiar también CODIGOS_ENVIO_GRATIS en resenas-worker.js y .trabajo\\bold-webhook\\worker-v3.js (servicio rocketfix-bold en Cloudflare)." }
   ]
 }
