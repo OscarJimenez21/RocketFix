@@ -40,7 +40,9 @@
   "firmaUrl": "https://rocketfix-bold.cuentasrocketfix.workers.dev/"
  },
  "resenas": {
-  "url": "https://rocketfix-resenas.cuentasrocketfix.workers.dev/"
+  "url": "https://rocketfix-resenas.cuentasrocketfix.workers.dev/",
+  "_turnstile": "09/12/2026: llave PÚBLICA (sitekey) de Cloudflare Turnstile «Rocket Fix pedidos y calificaciones» (dominio rocketfix.com.co). La llave secreta va solo en Cloudflare, variable TURNSTILE_SECRET del servicio rocketfix-resenas.",
+  "turnstile": "0x4AAAAAAGnGUPufJ8yNeSgj"
  },
  "redes": {
   "instagram": "https://www.instagram.com/rocketfixco/",

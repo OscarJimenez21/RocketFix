@@ -476,10 +476,12 @@ if (process.env.FEED_GOOGLE === "1") {
 {
   const { createHash } = await import("node:crypto");
   const firma = CONFIG.bold?.firmaUrl ? new URL(CONFIG.bold.firmaUrl).origin : "";
-  const SCRIPTS = ["https://checkout.bold.co", "https://static.cloudflareinsights.com"];
+  // 09/12/2026: Cloudflare Turnstile (verificación de persona antes de enviar un pedido o una calificación), solo si hay llave
+  const TURNSTILE = CONFIG.resenas?.turnstile ? "https://challenges.cloudflare.com" : "";
+  const SCRIPTS = ["https://checkout.bold.co", "https://static.cloudflareinsights.com", TURNSTILE].filter(Boolean);
   // 03/12/2026: servicio de calificaciones (enviar y leer las aprobadas)
   const resenas = CONFIG.resenas?.url ? new URL(CONFIG.resenas.url).origin : "";
-  const CONEXIONES = ["https://payments.api.bold.co", "https://*.bold.co", firma, resenas, "https://cloudflareinsights.com"].filter(Boolean);
+  const CONEXIONES = ["https://payments.api.bold.co", "https://*.bold.co", firma, resenas, "https://cloudflareinsights.com", TURNSTILE].filter(Boolean);
   const todas = [];
   const recorrer = dir => { for (const f of readdirSync(dir, { withFileTypes: true })) { const r = join(dir, f.name); if (f.isDirectory()) recorrer(r); else if (f.name.endsWith(".html")) todas.push(r); } };
   recorrer(DIST);
@@ -489,7 +491,7 @@ if (process.env.FEED_GOOGLE === "1") {
       .map(m => `'sha256-${createHash("sha256").update(m[1], "utf8").digest("base64")}'`);
     const csp = [
       "default-src 'self'", `script-src 'self' ${[...new Set(huellas), ...SCRIPTS].join(" ")}`, "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
-      "img-src 'self' data: blob: https://*.bold.co", "font-src 'self' data: https://fonts.gstatic.com", `connect-src 'self' ${CONEXIONES.join(" ")}`, "frame-src 'self' https://*.bold.co",
+      "img-src 'self' data: blob: https://*.bold.co", "font-src 'self' data: https://fonts.gstatic.com", `connect-src 'self' ${CONEXIONES.join(" ")}`, `frame-src 'self' https://*.bold.co${TURNSTILE ? " " + TURNSTILE : ""}`,
       "media-src 'self'", "worker-src 'self'", "manifest-src 'self'", "object-src 'none'", "base-uri 'self'", "form-action 'self' https://*.bold.co",
       // 19/11/2026: si algún enlace o recurso quedara con http://, el navegador lo pide por https:// (nunca sin cifrar)
       "upgrade-insecure-requests"

@@ -4,6 +4,7 @@
 import { CONFIG } from "../data/catalogo";
 import type { LineaCarrito } from "../types";
 import type { DatosPedido } from "./pedido";
+import { paseTurnstile } from "./turnstile";
 
 const URL_PANEL = CONFIG.resenas?.url ?? "";
 /** Hay servicio configurado para recibir pedidos en la página */
@@ -45,7 +46,9 @@ export async function consultarSeguimiento(numero: string, tel: string, c?: stri
 
 /** Envía el pedido. Devuelve el número con que quedó guardado */
 export async function enviarPedidoWeb(cuerpo: ReturnType<typeof cuerpoPedido>): Promise<string> {
-  const r = await fetch(`${URL_PANEL}pedido`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(cuerpo) });
+  // 09/12/2026 (seguridad): pase de Cloudflare Turnstile (persona, no programa); vacío si no hay Turnstile
+  const turnstile = await paseTurnstile();
+  const r = await fetch(`${URL_PANEL}pedido`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(turnstile ? { ...cuerpo, turnstile } : cuerpo) });
   if (r.status === 409) throw new PreciosDesactualizados();
   const j = (await r.json().catch(() => ({}))) as { ok?: boolean; numero?: string; error?: string };
   if (!r.ok || !j.ok) throw new Error(j.error || `Error ${r.status}`);

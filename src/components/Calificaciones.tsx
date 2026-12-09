@@ -11,6 +11,7 @@ import { temblor } from "../lib/movimiento";
 import { IconoEstrella } from "./Iconos";
 import type { Resena } from "../types";
 import { hrefDe } from "../lib/rutas";
+import { paseTurnstile } from "../lib/turnstile";
 
 const PALABRAS = ["", "Muy mala", "Mala", "Regular", "Buena", "Excelente"];
 const TIPOS = ["Compré un producto", "Reparación de computador", "Reparación de celular", "Instalación de cámaras", "Otro"];
@@ -125,9 +126,11 @@ function FormularioCalificacion() {
     if (!URL_RESENAS || estado === "enviando" || !validar()) return;
     setEstado("enviando");
     try {
+      // 09/12/2026 (seguridad): pase de Cloudflare Turnstile (persona, no programa); vacío si no hay Turnstile
+      const turnstile = await paseTurnstile();
       const r = await fetch(`${URL_RESENAS}enviar`, {
         method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ estrellas, nombre: nombre.trim(), tipo, equipo: equipo.trim(), texto: texto.trim(), publicar, web })
+        body: JSON.stringify({ estrellas, nombre: nombre.trim(), tipo, equipo: equipo.trim(), texto: texto.trim(), publicar, web, ...(turnstile ? { turnstile } : {}) })
       });
       setEstado(r.ok ? "ok" : r.status === 429 ? "limite" : "error");
     } catch { setEstado("error"); }

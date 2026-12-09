@@ -99,7 +99,8 @@ export interface Config {
   /** Bold: la "llave de identidad" es pública. firmaUrl es el servicio que firma el total (opcional). */
   bold: { llave: string; firmaUrl: string };
   /** 03/12/2026: servicio de calificaciones en Cloudflare (rocketfix-resenas). Vacío = solo WhatsApp y resenas.json */
-  resenas?: { url: string };
+  /** 09/12/2026: turnstile = llave pública (sitekey) de Cloudflare Turnstile para pedidos y calificaciones; vacía = sin Turnstile */
+  resenas?: { url: string; turnstile?: string };
   redes: { instagram: string; facebook: string; tiktok: string };
   /** Medición de visitas sin cookies (Cloudflare Web Analytics): token público; vacío = no se mide */
   analitica: { cloudflare: string };
