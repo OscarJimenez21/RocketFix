@@ -11,12 +11,10 @@ on:
     branches: [main]
   workflow_dispatch:
 
+# 09/12/2026 (seguridad): el trabajo que instala paquetes de npm y compila solo puede leer. El permiso de publicar
+# (pages + id-token) lo tiene únicamente el trabajo «publicar», que no corre código de terceros.
 permissions:
   contents: read
-  # deploy-pages (desde la v4) pide poder leer el estado de la publicación
-  actions: read
-  pages: write
-  id-token: write
 
 concurrency:
   group: pages
@@ -25,6 +23,10 @@ concurrency:
 jobs:
   compilar:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      # configure-pages solo lee la configuración de GitHub Pages
+      pages: read
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
@@ -58,6 +60,11 @@ jobs:
   publicar:
     needs: compilar
     runs-on: ubuntu-latest
+    permissions:
+      # deploy-pages (desde la v4) pide poder leer el estado de la publicación
+      actions: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.despliegue.outputs.page_url }}

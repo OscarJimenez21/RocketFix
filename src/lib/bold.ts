@@ -34,7 +34,11 @@ function cargarBold(): Promise<void> {
   });
 }
 
-export const nuevaReferencia = () => "RF" + Date.now().toString(36).toUpperCase();
+/** 09/12/2026 (seguridad): además de la hora lleva 4 letras al azar, para que nadie pueda adivinar las referencias de otros
+    pagos y consultarlos en Bold (antes era solo la hora en base 36) */
+const AL_AZAR = "23456789ABCDEFGHJKLMNPQRSTUVWXYZ";
+export const nuevaReferencia = () => "RF" + Date.now().toString(36).toUpperCase() +
+  Array.from(crypto.getRandomValues(new Uint8Array(4)), x => AL_AZAR[x % AL_AZAR.length]).join("");
 /** Forma de las referencias que crea nuevaReferencia (RF + la hora en base 36) */
 const REFERENCIA = /^RF[0-9A-Z]{6,12}$/;
 /** Dónde se guarda el pedido mientras el cliente paga en Bold, para enviarlo por WhatsApp al volver */
