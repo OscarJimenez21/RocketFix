@@ -32,7 +32,7 @@ jobs:
         with:
           # Historial completo: el mapa del sitio usa la fecha del último cambio de los datos de cada página
           fetch-depth: 0
-      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           # Node 24 LTS (soporte hasta abril de 2028), el mismo que se usa en el computador (.herramientas)
           node-version: 24
