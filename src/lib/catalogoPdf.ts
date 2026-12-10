@@ -7,7 +7,7 @@ export const CATALOGO_PDF = {
   archivo: "catalogo-rocket-fix.pdf",
   href: recurso("catalogo-rocket-fix.pdf"),
   /** Peso redondeado en MB (millones de bytes), para que nadie lo descargue con datos sin saberlo */
-  megas: 16,
+  megas: 17,
   texto: "Catálogo en PDF"
 } as const;
 

@@ -83,6 +83,9 @@
   "fotos/galeria/acnl1671g5616-3.jpg",
   "fotos/galeria/acnl1671g5616-4.jpg"
  ],
+ "acombo20": [
+  "fotos/galeria/acombo20-2.jpg"
+ ],
  "acub20": [
   "fotos/galeria/acub20-3.jpg",
   "fotos/galeria/acub20-t1.jpg",
@@ -805,6 +808,12 @@
   "fotos/galeria/ip15pm-f1.jpg",
   "fotos/galeria/ip15pm-f2.jpg"
  ],
+ "ip15pmex": [
+  "fotos/galeria/ip15pmex-2.jpg",
+  "fotos/galeria/ip15pmex-3.jpg",
+  "fotos/galeria/ip15pmex-4.jpg",
+  "fotos/galeria/ip15pmex-5.jpg"
+ ],
  "ip16": [
   "fotos/galeria/ip16-2.jpg",
   "fotos/galeria/ip16-3.jpg",
@@ -829,6 +838,18 @@
   "fotos/galeria/ip16ecpo-2.jpg",
   "fotos/galeria/ip16ecpo-3.jpg",
   "fotos/galeria/ip16ecpo-b1.jpg"
+ ],
+ "ip16pex": [
+  "fotos/galeria/ip16pex-2.jpg",
+  "fotos/galeria/ip16pex-3.jpg",
+  "fotos/galeria/ip16pex-4.jpg",
+  "fotos/galeria/ip16pex-5.jpg"
+ ],
+ "ip16pmex": [
+  "fotos/galeria/ip16pmex-2.jpg",
+  "fotos/galeria/ip16pmex-3.jpg",
+  "fotos/galeria/ip16pmex-4.jpg",
+  "fotos/galeria/ip16pmex-5.jpg"
  ],
  "ip17": [
   "fotos/galeria/ip17-2.jpg",
@@ -897,6 +918,9 @@
   "fotos/galeria/ipadair-ap3.jpg",
   "fotos/galeria/ipadair-ap4.jpg",
   "fotos/galeria/ipadair-ap5.jpg"
+ ],
+ "ipadair13": [
+  "fotos/galeria/ipadair13-2.jpg"
  ],
  "ipadpro": [
   "fotos/galeria/ipadpro-2.jpg",
@@ -977,6 +1001,12 @@
   "fotos/galeria/jblgo5-2.jpg",
   "fotos/galeria/jblgo5-3.jpg",
   "fotos/galeria/jblgo5-4.jpg"
+ ],
+ "jblpbee2": [
+  "fotos/galeria/jblpbee2-2.jpg",
+  "fotos/galeria/jblpbee2-3.jpg",
+  "fotos/galeria/jblpbee2-4.jpg",
+  "fotos/galeria/jblpbee2-5.jpg"
  ],
  "jbltune730": [
   "fotos/galeria/jbltune730-2.jpg",
@@ -6145,6 +6175,12 @@
   "fotos/galeria/pporttilgig-a2.jpg",
   "fotos/galeria/pporttilgig-a3.jpg"
  ],
+ "ps5": [
+  "fotos/galeria/ps5-2.jpg",
+  "fotos/galeria/ps5-3.jpg",
+  "fotos/galeria/ps5-4.jpg",
+  "fotos/galeria/ps5-5.jpg"
+ ],
  "rbuds6l": [
   "fotos/galeria/rbuds6l-5.jpg",
   "fotos/galeria/rbuds6l-t1.jpg",
@@ -6578,6 +6614,9 @@
   "fotos/galeria/ularmorx32-f4.jpg",
   "fotos/galeria/ularmorx32-f5.jpg",
   "fotos/galeria/ularmorx32-f6.jpg"
+ ],
+ "unnectof1r": [
+  "fotos/galeria/unnectof1r-2.jpg"
  ],
  "vv60lite": [
   "fotos/galeria/vv60lite-f1.jpg",
