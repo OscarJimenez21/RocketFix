@@ -153,6 +153,9 @@ export function interceptarEnlaces() {
       // Misma página: si es un #ancla, el navegador baja hasta ella (y avisa con hashchange); si no, solo se sube al inicio
       if (destino.hash) return;
       e.preventDefault();
+      // 10/12/2026: el logo o «Inicio» estando en la portada también quitan la sección de la dirección (/#calificaciones),
+      // así una recarga después no vuelve a bajar hasta ella
+      if (location.hash) navegar(location.pathname + location.search, { reemplazar: true });
       window.scrollTo({ top: 0, behavior: suave() });
       return;
     }

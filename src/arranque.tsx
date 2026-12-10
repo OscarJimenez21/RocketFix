@@ -24,6 +24,22 @@ document.getElementById("estatico")?.remove();
 // maneja la tienda misma (lib/rutas.ts). Las anclas como #categorias también, al montar la portada
 if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 window.scrollTo(0, 0);
+// 10/12/2026: al RECARGAR siempre arriba. Antes, si la dirección tenía una sección de la portada (/#calificaciones, que
+// queda al tocar «Calificaciones» en la barra de secciones), la página volvía a bajar hasta ella; y algunos navegadores
+// (Safari en iPhone) devolvían la página al punto donde estaba cuando terminaba de cargar. Ahora, en una recarga, se quita
+// la sección de la dirección y se sube arriba otra vez al terminar de cargar, salvo que la persona ya se haya movido.
+const recarga = (performance.getEntriesByType("navigation")[0] as PerformanceNavigationTiming | undefined)?.type === "reload";
+if (recarga) {
+  if (location.hash && (location.pathname === BASE || location.pathname === `${BASE}index.html`) && leerRuta(location.hash).tipo === "inicio")
+    history.replaceState(null, "", location.pathname + location.search);
+  let movio = false;
+  const marcar = () => { movio = true; };
+  for (const ev of ["wheel", "touchstart", "keydown"]) window.addEventListener(ev, marcar, { once: true, passive: true });
+  const arriba = () => { if (!movio) window.scrollTo(0, 0); };
+  const repetir = () => { arriba(); requestAnimationFrame(arriba); window.setTimeout(arriba, 250); window.setTimeout(arriba, 700); };
+  if (document.readyState === "complete") repetir(); else window.addEventListener("load", repetir, { once: true });
+  window.addEventListener("pageshow", e => { if (e.persisted) repetir(); });
+}
 
 // Solo al trabajar en local: las animaciones en prueba que se apagaron en el panel de revisión siguen apagadas al recargar
 if (import.meta.env.DEV) {
