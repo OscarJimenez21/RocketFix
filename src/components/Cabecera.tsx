@@ -290,6 +290,14 @@ function MenuDesplegable({ aqui, clave }: { aqui: string; clave: string }) {
               </li>
             );
           })}
+          {/* 10/12/2026: «Conócenos» a la vista en la barra, al final y separado de los menús */}
+          <li className="ml-auto flex">
+            <a href={hrefDe("conoce-rocket-fix")} aria-current={aqui === hrefDe("conoce-rocket-fix") ? "page" : undefined}
+              className={`relative flex items-center px-3 text-sm font-semibold transition-colors duration-150 ${aqui === hrefDe("conoce-rocket-fix") ? "text-marca-oscuro" : "text-tinta-2 hover:text-tinta"}`}>
+              Conócenos
+              <span aria-hidden="true" className={`absolute inset-x-3 bottom-0 h-0.5 rounded-full bg-marca transition-opacity duration-150 ${aqui === hrefDe("conoce-rocket-fix") ? "opacity-100" : "opacity-0"}`} />
+            </a>
+          </li>
         </ul>
       </nav>
     </div>

@@ -16,6 +16,7 @@ import { hrefDe, hrefMarca } from "../lib/rutas";
 import { waLink } from "../lib/whatsapp";
 import type { Producto, TiendaId } from "../types";
 import { NoEncontrada } from "./NoEncontrada";
+import { Conocenos } from "./Conocenos";
 
 /** Texto con enlaces [texto](ruta): las rutas de la tienda abren dentro de ella; las de otros sitios, en otra pestaña */
 export function TextoConEnlaces({ texto }: { texto: string }) {
@@ -449,6 +450,8 @@ export function Info({ id }: { id: string }) {
     if (h) requestAnimationFrame(() => document.getElementById(h)?.scrollIntoView({ block: "start" }));
   }, []);
   if (!pagina) return <NoEncontrada />;
+  // 10/12/2026: la presentación de la empresa lleva su propio encabezado (franja verde noche)
+  if (id === "conoce-rocket-fix") return <Conocenos pagina={pagina} />;
   const contenido = (() => {
     switch (id) {
       case "busca-por-uso": return <BuscaPorUso />;
