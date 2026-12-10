@@ -148661,5 +148661,6675 @@
     "foto": 1
    }
   ]
+ },
+ "p51301": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Procesador",
+      "AMD Ryzen 7 5700G"
+     ],
+     [
+      "Memoria RAM",
+      "16GB DDR4"
+     ],
+     [
+      "Unidad de estado sólido",
+      "NVMe 500GB"
+     ],
+     [
+      "Chasis",
+      "ASUS A32 PLUS V.T. + 4 ARGB NEGRO"
+     ],
+     [
+      "Fuente",
+      "650W"
+     ],
+     [
+      "Board",
+      "B550M WiFi"
+     ],
+     [
+      "Monitor",
+      "GIGABYTE 24.5″ SS IPS FHD 1ms-144Hz"
+     ],
+     [
+      "Teclado y Mouse",
+      "EVC GKM301"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p51299": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Procesador",
+      "AMD Ryzen 5 8500G"
+     ],
+     [
+      "Memoria RAM",
+      "16GB DDR5"
+     ],
+     [
+      "Unidad de estado sólido",
+      "NVMe 500GB"
+     ],
+     [
+      "Chasis",
+      "ASUS A32 PLUS V.T. + 4 ARGB NEGRO"
+     ],
+     [
+      "Fuente",
+      "650W BZ"
+     ],
+     [
+      "Board",
+      "B840M WiFi"
+     ],
+     [
+      "Monitor",
+      "GIGABYTE 24.5″ SS IPS FHD 1ms-144Hz"
+     ],
+     [
+      "Teclado y Mouse",
+      "EVC GKM301"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p51300": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Procesador",
+      "AMD Ryzen 5 8600G"
+     ],
+     [
+      "Memoria RAM",
+      "16GB DDR5"
+     ],
+     [
+      "Unidad de estado sólido",
+      "NVMe 500GB"
+     ],
+     [
+      "Chasis",
+      "ASUS A32 PLUS V.T. + 4 ARGB NEGRO"
+     ],
+     [
+      "Fuente",
+      "650W BZ"
+     ],
+     [
+      "Board",
+      "B650EM WiFi"
+     ],
+     [
+      "Monitor",
+      "GIGABYTE 24.5″ SS IPS FHD 1ms-144Hz"
+     ],
+     [
+      "Teclado y Mouse",
+      "EVC GKM301"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p51298": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Procesador",
+      "AMD Ryzen 7 8700G"
+     ],
+     [
+      "Memoria RAM",
+      "16GB DDR5"
+     ],
+     [
+      "Unidad de estado sólido",
+      "NVMe 500GB"
+     ],
+     [
+      "Chasis",
+      "ASUS A32 PLUS V.T. + 4 ARGB NEGRO"
+     ],
+     [
+      "Fuente",
+      "750W"
+     ],
+     [
+      "Board",
+      "B840M WiFi"
+     ],
+     [
+      "Monitor",
+      "GIGABYTE 24.5″ SS IPS FHD 1ms-144Hz"
+     ],
+     [
+      "Teclado y Mouse",
+      "EVC GKM301"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p51297": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Procesador",
+      "AMD Ryzen 5 9600X"
+     ],
+     [
+      "Memoria RAM",
+      "16GB DDR5"
+     ],
+     [
+      "Unidad de estado sólido",
+      "NVMe 500GB"
+     ],
+     [
+      "Chasis",
+      "ASUS A32 PLUS V.T. + 4 ARGB NEGRO"
+     ],
+     [
+      "Fuente",
+      "650W BZ"
+     ],
+     [
+      "Board",
+      "B840M WiFi"
+     ],
+     [
+      "Monitor",
+      "GIGABYTE 24.5″ SS IPS FHD 1ms-144Hz"
+     ],
+     [
+      "Teclado y Mouse",
+      "EVC GKM301"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p2110": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Marca",
+      "AMD."
+     ],
+     [
+      "Modelo",
+      "Ryzen 5 5500."
+     ],
+     [
+      "Familia",
+      "Ryzen."
+     ],
+     [
+      "Serie",
+      "Ryzen 5000."
+     ],
+     [
+      "Formato",
+      "Procesador para computadores de escritorio."
+     ],
+     [
+      "Arquitectura",
+      "AMD Zen 3."
+     ],
+     [
+      "Nombre en código",
+      "Cezanne."
+     ],
+     [
+      "Socket",
+      "AM4."
+     ]
+    ]
+   ],
+   [
+    "Rendimiento del procesador",
+    [
+     [
+      "Núcleos",
+      "6."
+     ],
+     [
+      "Hilos",
+      "12."
+     ],
+     [
+      "Frecuencia base",
+      "3.6 GHz."
+     ],
+     [
+      "Frecuencia máxima de aumento",
+      "Hasta 4.2 GHz."
+     ],
+     [
+      "Caché L1",
+      "384 KB."
+     ],
+     [
+      "Caché L2",
+      "3 MB."
+     ],
+     [
+      "Caché L3",
+      "16 MB."
+     ],
+     [
+      "TDP predeterminado",
+      "65 W."
+     ],
+     [
+      "Overclocking",
+      "Compatible con procesador desbloqueado."
+     ],
+     [
+      "Tecnología de aumento de frecuencia",
+      "Precision Boost 2."
+     ],
+     [
+      "Temperatura máxima de funcionamiento",
+      "90 °C."
+     ]
+    ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Tipo de memoria",
+      "DDR4."
+     ],
+     [
+      "Canales de memoria",
+      "2."
+     ],
+     [
+      "Memoria máxima",
+      "128 GB."
+     ],
+     [
+      "Velocidad de memoria especificada",
+      "Hasta 3200 MT/s."
+     ],
+     [
+      "Compatibilidad con ECC",
+      "No."
+     ]
+    ]
+   ],
+   [
+    "Gráficos",
+    [
+     [
+      "Gráficos integrados",
+      "No incluye."
+     ],
+     [
+      "Tarjeta gráfica dedicada",
+      "Requerida para obtener salida de video."
+     ]
+    ]
+   ],
+   [
+    "Conectividad y expansión",
+    [
+     [
+      "Versión PCI Express",
+      "PCIe 3.0."
+     ],
+     [
+      "Carriles PCIe nativos",
+      "24 totales, 20 utilizables."
+     ],
+     [
+      "Puertos SATA nativos",
+      "2."
+     ],
+     [
+      "Compatibilidad con NVMe",
+      "Arranque, RAID 0, RAID 1 y RAID 10."
+     ],
+     [
+      "USB 3.2 Gen 2 (10 Gbps) nativos",
+      "4."
+     ],
+     [
+      "USB 3.2 Gen 1 (5 Gbps) nativos",
+      "0."
+     ],
+     [
+      "USB 2.0 nativos",
+      "0."
+     ]
+    ]
+   ],
+   [
+    "Chipsets compatibles",
+    [
+     [
+      "Chipsets compatibles",
+      "AMD X570.\nAMD X470.\nAMD X370.\nAMD B550.\nAMD B450.\nAMD B350.\nAMD A520."
+     ]
+    ]
+   ]
+  ]
+ },
+ "p1137": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Cantidad de núcleos",
+      "20"
+     ],
+     [
+      "Cantidad de Performance-cores",
+      "8"
+     ],
+     [
+      "Cantidad de Efficient-cores",
+      "12"
+     ],
+     [
+      "Total, de subprocesos",
+      "20"
+     ],
+     [
+      "Frecuencia turbo máxima",
+      "5.5 GHz"
+     ],
+     [
+      "Frecuencia base de Performance-core",
+      "3.9 GHz"
+     ],
+     [
+      "Frecuencia base de Efficient-core",
+      "3.3 GHz"
+     ],
+     [
+      "Caché",
+      "30 MB Intel® Smart Cache"
+     ],
+     [
+      "Caché",
+      "L2 total 36 MB"
+     ],
+     [
+      "Potencia base del procesador",
+      "125 W"
+     ],
+     [
+      "Potencia turbo máxima",
+      "250 W"
+     ],
+     [
+      "AI Software Frameworks Supported by CPU",
+      "OpenVINO™, WindowsML, DirectML, ONNX RT, WebNN"
+     ],
+     [
+      "Litografía de CPU",
+      "TSMC N3B"
+     ],
+     [
+      "Más",
+      "Frecuencia de la Tecnología Intel® Turbo Boost Max 3.0 ‡: 5.5 GHz\nFrecuencia turbo máxima del Performance-core :5.4 GHz\nFrecuencia turbo máxima de Efficient-core :4.6 GHz\nIntel® Deep Learning Boost (Intel® DL Boost): Si"
+     ],
+     [
+      "Tipos de memoria Up to",
+      "DDR5 6400 MT/s"
+     ],
+     [
+      "Máxima velocidad de memoria",
+      "6400 MHz"
+     ],
+     [
+      "Cantidad máxima de canales de memoria",
+      "2"
+     ],
+     [
+      "Más",
+      "Tamaño de memoria máximo (depende del tipo de memoria): 192 GB"
+     ],
+     [
+      "NPU Name‡",
+      "Intel® AI Boost"
+     ],
+     [
+      "TOPS máximo de NPU (Int8)",
+      "13"
+     ],
+     [
+      "Sparsity Support",
+      "Si"
+     ],
+     [
+      "Windows Studio Effects Support",
+      "Si"
+     ],
+     [
+      "AI Software Frameworks Supported by NPU",
+      "OpenVINO™, WindowsML, DirectML, ONNX RT, WebNN"
+     ]
+    ]
+   ],
+   [
+    "Opciones de expansión",
+    [
+     [
+      "Cantidad máxima de carriles",
+      "DMI8"
+     ],
+     [
+      "Intel® Thunderbolt™ 4",
+      "Si"
+     ],
+     [
+      "Escalabilidad",
+      "1S Only"
+     ],
+     [
+      "Revisión de PCI Express",
+      "5.0 and 4.0"
+     ],
+     [
+      "Configuraciones de PCI Express ‡",
+      "Up to 1×16+2×4, 2×8+2×4,"
+     ],
+     [
+      "Cantidad máxima de líneas PCI Express",
+      "24"
+     ],
+     [
+      "Más",
+      "Revisión de la interfaz de medios directa: (DMI)4\n1×8+4×4"
+     ],
+     [
+      "Zócalos compatibles",
+      "FCLGA1851"
+     ],
+     [
+      "Especificación de solución térmica",
+      "PCG 2020A"
+     ],
+     [
+      "Temperatura máxima de funcionamiento",
+      "105 °C"
+     ]
+    ]
+   ],
+   [
+    "Tecnologías avanzadas",
+    [
+     [
+      "Acelerador Intel® gausiano y neural",
+      "3.5"
+     ],
+     [
+      "Intel® Thread Director",
+      "Yes"
+     ],
+     [
+      "Tecnología Intel® Speed Shift",
+      "Yes"
+     ],
+     [
+      "Tecnología Intel® Turbo Boost Max 3.0 ‡",
+      "Yes"
+     ],
+     [
+      "Tecnología Intel® Turbo Boost ‡",
+      "2.0"
+     ],
+     [
+      "Intel® 64 ‡",
+      "Yes"
+     ],
+     [
+      "Conjunto de instrucciones",
+      "64-bit"
+     ],
+     [
+      "Extensiones de conjunto de instrucciones",
+      "Intel® SSE4.1, Intel® SSE4.2, Intel® AVX2"
+     ],
+     [
+      "Estados de inactividad",
+      "Si"
+     ],
+     [
+      "Tecnología Intel SpeedStep® mejorada",
+      "Si"
+     ],
+     [
+      "Tecnologías de monitoreo térmico",
+      "Si"
+     ],
+     [
+      "Más",
+      "Dispositivo de gestión de volúmenes (VMD) Intel®: Yes"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p33373": {
+  "secciones": [
+   [
+    "CPU",
+    [
+     [
+      "Consulte https",
+      "//www.asus.com/support/download-center/ para ver la lista de CPU compatibles.**"
+     ],
+     [
+      "Más",
+      "Compatible con procesadores Intel® Core™ Ultra (serie 2), LGA1851*\nCompatible con la tecnología Intel® Turbo Boost 2.0 y la tecnología Intel® Turbo Boost Max 3.0***\nLa compatibilidad con la tecnología Intel® Turbo Boost Max 3.0 depende de los tipos de CPU."
+     ]
+    ]
+   ],
+   [
+    "Gráficos",
+    [
+     [
+      "Gráficos",
+      "2 x DisplayPort**\n1 x puerto HDMI™***\nLas especificaciones gráficas pueden variar entre los tipos de CPU. Consulta www.intel.com para obtener actualizaciones.\n** Admite 4K a 60 Hz como máximo, según se especifica en DisplayPort 1.4.\n*** Admite 4K a 60 Hz como se especifica en HDMI 2.1.\n***** La compatibilidad con la resolución VGA depende de la resolución de los procesadores o las tarjetas gráficas.\n****** Al instalar el sistema operativo, asegúrate de que tu monitor esté conectado al puerto HDMI en el panel de E/S posterior o a una tarjeta gráfica discreta."
+     ]
+    ]
+   ],
+   [
+    "Almacenamiento",
+    [
+     [
+      "Almacenamiento",
+      "Ranura M.2_1 (clave M), tipo 2242/2260/2280 (compatible con el modo PCIe 5.0 x4)"
+     ]
+    ]
+   ],
+   [
+    "Chipset Intel®B860",
+    [
+     [
+      "Chipset Intel®B860",
+      "Ranura M.2_2 (clave M), tipo 2242/2260/2280 (compatible con los modos PCIe 4.0 x4) 4 puertos SATA de 6 Gb/s\nLa tecnología Intel® Rapid Storage admite SATA RAID 0/1/5/10."
+     ]
+    ]
+   ],
+   [
+    "Ethernet",
+    [
+     [
+      "Ethernet",
+      "1 x\nASUS LANGuard Ethernet Realtek de 2,5 Gb"
+     ]
+    ]
+   ],
+   [
+    "USB frontal (5 puertos en total)",
+    [
+     [
+      "USB frontal (5 puertos en total)",
+      "1 conector USB de 10 Gbps (compatible con USB Type-C®)\n1 encabezado USB de 5 Gbps que admite 2 puertos USB de 5 Gbps adicionales\n1 encabezado USB 2.0 que admite 2 puertos USB 2.0 adicionales\n*Salida de suministro de energía USB Type-C®: máx. 5 V/3 A\n**El puerto USB_E1, el puerto USB_E2, el puerto USB_E3 y el puerto USB_E4 comparten el ancho de banda."
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Audio",
+      "CODEC de audio de alta definición con sonido envolvente Realtek 7.1*\nAdmite: detección de conectores, transmisión múltiple, reasignación de conectores del panel frontal\nAdmite reproducción de hasta 24 bits/192 kHz\nCaracterísticas de audio\nBlindaje de audio\nCapacitores de audio premium\nCapas de PCB de audio dedicadas\n** Se requiere un chasis con un módulo de audio HD en el panel frontal para admitir la salida de audio con sonido envolvente 7.1."
+     ]
+    ]
+   ],
+   [
+    "Puertos de E/S del panel posterior",
+    [
+     [
+      "Puertos de E/S del panel posterior",
+      "1 puerto USB de 20 Gbps (1 puerto USB tipo C®)\n1 puerto USB de 10 Gbps (1 puerto tipo A)\n2 puertos USB de 5 Gbps (2 puertos tipo A)\n4 puertos USB 2.0 (4 puertos tipo A)\n2 puertos DisplayPort\n1 puerto HDMI™\n1 puerto Ethernet Realtek de 2,5 Gb\n3 conectores de audio"
+     ]
+    ]
+   ],
+   [
+    "Relacionados con ventiladores y refrigeración",
+    [
+     [
+      "Relacionados con ventiladores y refrigeración",
+      "1 x encabezado de ventilador de CPU de 4 pines\n1 x encabezado de ventilador OPT de CPU de 4 pines\n1 x encabezado de bomba AIO de 4 pines\n3 x encabezados de ventilador de chasis de 4 pines"
+     ]
+    ]
+   ],
+   [
+    "Relacionados con la alimentación",
+    [
+     [
+      "Relacionados con la alimentación",
+      "1 x conector de alimentación principal de 24 pines\n1 x conector de alimentación de CPU de +12 V de 8 pines"
+     ]
+    ]
+   ],
+   [
+    "Relacionados con el almacenamiento",
+    [
+     [
+      "Relacionados con el almacenamiento",
+      "2 x ranuras M.2 (clave M)\n4 x puertos SATA de 6 Gb/s"
+     ]
+    ]
+   ],
+   [
+    "USB",
+    [
+     [
+      "USB",
+      "1 x conector USB de 10 Gbps (compatible con USB Type-C®)\n1 x encabezado USB de 5 Gbps admite 2 puertos USB de 5 Gbps adicionales\n1 x encabezado USB 2.0 admite 2 puertos USB 2.0"
+     ]
+    ]
+   ],
+   [
+    "Adicionales Varios",
+    [
+     [
+      "Adicionales Varios",
+      "3 x encabezados direccionables Gen2\n1 x encabezado Aura RGB 1 x encabezado\nClear CMOS\n1 x encabezado Chassis Intrusion\n1 x encabezado de puerto COM\n1 x encabezado de audio del panel frontal (F_AUDIO)\n1 x encabezado de salida S/PDIF\n1 x encabezado SPI TPM (14-1\n1 x encabezado del panel frontal del sistema de 10-1 pines\n1x encabezado Thunderbolt™ (USB4®)"
+     ]
+    ]
+   ],
+   [
+    "Características especiales",
+    [
+     [
+      "Características especiales",
+      "ASUS 5X PROTECTION III\nDIGI+ VRM (- Diseño de energía digital con DrMOS)\nESD Guards\nLANGuard\nProtección contra sobretensión\nSafeSlot\nE/S posterior de acero inoxidable\nASUS Q-Design\nQ-Dashboard\nQ-DIMM\nQ-LED Core\nQ-Slot\nASUS Thermal Solution\nDisipador de calor M.2\nDiseño de disipador de calor VRM\nASUS EZ DIY\nProCool\nShield de E/S premontado\nAura Sync\nEncabezado Aura RGB\nEncabezados Gen2 direccionables"
+     ]
+    ]
+   ],
+   [
+    "Características del software",
+    [
+     [
+      "Características del software",
+      "ASUS Exclusive Software\nArmoury Crate\nAura Creator\nAura Sync\nFan Xpert 2+\nAhorro de energía\nASUS DriverHub\nASUS CPU-Z\nNorton 360 para Deluxe (prueba gratuita de 60 días)\nWinRAR (prueba gratuita de 40 días)\nUEFI BIOS\nASUS EZ DIY\nASUS CrashFree BIOS 3\nASUS EZ Flash\nModo EZ de ASUS UEFI BIOS\nASUS MyHotkey"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p33370": {
+  "secciones": [
+   [
+    "CPU",
+    [
+     [
+      "Consulta https",
+      "//www.asus.com/support/download-center/ para ver la lista de CPU compatibles."
+     ],
+     [
+      "Más",
+      "Compatible con procesadores Intel ® Core™ Ultra (serie 2)*\nCompatible con la tecnología Intel ® Turbo Boost 2.0 y la tecnología Intel ® Turbo Boost Max 3.0**\n** La compatibilidad con la tecnología Intel ® Turbo Boost Max 3.0 depende de los tipos de CPU."
+     ]
+    ]
+   ],
+   [
+    "Intel ® Core™ Ultra (serie 2)",
+    [
+     [
+      "Intel ® Core™ Ultra (serie 2)",
+      "Ranura M.2_1 (clave M), tipo 2242/2260/2280 (compatible con el modo PCIe 5.0 x4) Chipset"
+     ]
+    ]
+   ],
+   [
+    "Intel ® B860",
+    [
+     [
+      "Intel ® B860",
+      "Ranura M.2_2 (clave M), tipo 2280 (compatible con el modo PCIe 4.0 x4)\nRanura M.2_3 (clave M), tipo 2280/22110 (compatible con el modo PCIe 4.0 x4)\nRanura M.2_4 (clave M), tipo 2280 (compatible con el modo PCIe 4.0 x4)**\n4 puertos SATA de 6 Gb/s\nLa tecnología Intel ® Rapid Storage admite\nSATA RAID 0/1/5/10.\n** La ranura M.2_4 comparte el ancho de banda con\nPCIEX16(G4). Cuando la ranura PCIEX16(G4) esté en funcionamiento, M.2_4 se deshabilitará."
+     ]
+    ]
+   ],
+   [
+    "Ethernet",
+    [
+     [
+      "Ethernet",
+      "1 x Intel® 2.5Gb Ethernet\nASUS LANGuard"
+     ]
+    ]
+   ],
+   [
+    "USB trasero (10 puertos en total)",
+    [
+     [
+      "USB trasero (10 puertos en total)",
+      "1 puerto USB4 ® (20 Gbps) (1 USB Type-C ® )\n3 puertos USB 10 Gbps (2 x Type-A + 1 x USB Type-C ® )\n2 puertos USB 5 Gbps (2 x Type-A)\n4 puertos USB 2.0 (4 x Type-A)"
+     ]
+    ]
+   ],
+   [
+    "USB frontal (5 puertos en total)",
+    [
+     [
+      "USB frontal (5 puertos en total)",
+      "1 conector USB 10 Gbps (compatible con USB Type-C ® )\n1 cabezal USB 5 Gbps que admite\n2 puertos USB 5 Gbps adicionales\n1 cabezal USB 2.0 que admite\n2 puertos USB 2.0 adicionales\nSalida de suministro de energía USB Type-C ® : máx.\n5 V/3 A"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Admite",
+      "detección de conector, transmisión múltiple, reasignación de conector del panel frontal"
+     ],
+     [
+      "Más",
+      "Detección de impedancia para salidas de auriculares frontales y traseras\nAmplificador de audio interno para mejorar el sonido de la más alta calidad para auriculares y altavoces\nSalida de reproducción estéreo de alta calidad de 120 dB SNR y entrada de grabación de 113 dB SNR (entrada de línea)\nAdmite reproducción de hasta 32 bits/192 kHz"
+     ]
+    ]
+   ],
+   [
+    "Características de audio",
+    [
+     [
+      "Características de audio",
+      "Tecnología de blindaje SupremeFX\nAmplificador Savitech SV3H712\nPuerto de salida S/PDIF óptico trasero\nCondensadores de audio premium\nCapas de PCB de audio dedicadas\nCubierta de audio\nDebido a limitaciones en el ancho de banda HDA, 32 bits/192 kHz no es compatible con el audio de sonido envolvente 7.1.\n** Se requiere un chasis con un módulo de audio HD en el panel frontal para admitir la salida de audio de sonido envolvente 7.1."
+     ]
+    ]
+   ],
+   [
+    "Puertos de E/S del panel posterior",
+    [
+     [
+      "Puertos de E/S del panel posterior",
+      "1 puerto USB4 ® (20 Gbps) (1 puerto USB Type-C ® )\n3 puertos USB 10 Gbps (2 puertos Type-A + 1 puerto USB Type-C ® )\n2 puertos USB 5 Gbps (2 puertos Type-A)\n4 puertos USB 2.0 (4 puertos Type-A)\n1 puerto DisplayPort\n1 puerto HDMI™\n1 módulo Wi-Fi 1 puerto Ethernet Intel ®de 2,5 Gb 2 conectores de audio\n1 puerto de salida óptica S/PDIF\n1 botón BIOS FlashBack™\n1 botón Clear CMOS"
+     ]
+    ]
+   ],
+   [
+    "Relacionado con ventiladores y refrigeración",
+    [
+     [
+      "Relacionado con ventiladores y refrigeración",
+      "1 x conector de ventilador de CPU de 4 pines\n1 x conector de ventilador OPT de CPU de 4 pines\n1 x conector de bomba AIO de 4 pines\n4 x conectores de ventilador de chasis de 4 pines"
+     ]
+    ]
+   ],
+   [
+    "Relacionado con la alimentación",
+    [
+     [
+      "Relacionado con la alimentación",
+      "1 x conector de alimentación principal de 24 pines\n2 x conector de alimentación de CPU de +12 V de 8 pines"
+     ]
+    ]
+   ],
+   [
+    "Relacionado con el almacenamiento",
+    [
+     [
+      "Relacionado con el almacenamiento",
+      "4 x ranuras M.2 (clave M)\n4 x puertos SATA de 6 Gb/s"
+     ]
+    ]
+   ],
+   [
+    "USB",
+    [
+     [
+      "USB",
+      "1 x conector USB de 10 Gbps (compatible con USB Type-C ® )\n1 x conector USB de 5 Gbps compatible con 2 puertos USB de 5 Gbps adicionales\n1 x conector USB 2.0 compatible con 2 puertos USB 2.0 adicionales"
+     ]
+    ]
+   ],
+   [
+    "Varios",
+    [
+     [
+      "Varios",
+      "3 x conectores Gen2 direccionables\n1 x conector de audio del panel frontal (F_AUDIO)\n1 x conector del panel frontal del sistema de 10-1 pines\n1 x conector del sensor térmico\n1 x conector Thunderbolt™ (USB4 ® )"
+     ]
+    ]
+   ],
+   [
+    "Características especiales",
+    [
+     [
+      "Características especiales",
+      "Extreme Engine Digi+\nCapacitores metálicos negros 5K\nASUS Q-Design\n2 Q-Latch\n2 Q-Release\n2 Q-Slide\nRanura PCIe Q-Release Slim (con PCIe SafeSlot)\nQ-Antenna\nQ-Dashboard\nQ-DIMM\nQ-LED (CPU [rojo], DRAM [amarillo], VGA\n[blanco], Dispositivo de arranque [amarillo verde])\nQ-Slot\nASUS Thermal Solution\nPlaca posterior con disipador de calor M.2\nDisipador de calor M.2\nDiseño de disipador de calor VRM\nASUS EZ DIY\nBotón BIOS FlashBack™\nLED BIOS FlashBack™\nBotón Clear CMOS\nProtector de palanca de zócalo de CPU\nProCool\nProtector de E/S premontado\nSafeSlot\nSafeDIMM\nAura Sync\nEncabezados Gen2 direccionables"
+     ]
+    ]
+   ],
+   [
+    "Características del software",
+    [
+     [
+      "Características del software",
+      "Software exclusivo de ROG\nROG CPU-Z\nDolby Atmos\nSoftware exclusivo de ASUS\nArmoury Crate\nAura Creator\nAura Sync\nFan Xpert 4\nGameFirst\nAhorro de energía\nAIDA64 Extreme (prueba gratuita de 60 días)\nHWiNFO\nASUS AI Advisor\nASUS DriverHub\nASUS GlideX\nTurboV Core\nAdobe Creative Cloud (prueba gratuita de 30 días)\nNorton 360 for Gamers (prueba gratuita de 60 días)\nWinRAR (prueba gratuita de 40 días) Guía de overclocking de IA en UEFI BIOS\nASUS EZ DIY\nASUS CrashFree BIOS 3\nASUS EZ Flash\nModo EZ de ASUS UEFI BIOS\nASUS MyHotkey\nNPU Boost"
+     ]
+    ]
+   ],
+   [
+    "Factor de forma",
+    [
+     [
+      "Factor de forma",
+      "Factor de forma ATX\n12 pulgadas x 9,6 pulgadas (30,5 cm x 24,4 cm)"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p5427": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Tipo de memoria",
+      "DDR5"
+     ],
+     [
+      "Factor de forma",
+      "U-DIMM"
+     ],
+     [
+      "Color",
+      "Blanco"
+     ],
+     [
+      "Capacidad",
+      "16 GB"
+     ],
+     [
+      "Frecuencia base",
+      "PC5-38400 (4800MT/s)"
+     ],
+     [
+      "Horarios base",
+      "40-40-40-77"
+     ],
+     [
+      "Voltaje básico",
+      "1,1v"
+     ],
+     [
+      "Frecuencia probada",
+      "Hasta PC5-56000 (7000MT/s)"
+     ],
+     [
+      "Tiempos probados",
+      "Hasta 38-48-48-88"
+     ],
+     [
+      "Voltaje probado",
+      "Hasta 1,45 V"
+     ],
+     [
+      "Dimensiones (largo x ancho x alto)",
+      "0,6 cm (largo) x 13,5 cm (ancho) x 4,4 cm (alto)"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p5482": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Circuito integrado de alta calidad",
+      "seleccionado y examinado para mejorar las capacidades de overclocking"
+     ],
+     [
+      "100% probado a mano",
+      "perfiles totalmente probados y ajustados para un máximo rendimiento"
+     ],
+     [
+      "PMIC desbloqueado",
+      "potencia desbloqueada para permitir un rendimiento completo para XMP y más"
+     ],
+     [
+      "Más",
+      "Potente rendimiento de hasta 6000 MT/s\nOptimizado para las últimas plataformas DDR5\nEstética RGB y no RGB"
+     ],
+     [
+      "Tipo de memoria",
+      "DDR5"
+     ],
+     [
+      "Factor de forma",
+      "Memoria U-DIMM"
+     ],
+     [
+      "Color",
+      "Negro mate con logotipo de Viper en rojo / placa de identificación en plata"
+     ],
+     [
+      "Capacidad",
+      "16 GB"
+     ],
+     [
+      "Frecuencia base",
+      "PC5-6000"
+     ],
+     [
+      "Horarios base",
+      "40-40-40-77"
+     ],
+     [
+      "Voltaje base",
+      "1,1 V"
+     ],
+     [
+      "Tiempos probados",
+      "Hasta 36-44-44-110"
+     ],
+     [
+      "Voltaje probado",
+      "Hasta 1,45 V"
+     ],
+     [
+      "Dimensiones (L x An x Al)",
+      "0,7 cm (largo) x 13,7 cm (ancho) x 4,3 cm (alto)"
+     ],
+     [
+      "Peso",
+      "52 gramos"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p5437": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Tipo de memoria",
+      "DDR5"
+     ],
+     [
+      "Factor de forma",
+      "U-DIMM"
+     ],
+     [
+      "Color",
+      "Blanco"
+     ],
+     [
+      "Capacidad",
+      "16 GB"
+     ],
+     [
+      "Frecuencia base",
+      "PC5-38400 (4800MT/s)"
+     ],
+     [
+      "Horarios base",
+      "40-40-40-77"
+     ],
+     [
+      "Voltaje básico",
+      "1,1v"
+     ],
+     [
+      "Frecuencia probada",
+      "Hasta PC5-6000 (7000MT/s)"
+     ],
+     [
+      "Tiempos probados",
+      "Hasta 38-48-48-88"
+     ],
+     [
+      "Voltaje probado",
+      "Hasta 1,45 V"
+     ],
+     [
+      "Dimensiones (largo x ancho x alto)",
+      "0,6 cm (largo) x 13,5 cm (ancho) x 4,4 cm (alto)"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p5439": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Capacidad",
+      "32GB (1 módulo, no es kit)"
+     ],
+     [
+      "Tipo",
+      "DDR5 UDIMM"
+     ],
+     [
+      "Frecuencia",
+      "5600MHz"
+     ],
+     [
+      "Voltaje",
+      "1.1V – 1.35V"
+     ],
+     [
+      "Formato",
+      "288 pines DIMM"
+     ],
+     [
+      "Clasificación",
+      "PC5-44800"
+     ],
+     [
+      "Perfil de overclocking",
+      "Compatible con Intel XMP 3.0"
+     ],
+     [
+      "Corrección de errores",
+      "ON-DIE ECC (detección y corrección interna)"
+     ],
+     [
+      "Disipador térmico",
+      "Aluminio blanco con diseño Viper Elite 5"
+     ],
+     [
+      "Compatibilidad",
+      "Intel y AMD (con soporte para XMP/EXPO según plataforma)"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p5438": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Tipo de memoria",
+      "DDR5"
+     ],
+     [
+      "Factor de forma",
+      "U-DIMM"
+     ],
+     [
+      "Color",
+      "Blanco"
+     ],
+     [
+      "Capacidad",
+      "32 GB"
+     ],
+     [
+      "Horarios base",
+      "40-40-40-77"
+     ],
+     [
+      "Voltaje básico",
+      "1,1v"
+     ],
+     [
+      "Frecuencia probada",
+      "Hasta PC5-60000 (7000MT/s)"
+     ],
+     [
+      "Tiempos probados",
+      "Hasta 38-48-48-88"
+     ],
+     [
+      "Voltaje probado",
+      "Hasta 1,45 V"
+     ],
+     [
+      "Dimensiones (largo x ancho x alto)",
+      "0,6 cm (largo) x 13,5 cm (ancho) x 4,4 cm (alto)"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p7011": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Capacidad",
+      "1 TB"
+     ],
+     [
+      "Formato",
+      "3.5-Inch"
+     ],
+     [
+      "Conector",
+      "SATA"
+     ],
+     [
+      "Compatibilidad",
+      "Hasta 64 cámaras por disco para sistemas videovigilancia y seguridad con más de ocho compartimentos."
+     ],
+     [
+      "Velocidad de transferencia",
+      "up to 110MB/s"
+     ],
+     [
+      "Recording Technology",
+      "CMR"
+     ],
+     [
+      "Cache Size",
+      "64MB"
+     ],
+     [
+      "Dimensiones (largo, ancho y alto)",
+      "5.79″ x 4″ x 1.03″"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p7077": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Capacidad",
+      "4 TB"
+     ],
+     [
+      "Formato",
+      "5-Inch"
+     ],
+     [
+      "Conector",
+      "SATA"
+     ],
+     [
+      "Interfaz",
+      "SATA"
+     ],
+     [
+      "Velocidad de transferencia",
+      "up to 175MB/s"
+     ],
+     [
+      "Recording Technology",
+      "CMR"
+     ],
+     [
+      "Cache Size",
+      "256MB"
+     ],
+     [
+      "Dimensiones (largo, ancho y alto)",
+      "79″ x 4″ x 1.03″"
+     ],
+     [
+      "Peso",
+      "570gms"
+     ],
+     [
+      "Número de modelo",
+      "WD43PURZ"
+     ],
+     [
+      "Non-Operating Temperature",
+      "-40°C to 70°C"
+     ],
+     [
+      "Certificaciones",
+      "BSMI, ICES-003/NMB-003, CE, FCC, KC, Maghreb, RCM, UKCA, VCCI, CB-Scheme, TUV, UL"
+     ],
+     [
+      "Más",
+      "Disk Speed (RPM)"
+     ]
+    ]
+   ],
+   [
+    "Compatibilidad",
+    [
+     [
+      "Compatibilidad",
+      "Conecte hasta 64 cámaras por disco para los sistemas de seguridad con videovigilancia gracias a sus más de ocho ranuras."
+     ]
+    ]
+   ]
+  ]
+ },
+ "p16643": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Modelo",
+      "ASUS A31 PLUS Case"
+     ],
+     [
+      "Soporte de placa base",
+      "BTF, Mini-ITX, Micro-ATX y ATX"
+     ],
+     [
+      "Espacios para unidades",
+      "2 x bahías combinadas de 2,5″ / 3,5″"
+     ],
+     [
+      "Ranuras de expansión",
+      "7"
+     ],
+     [
+      "Puertos de E/S frontales",
+      "1 x USB 3.2 Gen 2×2 Type-C\n2 x USB 3.2 Gen 1\n1 x conector para auriculares / micrófono"
+     ],
+     [
+      "Paneles de vidrio templado",
+      "Lateral izquierdo y frontal"
+     ],
+     [
+      "Soporte para radiadores (superior)",
+      "360 mm, 280 mm, 240 mm, 140 mm y 120 mm"
+     ],
+     [
+      "Soporte para radiador (trasero)",
+      "120 mm"
+     ],
+     [
+      "Soporte para ventiladores (superior)",
+      "2 x 140 mm / 3 x 120 mm"
+     ],
+     [
+      "Soporte para ventiladores (lateral)",
+      "3 x 120 mm"
+     ],
+     [
+      "Soporte para ventiladores (trasero)",
+      "1 x 140 mm / 1 x 120 mm"
+     ],
+     [
+      "Ventiladores preinstalados (traseros)",
+      "1 x 120 mm ARGB"
+     ],
+     [
+      "Ventiladores preinstalados (laterales)",
+      "3 x 120 mm ARGB"
+     ],
+     [
+      "Altura máxima del disipador de CPU",
+      "165 mm"
+     ],
+     [
+      "Longitud máxima de tarjeta gráfica",
+      "380 mm"
+     ],
+     [
+      "Longitud máxima de fuente de alimentación",
+      "200 mm"
+     ],
+     [
+      "Filtros de polvo extraíbles",
+      "Inferior y superior"
+     ],
+     [
+      "Espacio máximo para gestión de cables",
+      "34 mm"
+     ],
+     [
+      "Dimensiones",
+      "238 x 511 x 435 mm"
+     ],
+     [
+      "Peso",
+      "9,1 kg"
+     ],
+     [
+      "Compatibilidad con placas base BTF",
+      "Sí"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p11129": {
+  "secciones": [
+   [
+    "Bloque de agua y bomba",
+    [
+     [
+      "Dimensiones (AnxPrxAl)",
+      "82,9 x 73,3 x 50,7 mm"
+     ],
+     [
+      "Material de la placa fría",
+      "Cobre"
+     ],
+     [
+      "Velocidad de la bomba",
+      "2700 ± 10% RPM"
+     ],
+     [
+      "Tensión nominal",
+      "12 VCC"
+     ],
+     [
+      "Corriente nominal",
+      "0,35 A"
+     ],
+     [
+      "Consumo de energía",
+      "4,2W"
+     ],
+     [
+      "Conector Bomba",
+      "2510-3Pin, Luces: 5V-ARGB 3Pin ARGB"
+     ]
+    ]
+   ],
+   [
+    "Radiador",
+    [
+     [
+      "Dimensiones (AnxPrxAl)",
+      "POSEIDON ELITE ARGB 240: 272 x 121 x 27 mm"
+     ],
+     [
+      "Material",
+      "Aleación de aluminio"
+     ]
+    ]
+   ],
+   [
+    "Ventiladores",
+    [
+     [
+      "Dimensiones (AnxPrxAl)",
+      "120x120x25mm"
+     ],
+     [
+      "Velocidad del ventilador",
+      "500-2200 RPM ±10%"
+     ],
+     [
+      "Flujo de aire",
+      "62,53 pies cúbicos por minuto"
+     ],
+     [
+      "Presión del aire",
+      "2,4 mmH2O"
+     ],
+     [
+      "Ruido acústico",
+      "33,5dB(A)"
+     ],
+     [
+      "Consumo de energía",
+      "3,6 W (ventilador) / 3 W (LED)"
+     ],
+     [
+      "Corriente nominal",
+      "0,3 A (ventilador) / 0,6 A (LED)"
+     ],
+     [
+      "Tensión nominal",
+      "12 VCC (ventilador) / 5 VCC (LED)"
+     ],
+     [
+      "Conector y control",
+      "Ventilador: 2510-4 pines PWM, Luces: 5 V-3 pines ARGB"
+     ],
+     [
+      "Más",
+      "Cantidad de ventiladores POSEIDON ELITE ARGB 240: 2"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p3763": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Unidad de procesamiento gráfico",
+      "NVIDIA® GeForce RTX™ 5060 Ti"
+     ],
+     [
+      "Interfaz",
+      "PCI Express® Gen 5 x16 (usa x8)"
+     ],
+     [
+      "Velocidades del núcleo",
+      "Boost: 2602 MHz\nExtreme Performance (MSI Center): 2617 MHz"
+     ],
+     [
+      "CUDA® Cores",
+      "4608 unidades"
+     ],
+     [
+      "Velocidad de memoria",
+      "28 Gbps"
+     ],
+     [
+      "Memoria",
+      "16GB GDDR7"
+     ],
+     [
+      "Bus de memoria",
+      "128-bit"
+     ],
+     [
+      "Salidas de video",
+      "3 × DisplayPort v2.1b\n1 × HDMI™ 2.1b (hasta 4K 480Hz o 8K 120Hz con DSC, VRR, HDR)"
+     ],
+     [
+      "Soporte HDCP",
+      "Sí"
+     ],
+     [
+      "Consumo energético",
+      "180 W"
+     ],
+     [
+      "Conectores de alimentación",
+      "1 × 8-pin"
+     ],
+     [
+      "Fuente recomendada",
+      "600 W"
+     ],
+     [
+      "Dimensiones",
+      "226 × 126 × 41 mm"
+     ],
+     [
+      "Peso",
+      "578 g (tarjeta) / 851 g (con empaque)"
+     ],
+     [
+      "Compatibilidad",
+      "DirectX: versión 12 Ultimate\nOpenGL: versión 4.6\nMáximo de pantallas: 4\nTecnología G-SYNC®: Sí\nResolución máxima digital: 7680 × 4320"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p18034": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Modelo",
+      "UN-i 2500"
+     ],
+     [
+      "Capacidad",
+      "2000VA/1200W"
+     ],
+     [
+      "Voltaje entrada",
+      "100V, 110V, 120VAC±25%"
+     ],
+     [
+      "Frecuencia",
+      "50/60Hz±10% (Autoajustable)"
+     ],
+     [
+      "Voltaje de salida",
+      "100V/110V/120VAC±10%"
+     ],
+     [
+      "Frecuencia",
+      "50/60Hz±10% (Autoajustable)"
+     ],
+     [
+      "Tiempo de transferencia",
+      "2-7 milisegundos normalmente, 10 milisegundos máximo"
+     ],
+     [
+      "Batería",
+      "24VDC"
+     ],
+     [
+      "Configuración",
+      "2*12V/9Ah"
+     ],
+     [
+      "Tiempo de recarga",
+      "Carga inicial 24 horas y carga continua 8 horas aproximadamente del 90%"
+     ],
+     [
+      "Protección",
+      "Contra cortocircuito, protección contra sobrecarga y descarga de la batería"
+     ],
+     [
+      "Sistema operativo",
+      "USB/SNMP (Opción), soporta Windows 98/2000/2003/XP/Vista/2008/Windows 7/ Windows 8/Windows 10"
+     ],
+     [
+      "Peso neto total",
+      "12.9 a 13.3 Kg"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p18039": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Potencia de salida",
+      "1200VA / 600W"
+     ],
+     [
+      "Entradas y salidas",
+      "6 tomas NEMA 5-15R / enchufe NEMA 5-15P"
+     ],
+     [
+      "Rango de voltaje de entrada",
+      "89–145VCA"
+     ],
+     [
+      "Temperatura de operación",
+      "0–40°C"
+     ],
+     [
+      "Nivel de ruido",
+      "40 dB a 1 metro"
+     ],
+     [
+      "Dimensiones",
+      "279 x 101 x 142 mm"
+     ],
+     [
+      "Peso",
+      "3.6 kg"
+     ],
+     [
+      "Función de arranque en frío",
+      "Sí"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p18035": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Potencia nominal",
+      "2200 VA / 1100 W"
+     ],
+     [
+      "Tiempo de autonomía",
+      "5 – 7 Minutos"
+     ],
+     [
+      "Baterias",
+      "2 baterias 12 V / 9 Ah"
+     ],
+     [
+      "Peso neto",
+      "10,6kg"
+     ],
+     [
+      "Capacidad",
+      "2200VA/1100W"
+     ],
+     [
+      "Entrada",
+      "120V +/- 10%"
+     ],
+     [
+      "Tensión nominal",
+      "50/60Hz"
+     ],
+     [
+      "Margen de tensión",
+      "89-145VCA"
+     ],
+     [
+      "Frecuencia",
+      "60Hz (detección automática)"
+     ],
+     [
+      "Tipo de enchufe",
+      "NEMA 5-15P"
+     ],
+     [
+      "Tensión nominal",
+      "120V +/- 10%"
+     ],
+     [
+      "Frecuencia",
+      "50/60Hz"
+     ],
+     [
+      "Estabilidad de frecuencia",
+      "+/- 1Hz en modo de batería"
+     ],
+     [
+      "Forma de onda",
+      "Onda sinusoidal modificada"
+     ],
+     [
+      "Número total de salidas",
+      "8 (NEMA 5-15R)"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p46007": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Altura",
+      "280 mm"
+     ],
+     [
+      "Anchura",
+      "340 mm"
+     ],
+     [
+      "Profundidad",
+      "3 mm"
+     ],
+     [
+      "Peso",
+      "229 g, aproximadamente"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p46105": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Tamaño",
+      "880 x 420 mm."
+     ],
+     [
+      "Grosor",
+      "4 mm."
+     ],
+     [
+      "Tipo de deslizamiento",
+      "speed, optimizado para todos los sensores."
+     ],
+     [
+      "Construcción",
+      "tela entrelazada con fibras de seda. Fondo de caucho antideslizante"
+     ],
+     [
+      "Generalidades",
+      "resistente al agua y fácil de limpiar. Bordes cosidos con doble puntada."
+     ]
+    ]
+   ]
+  ]
+ },
+ "p45569": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Interfaz",
+      "Conexión inalámbrica de 2,4 GHz / Bluetooth / USB 2.0 (USB-C)"
+     ],
+     [
+      "Batería",
+      "600 mAh (iones de litio)"
+     ],
+     [
+      "Duración de la batería",
+      "Hasta 20 horas (sin vibración)"
+     ],
+     [
+      "Longitud del cable",
+      "2 metros (USB-C a USB-A)"
+     ],
+     [
+      "Audio",
+      "Conector analógico de 3,5 mm\nDisponible solo en conexiones inalámbricas y por cable de 2,4 GHz"
+     ],
+     [
+      "Compatibilidad",
+      "Windows 10 y posteriores / Android 8 y posteriores"
+     ],
+     [
+      "Dimensiones",
+      "148 × 111 × 68 mm"
+     ],
+     [
+      "Peso",
+      "230 g (producto) / 467 g (con paquete)"
+     ],
+     [
+      "Accesorios incluidos",
+      "Dongle USB inalámbrico de 2,4 GHz\nCable USB-C a USB-A de 2 metros"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p45515": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Tipo de conexión",
+      "cableada e inalámbrica Bluetooth"
+     ],
+     [
+      "Plataformas soportadas",
+      "PC (BT con app) – PS4 (cable y BT) – PS3 (cable)"
+     ],
+     [
+      "Interfaz",
+      "Bluetooth, opcional USB en PC"
+     ],
+     [
+      "Botones",
+      "10 + 2 sticks"
+     ],
+     [
+      "Bumpers L1/R1",
+      "2 tipo botón"
+     ],
+     [
+      "Triggers LT/RT",
+      "2, sensitivos y capacitivos"
+     ],
+     [
+      "D-Pad",
+      "8 vías"
+     ],
+     [
+      "Vibración",
+      "2 motores de vibración para Force Feedback"
+     ],
+     [
+      "Fuente de alimentación",
+      "Batería interna de Li-Ion"
+     ],
+     [
+      "Tamaño",
+      "160 x 105 x 55 mm"
+     ],
+     [
+      "Peso",
+      "197,8 g"
+     ],
+     [
+      "Extras",
+      "panel táctil y conexión de audio 3,5 mm"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p21088": {
+  "secciones": [
+   [
+    "Dimensiones del mouse",
+    [
+     [
+      "Altura x Anchura x Profundidad",
+      "26,5 mm x 59 mm x 107 mm."
+     ],
+     [
+      "Peso",
+      "100 g."
+     ]
+    ]
+   ],
+   [
+    "Dimensiones del teclado",
+    [
+     [
+      "Altura x Anchura x Profundidad",
+      "373,5 mm x 143,9 mm x 21,3 mm."
+     ],
+     [
+      "Peso (con pilas/baterías)",
+      "558 g."
+     ],
+     [
+      "Tecnología de sensor",
+      "Seguimiento óptico de alta precisión."
+     ],
+     [
+      "Resolución de sensor",
+      "1000 DPI."
+     ],
+     [
+      "Botón rueda",
+      "Mecánico."
+     ],
+     [
+      "Botones de desplazamiento",
+      "Botón central."
+     ],
+     [
+      "Duración de pilas del mouse",
+      "18 meses."
+     ],
+     [
+      "Tipo de pilas del mouse",
+      "1 AA."
+     ],
+     [
+      "Más",
+      "Número de botones: 3"
+     ]
+    ]
+   ],
+   [
+    "Teclado",
+    [
+     [
+      "Duración de pilas del teclado",
+      "36 meses."
+     ],
+     [
+      "Tipo de pilas del teclado",
+      "2 AAA."
+     ],
+     [
+      "Distancia de funcionamiento inalámbrico",
+      "10 m."
+     ],
+     [
+      "Tecnología inalámbrica",
+      "Nano receptor Logitech."
+     ]
+    ]
+   ]
+  ]
+ },
+ "p31168": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Micrófono",
+      "Micrófono unidireccional de 6,0 mm"
+     ],
+     [
+      "Acoplamiento",
+      "Sobre la oreja"
+     ],
+     [
+      "Conexión",
+      "Conector de 3,5 mm de 5 polos"
+     ],
+     [
+      "Transductores",
+      "Imán de neodimio de 32 mm"
+     ],
+     [
+      "Respuesta de frecuencia",
+      "20 – 20.000 Hz"
+     ],
+     [
+      "Distorsión",
+      "<3% a 1 kHz"
+     ],
+     [
+      "Más",
+      "104 dB +/- 3 dDB a 1 kHz\nImpedancia CC 32 ohmios"
+     ],
+     [
+      "Presión de diadema",
+      "4,5 N"
+     ],
+     [
+      "Peso sin cable",
+      "246 gramos"
+     ],
+     [
+      "Altura",
+      "17.3 cm (control deslizante cerrado)"
+     ],
+     [
+      "Anchura",
+      "18.3 cm"
+     ],
+     [
+      "Profundidad",
+      "7.7 cm"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p20234": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Largo",
+      "368 mm"
+     ],
+     [
+      "Ancho",
+      "150 mm"
+     ],
+     [
+      "Altura",
+      "22 mm"
+     ],
+     [
+      "Peso",
+      "810 g"
+     ],
+     [
+      "Longitud del cable",
+      "1.8 m"
+     ]
+    ]
+   ],
+   [
+    "Interruptores de teclas Logitech GL Táctil de perfil bajo",
+    [
+     [
+      "Distancia de actuación",
+      "1,5 mm"
+     ],
+     [
+      "Fuerza de actuación",
+      "50 g"
+     ],
+     [
+      "Recorrido total",
+      "2,7 mm"
+     ]
+    ]
+   ],
+   [
+    "Duración de baterías",
+    [
+     [
+      "Duración de baterías",
+      "40 horas (brillo 100%)"
+     ]
+    ]
+   ],
+   [
+    "Memoria integrada",
+    [
+     [
+      "Memoria integrada",
+      "Dos perfiles de iluminación\nTres perfiles de macros"
+     ]
+    ]
+   ],
+   [
+    "Otras funciones",
+    [
+     [
+      "Otras funciones",
+      "Tecnología inalámbrica LIGHTSPEED\nBluetooth\nRGB LIGHTSYNC, iluminación por tecla\nControl multimedia específico y rueda de volumen sin bordes"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p20230": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Tipo",
+      "mecánico"
+     ],
+     [
+      "Switches",
+      "Redragon Red, lineal sin clic audible, 45 g de fuerza de actuación"
+     ],
+     [
+      "Teclas multimedia",
+      "sí, a través de tecla FN."
+     ],
+     [
+      "Bloqueo tecla Windows",
+      "sí"
+     ],
+     [
+      "Tamaño",
+      "compacto 94 teclas."
+     ],
+     [
+      "Retroiluminado",
+      "sí, RGB Chroma."
+     ],
+     [
+      "Conexión",
+      "goma, reforzado. Soporta 12 kg y 10000 flexiones. USB enchapado en oro y filtro anti interferencias."
+     ],
+     [
+      "Construcción",
+      "plástico ABS reforzado."
+     ],
+     [
+      "Anti salpicaduras",
+      "sí"
+     ],
+     [
+      "Distribución",
+      "español Latinoamérica."
+     ],
+     [
+      "Peso",
+      "792 g."
+     ],
+     [
+      "Dimensiones",
+      "34,8 x 12,3 x 3,5 c"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p19083": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Botones Programables",
+      "7."
+     ],
+     [
+      "Tipo de agarre",
+      "Palm, Claw."
+     ],
+     [
+      "Orientación",
+      "Derecho."
+     ],
+     [
+      "Cable",
+      "mallado de 1.8 m."
+     ],
+     [
+      "Conexión",
+      "cableado USB."
+     ],
+     [
+      "Switches",
+      "Omron/10 millones de clicks."
+     ],
+     [
+      "Retroiluminación",
+      "RGB Chroma."
+     ],
+     [
+      "DPI Mínimo",
+      "600."
+     ],
+     [
+      "DPI Máximo",
+      "7200."
+     ],
+     [
+      "Frecuencia",
+      "125 Hz / 1000 Hz."
+     ],
+     [
+      "Peso",
+      "107gr."
+     ],
+     [
+      "Dimensiones",
+      "7×8.1×4.1 cm."
+     ]
+    ]
+   ]
+  ]
+ },
+ "p19095": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Botones Programables",
+      "18."
+     ],
+     [
+      "TIpo de agarre",
+      "Palm, Claw."
+     ],
+     [
+      "Orientación",
+      "Derecho."
+     ],
+     [
+      "Cable",
+      "Mallado de 1.8 m."
+     ],
+     [
+      "Conexión",
+      "Cableado USB."
+     ],
+     [
+      "Modelo Sensor",
+      "Pixart 3327 óptico."
+     ],
+     [
+      "Switches",
+      "Omron/20 millones de clics."
+     ],
+     [
+      "Retroiluminación",
+      "Si, RGB Chroma."
+     ],
+     [
+      "DPI Minimo",
+      "100."
+     ],
+     [
+      "DPI Maximo",
+      "12400."
+     ],
+     [
+      "Frecuencia de respuesta",
+      "125 Hz / 1000 Hz."
+     ],
+     [
+      "Dimensiones",
+      "2×9.2×4.2cm"
+     ],
+     [
+      "Sistema de Pesas",
+      "Si, 8 pesas 2.4gr."
+     ],
+     [
+      "Software",
+      "SI."
+     ]
+    ]
+   ]
+  ]
+ },
+ "p19304": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Tipo de mouse",
+      "Óptico, inalámbrico de alta gama"
+     ],
+     [
+      "Sensor",
+      "Custom Redragon 3953"
+     ],
+     [
+      "DPI",
+      "50 a 45.000"
+     ],
+     [
+      "Switches",
+      "Huano (50 millones de clics)"
+     ],
+     [
+      "Conectividad",
+      "Triple modo (2.4 GHz, Bluetooth 5.1 y USB-C)"
+     ],
+     [
+      "Batería",
+      "Polímero de litio de 400 mAh"
+     ],
+     [
+      "Frecuencia de respuesta",
+      "125 / 250 / 500 / 1000 Hz"
+     ],
+     [
+      "Botones",
+      "6 programables"
+     ],
+     [
+      "Peso",
+      "54 g"
+     ],
+     [
+      "Dimensiones",
+      "121 × 64 × 38 mm"
+     ],
+     [
+      "Extras",
+      "Base de carga RGB, cable Paracord y stickers decorativos"
+     ],
+     [
+      "Software",
+      "Sí"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p19278": {
+  "secciones": [
+   [
+    "Características clave",
+    [
+     [
+      "Sensor óptico avanzado",
+      "Resolución ajustable entre 400 y 4000 dpi para máxima precisión."
+     ],
+     [
+      "Conectividad doble",
+      "Bluetooth® Low Energy y receptor USB Logi Bolt incluido."
+     ],
+     [
+      "Botones funcionales",
+      "6 botones silenciosos y personalizables para mayor productividad."
+     ],
+     [
+      "Compatibilidad amplia",
+      "Windows 10/11, macOS 10.15+, iPadOS 14+, Android 8+, ChromeOS y Linux."
+     ],
+     [
+      "Software Logi Options+",
+      "Para personalización avanzada (Windows/macOS)."
+     ],
+     [
+      "Batería de larga duración",
+      "Hasta 24 meses con 1 pila AA (incluida)."
+     ],
+     [
+      "Alcance inalámbrico",
+      "Hasta 10 metros."
+     ]
+    ]
+   ],
+   [
+    "Dimensiones y Materiales",
+    [
+     [
+      "Alto",
+      "71 mm Ancho: 70 mm Profundidad: 108 mm"
+     ],
+     [
+      "Peso",
+      "125 g"
+     ],
+     [
+      "Más",
+      "Fabricado con plásticos reciclados certificados postconsumo."
+     ]
+    ]
+   ]
+  ]
+ },
+ "p19163": {
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "Factor de forma",
+      "estándar"
+     ],
+     [
+      "Diseño ergonomico",
+      "sí"
+     ],
+     [
+      "Altura del producto principal (en mm)",
+      "137mm"
+     ],
+     [
+      "Ancho del producto principal (en mm)",
+      "74mm"
+     ],
+     [
+      "Peso total",
+      "115 gramos"
+     ],
+     [
+      "Peso de la unidad principal",
+      "113 gramos"
+     ],
+     [
+      "Más",
+      "Profundidad del producto principal (en mm): 68mm"
+     ]
+    ]
+   ],
+   [
+    "Características",
+    [
+     [
+      "DPI ajustable",
+      "sí"
+     ],
+     [
+      "Clic silencioso",
+      "no"
+     ],
+     [
+      "Ángulo vertical",
+      "60 grados"
+     ],
+     [
+      "Almohadillas deslizantes",
+      "teflón"
+     ],
+     [
+      "Software",
+      "no"
+     ],
+     [
+      "Receptor USB almacenable",
+      "sí"
+     ],
+     [
+      "Características especiales",
+      "Ratón inalámbrico ergonómico vertical"
+     ],
+     [
+      "Ahorro de energía",
+      "sí"
+     ]
+    ]
+   ],
+   [
+    "Sensor",
+    [
+     [
+      "PPP",
+      "1200, 1600, 600"
+     ],
+     [
+      "Máx. ppp",
+      "1600 ppp"
+     ],
+     [
+      "Tecnología de sensores",
+      "óptico"
+     ]
+    ]
+   ],
+   [
+    "Control",
+    [
+     [
+      "Tipo de agarre",
+      "palmera"
+     ],
+     [
+      "Uso para zurdos y diestros",
+      "diestro"
+     ],
+     [
+      "Rueda de desplazamiento",
+      "sí"
+     ],
+     [
+      "Bola de seguimiento",
+      "no"
+     ],
+     [
+      "Desplazamiento horizontal",
+      "no"
+     ],
+     [
+      "Control S",
+      "izquierda, derecha, medio, bucle de ppp, adelante, atrás, encendido/apagado"
+     ],
+     [
+      "Número de botones",
+      "6"
+     ],
+     [
+      "Botón PPP",
+      "sí"
+     ],
+     [
+      "Boton de encendido / apagado",
+      "sí"
+     ],
+     [
+      "Botones programables",
+      "no"
+     ],
+     [
+      "Peso ajustable",
+      "no"
+     ],
+     [
+      "Superficie adecuada",
+      "superficie plana no reflectante"
+     ],
+     [
+      "Indicadores",
+      "Cargando, batería vacía"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Tipo de conexión",
+      "inalámbrica"
+     ],
+     [
+      "Bluetooth",
+      "no"
+     ],
+     [
+      "Versión USB",
+      "2.0"
+     ],
+     [
+      "Tipo de conector",
+      "USB-A macho"
+     ],
+     [
+      "Alcance inalámbrico",
+      "10 metros"
+     ],
+     [
+      "Protocolos inalámbricos",
+      "Radiofrecuencia 2,4 GHz"
+     ],
+     [
+      "Receptor USB incluido",
+      "sí"
+     ]
+    ]
+   ],
+   [
+    "Energía",
+    [
+     [
+      "Baterías incluidas",
+      "sí"
+     ],
+     [
+      "Batería recargable",
+      "no"
+     ],
+     [
+      "Número de baterías",
+      "1"
+     ],
+     [
+      "Tipo de batería (AA, AAA, etc.)",
+      "AA"
+     ],
+     [
+      "Duración de la batería (meses)",
+      "3 meses"
+     ],
+     [
+      "Potencia de transmisión inalámbrica (mW)",
+      "1 mW"
+     ]
+    ]
+   ],
+   [
+    "Compatibilidad",
+    [
+     [
+      "Tipos de dispositivos compatibles",
+      "ordenador personal, portátil"
+     ],
+     [
+      "Plataformas de software compatibles",
+      "Windows, ChromeOS, MacOS"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p19233": {
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "Factor de forma",
+      "largo"
+     ],
+     [
+      "Diseño ergonómico",
+      "sí"
+     ],
+     [
+      "Altura del producto principal (en mm)",
+      "120mm"
+     ],
+     [
+      "Ancho del producto principal (en mm)",
+      "63mm"
+     ],
+     [
+      "Peso de la unidad principal",
+      "89 gramos"
+     ],
+     [
+      "Más",
+      "Profundidad del producto principal (en mm): 75mm"
+     ]
+    ]
+   ],
+   [
+    "Características",
+    [
+     [
+      "DPI ajustable",
+      "sí"
+     ],
+     [
+      "Clic silencioso",
+      "no"
+     ],
+     [
+      "Almohadillas deslizantes",
+      "teflón"
+     ],
+     [
+      "Software",
+      "no"
+     ],
+     [
+      "Receptor USB almacenable",
+      "sí"
+     ],
+     [
+      "Características especiales",
+      "Ratón ergonómico – Selección de DPI – Indicador de batería baja"
+     ],
+     [
+      "Ahorro de energía",
+      "sí"
+     ]
+    ]
+   ],
+   [
+    "Sensor",
+    [
+     [
+      "PPP",
+      "800, 1200, 1600"
+     ],
+     [
+      "Máx. ppp",
+      "1600 ppp"
+     ],
+     [
+      "Tecnología de sensores",
+      "óptico"
+     ]
+    ]
+   ],
+   [
+    "Control",
+    [
+     [
+      "Tipo de agarre",
+      "palmera"
+     ],
+     [
+      "Uso para zurdos y diestros",
+      "diestro"
+     ],
+     [
+      "Rueda de desplazamiento",
+      "sí"
+     ],
+     [
+      "Bola de seguimiento",
+      "no"
+     ],
+     [
+      "Desplazamiento horizontal",
+      "no"
+     ],
+     [
+      "Control S",
+      "atrás, dpi, adelante, medio, izquierda, derecha"
+     ],
+     [
+      "Número de botones",
+      "6"
+     ],
+     [
+      "Botón PPP",
+      "sí"
+     ],
+     [
+      "Boton de encendido / apagado",
+      "sí"
+     ],
+     [
+      "Botones programables",
+      "no"
+     ],
+     [
+      "Peso ajustable",
+      "no"
+     ],
+     [
+      "Superficie adecuada",
+      "superficie plana no reflectante"
+     ],
+     [
+      "Indicadores",
+      "Batería vacía"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Tipo de conexión",
+      "inalámbrica"
+     ],
+     [
+      "Bluetooth",
+      "no"
+     ],
+     [
+      "Versión USB",
+      "2.0"
+     ],
+     [
+      "Tipo de conector",
+      "USB"
+     ],
+     [
+      "Alcance inalámbrico",
+      "10 metros"
+     ],
+     [
+      "Protocolos inalámbricos",
+      "Radiofrecuencia 2,4 GHz"
+     ],
+     [
+      "Receptor USB incluido",
+      "sí"
+     ]
+    ]
+   ],
+   [
+    "Energía",
+    [
+     [
+      "Baterías incluidas",
+      "sí"
+     ],
+     [
+      "Batería recargable",
+      "no"
+     ],
+     [
+      "Número de baterías",
+      "2"
+     ],
+     [
+      "Tipo de batería (AA, AAA, etc.)",
+      "AAA"
+     ],
+     [
+      "Duración de la batería (meses)",
+      "5 meses"
+     ],
+     [
+      "Potencia de transmisión inalámbrica (mW)",
+      "0 mW"
+     ]
+    ]
+   ],
+   [
+    "Compatibilidad",
+    [
+     [
+      "Tipos de dispositivos compatibles",
+      "ordenador personal, portátil"
+     ],
+     [
+      "Plataformas de software compatibles",
+      "Mac OS, Chrome OS, Windows"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p61124": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Nombre del producto",
+      "Silla para juegos COUGAR ARMOUR ELITE"
+     ],
+     [
+      "Soporte de peso",
+      "120 kg (264,55 libras)"
+     ],
+     [
+      "Peso del Producto",
+      "20 kg (44,09 libras)"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p61181": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Dimensiones del respaldo",
+      "83 cm de largo x 51 cm de ancho"
+     ],
+     [
+      "Dimensiones del asiento",
+      "51 cm de ancho x 45.5 cm de profundidad"
+     ],
+     [
+      "Distancia entre reposabrazos",
+      "66 cm"
+     ],
+     [
+      "Altura del asiento (desde el suelo)",
+      "Ajustable entre 48.5 y 54.5 cm"
+     ],
+     [
+      "Diámetro de la base",
+      "71.5 cm"
+     ],
+     [
+      "Material del tapizado",
+      "Tela repelente al agua"
+     ],
+     [
+      "Tipo de espuma",
+      "Espuma moldeada de alta densidad"
+     ],
+     [
+      "Reposabrazos",
+      "Ajustables en 2D (altura y lateralidad)"
+     ],
+     [
+      "Ángulo de reclinación",
+      "90° a 155°"
+     ],
+     [
+      "Soporte lumbar",
+      "Curvado e integrado"
+     ],
+     [
+      "Almohada para cabeza",
+      "Incluida"
+     ],
+     [
+      "Mecanismo de inclinación",
+      "Tipo mariposa"
+     ],
+     [
+      "Pistón hidráulico",
+      "Clase 4"
+     ],
+     [
+      "Base",
+      "Acero de cinco puntas"
+     ],
+     [
+      "Ruedas",
+      "PU de 65 mm"
+     ],
+     [
+      "Estilo del respaldo",
+      "Alto"
+     ],
+     [
+      "Capacidad de carga",
+      "Hasta 125 kg"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p61205": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Nombre del producto",
+      "COUGAR Ranger Elite Gaming Sofa"
+     ],
+     [
+      "Superficie",
+      "Cuero PVC"
+     ],
+     [
+      "Bolsillo lateral de almacenamiento",
+      "Sí"
+     ],
+     [
+      "Capacidad de soporte de peso",
+      "135 kg (297.6 lb)"
+     ],
+     [
+      "Peso del producto",
+      "24.6 kg (54.2 lb)"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p1121": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Características",
+      "Cantidad de núcleos 24\nCantidad de Performance-cores8\nCantidad de Efficient-cores16\nCantidad de subprocesos 32\nFrecuencia turbo máxima 5.8 GHz\nFrecuencia de Intel® Thermal Velocity Boost 5.8 GHz\nFrecuencia de la Tecnología Intel® Turbo Boost Max 3.0 ‡ 5.6 GHz\nFrecuencia turbo máxima del Performance-core 5.4 GHz\nFrecuencia turbo máxima de Efficient-core 4.3 GHz\nFrecuencia base de Performance-core2 GHz\nFrecuencia base de Efficient-core1.5 GHz\nCaché 36 MB Intel® Smart Cache\nCaché L2 total32 MB\nPotencia base del procesador 65 W\nPotencia turbo máxima 219 W"
+     ]
+    ]
+   ],
+   [
+    "Información complementaria",
+    [
+     [
+      "Información complementaria",
+      "Estado Launched\nFecha de lanzamiento Q1'24\nOpciones integradas disponibles No"
+     ],
+     [
+      "Información complementaria",
+      "Tamaño de memoria máximo (depende del tipo de memoria) 192 GB\nTipos de memoria Up to DDR5 5600 MT/s, Up to DDR4 3200 MT/s\nCantidad máxima de canales de memoria 2\nMáximo de ancho de banda de memoria 89.6 GB/s"
+     ]
+    ]
+   ],
+   [
+    "Opciones de expansión",
+    [
+     [
+      "Opciones de expansión",
+      "Revisión de la interfaz de medios directa (DMI)4.0\nCantidad máxima de carriles DMI8\nEscalabilidad1S Only\nRevisión de PCI Express 5.0 and 4.0\nConfiguraciones de PCI Express ‡ Up to 1×16+4, 2×8+4\nCantidad máxima de líneas PCI Express 20"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p34217": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Zócalo AMD AM4",
+      "Listo para procesadores de escritorio Ryzen™ Serie 5000/ Serie 5000 G/ Serie 4000 G/ Serie 3000"
+     ],
+     [
+      "Solución de potencia mejorada",
+      "8+2 etapas de potencia DrMOS, conector ProCool, componentes TUF de grado militar y DIGI+ VRM para máxima durabilidad"
+     ],
+     [
+      "Refrigeración integral",
+      "disipadores de calor VRM, disipador de calor sin ventilador PCH, disipador de calor M.2, encabezados de ventilador híbrido y utilidad Fan Xpert 2+"
+     ],
+     [
+      "Conectividad ultrarrápida: compatibilidad con",
+      "PCIe 4.0 M.2, USB 3.2 Gen 2 Type-A y Type-C ®"
+     ],
+     [
+      "Hecho para juegos en línea",
+      "Wi-Fi 6, Realtek 2.5Gb Ethernet y TUF LANGuard"
+     ],
+     [
+      "Cancelación de ruido AI bidireccional",
+      "reduce el ruido de fondo del micrófono y la salida de audio para una comunicación nítida en juegos o videoconferencias"
+     ]
+    ]
+   ],
+   [
+    "CPU",
+    [
+     [
+      "CPU",
+      "Procesadores de escritorio AMD Ryzen™ Serie 5000/ Serie 5000 G/ Serie 4000 G/ Serie 3000"
+     ]
+    ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Memoria",
+      "4 módulos DIMM, máx. 128 GB, DDR4 4866(OC)/4800(OC)/4600(OC)/4466(OC)/4400(OC)/4333(OC)/4266(OC)/4200(OC)/4133(OC)/4000(OC)/3866(OC)/3733(OC)/3600(OC)/3466(OC)/3400(OC)/3333(OC)/3200/3000/2933/2800/2666/2400/2133, sin búfer Memoria*\nArquitectura de memoria de doble canal"
+     ]
+    ]
+   ],
+   [
+    "Gráficos",
+    [
+     [
+      "Gráficos",
+      "1 puerto de pantalla**\n1 x puerto HDMI® ***"
+     ]
+    ]
+   ],
+   [
+    "Procesadores de escritorio AMD Ryzen™ Serie 5000/ Serie 3000",
+    [
+     [
+      "Procesadores de escritorio AMD Ryzen™ Serie 5000/ Serie 3000",
+      "1 x ranura PCIe 4.0 x16 (admite modo x16)*"
+     ],
+     [
+      "Procesadores de escritorio AMD Ryzen™ Serie 5000/ Serie 3000",
+      "1 x ranura PCIe 3.0 x16 (admite modo x16)*"
+     ],
+     [
+      "Procesadores de escritorio AMD Ryzen™ Serie 5000/ Serie 3000",
+      "Ranura M.2_1 (clave M), tipo 2242/2260/2280 (admite modos PCIe 4.0 x4 y SATA)"
+     ],
+     [
+      "Procesadores de escritorio AMD Ryzen™ Serie 5000/ Serie 3000",
+      "Ranura M.2_1 (clave M), tipo 2242/2260/2280 (admite modos PCIe 3.0 x4 y SATA)"
+     ]
+    ]
+   ],
+   [
+    "Conjunto de chips AMD B550",
+    [
+     [
+      "Conjunto de chips AMD B550",
+      "1 x ranura PCIe 3.0 x16 (admite modo x4)**\n1 ranura PCIe 3.0 x1**"
+     ],
+     [
+      "Conjunto de chips AMD B550",
+      "Ranura M.2_2 (clave M), tipo 2242/2260/2280/22110 (admite modos PCIe 3.0 x4 y SATA)\n4 puertos SATA 6Gb/s\nAdmite RAID 0, 1, 10"
+     ]
+    ]
+   ],
+   [
+    "USB",
+    [
+     [
+      "USB trasero",
+      "8 puertos en total"
+     ],
+     [
+      "USB frontal",
+      "6 puertos en total"
+     ],
+     [
+      "Más",
+      "2 x puertos USB 3.2 Gen 2 (1 x Tipo-A + 1 x USB Tipo-C ® )\n4 puertos USB 3.2 Gen 1 (4 de tipo A)\n2 puertos USB 2.0 (2 de tipo A)\n1 cabezal USB 3.2 Gen 1 compatible con 2 puertos USB 3.2 Gen 1 adicionales\n2 cabezales USB 2.0 admiten 4 puertos USB 2.0 adicionales"
+     ],
+     [
+      "USB",
+      "1 cabezal USB 3.2 Gen 1 compatible con 2 puertos USB 3.2 Gen 1 adicionales\n2 cabezales USB 2.0 admiten 4 puertos USB 2.0 adicionales"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Admite",
+      "detección de jack, multitransmisión, reasignación de jack del panel frontal"
+     ],
+     [
+      "Más",
+      "Admite reproducción de hasta 24 bits/192 kHz"
+     ]
+    ]
+   ],
+   [
+    "Funciones de sonido",
+    [
+     [
+      "Funciones de sonido",
+      "Blindaje de audio\nPuerto de salida S/PDIF óptico trasero\nCondensadores de audio premium\nCapas de PCB de audio dedicadas\nCubierta de audio"
+     ]
+    ]
+   ],
+   [
+    "Puertos de E/S del panel posterior",
+    [
+     [
+      "Puertos de E/S del panel posterior",
+      "2 x puertos USB 3.2 Gen 2 (1 x Tipo-A + 1 x USB Tipo-C ® )\n4 puertos USB 3.2 Gen 1 (4 de tipo A, un puerto se puede cambiar a USB BIOS FlashBack™)\n2 puertos USB 2.0 (2 de tipo A)\n1 puerto de visualización\n1 x puerto HDMI®\n1 módulo wifi.\n1 puerto Ethernet Realtek de 2,5 Gb\n5 conectores de audio\n1 puerto de salida S/PDIF óptico\n1 botón BIOS FlashBack™\n1 puerto combinado de teclado/ratón PS/2"
+     ]
+    ]
+   ],
+   [
+    "Relacionado con el ventilador y la refrigeración",
+    [
+     [
+      "Relacionado con el ventilador y la refrigeración",
+      "1 cabezal de ventilador de CPU de 4 pines\n1 cabezal de ventilador OPT de CPU de 4 pines\n2 cabezales de ventilador de chasis de 4 pines"
+     ]
+    ]
+   ],
+   [
+    "Relacionado con el poder",
+    [
+     [
+      "Relacionado con el poder",
+      "1 conector de alimentación principal de 24 pines\n1 conector de alimentación de 8 pines +12 V"
+     ]
+    ]
+   ],
+   [
+    "Relacionado con el almacenamiento",
+    [
+     [
+      "Relacionado con el almacenamiento",
+      "2 x ranuras M.2 (Clave M)\n4 puertos SATA 6Gb/s"
+     ]
+    ]
+   ],
+   [
+    "Misceláneas",
+    [
+     [
+      "Misceláneas",
+      "1 encabezado direccionable Gen 2\n2 encabezados AURA RGB\n1 encabezado CMOS transparente\n1 encabezado de puerto COM\n1 encabezado de audio del panel frontal (AAFP)\n1 cabezal de altavoz.\n1 cabezal SPI TPM (14-1 pines)\n1 cabezal de panel de sistema de 10-1 pines"
+     ]
+    ]
+   ],
+   [
+    "PROTECCIÓN ASUS TUF",
+    [
+     [
+      "PROTECCIÓN ASUS TUF",
+      "DIGI+ VRM (diseño de energía digital con DrMOS)\nProtección mejorada contra sobrecorriente DRAM\nGuardias ESD\nTUF LANGuard\nProteccion al sobrevoltaje\nRanura segura\nE/S posterior de acero inoxidable"
+     ]
+    ]
+   ],
+   [
+    "Diseño Q de ASUS",
+    [
+     [
+      "Diseño Q de ASUS",
+      "Q-DIMM\nQ-LED (CPU [rojo], DRAM [amarillo], VGA [blanco], Dispositivo de arranque [amarillo verde])\nRanura Q"
+     ]
+    ]
+   ],
+   [
+    "Solución térmica ASUS",
+    [
+     [
+      "Solución térmica ASUS",
+      "Disipador de calor M.2\nDiseño de disipador de calor VRM"
+     ]
+    ]
+   ],
+   [
+    "ASUS EZ DIY",
+    [
+     [
+      "ASUS EZ DIY",
+      "Botón BIOS FlashBack™\nBIOS FlashBack™ LED\nProCool"
+     ]
+    ]
+   ],
+   [
+    "Sincronización de AURA",
+    [
+     [
+      "Sincronización de AURA",
+      "Cabeceras AURA RGB\nCabecera Gen 2 direccionable"
+     ]
+    ]
+   ],
+   [
+    "Funciones de software",
+    [
+     [
+      "Funciones de software",
+      "Software exclusivo de ASUS\nCaja de armería\nCreador de auras\nSincronización de aura\nCancelación de ruido AI bidireccional\nPaquete de IA 3\nUtilidad de rendimiento y ahorro de energía\nTurboV EVO\nEPU\nVRM DIGI+\nFan Experto 2+\nActualización EZ\nTUF GAMING CPU-Z\nCargador de IA\nDaemon Tools\nAuriculares DTS personalizados para juegos\nSoftware antivirus Norton (versión de prueba gratuita)\nWinRAR\nBIOS UEFI\nASUS EZ DIY\n-ASUS CrashFree BIOS 3\n-ASUS EZ Flash 3\nModo ASUS UEFI BIOS EZ"
+     ]
+    ]
+   ],
+   [
+    "Factor de forma",
+    [
+     [
+      "Factor de forma",
+      "microATX\n24,4 cm x 24,4 cm"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p34327": {
+  "secciones": [
+   [
+    "Procesador y Chipset",
+    [
+     [
+      "Socket",
+      "AMD AM5"
+     ],
+     [
+      "Compatibilidad",
+      "AMD Ryzen™ 9000, 8000 y 7000 Series Desktop Processors"
+     ],
+     [
+      "Chipset",
+      "AMD B850"
+     ]
+    ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Velocidades soportadas",
+      "hasta 8000+ MT/s (OC)"
+     ],
+     [
+      "Más",
+      "4 × DIMM DDR5, hasta 256 GB\nArquitectura de doble canal\nCompatible con AMD EXPO™ y ASUS Enhanced Memory Profile (AEMP)\nSoporte ECC y Non-ECC (Un-buffered DIMM)\nDDR5 con función On-Die ECC"
+     ]
+    ]
+   ],
+   [
+    "Gráficos",
+    [
+     [
+      "Gráficos",
+      "2 × DisplayPort 1.4 (hasta 8K@30Hz)\n1 × HDMI 2.1 (hasta 4K@60Hz)\nEspecificaciones gráficas dependientes del CPU"
+     ]
+    ]
+   ],
+   [
+    "Ranuras de Expansión",
+    [
+     [
+      "Ryzen™ 9000 & 7000",
+      "1 × PCIe 5.0 x16 (modo x16)"
+     ],
+     [
+      "Ryzen™ 8000",
+      "1 × PCIe 4.0 x16 (modo x8/x4)"
+     ],
+     [
+      "Chipset B850",
+      "1 × PCIe 4.0 x16 (modo x1)"
+     ]
+    ]
+   ],
+   [
+    "Almacenamiento",
+    [
+     [
+      "3 × M.2 (Key M)",
+      "M.2_1: PCIe 5.0 x4 (2280)\nM.2_2: PCIe 4.0 x4 (2280)\nM.2_3: PCIe 4.0 x4 (2242/2260/2280)"
+     ],
+     [
+      "Más",
+      "4 × SATA 6 Gb/s\nRAIDXpert2"
+     ],
+     [
+      "Ryzen™ 9000",
+      "RAID 0/1/5/10"
+     ],
+     [
+      "Ryzen™ 8000",
+      "RAID 0/1"
+     ],
+     [
+      "Ryzen™ 7000",
+      "RAID 0/1/10"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Ethernet",
+      "Realtek 2.5 Gb con ASUS LANGuard"
+     ],
+     [
+      "Wireless",
+      "Wi-Fi 6E (2×2, bandas 2.4/5/6 GHz)"
+     ],
+     [
+      "Bluetooth",
+      "v5.3"
+     ]
+    ]
+   ],
+   [
+    "Puertos USB",
+    [
+     [
+      "Traseros (8)",
+      "2 × USB 10Gbps (Type-A)\n2 × USB 5Gbps (Type-A)\n4 × USB 2.0 (Type-A)"
+     ],
+     [
+      "Frontales (7)",
+      "1 × USB 5Gbps (Type-C®)\n1 × USB 5Gbps header (2 puertos adicionales)\n2 × USB 2.0 headers (4 puertos adicionales)"
+     ],
+     [
+      "Power Delivery",
+      "hasta 5V/3A"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Funciones",
+      "Jack-detection, multi-streaming, jack-retasking"
+     ],
+     [
+      "Características",
+      "blindaje de audio, condensadores premium, capas dedicadas PCB"
+     ],
+     [
+      "Más",
+      "Realtek 7.1 Surround HD Audio CODEC\nSoporte hasta 24-bit/192 kHz"
+     ]
+    ]
+   ],
+   [
+    "Panel Trasero",
+    [
+     [
+      "Panel Trasero",
+      "2 × USB 10Gbps (Type-A)\n2 × USB 5Gbps (Type-A)\n4 × USB 2.0 (Type-A)\n2 × DisplayPort\n1 × HDMI\n1 × Ethernet 2.5 Gb\n1 × Módulo Wi-Fi\n3 × jacks de audio\n1 × botón BIOS FlashBack™"
+     ]
+    ]
+   ],
+   [
+    "Conectores Internos",
+    [
+     [
+      "Refrigeración",
+      "1 × CPU Fan, 1 × CPU OPT, 1 × AIO Pump, 3 × Chassis Fan"
+     ],
+     [
+      "Alimentación",
+      "1 × 24-pin ATX, 1 × 8-pin CPU, 1 × 4-pin CPU"
+     ],
+     [
+      "Almacenamiento",
+      "3 × M.2, 4 × SATA"
+     ],
+     [
+      "Otros",
+      "headers USB, RGB Gen 2, Clear CMOS, Intrusión chasis, TPM, Audio frontal, S/PDIF"
+     ]
+    ]
+   ],
+   [
+    "Características Especiales",
+    [
+     [
+      "Protección ASUS 5X PROTECTION III",
+      "DIGI+ VRM, LANGuard, SafeSlot, acero inoxidable en I/O"
+     ],
+     [
+      "Q-Design",
+      "Q-Antenna, Q-Dashboard, Q-DIMM, Q-LED Core, Q-Slot"
+     ],
+     [
+      "Refrigeración",
+      "disipadores VRM y M.2"
+     ],
+     [
+      "DIY",
+      "BIOS FlashBack™, pre-shield I/O, SafeSlot"
+     ],
+     [
+      "Aura Sync",
+      "headers RGB Gen 2"
+     ]
+    ]
+   ],
+   [
+    "Software",
+    [
+     [
+      "Software",
+      "Armoury Crate (Aura Creator, Aura Sync, Fan Xpert 2+)\nASUS AI Advisor, Driver Hub, GlideX, TurboV Core\nASUS CPU-Z\nNorton 360 Deluxe (60 días), WinRAR (40 días)"
+     ]
+    ]
+   ],
+   [
+    "BIOS",
+    [
+     [
+      "Funciones",
+      "CrashFree BIOS 3, EZ Flash 3, EZ Mode, MyHotkey"
+     ],
+     [
+      "Más",
+      "256 Mb Flash ROM, UEFI AMI BIOS"
+     ]
+    ]
+   ],
+   [
+    "Sistema Operativo",
+    [
+     [
+      "Sistema Operativo",
+      "Windows® 11 y Windows® 10 (64-bit)"
+     ]
+    ]
+   ],
+   [
+    "Formato",
+    [
+     [
+      "Dimensiones",
+      "24.4 × 24.4 cm (9.6″ × 9.6″)"
+     ],
+     [
+      "Más",
+      "Micro-ATX (mATX)"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "2 × cables SATA",
+   "1 × antena WiFi Q-Antenna",
+   "Paquete de gomas y tornillos para M.2",
+   "Guía rápida"
+  ]
+ },
+ "p34328": {
+  "secciones": [
+   [
+    "Procesador y Chipset",
+    [
+     [
+      "Socket",
+      "AMD AM5"
+     ],
+     [
+      "Compatibilidad",
+      "AMD Ryzen™ 9000, 8000 y 7000 Series Desktop Processors"
+     ],
+     [
+      "Chipset",
+      "AMD B850"
+     ]
+    ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Velocidades soportadas",
+      "hasta 8000+ MT/s (OC)"
+     ],
+     [
+      "Más",
+      "4 × DIMM DDR5, hasta 256 GB\nArquitectura de doble canal\nCompatible con AMD EXPO™ y ASUS Enhanced Memory Profile (AEMP)\nSoporte ECC y Non-ECC (Un-buffered DIMM)\nDDR5 con función On-Die ECC"
+     ]
+    ]
+   ],
+   [
+    "Gráficos",
+    [
+     [
+      "Gráficos",
+      "1 × DisplayPort 1.4 (hasta 8K@30Hz)\n1 × HDMI 2.1 (hasta 4K@60Hz)\nEspecificaciones gráficas dependientes del CPU"
+     ]
+    ]
+   ],
+   [
+    "Ranuras de Expansión",
+    [
+     [
+      "Ryzen™ 9000 & 7000",
+      "1 × PCIe 5.0 x16 (modo x16)"
+     ],
+     [
+      "Ryzen™ 8000",
+      "1 × PCIe 4.0 x16 (modo x8/x4)"
+     ],
+     [
+      "Chipset B850",
+      "1 × PCIe 4.0 x16 (modo x1) + 1 × PCIe 4.0 x1"
+     ]
+    ]
+   ],
+   [
+    "Almacenamiento",
+    [
+     [
+      "3 × M.2 (Key M)",
+      "M.2_1: PCIe 5.0 x4 (2280)\nM.2_2: PCIe 4.0 x4 (2280)\nM.2_3: PCIe 4.0 x4 (2242/2260/2280/22110)"
+     ],
+     [
+      "Más",
+      "4 × SATA 6 Gb/s\nRAIDXpert2"
+     ],
+     [
+      "Ryzen™ 9000",
+      "RAID 0/1/5/10"
+     ],
+     [
+      "Ryzen™ 8000",
+      "RAID 0/1"
+     ],
+     [
+      "Ryzen™ 7000",
+      "RAID 0/1/10"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Ethernet",
+      "Realtek 2.5 Gb con TUF LANGuard"
+     ],
+     [
+      "Wireless",
+      "Wi-Fi 6E (2×2, bandas 2.4/5/6 GHz)"
+     ],
+     [
+      "Bluetooth",
+      "v5.3"
+     ]
+    ]
+   ],
+   [
+    "Puertos USB",
+    [
+     [
+      "Traseros (8)",
+      "2 × USB 10Gbps (1 × Type-A + 1 × Type-C®)\n3 × USB 5Gbps (Type-A)\n3 × USB 2.0 (Type-A)"
+     ],
+     [
+      "Frontales (7)",
+      "1 × USB 20Gbps (Type-C®)\n1 × USB 5Gbps header (2 puertos adicionales)\n2 × USB 2.0 headers (4 puertos adicionales)"
+     ],
+     [
+      "Power Delivery",
+      "hasta 5V/3A"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Funciones",
+      "Jack-detection, multi-streaming, jack-retasking"
+     ],
+     [
+      "Características",
+      "blindaje de audio, condensadores premium, capas dedicadas PCB, cubierta de audio"
+     ],
+     [
+      "Más",
+      "Realtek 7.1 Surround HD Audio CODEC\nSoporte hasta 24-bit/192 kHz"
+     ]
+    ]
+   ],
+   [
+    "Panel Trasero",
+    [
+     [
+      "Panel Trasero",
+      "2 × USB 10Gbps (Type-A + Type-C®)\n3 × USB 5Gbps (Type-A)\n3 × USB 2.0 (Type-A)\n1 × DisplayPort\n1 × HDMI\n1 × Ethernet 2.5 Gb\n1 × Módulo Wi-Fi\n3 × jacks de audio\n1 × botón BIOS FlashBack™"
+     ]
+    ]
+   ],
+   [
+    "Conectores Internos",
+    [
+     [
+      "Refrigeración",
+      "1 × CPU Fan, 1 × CPU OPT, 1 × AIO Pump, 4 × Chassis Fan"
+     ],
+     [
+      "Alimentación",
+      "1 × 24-pin ATX, 1 × 8-pin CPU, 1 × 4-pin CPU"
+     ],
+     [
+      "Almacenamiento",
+      "3 × M.2, 4 × SATA"
+     ],
+     [
+      "Otros",
+      "headers USB, RGB Gen 2, Clear CMOS, Intrusión chasis, Thunderbolt™, Audio frontal"
+     ]
+    ]
+   ],
+   [
+    "Características Especiales",
+    [
+     [
+      "Protección TUF",
+      "DIGI+ VRM con DrMOS, ESD Guards, LANGuard, SafeSlot, acero inoxidable en I/O"
+     ],
+     [
+      "Q-Design",
+      "M.2 Q-Latch, PCIe Slot Q-Release, Q-Antenna, Q-DIMM, Q-LED, pre-shield I/O"
+     ],
+     [
+      "Refrigeración",
+      "disipadores VRM y M.2 flexibles"
+     ],
+     [
+      "DIY",
+      "BIOS FlashBack™, ProCool, SafeDIMM"
+     ],
+     [
+      "Aura Sync",
+      "headers RGB Gen 2"
+     ]
+    ]
+   ],
+   [
+    "Software",
+    [
+     [
+      "Software",
+      "Armoury Crate (Aura Creator, Aura Sync, Fan Xpert 4, ahorro de energía)\nASUS AI Advisor, DriverHub, GlideX, TurboV Core\nTUF GAMING CPU-Z, DTS Audio Processing\nAdobe Creative Cloud (prueba), Norton 360 for Gamers (60 días), WinRAR (40 días)"
+     ]
+    ]
+   ],
+   [
+    "BIOS",
+    [
+     [
+      "Funciones",
+      "CrashFree BIOS 3, EZ Flash 3, EZ Mode, MyHotkey"
+     ],
+     [
+      "Más",
+      "256 Mb Flash ROM, UEFI AMI BIOS"
+     ]
+    ]
+   ],
+   [
+    "Sistema Operativo",
+    [
+     [
+      "Sistema Operativo",
+      "Windows 11 y Windows 10 (64-bit)"
+     ]
+    ]
+   ],
+   [
+    "Formato",
+    [
+     [
+      "Dimensiones",
+      "30.5 × 24.4 cm (12″ × 9.6″)"
+     ],
+     [
+      "Más",
+      "ATX"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "2 × cables SATA",
+   "1 × antena WiFi Q-Antenna",
+   "1 × sticker TUF Gaming",
+   "Paquete de gomas y tornillos para M.2",
+   "Guía rápida"
+  ]
+ },
+ "p34282": {
+  "secciones": [
+   [
+    "CPU",
+    [
+     [
+      "Consulte https",
+      "//www.asus.com/support/download-center/ para ver la lista de CPU compatibles."
+     ],
+     [
+      "Más",
+      "AMD Socket AM5 para procesadores de escritorio AMD Ryzen ™ series 9000, 8000 y 7000*"
+     ]
+    ]
+   ],
+   [
+    "Gráficos",
+    [
+     [
+      "Gráficos",
+      "1 puerto HDMI ™\n** 2 puertos USB4 ® (40 Gbps) que admiten salidas de pantalla USB Type-C ® ***\nLas especificaciones gráficas pueden variar entre los tipos de CPU. Consulta las especificaciones de CPU AMD.\n** Admite 4K a 60 Hz como se especifica en HDMI 2.1.\n*** Admite un máximo de 4K a 60 Hz como se especifica en DisplayPort 1.4a.\n*** La compatibilidad con la resolución VGA depende de la resolución de los procesadores o las tarjetas gráficas."
+     ]
+    ]
+   ],
+   [
+    "Procesadores de escritorio AMD Ryzen ™ serie 9000 y 7000*",
+    [
+     [
+      "Procesadores de escritorio AMD Ryzen ™ serie 9000 y 7000*",
+      "1 ranura PCIe 5.0 x16 (compatible con el modo x16) Procesadores de escritorio"
+     ]
+    ]
+   ],
+   [
+    "AMD Ryzen ™ serie 8000",
+    [
+     [
+      "AMD Ryzen ™ serie 8000",
+      "1 ranura PCIe 4.0 x16 (compatible con el modo x8/x4)**"
+     ]
+    ]
+   ],
+   [
+    "Almacenamiento",
+    [
+     [
+      "Procesadores Ryzen ™ serie 9000",
+      "RAID 0/1/5/10 Procesadores"
+     ],
+     [
+      "Ryzen ™ serie 8000",
+      "RAID 0/1 Procesadores"
+     ],
+     [
+      "Ryzen ™ serie 7000",
+      "RAID 0/1/10"
+     ],
+     [
+      "Procesadores Ryzen ™ serie 9000",
+      "RAID 0/1/5/10 Procesadores"
+     ],
+     [
+      "Ryzen ™ serie 8000",
+      "RAID 0/1 Procesadores"
+     ],
+     [
+      "Ryzen ™ serie 7000",
+      "RAID 0/1/10"
+     ]
+    ]
+   ],
+   [
+    "Ethernet",
+    [
+     [
+      "Ethernet",
+      "1 x\nASUS LANGuard Ethernet Realtek de 2,5 Gb"
+     ]
+    ]
+   ],
+   [
+    "USB trasero (10 puertos en total)",
+    [
+     [
+      "USB trasero (10 puertos en total)",
+      "2 puertos USB4 ® (40 Gbps) (2 x USB Type-C ® )\n1 puerto USB 10 Gbps (1 x Type-A)\n3 puertos USB 5 Gbps (3 x Type-A)\n4 puertos USB 2.0 (4 x Type-A)"
+     ]
+    ]
+   ],
+   [
+    "USB frontal (7 puertos en total)",
+    [
+     [
+      "USB frontal (7 puertos en total)",
+      "1 conector USB 10 Gbps (compatible con USB Type-C ® )\n1 cabezal USB 5 Gbps que admite 2 puertos USB 5 Gbps adicionales\n2 cabezales USB 2.0 que admiten 4 puertos USB 2.0 adicionales\nSalida de suministro de energía USB Type-C ® : máx. 5 V/3 A"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Admite",
+      "detección de conectores, transmisión múltiple, reasignación de conectores del panel frontal"
+     ],
+     [
+      "Más",
+      "Admite reproducción de hasta 24 bits/192 kHz"
+     ]
+    ]
+   ],
+   [
+    "Características de audio",
+    [
+     [
+      "Características de audio",
+      "Blindaje de audio\nCapacitores de audio premium\nCapas de PCB de audio dedicadas"
+     ],
+     [
+      "Características de audio",
+      "Se requiere un chasis con un módulo de audio HD en el panel frontal para admitir la salida de audio con sonido envolvente 7.1."
+     ]
+    ]
+   ],
+   [
+    "Puertos de E/S del panel posterior",
+    [
+     [
+      "Puertos de E/S del panel posterior",
+      "2 puertos USB4 ® (40 Gbps) (2 puertos USB Type-C ® )\n1 puerto USB 10 Gbps (1 puerto Type-A)\n3 puertos USB 5 Gbps (3 puertos Type-A)\n4 puertos USB 2.0 (4 puertos Type-A)\n1 puerto HDMI ™\n1 módulo Wi-Fi\n1 puerto Ethernet Realtek de 2,5 Gb\n3 conectores de audio\n1 botón BIOS FlashBack ™"
+     ]
+    ]
+   ],
+   [
+    "Relacionado con ventiladores y refrigeración",
+    [
+     [
+      "Relacionado con ventiladores y refrigeración",
+      "1 x encabezado de ventilador de CPU de 4 pines\n1 x encabezado de ventilador OPT de CPU de 4 pines\n1 x encabezado de bomba AIO de 4 pines\n4 x encabezados de ventilador de chasis de 4 pines"
+     ]
+    ]
+   ],
+   [
+    "Relacionado con la alimentación",
+    [
+     [
+      "Relacionado con la alimentación",
+      "1 x conector de alimentación principal de 24 pines\n2 x conectores de alimentación de CPU de +12 V de 8 pines"
+     ]
+    ]
+   ],
+   [
+    "Relacionado con el almacenamiento",
+    [
+     [
+      "Relacionado con el almacenamiento",
+      "4 x ranuras M.2 (clave M)\n2 x puertos SATA de 6 Gb/s"
+     ]
+    ]
+   ],
+   [
+    "USB",
+    [
+     [
+      "USB",
+      "1 x conector USB de 10 Gbps (compatible con USB Type-C ® )\n1 x encabezado USB de 5 Gbps admite 2 puertos USB de 5 Gbps adicionales\n2 x encabezados USB 2.0 admiten 4 puertos USB 2.0 adicionales"
+     ]
+    ]
+   ],
+   [
+    "Varios",
+    [
+     [
+      "Varios",
+      "3 x encabezados direccionables Gen 2\n1 x encabezado Clear CMOS\n1 x encabezado de puerto COM\n1 x encabezado de audio del panel frontal (F_AUDIO)\n1 x encabezado de salida S/PDIF\n1 x encabezado SPI TPM (14-1 pin)\n1 x encabezado del panel del sistema de 10-1 pin"
+     ]
+    ]
+   ],
+   [
+    "Características especiales",
+    [
+     [
+      "Características especiales",
+      "ASUS 5X PROTECTION III\nDIGI+ VRM (- Diseño de alimentación digital con DrMOS)\nLANGuard\nProtección contra sobretensión\nSafeSlot\nE/S traseras de acero inoxidable\nASUS Q-Design\n2 Q-Latch\nRanura PCIe Q-Release\nQ-Antenna\nQ-Dashboard\nQ-DIMM\nNúcleo Q-LED\nQ-Slot\nASUS Thermal Solution\nDisipador de calor M.2 flexible\nDiseño de disipador de calor VRM\nASUS EZ DIY – Botón\nBIOS FlashBack ™ – LED\nBIOS FlashBack ™\nProCool\nProtector de E/S premontado\nSafeSlot\nAura Sync\nCabezales Gen 2 direccionables"
+     ]
+    ]
+   ],
+   [
+    "Características del software",
+    [
+     [
+      "Características del software",
+      "ASUS Exclusive Software\nArmoury Crate\nAura Creator\nAura Sync\nFan Xpert 4 (con AI Cooling II)\nAhorro de energía\nASUS DriverHub\nASUS GlideX\nTurboV Core\nASUS CPU-Z\nNorton 360 Deluxe (prueba gratuita de 60 días)\nWinRAR (prueba gratuita de 40 días)\nUEFI BIOS\nASUS EZ DIY\nASUS CrashFree BIOS 3\nASUS EZ Flash 3\nModo EZ de ASUS UEFI BIOS\nASUS MyHotkey"
+     ]
+    ]
+   ],
+   [
+    "Factor de forma",
+    [
+     [
+      "Factor de forma",
+      "Factor de forma ATX\n12 pulgadas x 9,6 pulgadas (30,5 cm x 24,4 cm)"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p34280": {
+  "secciones": [
+   [
+    "CPU",
+    [
+     [
+      "Consulte https",
+      "//www.asus.com/support/download-center/ para ver la lista de CPU compatibles."
+     ],
+     [
+      "Más",
+      "AMD Socket AM5 para procesadores de escritorio AMD Ryzen™ series 9000, 8000 y 7000*"
+     ]
+    ]
+   ],
+   [
+    "Gráficos",
+    [
+     [
+      "Gráficos",
+      "1 puerto HDMI™**\n2 puertos USB4 ® (40 Gbps) que admiten salidas de pantalla USB Type-C ® ***\nLas especificaciones gráficas pueden variar entre los tipos de CPU. Consulta las especificaciones de CPU AMD.\n** Admite un máximo de 4K a 60 Hz, como se especifica en HDMI 2.1.\n*** Admite un máximo de 4K a 60 Hz, como se especifica en DisplayPort 1.4a\n**** La compatibilidad con la resolución VGA depende de la resolución de los procesadores o las tarjetas gráficas."
+     ]
+    ]
+   ],
+   [
+    "Procesadores de escritorio AMD Ryzen™ serie 9000 y 7000*",
+    [
+     [
+      "Procesadores de escritorio AMD Ryzen™ serie 9000 y 7000*",
+      "1 ranura PCIe 5.0 x16 (compatible con modo x16)"
+     ],
+     [
+      "Procesadores de escritorio AMD Ryzen™ serie 9000 y 7000*",
+      "Ranura M.2_1 (clave M), tipo 2242/2260/2280 (compatible con el modo PCIe 5.0 x4) Ranura M.2_2 (clave M), tipo 2242/2260/2280 (compatible con el modo PCIe 5.0 x4)**\nRanura M.2_3 (clave M), tipo 2242/2260/2280/22110 (compatible con el modo PCIe 5.0 x4)**"
+     ]
+    ]
+   ],
+   [
+    "Procesadores de escritorio AMD Ryzen™ serie 8000*",
+    [
+     [
+      "Procesadores de escritorio AMD Ryzen™ serie 8000*",
+      "1 ranura PCIe 4.0 x16 (compatible con modo x8/x4)**"
+     ],
+     [
+      "Procesadores de escritorio AMD Ryzen™ serie 8000*",
+      "Ranura M.2_1 (clave M), tipo 2242/2260/2280 (compatible con el modo PCIe 4.0 x4)\nRanura M.2_2 (clave M), tipo 2242/2260/2280 (no compatible)***\nRanura M.2_3 (clave M), tipo 2242/2260/2280/22110 (no compatible)***"
+     ]
+    ]
+   ],
+   [
+    "Chipset AMD X870E",
+    [
+     [
+      "Chipset AMD X870E",
+      "Ranura M.2_4 (clave M), tipo 2280 (compatible con el modo PCIe 4.0 x4)\nRanura M.2_5 (clave M), tipo 2280 (compatible con el modo PCIe 4.0 x4)\n4 puertos SATA de 6 Gb/s\n*La tecnología AMD RAIDXpert2 admite PCIe RAID 0/1/5/10 y SATA RAID 0/1/5/10. La función RAID 5 solo es compatible con las CPU AMD Ryzen™ serie 9000.\n** Las ranuras M.2_2 y M.2_3 comparten el ancho de banda con PCIEX16(G5). Cuando M.2_2 y M.2_3 están ocupados con dispositivos SSD, PCIEX16(G5) solo ejecutará x8.\n*** M.2_2 y M.2_3 se deshabilitarán cuando se utilicen procesadores de escritorio AMD Ryzen™ serie 8000."
+     ]
+    ]
+   ],
+   [
+    "Ethernet",
+    [
+     [
+      "Ethernet",
+      "1 x\nASUS LANGuard Ethernet Realtek de 5 Gb"
+     ]
+    ]
+   ],
+   [
+    "USB trasero (13 puertos en total)",
+    [
+     [
+      "USB trasero (13 puertos en total)",
+      "2 puertos USB4 ® (40 Gbps) (2 puertos USB Type-C ® )\n1 puerto USB 20 Gbps (1 puerto USB Type-C ® con carga rápida PD de hasta 30 W)**\n10 puertos USB 10 Gbps (9 puertos Type-A + 1 puerto USB Type-C ® )"
+     ]
+    ]
+   ],
+   [
+    "USB frontal (11 puertos en total)",
+    [
+     [
+      "USB frontal (11 puertos en total)",
+      "1 conector USB 20 Gbps (compatible con USB Type-C ® )\n2 conectores USB 5 Gbps que admiten 4 puertos USB 5 Gbps adicionales\n3 conectores USB 2.0 que admiten 6 puertos USB 2.0 adicionales\nSalida de suministro de energía USB Type-C ® : 5 V/3 A\n** Salida de suministro de energía USB Type-C ® : 5 V/9 V máx. 3 A, 12 V máx. 2,5 A, 15 V máx. 2,0 A"
+     ]
+    ]
+   ],
+   [
+    "Puertos de E/S del panel posterior",
+    [
+     [
+      "Puertos de E/S del panel posterior",
+      "2 puertos USB4 ® (40 Gbps) (2 puertos USB Type-C ® )\n1 puerto USB 20 Gbps (1 puerto USB Type-C ® con carga rápida PD de hasta 30 W)\n10 puertos USB 10 Gbps (9 puertos Type-A + 1 puerto USB Type-C ® )\n1 puerto HDMI ™\n1 módulo Wi-Fi\n1 Ethernet Realtek de 5 Gb\n2 conectores de audio chapados en oro\n1 puerto de salida óptica S/PDIF\n1 botón BIOS FlashBack™\n1 botón Clear CMOS"
+     ]
+    ]
+   ],
+   [
+    "Relacionado con ventiladores y refrigeración",
+    [
+     [
+      "Relacionado con ventiladores y refrigeración",
+      "1 x conector de ventilador de CPU de 4 pines\n1 x conector de ventilador OPT de CPU de 4 pines\n1 x conector de bomba AIO de 4 pines\n5 x conectores de ventilador de chasis de 4 pines"
+     ]
+    ]
+   ],
+   [
+    "Relacionado con la alimentación",
+    [
+     [
+      "Relacionado con la alimentación",
+      "1 x conector de alimentación principal de 24 pines\n2 x conectores de alimentación de CPU de +12 V de 8 pines\nRelacionado con el almacenamiento\n5 x ranuras M.2 (Key M)\n4 x puertos SATA de 6 Gb/s"
+     ]
+    ]
+   ],
+   [
+    "USB",
+    [
+     [
+      "USB",
+      "1 x conector USB de 20 Gbps (compatible con USB Type-C ® )\n2 x conectores USB de 5 Gbps que admiten 4 puertos USB de 5 Gbps adicionales\n3 x conectores USB 2.0 que admiten 6 puertos USB 2.0 adicionales"
+     ]
+    ]
+   ],
+   [
+    "Varios",
+    [
+     [
+      "Varios",
+      "3 x conectores direccionables Gen 2\n1 x puente de sobretensión de CPU\n1 x botón FlexKey\n1 x conector de audio del panel frontal (F_AUDIO)\n1 x botón de inicio\n1 x conector del panel del sistema de 10-1 pines\n1 x conector del sensor térmico"
+     ]
+    ]
+   ],
+   [
+    "Características especiales",
+    [
+     [
+      "Características especiales",
+      "Extreme Engine Digi+\nCapacitores metálicos negros 5K\nASUS Q-Design\n2 Q-Latch\n2 Q-Release\n2 Q-Slide\nRanura PCIe Q-Release Slim (con PCIe SafeSlot)\nQ-Antenna\nQ-Code\nQ-Dashboard\nQ-DIMM\nQ-LED (CPU [rojo], DRAM [amarillo], VGA [blanco], Dispositivo de arranque [amarillo verde])\nQ-Slot\nASUS Thermal Solution\nDisipadores térmicos M.2\nPlaca posterior de disipador térmico M.2\nDiseño de disipador térmico VRM\nASUS EZ DIY\nBotón BIOS FlashBack™\nLED BIOS FlashBack™\nBotón Clear CMOS\nProCool II\nProtector de E/S premontado\nSafeSlot\nSafeDIMM\nAura Sync\nCabezales Gen 2 direccionables"
+     ]
+    ]
+   ],
+   [
+    "Características del software",
+    [
+     [
+      "Características del software",
+      "Software exclusivo de ROG\nROG CPU-Z\nDolby Atmos\nSoftware exclusivo de ASUS\nArmoury Crate\nAIDA64 Extreme (prueba gratuita de 60 días)\nAura Creator\nAura Sync\nFan Xpert 4 (con AI Cooling II)\nGameFirst\nHWiNFO\nAhorro de energía\nASUS Driver Hub\nASUS GlideX\nTurboV Core\nUSB Wattage Watcher\nAdobe Creative Cloud (prueba gratuita)\nNorton 360 for Gamers (prueba gratuita de 60 días)\nWinRAR (prueba gratuita de 40 días) Guía de overclocking de IA\nen UEFI BIOS ASUS EZ DIY – ASUS CrashFree BIOS 3 – ASUS EZ Flash 3 – Modo EZ de ASUS UEFI BIOS – ASUS MyHotkey Dynamic OC Switcher FlexKey"
+     ]
+    ]
+   ],
+   [
+    "Factor de forma",
+    [
+     [
+      "Factor de forma",
+      "Factor de forma ATX\n12 pulgadas x 9,6 pulgadas (30,5 cm x 24,4 cm)"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p34340": {
+  "secciones": [
+   [
+    "AMD Socket AM5, soporte para",
+    [
+     [
+      "AMD Socket AM5, soporte para",
+      "procesadores AMD Ryzen™ serie 9000/\nprocesadores AMD Ryzen™ serie 8000/\nprocesadores AMD Ryzen™ serie 7000"
+     ]
+    ]
+   ],
+   [
+    "Conjunto de chips",
+    [
+     [
+      "Conjunto de chips",
+      "AMD X870E"
+     ]
+    ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Memoria",
+      "Soporte para módulos de memoria DDR5 8200(OC)/8000(OC)/7800(OC)/7600(OC)/7200(OC)/7000(OC)/6800(OC)/6666(OC)/6600(OC)/6400(OC)/6200(OC)/6000(OC)/5600(OC)/5200/4800/4400 MT/s\n4 zócalos DIMM DDR5 que admiten hasta 256 GB (capacidad de DIMM individual de 64 GB) de memoria del sistema\nArquitectura de memoria de doble canal\nSoporte para módulos de memoria DIMM sin búfer 1Rx8/2Rx8/1Rx16 no ECC\nSoporte para módulos de memoria AMD EXtended Profiles for Overclocking (AMD EXPO™) y Extreme Memory Profile (XMP)"
+     ]
+    ]
+   ],
+   [
+    "Gráficos Integrados",
+    [
+     [
+      "Gráficos Integrados",
+      "Procesador de gráficos integrado con soporte para gráficos AMD Radeon™ + controlador ASMedia USB4®: – 2 puertos USB4® USB Type-C®, compatibles con salidas de video USB4 y DisplayPort y una resolución máxima de 3840 x 2160 a 240 Hz\nProcesador gráfico integrado con compatibilidad con gráficos AMD Radeon™: – 1 puerto HDMI, que admite una resolución máxima de 4096 x 2160 a 60 Hz – 1 puerto HDMI frontal, compatible con una resolución máxima de 1920 x 1080 a 30 Hz"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Audio",
+      "Códec Realtek® ALC1220\nAudio de alta definición de 2/4/5.1/7.1 canales\nSoporte para salida S/PDIF"
+     ]
+    ]
+   ],
+   [
+    "Módulo de comunicación inalámbrica",
+    [
+     [
+      "Módulo de comunicación inalámbrica",
+      "MediaTek Wi-Fi 7 MT7925 (PCB rev. 1.0) – WIFI a, b, g, n, ac, ax, compatible con bandas de frecuencia portadora de 2,4/5/6 GHz – BLUETOOTH 5.4 – Soporte para el estándar inalámbrico 11be de 160 MHz\nRealtek® Wi-Fi 7 RTL8922AE (PCB rev. 1.1/1.2) – WIFI a, b, g, n, ac, ax, compatible con bandas de frecuencia portadora de 2,4/5/6 GHz – BLUETOOTH 5.4 – Soporte para el estándar inalámbrico 11be de 160 MHz"
+     ]
+    ]
+   ],
+   [
+    "Puertos de Expansión",
+    [
+     [
+      "Chipset",
+      "– 1 ranura PCI Express x16 compatible con PCIe 4.0 y con una velocidad de transferencia x4 (PCIEX4_1) – 1 ranura PCI Express x16 compatible con PCIe 3.0 y con una velocidad de transferencia x4 (PCIEX4_2)"
+     ],
+     [
+      "Más",
+      "1 ranura PCI Express x16 (PCIEX16), integrada en la CPU: los procesadores AMD Ryzen™ serie 9000/7000 admiten el modo PCIe 5.0 x16\nCuando el conector M2B_CPU o M2C_CPU está ocupado, la ranura PCIEX16 funciona en modo x8. Los procesadores AMD Ryzen™ Serie 8000-Phoenix 1 admiten el modo PCIe 4.0 x8. Los procesadores AMD Ryzen™ Serie 8000-Phoenix 2 admiten el modo PCIe 4.0 x4."
+     ]
+    ]
+   ],
+   [
+    "USB",
+    [
+     [
+      "USB",
+      "Controlador USB4® CPU+ASMedia:"
+     ]
+    ]
+   ],
+   [
+    "– 2 puertos USB4® USB Type-C® en el panel posterior",
+    [
+     [
+      "CPU",
+      "– 1 puerto USB 3.2 Gen 1 en el panel posterior Chipset: – 1 puerto USB Type-C® con soporte USB 3.2 Gen 2×2, disponible a través del encabezado USB interno – 2 puertos USB 3.2 Gen 2 Tipo A (rojos) en el panel posterior – 7 puertos USB 3.2 Gen 1 (3 puertos en el panel posterior, 4 puertos disponibles a través de los encabezados USB internos) – 8 puertos USB 2.0/1.1 (4 puertos en el panel posterior, 4 puertos disponibles a través de los encabezados USB internos)"
+     ]
+    ]
+   ],
+   [
+    "Conectores del Panel Trasero",
+    [
+     [
+      "Conectores del Panel Trasero",
+      "1 botón Q-Flash Plus\n4 puertos USB 2.0/1.1\n4 puertos USB 3.2 Gen 1\n1 puerto HDMI (Nota)\n2 puertos USB4® USB Type-C® (DisplayPort (Nota))\n1 puerto RJ-45 2 puertos\nUSB 3.2 Gen 2 Tipo A (rojos)\n2 conectores de antena (2T2R)\n2 conectores de audio\n1 conector de salida óptica S/PDIF\nControlador de E/S\nChip controlador de E/S iTE®"
+     ]
+    ]
+   ],
+   [
+    "Monitorización H/W",
+    [
+     [
+      "Monitorización H/W",
+      "Detección de voltaje\nDetección de temperatura\nDetección de velocidad del ventilador\nDetección del caudal de refrigeración por agua\nAdvertencia de falla del ventilador\nControl de velocidad del ventilador\nDetección de ruido"
+     ]
+    ]
+   ],
+   [
+    "BIOS",
+    [
+     [
+      "BIOS",
+      "1 x 256 Mbit flash\nUso de AMI UEFI BIOS\nPnP 1.0a, DMI 2.7, WfM 2.0, SM BIOS 2.7, ACPI 5.0 con licencia"
+     ]
+    ]
+   ],
+   [
+    "Sistema operativo",
+    [
+     [
+      "Sistema operativo",
+      "Compatibilidad con Windows 11 de 64 bits"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Diseño",
+      "Factor de forma ATX; 30,5 cm x 24,4 cm"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "Software de gestión del ancho de banda LAN Norton® Internet Security (versión OEM)"
+  ]
+ },
+ "p34325": {
+  "secciones": [
+   [
+    "Chipset y Procesador",
+    [
+     [
+      "Chipset",
+      "AMD X870"
+     ],
+     [
+      "Socket",
+      "AM5"
+     ],
+     [
+      "Compatibilidad",
+      "AMD Ryzen™ 9000 / 8000 / 7000 Series Desktop Processors"
+     ]
+    ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Soporte DDR5",
+      "8200 – 5600 (OC) MT/s / 5600 – 4800 (JEDEC) MT/s"
+     ],
+     [
+      "Más",
+      "4x DDR5 UDIMM, hasta 256GB\nOverclocking máximo con Ryzen™ 9000 Series:\n1DPC 1R: hasta 8200+ MT/s\n1DPC 2R: hasta 6400+ MT/s\n2DPC 1R: hasta 6400+ MT/s\n2DPC 2R: hasta 6000+ MT/s\nCompatible con AMD POR Speed, JEDEC Speed, AMD EXPO™, Dual-Channel, Non-ECC y Un-buffered memory\nRanuras DIMM con doble seguro"
+     ]
+    ]
+   ],
+   [
+    "Gráficos Integrados",
+    [
+     [
+      "Gráficos Integrados",
+      "1x HDMI™ 2.1 (máx. 4K 60Hz)\n1x USB4® Type-C DisplayPort 1.4 (máx. 4K 60Hz) Disponible solo en procesadores con gráficos integrados"
+     ]
+    ]
+   ],
+   [
+    "Slots de Expansión",
+    [
+     [
+      "PCI_E1",
+      "PCIe 5.0 x16 (Ryzen™ 9000/7000), PCIe 4.0 x8 (Ryzen™ 8700/8600/8400), PCIe 4.0 x4 (Ryzen™ 8500/8300)"
+     ],
+     [
+      "PCI_E2",
+      "PCIe 3.0 x1"
+     ],
+     [
+      "PCI_E3",
+      "PCIe 3.0 x1"
+     ],
+     [
+      "PCI_E4",
+      "PCIe 4.0 x4 (se reduce a x2 si se usa M.2_3)"
+     ],
+     [
+      "Más",
+      "4x PCI-E x16"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Audio",
+      "Realtek® ALC897\n7.1-Channel High Definition Audio"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "LAN",
+      "Realtek® 8126VB 5G"
+     ],
+     [
+      "Wireless",
+      "Wi-Fi 7 (MU-MIMO, 2.4GHz/5GHz/6GHz, hasta 5.8Gbps)"
+     ],
+     [
+      "Más",
+      "Bluetooth® 5.4"
+     ]
+    ]
+   ],
+   [
+    "Puertos USB",
+    [
+     [
+      "Traseros",
+      "4x USB 2.0, 2x USB 5Gbps Type-A, 2x USB 10Gbps Type-A, 1x USB 20Gbps Type-C, 1x USB 40Gbps Type-C"
+     ],
+     [
+      "Frontales",
+      "4x USB 2.0, 2x USB 5Gbps Type-A, 1x USB 10Gbps Type-C"
+     ]
+    ]
+   ],
+   [
+    "Panel Trasero",
+    [
+     [
+      "Panel Trasero",
+      "Clear CMOS Button\nHDMI™\nUSB 40Gbps Type-C\nUSB 20Gbps Type-C\nUSB 10Gbps Type-A\nUSB 5Gbps Type-A\nUSB 2.0\n5G LAN\nWi-Fi / Bluetooth\nAudio connectors\nFlash BIOS Button"
+     ]
+    ]
+   ],
+   [
+    "Funciones Adicionales",
+    [
+     [
+      "Conectores internos",
+      "ATX_PWR, CPU_PWR, PCIE_PWR, ventiladores, RGB, TPM 2.0, audio frontal, entre otros"
+     ],
+     [
+      "Más",
+      "4x EZ Debug LED"
+     ]
+    ]
+   ],
+   [
+    "Sistema Operativo",
+    [
+     [
+      "Sistema Operativo",
+      "Compatible con Windows® 11 64-bit"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p33399": {
+  "secciones": [
+   [
+    "Procesador y Chipset",
+    [
+     [
+      "Socket",
+      "LGA1851"
+     ],
+     [
+      "Compatibilidad",
+      "Intel® Core™ Ultra Processors (Serie 2)"
+     ],
+     [
+      "Tecnologías soportadas",
+      "Intel® Turbo Boost 2.0 y Turbo Boost Max 3.0"
+     ],
+     [
+      "Chipset",
+      "Intel® B860"
+     ]
+    ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Velocidades soportadas",
+      "hasta 8666+ MT/s (OC)"
+     ],
+     [
+      "Más",
+      "4 × DIMM DDR5, hasta 256 GB\nArquitectura de doble canal\nCompatible con Intel® XMP y ASUS Enhanced Memory Profile III (AEMP III)\nSoporte On-Die ECC en memorias DDR5"
+     ]
+    ]
+   ],
+   [
+    "Gráficos",
+    [
+     [
+      "Gráficos",
+      "1 × DisplayPort 1.4 (hasta 4K@60Hz)\n1 × HDMI 2.1 (hasta 4K@60Hz)\n1 × USB Type-C® (20Gbps) con salida DisplayPort"
+     ]
+    ]
+   ],
+   [
+    "Expansión",
+    [
+     [
+      "Expansión",
+      "1 × PCIe 5.0 x16 (CPU)\n1 × PCIe 4.0 x16 (modo x4, chipset)\n1 × PCIe 4.0 x1 (chipset)"
+     ]
+    ]
+   ],
+   [
+    "Almacenamiento",
+    [
+     [
+      "3 × M.2 (Key M)",
+      "M.2_1: PCIe 5.0 x4 (2280)\nM.2_2: PCIe 4.0 x4 (2280/22110)\nM.2_3: PCIe 4.0 x4 (2242/2260/2280)"
+     ],
+     [
+      "Más",
+      "4 × SATA 6 Gb/s\nSoporte Intel® RST con RAID 0/1/5/10"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Ethernet",
+      "Realtek 2.5 Gb con TUF LANGuard"
+     ],
+     [
+      "Wireless",
+      "Wi-Fi 7 (802.11be), 2×2, bandas 2.4/5/6 GHz, hasta 2.9 Gbps"
+     ],
+     [
+      "Bluetooth",
+      "v5.4"
+     ]
+    ]
+   ],
+   [
+    "Puertos USB",
+    [
+     [
+      "Traseros (8)",
+      "1 × USB Type-C® 20Gbps\n2 × USB 10Gbps (Type-A)\n3 × USB 5Gbps (Type-A)\n2 × USB 2.0 (Type-A)"
+     ],
+     [
+      "Frontales (5)",
+      "1 × USB 10Gbps (Type-C®)\n1 × USB 5Gbps header (2 puertos adicionales)\n1 × USB 2.0 header (2 puertos adicionales)"
+     ],
+     [
+      "Power Delivery",
+      "hasta 5V/3A"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Funciones",
+      "Jack-detection, multi-streaming, jack-retasking"
+     ],
+     [
+      "Características",
+      "blindaje de audio, condensadores premium, capas dedicadas PCB, salida óptica S/PDIF"
+     ],
+     [
+      "Más",
+      "Realtek 7.1 Surround HD Audio CODEC\nSoporte hasta 24-bit/192 kHz"
+     ]
+    ]
+   ],
+   [
+    "Panel Trasero",
+    [
+     [
+      "Panel Trasero",
+      "1 × USB Type-C® 20Gbps con DP Alt Mode\n2 × USB 10Gbps (Type-A)\n3 × USB 5Gbps (Type-A)\n2 × USB 2.0 (Type-A)\n1 × DisplayPort\n1 × HDMI\n1 × Ethernet 2.5 Gb\n1 × Módulo Wi-Fi\n5 × jacks de audio + 1 × S/PDIF óptico\n1 × botón BIOS FlashBack™"
+     ]
+    ]
+   ],
+   [
+    "Conectores Internos",
+    [
+     [
+      "Refrigeración",
+      "1 × CPU Fan, 1 × CPU OPT, 1 × AIO Pump, 4 × Chassis Fan"
+     ],
+     [
+      "Alimentación",
+      "1 × 24-pin ATX, 2 × 8-pin CPU"
+     ],
+     [
+      "Almacenamiento",
+      "3 × M.2, 4 × SATA"
+     ],
+     [
+      "Otros",
+      "headers USB, Gen 2 RGB, Thunderbolt™ (USB4®), Clear CMOS, Intrusión chasis"
+     ]
+    ]
+   ],
+   [
+    "Funciones Especiales",
+    [
+     [
+      "Protección TUF",
+      "DIGI+ VRM con DrMOS, ESD Guards, LANGuard, SafeSlot, acero inoxidable en I/O"
+     ],
+     [
+      "Q-Design",
+      "M.2 Q-Latch, PCIe Slot Q-Release, Q-Antenna, Q-DIMM, Q-LED, pre-shield I/O"
+     ],
+     [
+      "Refrigeración",
+      "disipadores VRM y M.2"
+     ],
+     [
+      "DIY",
+      "BIOS FlashBack™, ProCool, SafeDIMM"
+     ]
+    ]
+   ],
+   [
+    "Software",
+    [
+     [
+      "Software",
+      "Armoury Crate (Aura Creator, Aura Sync, Fan Xpert 4, ahorro de energía)\nASUS DriverHub, GlideX, TUF GAMING CPU-Z\nAdobe Creative Cloud (prueba), DTS Audio Processing\nNorton 360 for Gamers (60 días), WinRAR (40 días)"
+     ]
+    ]
+   ],
+   [
+    "BIOS",
+    [
+     [
+      "Funciones",
+      "CrashFree BIOS 3, EZ Flash, EZ Mode, MyHotkey"
+     ],
+     [
+      "Más",
+      "2 × 128 Mb Flash ROM, UEFI AMI BIOS"
+     ]
+    ]
+   ],
+   [
+    "Sistema Operativo",
+    [
+     [
+      "Sistema Operativo",
+      "Compatible con Windows 11 (22H2 y posteriores)"
+     ]
+    ]
+   ],
+   [
+    "Formato",
+    [
+     [
+      "Dimensiones",
+      "30.5 × 24.4 cm (12″ × 9.6″)"
+     ],
+     [
+      "Más",
+      "ATX"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "2 × cables SATA",
+   "1 × antena WiFi Q-Antenna",
+   "Paquete de tornillos y gomas para M.2",
+   "Sticker TUF GAMING",
+   "Guía rápida"
+  ]
+ },
+ "p13226": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Factor de forma",
+      "2 2280"
+     ],
+     [
+      "Interfaz",
+      "NVMe PCIe 4.0 x4"
+     ],
+     [
+      "Capacidad",
+      "4TB"
+     ],
+     [
+      "Lectura/escrituras secuenciales",
+      "4TB 6.000/5.000MB/s"
+     ],
+     [
+      "NAND",
+      "3D"
+     ],
+     [
+      "Resistencia (total de bytes escritos)",
+      "4TB-1280TB"
+     ],
+     [
+      "Temperatura de almacenamiento",
+      "-40°C~85°C"
+     ],
+     [
+      "Temperatura de funcionamiento",
+      "0°C~70°C"
+     ],
+     [
+      "Dimensiones",
+      "22mm × 80mm × 2,3mm"
+     ],
+     [
+      "Peso",
+      "7g (todas las capacidades)"
+     ],
+     [
+      "Vibraciones en reposo",
+      "20G (10-1.000Hz)"
+     ],
+     [
+      "Tiempo medio entre fallos (MTBF)",
+      "000.000 horas"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p13231": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Factor de forma de almacenamiento",
+      "M.2 2280"
+     ],
+     [
+      "Color del disipador de calor",
+      "NEGRO"
+     ],
+     [
+      "Tipo de memoria",
+      "PCIe Gen 5.0 x4"
+     ],
+     [
+      "Escritura secuencial máxima en SSD CDM",
+      "Hasta 11800 MB/s"
+     ],
+     [
+      "Soporte inteligente para SSD",
+      "Sí"
+     ],
+     [
+      "Temperatura de almacenamiento",
+      "-40°C a +85°C"
+     ],
+     [
+      "Resistencia",
+      "1400 TB de peso"
+     ],
+     [
+      "Contenido del paquete SSD",
+      "MP700 PRO M.2 SSD (sin disipador de calor incluido, requiere refrigeración independiente)"
+     ],
+     [
+      "CDM de lectura secuencial máxima de SSD",
+      "Hasta 12400 MB/s"
+     ],
+     [
+      "Escritura aleatoria máxima QD32 IOMeter",
+      "Hasta 1,6 millones"
+     ],
+     [
+      "Consumo de energía activo",
+      "11,5 W de media"
+     ],
+     [
+      "Tecnología NAND",
+      "TLC 3D"
+     ],
+     [
+      "Temperatura de funcionamiento del SSD",
+      "0°C a +70°C"
+     ],
+     [
+      "Impacto de SSD",
+      "1.500 gramos"
+     ],
+     [
+      "Factor de forma",
+      "M.2 2280"
+     ],
+     [
+      "Consumidor de aplicaciones",
+      "Cliente"
+     ],
+     [
+      "Compatibilidad SSD",
+      "Conector de interfaz M.2 2280 Windows 10, 11, Mac OS X"
+     ],
+     [
+      "Voltaje",
+      "3,3 V, +/- 5 %"
+     ],
+     [
+      "Vibración",
+      "20 Hz ~ 80 Hz/1,52 mm, 80 Hz ~ 2000 Hz/20 G"
+     ],
+     [
+      "DEVSLP",
+      "PS4: <85 mW"
+     ],
+     [
+      "Cifrado",
+      "Cifrado AES de 256 bits"
+     ],
+     [
+      "Horas MTBF",
+      "1.600.000 horas"
+     ],
+     [
+      "TBW de SSD",
+      "1400"
+     ],
+     [
+      "Interfaz",
+      "PCIE* 5 x 4"
+     ],
+     [
+      "Peso",
+      "0.030"
+     ],
+     [
+      "Más",
+      "Medidor de IOMeter QD32 de lectura aleatoria máxima: Hasta 1,5 millones"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p7039": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Capacidad",
+      "2 TB"
+     ],
+     [
+      "Formato",
+      "3.5-Inch"
+     ],
+     [
+      "Conector",
+      "SATA"
+     ],
+     [
+      "Compatibilidad",
+      "Hasta 64 cámaras por disco para sistemas videovigilancia y seguridad con más de ocho compartimentos."
+     ],
+     [
+      "Velocidad de transferencia",
+      "up to 175MB/s"
+     ],
+     [
+      "Recording Technology",
+      "CMR"
+     ],
+     [
+      "Cache Size",
+      "64MB"
+     ],
+     [
+      "Dimensiones (largo, ancho y alto)",
+      "5.79″ x 4″ x 1.03″"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p14267": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Tipo de PFC",
+      "Active PFC"
+     ],
+     [
+      "Estándar ATX",
+      "ATX 3.1"
+     ],
+     [
+      "Dimensiones",
+      "190 × 150 × 86 mm"
+     ],
+     [
+      "Peso",
+      "37 kg (unidad)"
+     ],
+     [
+      "Eficiencia",
+      "Certificación 80Plus Platinum"
+     ],
+     [
+      "MTBF",
+      ">120,000 horas @ 25°C"
+     ],
+     [
+      "Protecciones",
+      "OPP / OVP / UVP / SCP / OCP / OTP"
+     ],
+     [
+      "Materiales peligrosos",
+      "Cumple con ROHS"
+     ],
+     [
+      "Rango de entrada AC",
+      "100–240 V"
+     ],
+     [
+      "Voltajes de salida DC",
+      "+3.3V, +5V, +12V, -12V, +5Vsb"
+     ],
+     [
+      "Carga máxima",
+      "30A / 25A / 100A / 0.3A / 3ª"
+     ],
+     [
+      "Carga combinada",
+      "125W / 125W / 1200W / 3.6W / 15W"
+     ],
+     [
+      "Potencia total",
+      "1200W"
+     ]
+    ]
+   ],
+   [
+    "Conectores",
+    [
+     [
+      "Conectores",
+      "MB 24/20-pin × 1\nCPU 4+4-pin × 2\nPCI-E 16-pin × 1\nPCI-E 6+2-pin × 4\nSATA × 7\nPeripheral × 6"
+     ]
+    ]
+   ],
+   [
+    "Características adicionales",
+    [
+     [
+      "Iluminación",
+      "AURA SYNC ARGB"
+     ],
+     [
+      "Certificación de ruido Cybenetics",
+      "A++"
+     ],
+     [
+      "Tecnología 0dB",
+      "Ventilador se apaga bajo ciertas cargas"
+     ],
+     [
+      "Botón 0dB Fan",
+      "Control manual del modo silencioso"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "Cable de poder × 1",
+   "Cable motherboard (610 mm) × 1",
+   "Cables CPU (1000 mm) × 2",
+   "Cable PCI-E Gen 5.1 16-pin (750 mm) × 1",
+   "Cables PCI-E 1-to-1 (750 mm) × 4",
+   "Cable SATA 1-to-4 (400+120+120+120 mm) × 1",
+   "Cable SATA 1-to-3 (400+120+120 mm) × 1",
+   "Cables Peripheral 1-to-3 (400+150+150 mm) × 2",
+   "Cable RGB direccionable (800 mm) × 1",
+   "Sticker ROG × 1",
+   "Sujetacables ROG × 6",
+   "Tornillos para chasis × 1",
+   "Sujetacables × 12",
+   "Manual de usuario × 1"
+  ]
+ },
+ "p14257": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Tipo de PFC",
+      "PFC activo"
+     ],
+     [
+      "Estándar ATX",
+      "ATX 3.1"
+     ],
+     [
+      "Eficiencia",
+      "80Plus Titanio"
+     ],
+     [
+      "MTBF",
+      ">120.000 horas a 25 °C"
+     ],
+     [
+      "Funciones de protección",
+      "OPP / OVP / UVP / SCP / OCP / OTP"
+     ],
+     [
+      "Materiales peligrosos",
+      "RoHS"
+     ],
+     [
+      "Certificación de nivel de ruido Cybenetics",
+      "Por determinar"
+     ]
+    ]
+   ],
+   [
+    "Dimensiones y peso",
+    [
+     [
+      "Dimensiones",
+      "200 x 150 x 86 mm"
+     ],
+     [
+      "Peso",
+      "2,80 kg (fuente de alimentación individual)"
+     ]
+    ]
+   ],
+   [
+    "Entrada y salida eléctrica",
+    [
+     [
+      "Rango de entrada de CA",
+      "100–240 V CA"
+     ],
+     [
+      "Voltaje de salida de CC",
+      "+3,3 V / +5 V / +12 V / -12 V / +5 Vsb"
+     ],
+     [
+      "Carga máxima",
+      "+3,3 V: 30 A\n+5 V: 25 A\n+12 V: 133,3 A\n-12 V: 0,3 A\n+5 Vsb: 3 A"
+     ],
+     [
+      "Carga combinada",
+      "+3,3 V y +5 V: 125 W\n+12 V: 1600 W\n-12 V: 3,6 W\n+5 Vsb: 15 W"
+     ],
+     [
+      "Producción total",
+      "1600 W"
+     ]
+    ]
+   ],
+   [
+    "Conectores de cable",
+    [
+     [
+      "Conectores de cable",
+      "MB 24/20 pines x 1\nCPU 4+4 pines x 2\nPCI-E 6+2 pines x 4\nPCI-E 16 pines x 2\nSATA x 10\nPeriféricos x 9"
+     ]
+    ]
+   ],
+   [
+    "Funciones especiales",
+    [
+     [
+      "Sincronización AURA",
+      "ARGB"
+     ],
+     [
+      "Tecnología de 0 dB",
+      "Compatible. El ventilador se apaga por completo bajo cierta carga."
+     ],
+     [
+      "Botón de ventilador 0 dB",
+      "Activado: el ventilador se enciende solo con carga elevada.\nDesactivado: el ventilador gira continuamente con cualquier nivel de carga."
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "Cable de alimentación x 1",
+   "Cable de placa base x 1 (610 mm)",
+   "Cable de CPU x 2 (1000 mm)",
+   "Cable PCI-E Gen 5.1 de 16 pines x 2 (750 mm)",
+   "Cable PCI-E 1 a 1 x 4 (750 mm)",
+   "Cable SATA 1 a 4 x 1 (400+120+120+120 mm)",
+   "Cable SATA 1 a 3 x 2 (400+120+120 mm)",
+   "Cable periférico 1 a 3 x 3 (400+150+150 mm)",
+   "Cable RGB direccionable x 1 (800 mm)",
+   "Adhesivo ROG x 1",
+   "Bridas ROG x 6",
+   "Paquete de tornillos para chasis x 1",
+   "Bridas x 12",
+   "Manual de usuario x 1"
+  ]
+ },
+ "p14203": {
+  "secciones": [
+   [
+    "Conectores",
+    [
+     [
+      "MB",
+      "1"
+     ],
+     [
+      "CPU",
+      "2"
+     ],
+     [
+      "P-ATA",
+      "3"
+     ],
+     [
+      "S-ATA",
+      "8"
+     ],
+     [
+      "PCI-E",
+      "4"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p11192": {
+  "secciones": [
+   [
+    "Bloque de agua",
+    [
+     [
+      "Dimensiones",
+      "133 x 105 x 123 mm"
+     ],
+     [
+      "Material de la placa de CPU",
+      "Cobre"
+     ]
+    ]
+   ],
+   [
+    "Bomba",
+    [
+     [
+      "Velocidad del motor",
+      "1800 – 3200 ±10% RPM"
+     ]
+    ]
+   ],
+   [
+    "Radiador",
+    [
+     [
+      "Dimensiones",
+      "394 x 140 x 32 mm"
+     ],
+     [
+      "Material",
+      "Aluminio"
+     ]
+    ]
+   ],
+   [
+    "Tubo",
+    [
+     [
+      "Tipo",
+      "Sleeved FEP tube"
+     ],
+     [
+      "Longitud",
+      "200 mm"
+     ]
+    ]
+   ],
+   [
+    "Ventiladores",
+    [
+     [
+      "Modelo",
+      "ROG RYUO IV MF-12C ARGB Fan"
+     ],
+     [
+      "Cantidad",
+      "3 x ranuras de 120 mm"
+     ],
+     [
+      "Dimensiones",
+      "120 x 120 x 25 mm"
+     ],
+     [
+      "Velocidad",
+      "800 – 2650 ±10% RPM"
+     ],
+     [
+      "Presión estática",
+      "5.45 mmH2O"
+     ],
+     [
+      "Flujo de aire",
+      "71.44 CFM"
+     ],
+     [
+      "Nivel de ruido",
+      "39.6 dB(A)"
+     ],
+     [
+      "Modo de control",
+      "PWM/DC"
+     ]
+    ]
+   ],
+   [
+    "Características especiales",
+    [
+     [
+      "Características especiales",
+      "Monitor AMOLED de 6.67″\nCompatibilidad con AURA Sync"
+     ]
+    ]
+   ],
+   [
+    "Compatibilidad",
+    [
+     [
+      "AMD",
+      "AM5, AM4"
+     ],
+     [
+      "Intel",
+      "LGA 1851, 1700"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "1 x Liquid Cooler (compuesto térmico preaplicado)",
+   "3 x Ventiladores ARGB de 120 mm para radiador",
+   "1 x ROG VIP Card",
+   "1 x ROG Sticker",
+   "1 x Paquete de accesorios de tornillos y soportes",
+   "1 x Guía de inicio rápido",
+   "1 x Tube fastener"
+  ]
+ },
+ "p3759": {
+  "secciones": [
+   [
+    "Procesamiento gráfico",
+    [
+     [
+      "Núcleos CUDA",
+      "3840"
+     ],
+     [
+      "Rendimiento de IA",
+      "614 TOP"
+     ],
+     [
+      "OpenGL",
+      "OpenGL® 4.6"
+     ]
+    ]
+   ],
+   [
+    "Memoria de video",
+    [
+     [
+      "Capacidad",
+      "8 GB GDDR7"
+     ],
+     [
+      "Velocidad",
+      "28 Gbps"
+     ],
+     [
+      "Interfaz",
+      "128 bits"
+     ]
+    ]
+   ],
+   [
+    "Frecuencia del motor",
+    [
+     [
+      "Modo OC",
+      "2595 MHz"
+     ],
+     [
+      "Modo predeterminado",
+      "2565 MHz (Boost Clock)"
+     ]
+    ]
+   ],
+   [
+    "Interfaz y conectividad",
+    [
+     [
+      "Estándar de bus",
+      "PCI Express 5.0"
+     ],
+     [
+      "Salidas de video",
+      "1 × HDMI 2.1b (nativo)\n3 × DisplayPort 2.1b (nativo)"
+     ],
+     [
+      "Compatibilidad con HDCP",
+      "Sí (versión 2.3)"
+     ],
+     [
+      "Resolución máxima digital",
+      "7680 × 4320"
+     ],
+     [
+      "Soporte máximo de pantallas",
+      "4"
+     ],
+     [
+      "Compatibilidad con NVLink/Crossfire",
+      "No"
+     ]
+    ]
+   ],
+   [
+    "Dimensiones y diseño",
+    [
+     [
+      "Dimensiones",
+      "268,3 × 120 × 50 mm"
+     ],
+     [
+      "Dimensiones en pulgadas",
+      "10,56 × 4,72 × 1,97"
+     ],
+     [
+      "Ranura",
+      "2.5 ranuras"
+     ]
+    ]
+   ],
+   [
+    "Energía",
+    [
+     [
+      "Fuente de alimentación recomendada",
+      "550 W"
+     ],
+     [
+      "Conectores de alimentación",
+      "1 × 8 pines"
+     ]
+    ]
+   ],
+   [
+    "Software",
+    [
+     [
+      "Software",
+      "ASUS GPU Tweak III\nMuseTree\nGeForce Game Ready\nControlador Studio"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "Manual de configuración rápida"
+  ]
+ },
+ "p3746": {
+  "secciones": [
+   [
+    "Motor Gráfico",
+    [
+     [
+      "Modelo",
+      "NVIDIA® GeForce RTX™ 5060 Ti"
+     ],
+     [
+      "Núcleos CUDA",
+      "4608"
+     ],
+     [
+      "Rendimiento de IA",
+      "767 TOP"
+     ],
+     [
+      "Reloj del motor",
+      "Modo OC: 2632 MHz\nModo predeterminado (Boost Clock): 2602 MHz"
+     ]
+    ]
+   ],
+   [
+    "Memoria de Vídeo",
+    [
+     [
+      "Capacidad",
+      "8 GB GDDR7"
+     ],
+     [
+      "Velocidad",
+      "28 Gbps"
+     ],
+     [
+      "Interfaz de memoria",
+      "128 bits"
+     ]
+    ]
+   ],
+   [
+    "Compatibilidad y Estándares",
+    [
+     [
+      "Estándar de bus",
+      "PCI Express 5.0"
+     ],
+     [
+      "OpenGL",
+      "OpenGL® 4.6"
+     ],
+     [
+      "Resolución máxima digital",
+      "7680 x 4320"
+     ],
+     [
+      "Compatibilidad máxima de pantallas",
+      "4"
+     ],
+     [
+      "NVLink / Crossfire",
+      "No compatible"
+     ]
+    ]
+   ],
+   [
+    "Interfaz de Salida",
+    [
+     [
+      "Interfaz de Salida",
+      "1 x HDMI 2.1b (nativo)\n3 x DisplayPort 2.1b (nativo)\n1 x Salida adicional (versión 2.3)"
+     ]
+    ]
+   ],
+   [
+    "Dimensiones",
+    [
+     [
+      "Producto",
+      "229 x 120 x 50 mm"
+     ],
+     [
+      "Ranura",
+      "2,5 ranuras"
+     ]
+    ]
+   ],
+   [
+    "Requisitos de Energía",
+    [
+     [
+      "Fuente recomendada",
+      "550 W"
+     ],
+     [
+      "Conectores de alimentación",
+      "1 x 8 pines"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "ASUS GPU Tweak III",
+   "MuseTree",
+   "GeForce Game Ready",
+   "Controlador Studio",
+   "1 x Manual de configuración rápida"
+  ]
+ },
+ "p3720": {
+  "secciones": [
+   [
+    "Relojes centrales",
+    [
+     [
+      "Rendimiento extremo",
+      "2557 MHz (MSI Center)"
+     ],
+     [
+      "Boost",
+      "2542 MHz"
+     ]
+    ]
+   ],
+   [
+    "Producción",
+    [
+     [
+      "Producción",
+      "DisplayPort x 3 (v2.1b)\nHDMI™ x 1 (como se especifica en HDMI™ 2.1b: hasta 4K 480 Hz o 8K 120 Hz\ncon DSC, Gaming VRR, HDR)"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p3728": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Modelo",
+      "Doble RTX5060TI-O16G"
+     ],
+     [
+      "Motor gráfico",
+      "NVIDIA® GeForce RTXTM 5060 Ti"
+     ],
+     [
+      "Rendimiento de la IA",
+      "767 TOP"
+     ],
+     [
+      "Estándar de autobús",
+      "PCI Express 5.0"
+     ],
+     [
+      "OpenGL",
+      "OpenGL®4.6"
+     ],
+     [
+      "Memoria de vídeo",
+      "16 GB GDDR7"
+     ],
+     [
+      "Reloj del motor: Modo OC",
+      "2632 MHz"
+     ],
+     [
+      "Modo predeterminado",
+      "2602 MHz (Boost Clock)"
+     ],
+     [
+      "Núcleos CUDA",
+      "4608"
+     ],
+     [
+      "Velocidad de la memoria",
+      "28 Gbps"
+     ],
+     [
+      "Interfaz de memoria",
+      "128 bits"
+     ],
+     [
+      "Resolución",
+      "Resolución máxima digital 7680 x 4320"
+     ],
+     [
+      "Interfaz",
+      "Sí x 1 (HDMI 2.1b nativo)\nSí x 3 (DisplayPort 2.1b nativo)\nSí (2.3)"
+     ],
+     [
+      "Compatibilidad máxima con pantalla",
+      "4"
+     ],
+     [
+      "Compatibilidad con NVlink/Crossfire",
+      "No"
+     ],
+     [
+      "Accesorios",
+      "1 x Manual de configuración rápida\n1 x Tarjeta de agradecimiento"
+     ],
+     [
+      "Software",
+      "Controlador ASUS GPU Tweak III y MuseTree y GeForce Game Ready y controlador Studio: descargue todo el software desde el sitio de soporte."
+     ],
+     [
+      "Dimensiones",
+      "229 x 120 x 50 mm"
+     ],
+     [
+      "Fuente de alimentación recomendada",
+      "550 vatios"
+     ],
+     [
+      "Conectores de alimentación",
+      "1 x 8 pinos"
+     ],
+     [
+      "Ranura",
+      "2,5 ranuras"
+     ],
+     [
+      "Listo para SFF",
+      "Compatible"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p15429": {
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño",
+      "27″"
+     ],
+     [
+      "Relación de aspecto",
+      "16:9"
+     ],
+     [
+      "Área de visualización",
+      "596.736 × 335.664 mm"
+     ],
+     [
+      "Superficie",
+      "Antideslumbrante"
+     ],
+     [
+      "Tipo de panel",
+      "Fast IPS, retroiluminación LED"
+     ],
+     [
+      "Resolución",
+      "1920 × 1080 (Full HD)"
+     ],
+     [
+      "Espacio de color",
+      "99% sRGB"
+     ],
+     [
+      "Brillo típico",
+      "350 cd/㎡"
+     ],
+     [
+      "Brillo máximo HDR",
+      "400 cd/㎡"
+     ],
+     [
+      "Contraste",
+      "1200:1"
+     ],
+     [
+      "Colores",
+      "16.7 millones"
+     ],
+     [
+      "Ángulos de visión",
+      "178°/178°"
+     ],
+     [
+      "Tiempo de respuesta",
+      "1 ms (GTG), 0.3 ms (mínimo)"
+     ],
+     [
+      "Frecuencia de actualización",
+      "240 Hz (máx.)"
+     ],
+     [
+      "HDR",
+      "HDR10"
+     ],
+     [
+      "Flicker-Free",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Funciones gaming y visuales",
+    [
+     [
+      "Tecnologías con IA",
+      "Dynamic Crosshair, AI Visual"
+     ],
+     [
+      "Más",
+      "Trace Free Technology\nSplendid y GameVisual\nSelección de temperatura de color (4 modos)\nGamePlus\nHDCP 2.3\nExtreme Low Motion Blur y ELMB Sync\nAdaptive-Sync (VRR)\nGameFast Input\nShadow Boost\nDisplayWidget Center\nLow Blue Light\nASUS Power Sync"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Altavoces",
+      "2 × 1.2 W"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Conectividad",
+      "1 × DisplayPort 1.4 (HBR2)\n2 × HDMI 2.0\nJack para auriculares"
+     ]
+    ]
+   ],
+   [
+    "Frecuencia de señal",
+    [
+     [
+      "DisplayPort",
+      "267 KHz (H) / 48–240 Hz (V)"
+     ],
+     [
+      "HDMI",
+      "30–225 KHz (H) / 48–240 Hz (V)"
+     ]
+    ]
+   ],
+   [
+    "Consumo energético",
+    [
+     [
+      "Consumo típico",
+      "<18 W"
+     ],
+     [
+      "Modo ahorro",
+      "<0.5 W"
+     ],
+     [
+      "Apagado",
+      "<0.5 W"
+     ],
+     [
+      "Voltaje",
+      "100–240 V, 50/60 Hz"
+     ]
+    ]
+   ],
+   [
+    "Diseño mecánico",
+    [
+     [
+      "Inclinación",
+      "+23° ~ -5°"
+     ],
+     [
+      "Giro",
+      "±15°"
+     ],
+     [
+      "Pivote",
+      "±90°"
+     ],
+     [
+      "Ajuste de altura",
+      "0–120 mm"
+     ],
+     [
+      "Montaje VESA",
+      "100 × 100 mm"
+     ],
+     [
+      "Más",
+      "Cerradura Kensington\nRosca para trípode 1/4″"
+     ]
+    ]
+   ],
+   [
+    "Dimensiones y peso",
+    [
+     [
+      "Con base",
+      "61.5 × 54.7 × 21.5 cm – 5.8 kg"
+     ],
+     [
+      "Sin base",
+      "61.5 × 36.9 × 6.0 cm – 3.6 kg"
+     ],
+     [
+      "Caja",
+      "73.0 × 44.6 × 22.4 cm – 7.9 kg"
+     ]
+    ]
+   ],
+   [
+    "Certificaciones",
+    [
+     [
+      "Certificaciones",
+      "FSC MIX\nG-SYNC Compatible\nAMD FreeSync Premium\nVESA AdaptiveSync Display 240 Hz\nTÜV Low Blue Light\nTÜV Flicker-Free"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "Cable DisplayPort",
+   "Cable de alimentación",
+   "Guía rápida"
+  ]
+ },
+ "p15340": {
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño",
+      "26.5″"
+     ],
+     [
+      "Relación de aspecto",
+      "16:9"
+     ],
+     [
+      "Tipo de panel",
+      "WOLED"
+     ],
+     [
+      "Resolución",
+      "2560 × 1440 (QHD)"
+     ],
+     [
+      "Área de visualización",
+      "590.42 × 333.72 mm"
+     ],
+     [
+      "Superficie",
+      "Glossy (TrueBlack Glossy)"
+     ],
+     [
+      "Brillo máximo (HDR)",
+      "1,300 cd/㎡"
+     ],
+     [
+      "Contraste",
+      "1,500,000:1"
+     ],
+     [
+      "Ángulos de visión",
+      "178°/178°"
+     ],
+     [
+      "Tiempo de respuesta",
+      "0.03 ms (GTG)"
+     ],
+     [
+      "Precisión de color",
+      "ΔE < 2"
+     ],
+     [
+      "Cobertura de color",
+      "99% DCI-P3"
+     ],
+     [
+      "Colores",
+      "10 bits (1.07 mil millones)"
+     ],
+     [
+      "Frecuencia de actualización",
+      "240 Hz"
+     ],
+     [
+      "HDR",
+      "HDR10"
+     ],
+     [
+      "Tecnología ASUS OLED Care",
+      "Sí"
+     ],
+     [
+      "Flicker-Free",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Funciones gaming",
+    [
+     [
+      "Funciones gaming",
+      "GamePlus, GameVisual, Shadow Boost\nVRR (Adaptive-Sync)\nExtreme Low Motion Blur\nGameFast Input\nDisplayWidget Center\nAI Visual, Dynamic Crosshair, Dynamic Shadow Boost\nInforme de calibración de color"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Conectividad",
+      "1x DisplayPort 1.4 DSC\n2x HDMI 2.1\n2x USB 3.2 Gen 1 Type-A\nJack para auriculares"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Altavoces",
+      "No"
+     ]
+    ]
+   ],
+   [
+    "Consumo energético",
+    [
+     [
+      "Consumo típico",
+      "<26.8 W"
+     ],
+     [
+      "Modo ahorro",
+      "<0.5 W"
+     ],
+     [
+      "Apagado",
+      "<0.3 W"
+     ],
+     [
+      "Voltaje",
+      "100–240 V, 50/60 Hz"
+     ]
+    ]
+   ],
+   [
+    "Diseño mecánico",
+    [
+     [
+      "Ajustes",
+      "Inclinación (+20° ~ -5°), giro (+45° ~ -45°)"
+     ],
+     [
+      "Montaje VESA",
+      "100 × 100 mm"
+     ],
+     [
+      "Iluminación",
+      "Aura Sync"
+     ],
+     [
+      "Sensor de proximidad",
+      "Neo Proximity Sensor"
+     ],
+     [
+      "Bloqueo Kensington",
+      "Sí"
+     ],
+     [
+      "Soporte para trípode 1/4″",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Dimensiones y peso",
+    [
+     [
+      "Con base",
+      "60.5 × 50.0 × 18.8 cm – 6.6 kg"
+     ],
+     [
+      "Sin base",
+      "60.5 × 36.8 × 6.3 cm – 4.8 kg"
+     ],
+     [
+      "Caja",
+      "78.0 × 47.0 × 18.6 cm – 8.6 kg"
+     ]
+    ]
+   ],
+   [
+    "Certificaciones",
+    [
+     [
+      "Certificaciones",
+      "TÜV Flicker-Free\nTÜV Low Blue Light (hardware)\nVESA AdaptiveSync Display 240 Hz\nVESA DisplayHDR 400 True Black\nAMD FreeSync Premium Pro\nG-SYNC Compatible\nFSC MIX"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "Cable DisplayPort",
+   "Cable HDMI",
+   "Cable USB Type-B a A",
+   "Paño de microfibra",
+   "Kit de montaje VESA",
+   "Bolsa ROG y sticker ROG",
+   "Cable de poder"
+  ]
+ },
+ "p46111": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Dimensiones del producto",
+      "900 × 400 × 3 mm"
+     ],
+     [
+      "Material",
+      "Superficie de microfibra suave / base de goma orgánica antideslizante"
+     ],
+     [
+      "Grosor",
+      "3 mm (acolchado para reducir fatiga en la muñeca)"
+     ],
+     [
+      "Peso",
+      "750 g (aprox.)"
+     ],
+     [
+      "Peso con empaque",
+      "900 g"
+     ],
+     [
+      "Dimensiones del empaque",
+      "5 × 8.5 × 8.5 cm"
+     ],
+     [
+      "Color",
+      "Negro"
+     ],
+     [
+      "Bordes",
+      "Costuras reforzadas para evitar desgaste y deshilachado"
+     ],
+     [
+      "Base",
+      "Goma ecológica antideslizante para máxima estabilidad"
+     ],
+     [
+      "Compatibilidad",
+      "Optimizado para sensores ópticos y láser"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p61170": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Características",
+      "Sistema de soporte lumbar avanzado PushBack que protege la zona lumbar.\nEspuma de alta densidad moldeable y almohada cervical con espuma de memoria magnética que priorizan el confort.\nReposabrazos plegable en 4D.\nBolsillo trasero para almacenamiento adicional.\nElección de tapizado de cuero sintético Hyper-Dura, tela tejida e imitación de lino."
+     ],
+     [
+      "Instrucciones para el reposabrazos",
+      "Reposabrazos plegables 4D"
+     ],
+     [
+      "Bolsillo del respaldo",
+      "Sí"
+     ],
+     [
+      "Soporte de peso",
+      "120 kg (264,6 libras)"
+     ],
+     [
+      "Peso del producto",
+      "25,2 kg (55,6 libras)"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p61196": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Color",
+      "Navy Blue"
+     ],
+     [
+      "Tapizado",
+      "Terciopelo transpirable (velvet fabric)"
+     ],
+     [
+      "Material del relleno",
+      "Espuma de alta densidad"
+     ],
+     [
+      "Material de estructura",
+      "Acero reforzado"
+     ],
+     [
+      "Reclinación",
+      "Ajustable en tres posiciones (95°, 135°, 160°)"
+     ],
+     [
+      "Reposapiés",
+      "Plegable, integrado"
+     ],
+     [
+      "Apoyabrazos",
+      "Fijos"
+     ],
+     [
+      "Apoyacabeza",
+      "Integrado"
+     ],
+     [
+      "Bolsillo lateral",
+      "Sí, para almacenamiento de accesorios"
+     ],
+     [
+      "Altura total",
+      "99 cm"
+     ],
+     [
+      "Ancho total",
+      "67 cm"
+     ],
+     [
+      "Profundidad total",
+      "86 cm"
+     ],
+     [
+      "Profundidad del asiento",
+      "49 cm"
+     ],
+     [
+      "Peso del producto",
+      "24.6 kg"
+     ],
+     [
+      "Capacidad de carga",
+      "Hasta 135 kg"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p45191": {
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "Fuente de alimentación",
+      "5 V/100 mA (USB)"
+     ],
+     [
+      "Corriente de trabajo",
+      "47 mA"
+     ],
+     [
+      "Especificación USB",
+      "USB 2.0 (velocidad máxima)"
+     ],
+     [
+      "Velocidades de muestreo",
+      "48 kHz, 44,1 kHz, 32 kHz, 16 kHz, 8 kHz"
+     ],
+     [
+      "Profundidad de bits",
+      "16 bits"
+     ],
+     [
+      "Compatibilidad",
+      "Windows 7 y posterior, Mac OS, PS4, PS5"
+     ],
+     [
+      "Longitud del cable",
+      "2 m"
+     ],
+     [
+      "Peso",
+      "Micrófono: 261 g"
+     ],
+     [
+      "Soporte del micrófono",
+      "125 g"
+     ],
+     [
+      "Total, con cable USB",
+      "429,9 g"
+     ]
+    ]
+   ],
+   [
+    "Micrófono",
+    [
+     [
+      "Elemento",
+      "Micrófono de condensador electret"
+     ],
+     [
+      "Patrón de directividad",
+      "Cardioide"
+     ],
+     [
+      "Respuesta de frecuencia",
+      "20 Hz-20 kHz"
+     ],
+     [
+      "Sensibilidad",
+      "-6 dBFS (1 V/Pa a 1 kHz)"
+     ],
+     [
+      "Ruido (RMS)",
+      "≤-74 dBFS (con ponderación A)"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p9059": {
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Interfaz",
+      "USB 3.2 Gen 2×2"
+     ],
+     [
+      "Velocidad",
+      "1.000 MB/s en lectura, 1.000 MB/s en escritura"
+     ],
+     [
+      "NAND",
+      "3D"
+     ],
+     [
+      "Capacidades",
+      "1TB"
+     ],
+     [
+      "Dimensiones",
+      "69,54 x 32,58 x 13,5 mm"
+     ],
+     [
+      "Peso",
+      "28,9 g"
+     ],
+     [
+      "Material de la carcasa",
+      "Metal + plástico"
+     ],
+     [
+      "Temperatura de servicio",
+      "0 °C~40 °C"
+     ],
+     [
+      "Temperatura de almacenamiento",
+      "-20 °C~85 °C"
+     ],
+     [
+      "Compatible con",
+      "Windows® 11, 10, 8.1, macOS (v.10.14.x +), Linux (v. 2.6.x +), Chrome OS™, Android™, iOS/iPadOS® (v.13+), consolas de juegos"
+     ],
+     [
+      "Más",
+      "Incluye Funda de goma y cable USB-C a USB-C de 12”"
+     ]
+    ]
+   ]
+  ]
+ },
+ "ip15pmex": {
+  "resumen": "iPhone 15 Pro Max de 1 TB de exhibición, como nuevo, con la batería al 100 % y cero ciclos de carga. Tiene marco de titanio, pantalla de 6,7\" ProMotion, chip A17 Pro, teleobjetivo de 5x y conector USB-C.",
+  "ficha": [
+   [
+    "Pantalla",
+    "6,7\" Super Retina XDR (OLED), ProMotion hasta 120 Hz"
+   ],
+   [
+    "Procesador",
+    "Apple A17 Pro"
+   ],
+   [
+    "Cámaras traseras",
+    "48 MP principal, 12 MP ultra gran angular y 12 MP teleobjetivo 5x"
+   ],
+   [
+    "Cámara frontal",
+    "12 MP"
+   ],
+   [
+    "Material",
+    "titanio"
+   ],
+   [
+    "Conector",
+    "USB-C"
+   ],
+   [
+    "Seguridad",
+    "Face ID"
+   ]
+  ],
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Pantalla",
+      "6,7\" Super Retina XDR (OLED), ProMotion hasta 120 Hz"
+     ],
+     [
+      "Procesador",
+      "Apple A17 Pro"
+     ],
+     [
+      "Cámaras traseras",
+      "48 MP principal, 12 MP ultra gran angular y 12 MP teleobjetivo 5x"
+     ],
+     [
+      "Cámara frontal",
+      "12 MP"
+     ],
+     [
+      "Material",
+      "titanio"
+     ],
+     [
+      "Conector",
+      "USB-C"
+     ],
+     [
+      "Seguridad",
+      "Face ID"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño",
+      "6,7 pulgadas"
+     ]
+    ]
+   ],
+   [
+    "Procesador y memoria",
+    [
+     [
+      "Sistema operativo",
+      "iOS 17"
+     ]
+    ]
+   ],
+   [
+    "Cámaras",
+    [
+     [
+      "Cámara principal",
+      "48 MP"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad",
+      "4.422 mAh"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Red",
+      "5G"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "6,7",
+    "pulgadas",
+    "Pantalla"
+   ],
+   [
+    "48",
+    "MP",
+    "Cámara principal"
+   ],
+   [
+    "4.422",
+    "mAh",
+    "De batería"
+   ],
+   [
+    "12",
+    "MP",
+    "Cámara frontal"
+   ]
+  ]
+ },
+ "ipadair13": {
+  "resumen": "iPad Air de 13\" con chip M4, en 128 GB o 256 GB: pantalla más grande, potente y liviano, compatible con Apple Pencil Pro.",
+  "secciones": [
+   [
+    "Acabado",
+    [
+     [
+      "Acabado",
+      "Azul · Morado · Blanco estelar · Gris espacial"
+     ]
+    ]
+   ],
+   [
+    "Capacidad",
+    [
+     [
+      "Capacidad",
+      "128 GB · 256 GB · 512 GB · 1 TB"
+     ]
+    ]
+   ],
+   [
+    "Chip",
+    [
+     [
+      "Chip",
+      "Chip M4 de Apple · CPU de 8 núcleos con 3 núcleos de rendimiento y 5 de eficiencia · GPU de 9 núcleos · Trazado de rayos acelerado por hardware · Neural Engine de 16 núcleos · 120 GB/s de ancho de banda de memoria · 12 GB de memoria unificada · Motor multimedia"
+     ]
+    ]
+   ],
+   [
+    "Cámara",
+    [
+     [
+      "Cámara",
+      "Cámara gran angular de 12 MP, apertura de ƒ/1.8 · Zoom digital de hasta 5x · Lente de cinco elementos · Fotos panorámicas (hasta 63 MP) · Cubierta del lente de cristal de zafiro · Autoenfoque con Focus Pixels · HDR Inteligente 4 · Amplia gama de colores en fotos y Live Photos"
+     ]
+    ]
+   ],
+   [
+    "Grabación de video",
+    [
+     [
+      "Grabación de video",
+      "Grabación de video 4K a 24 fps, 25 fps, 30 fps o 60 fps · Grabación de video HD de 1080p a 25 fps, 30 fps o 60 fps · Grabación de video HD de 720p a 30 fps · Video en cámara lenta de 1080p a 120 fps o 240 fps · Video en cámara rápida con estabilización · Rango dinámico extendido para grabación de video a un máximo de 30 fps · Estabilización cinemática de video (4K, 1080p y 720p) · Video con autoenfoque continuo"
+     ]
+    ]
+   ],
+   [
+    "Cámara frontal",
+    [
+     [
+      "Cámara frontal",
+      "Cámara Center Stage de 12 MP en horizontal · Apertura de ƒ/2.0 · HDR Inteligente 4 · Grabación de video HD de 1080p a 25 fps, 30 fps o 60 fps · Video en cámara rápida con estabilización · Rango dinámico extendido para grabación de video a un máximo de 30 fps · Estabilización cinemática de video (1080p y 720p) · Amplia gama de colores en Fotos y Live Photos"
+     ]
+    ]
+   ],
+   [
+    "Llamadas de video",
+    [
+     [
+      "Llamadas de video",
+      "Llamadas de video de FaceTime · Encuadre Centrado · Desde el iPad a cualquier dispositivo con FaceTime a través de Wi-Fi o red celular · Shareplay para ver películas o programas de TV, escuchar música o usar apps con alguien más durante una llamada de FaceTime · Compartir Pantalla · Modo Retrato en llamadas de video de FaceTime · Audio Espacial · Modos de micrófono: Aislamiento de Voz y Espectro Amplio"
+     ]
+    ]
+   ],
+   [
+    "Parlantes",
+    [
+     [
+      "Parlantes",
+      "Parlantes estéreo en horizontal"
+     ]
+    ]
+   ],
+   [
+    "Micrófonos",
+    [
+     [
+      "Micrófonos",
+      "Dos micrófonos para llamadas y grabación de audio y video"
+     ]
+    ]
+   ],
+   [
+    "Conexión celular e inalámbrica",
+    [
+     [
+      "Conexión celular e inalámbrica",
+      "Todos los modelos · Chip de conexión inalámbrica N1 de Apple · Wi-Fi 7 (802.11be) con MIMO 2x2 · Doble banda simultánea · Bluetooth 6 · Tecnología de red Thread · Modelos Wi-Fi + Cellular · Módem de conexión celular C1X de Apple"
+     ]
+    ]
+   ],
+   [
+    "Tarjeta SIM",
+    [
+     [
+      "Tarjeta SIM",
+      "eSIM · El iPad Air usa tecnología eSIM avanzada para mayor comodidad y seguridad (no es compatible con tarjetas SIM físicas)"
+     ]
+    ]
+   ],
+   [
+    "Ubicación",
+    [
+     [
+      "Ubicación",
+      "Todos los modelos · Brújula digital · Wi‑Fi · Microlocalización iBeacon · Modelos Wi‑Fi + Cellular · GPS/GNSS · Red celular"
+     ]
+    ]
+   ],
+   [
+    "Sensores",
+    [
+     [
+      "Sensores",
+      "Touch ID · Giroscopio de tres ejes · Acelerómetro · Barómetro · Sensor de luz ambiente"
+     ]
+    ]
+   ],
+   [
+    "Touch ID",
+    [
+     [
+      "Touch ID",
+      "Desbloquea tu iPad · Protege tus datos personales en las apps · Haz compras en el iTunes Store, App Store y Apple Books"
+     ]
+    ]
+   ],
+   [
+    "Carga y expansión",
+    [
+     [
+      "Carga y expansión",
+      "Puerto USB‑C compatible con: · Carga · DisplayPort · USB 3 (hasta 10 Gb/s)"
+     ]
+    ]
+   ],
+   [
+    "Compatibilidad con monitores",
+    [
+     [
+      "Compatibilidad con monitores",
+      "Es compatible con la resolución nativa de la pantalla integrada en millones de colores · Admite un monitor externo con resolución hasta 6K a 60 Hz · Salida de video digital · Salida DisplayPort nativa a través de USB‑C · Compatible con salidas VGA, HDMI y DVI mediante adaptadores (se venden por separado) · Duplicación de video · AirPlay para duplicación de pantalla y reproducción de fotos y videos hasta 4K a través del Apple TV (2.ª generación o posterior) o de un smart TV compatible con AirPlay · Compatibilidad con duplicación de video y salida de video a través del adaptador multipuerto de USB‑C a AV digital y del adaptador multipuerto de USB‑C a VGA (los adaptadores se venden por separado)"
+     ]
+    ]
+   ],
+   [
+    "Requisitos del sistema",
+    [
+     [
+      "Requisitos del sistema",
+      "Cuenta de Apple (se requiere para algunas funcionalidades) · Acceso a internet · La sincronización en un Mac o PC requiere: · macOS Catalina 10.15 o posterior con el Finder · macOS High Sierra 10.13 a macOS Mojave 10.14.6 con iTunes 12.9 o posterior · Windows 10 o posterior con iTunes 12.12.10 o posterior (descarga gratuita desde apple.com/co/itunes/download )"
+     ]
+    ]
+   ],
+   [
+    "Reproducción de video",
+    [
+     [
+      "Reproducción de video",
+      "Los formatos compatibles incluyen HEVC, H.264, AV1 y ProRes · HDR con Dolby Vision, HDR10+/HDR10 y HLG"
+     ]
+    ]
+   ],
+   [
+    "Reproducción de audio",
+    [
+     [
+      "Reproducción de audio",
+      "Los formatos compatibles incluyen AAC, MP3, Apple Lossless, FLAC, Dolby Digital, Dolby Digital Plus y Dolby Atmos · Reproducción de Audio Espacial · Volumen máximo configurable por el usuario"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "iPad Air",
+   "Cable de carga USB‑C (1 m)",
+   "Adaptador de corriente USB‑C de 20 W"
+  ]
+ },
+ "ip16pex": {
+  "resumen": "iPhone 16 Pro de exhibición, como nuevo. Pantalla de 6,3\" ProMotion, chip A18 Pro, botón Control de la Cámara, marco de titanio y conector USB-C.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Pantalla",
+      "6,3\" Super Retina XDR (OLED), ProMotion hasta 120 Hz, siempre activa"
+     ],
+     [
+      "Procesador",
+      "Apple A18 Pro"
+     ],
+     [
+      "Cámaras traseras",
+      "48 MP Fusion, 48 MP ultra gran angular y 12 MP teleobjetivo 5x"
+     ],
+     [
+      "Cámara frontal",
+      "12 MP"
+     ],
+     [
+      "Material",
+      "titanio"
+     ],
+     [
+      "Conector",
+      "USB-C"
+     ],
+     [
+      "Seguridad",
+      "Face ID"
+     ],
+     [
+      "Red",
+      "5G"
+     ]
+    ]
+   ]
+  ]
+ },
+ "ip16pmex": {
+  "resumen": "iPhone 16 Pro Max de exhibición, como nuevo. Pantalla de 6,9\" ProMotion, chip A18 Pro, botón Control de la Cámara, marco de titanio y conector USB-C.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Pantalla",
+      "6,9\" Super Retina XDR (OLED), ProMotion hasta 120 Hz, siempre activa"
+     ],
+     [
+      "Procesador",
+      "Apple A18 Pro"
+     ],
+     [
+      "Cámaras traseras",
+      "48 MP Fusion, 48 MP ultra gran angular y 12 MP teleobjetivo 5x"
+     ],
+     [
+      "Cámara frontal",
+      "12 MP"
+     ],
+     [
+      "Material",
+      "titanio"
+     ],
+     [
+      "Conector",
+      "USB-C"
+     ],
+     [
+      "Seguridad",
+      "Face ID"
+     ],
+     [
+      "Red",
+      "5G"
+     ]
+    ]
+   ]
+  ]
+ },
+ "ps5": {
+  "resumen": "PlayStation 5 Slim nueva, en versión digital o con lector de discos (también con Fortnite). Trae el control inalámbrico DualSense.",
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "Incluye",
+      "1 control inalámbrico DualSense, cable HDMI, cable USB y cable de alimentación"
+     ],
+     [
+      "Puertos USB",
+      "4"
+     ],
+     [
+      "Memoria",
+      "16 GB GDDR6"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Wi-Fi",
+      "Sí"
+     ],
+     [
+      "Bluetooth",
+      "5.1"
+     ],
+     [
+      "Video",
+      "HDMI"
+     ]
+    ]
+   ],
+   [
+    "Tamaño",
+    [
+     [
+      "Alto × ancho × fondo",
+      "9,6 × 35,8 × 21,6 cm"
+     ]
+    ]
+   ]
+  ]
+ },
+ "jblpbee2": {
+  "resumen": "Parlante Bluetooth JBL PartyBox Encore Essential 2, resistente a salpicaduras (IPX4) y con hasta 15 horas de batería.",
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "Conexión",
+      "Bluetooth"
+     ],
+     [
+      "Resistencia",
+      "IPX4 (salpicaduras)"
+     ],
+     [
+      "Batería",
+      "hasta 15 horas"
+     ]
+    ]
+   ]
+  ]
+ },
+ "hwatch2i": {
+  "resumen": "Reloj inteligente Honor Choice Watch 2i con pantalla AMOLED de 1,85 pulgadas.",
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Tipo",
+      "AMOLED"
+     ],
+     [
+      "Tamaño",
+      "1,85\""
+     ]
+    ]
+   ]
+  ]
+ },
+ "unnectof1r": {
+  "resumen": "Celular básico Unnecto Bolt F1R, resistente, con doble SIM.",
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "Tipo",
+      "Celular básico"
+     ],
+     [
+      "SIM",
+      "Doble SIM"
+     ]
+    ]
+   ]
+  ]
+ },
+ "acombo20": {
+  "resumen": "Combo de 10 cargadores Apple USB-C de 20 W y 10 cables USB-C, para surtir tu negocio o tener de repuesto.",
+  "secciones": [
+   [
+    "Incluye",
+    [
+     [
+      "Cargadores",
+      "10 × adaptador Apple USB-C de 20 W"
+     ],
+     [
+      "Cables",
+      "10 × cable USB-C"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p19160": {
+  "resumen": "El sistema inalámbrico de 2,4 GHz del Storm Pro es de tan alta velocidad que virtualmente anula la latencia y proporciona una respuesta instantánea, absolutamente fiable. Además, incluye un cable extraíble de Paracord ultra liviano, el material óptimo para el juego cableado. En el juego competitivo, el sensor importa y mucho."
+ },
+ "p31292": {
+  "resumen": "Obtenga la mejor experiencia auditiva en juegos y música con los HS65 SURROUND con SoundID de Sonarworks. Integrado en el software CORSAIR iCUE, SoundID personaliza fácilmente el perfil de audio de los auriculares para juegos con el fin de adaptarse a sus preferencias auditivas únicas."
  }
 }
