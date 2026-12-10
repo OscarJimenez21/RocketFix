@@ -147380,5 +147380,1286 @@
    4,
    5
   ]
+ },
+ "p25052": {
+  "resumen": "Las tarjetas microSD Canvas Select Plus de Kingston son compatibles con dispositivos Android y han sido diseñadas para un rendimiento de nivel A1.",
+  "secciones": [
+   [
+    "Memoria",
+    [
+     [
+      "Capacidad",
+      "128 GB"
+     ],
+     [
+      "Tipo de tarjeta flash",
+      "MicroSDXC"
+     ],
+     [
+      "Velocidad de lectura",
+      "150 MB/s"
+     ],
+     [
+      "Tipo de RAM",
+      "UHS-I"
+     ],
+     [
+      "Clase de velocidad UHS",
+      "Class 1 (U1)"
+     ],
+     [
+      "Clase de velocidad de vídeo",
+      "V10"
+     ],
+     [
+      "Clase de rendimiento de la aplicación",
+      "A1"
+     ],
+     [
+      "Clase de memoria flash",
+      "Clase 10"
+     ],
+     [
+      "Sistemas de archivos soportados",
+      "exFAT"
+     ]
+    ]
+   ],
+   [
+    "Características",
+    [
+     [
+      "Conmutador protección contra escritura",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "15 mm"
+     ],
+     [
+      "Profundidad",
+      "11 mm"
+     ],
+     [
+      "Altura",
+      "1 mm"
+     ],
+     [
+      "Peso",
+      "0,23 g"
+     ],
+     [
+      "Tamaño del adaptador de memoria (An x L x Al)",
+      "32 x 24 x 2,1 mm"
+     ]
+    ]
+   ]
+  ],
+  "distintas": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "cifras": [
+   [
+    "128",
+    "GB",
+    "De almacenamiento"
+   ],
+   [
+    "150",
+    "MB/s",
+    "De velocidad de lectura"
+   ],
+   [
+    "0,23",
+    "g",
+    "De peso"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Hasta 150 MB/s",
+    "texto": "Capacidad: 128 GB. Tipo de tarjeta flash: MicroSDXC. Velocidad de lectura: 150 MB/s. Tipo de RAM: UHS-I.",
+    "foto": 1
+   },
+   {
+    "titulo": "Compatibilidad",
+    "texto": "Sistemas de archivos soportados: exFAT.",
+    "foto": 2
+   },
+   {
+    "titulo": "Diseño y medidas",
+    "texto": "Ancho: 15 mm. Profundidad: 11 mm. Altura: 1 mm. Peso: 0,23 g.",
+    "foto": 3
+   }
+  ]
+ },
+ "p25061": {
+  "resumen": "Memoria USB Kingston DataTraveler Exodia M de 128 GB, con tapa deslizable que protege el conector.",
+  "secciones": [
+   [
+    "Especificaciones",
+    [
+     [
+      "Capacidad",
+      "128 GB"
+     ],
+     [
+      "Conexión",
+      "USB-A 3.2 Gen 1"
+     ],
+     [
+      "Lectura",
+      "Hasta 100 MB/s"
+     ],
+     [
+      "Escritura",
+      "Hasta 15 MB/s"
+     ],
+     [
+      "Medidas",
+      "63,3 × 21 × 10,1 mm"
+     ],
+     [
+      "Material",
+      "Plástico"
+     ],
+     [
+      "Referencia",
+      "DTXM/128GB"
+     ]
+    ]
+   ]
+  ],
+  "distintas": [
+   0,
+   1,
+   2,
+   4,
+   5
+  ],
+  "cifras": [
+   [
+    "128",
+    "GB",
+    "De almacenamiento"
+   ],
+   [
+    "100",
+    "MB/s",
+    "De velocidad de lectura"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Hasta 100 MB/s",
+    "texto": "Capacidad: 128 GB. Lectura: Hasta 100 MB/s. Escritura: Hasta 15 MB/s.",
+    "foto": 1
+   },
+   {
+    "titulo": "Conectividad",
+    "texto": "Conexión: USB-A 3.2 Gen 1.",
+    "foto": 2
+   },
+   {
+    "titulo": "Materiales y resistencia",
+    "texto": "Material: Plástico.",
+    "foto": 3
+   }
+  ]
+ },
+ "p13222": {
+  "resumen": "La Kingston NV3 5000 x 3000 es una unidad de estado sólido (SSD) M.2 NVMe de alta velocidad y eficiencia.",
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Capacidad del SSD",
+      "500 GB"
+     ],
+     [
+      "Factor de forma de disco SSD",
+      "M.2"
+     ],
+     [
+      "Interfaz",
+      "PCI Express 4.0"
+     ],
+     [
+      "NVMe",
+      "Sí"
+     ],
+     [
+      "Tipo de memoria",
+      "3D NAND"
+     ],
+     [
+      "Componente para",
+      "PC/ordenador portátil"
+     ],
+     [
+      "Tamaño de la unidad SSD M.2",
+      "2280 (22 x 80 mm)"
+     ],
+     [
+      "Velocidad de lectura",
+      "5000 MB/s"
+     ],
+     [
+      "Velocidad de escritura",
+      "3000 MB/s"
+     ],
+     [
+      "Tiempo medio entre fallos",
+      "2000000 h"
+     ],
+     [
+      "calificación TBW",
+      "160"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "22 mm"
+     ],
+     [
+      "Profundidad",
+      "80 mm"
+     ],
+     [
+      "Altura",
+      "3,8 mm"
+     ],
+     [
+      "Peso",
+      "6,6 g"
+     ]
+    ]
+   ]
+  ],
+  "distintas": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "cifras": [
+   [
+    "500",
+    "GB",
+    "De almacenamiento"
+   ],
+   [
+    "5000",
+    "MB/s",
+    "De velocidad de lectura"
+   ],
+   [
+    "6,6",
+    "g",
+    "De peso"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Capacidad y velocidad",
+    "texto": "Capacidad del SSD: 500 GB. Factor de forma de disco SSD: M.2. NVMe. Tipo de memoria: 3D NAND.",
+    "foto": 1
+   },
+   {
+    "titulo": "Funciones",
+    "texto": "Tiempo medio entre fallos: 2000000 h. Calificación TBW: 160.",
+    "foto": 2
+   },
+   {
+    "titulo": "Conectividad",
+    "texto": "Interfaz: PCI Express 4.0.",
+    "foto": 3
+   },
+   {
+    "titulo": "Diseño y medidas",
+    "texto": "Ancho: 22 mm. Profundidad: 80 mm. Altura: 3,8 mm. Peso: 6,6 g.",
+    "foto": 4
+   }
+  ]
+ },
+ "p16577": {
+  "resumen": "El Antec AX65 ARGB es un gabinete mid tower con panel frontal de malla para alto flujo de aire, cuatro ventiladores ARGB incluidos y diseño optimizado para montaje limpio y eficiente. Ideal para builds exigentes que combinan rendimiento térmico, iluminación personalizable y estética profesional.",
+  "secciones": [
+   [
+    "Formato y dimensiones",
+    [
+     [
+      "Formato",
+      "Mid Tower"
+     ],
+     [
+      "Dimensiones (D x W x H)",
+      "400 x 200 x 449 mm"
+     ],
+     [
+      "Materiales",
+      "Acero + plástico"
+     ]
+    ]
+   ],
+   [
+    "Compatibilidad",
+    [
+     [
+      "Placas base",
+      "ATX, Micro-ATX, ITX"
+     ],
+     [
+      "Longitud máxima GPU",
+      "≤ 345 mm (con ventilador frontal)\n≤ 320 mm (con ventilador trasero)\n≤ 290 mm (con radiador de 360 mm en el frontal)"
+     ],
+     [
+      "Altura máxima disipador CPU",
+      "≤ 160 mm"
+     ],
+     [
+      "Longitud máxima fuente (incluye cables)",
+      "≤ 165 mm (con HDD)\n≤ 205 mm (con HDD desplazado)\n≤ 345 mm (sin HDD)"
+     ]
+    ]
+   ],
+   [
+    "Paneles y acceso",
+    [
+     [
+      "Panel lateral",
+      "Vidrio templado de 4 mm"
+     ],
+     [
+      "Más",
+      "Accesos frontales:\nBotón de encendido\nBotón de control LED\nUSB 2.0 x2\nUSB 3.0 x1\nHD Audio"
+     ]
+    ]
+   ],
+   [
+    "Almacenamiento",
+    [
+     [
+      "Almacenamiento",
+      "Bahías:\n2 x 3.5″ / 2.5″ combinadas\n2 x 2.5″"
+     ]
+    ]
+   ],
+   [
+    "Expansión",
+    [
+     [
+      "Slots de expansión",
+      "7"
+     ]
+    ]
+   ],
+   [
+    "Ventilación",
+    [
+     [
+      "Ventiladores incluidos",
+      "3 x 120 mm ARGB 3-Pin (frontal)\n1 x 120 mm ARGB 3-Pin (trasero)"
+     ],
+     [
+      "Soporte adicional",
+      "Frontal: 3 x 120 mm\nSuperior: 2 x 120 mm\nFuente: 2 x 120 mm\nTrasero: 1 x 120 mm"
+     ]
+    ]
+   ],
+   [
+    "Soporte para radiadores",
+    [
+     [
+      "Frontal",
+      "120 / 240 / 360 mm"
+     ]
+    ]
+   ],
+   [
+    "Otros",
+    [
+     [
+      "Filtros de polvo",
+      "Superior e inferior"
+     ],
+     [
+      "Peso neto",
+      "4.59 kg"
+     ],
+     [
+      "Peso bruto",
+      "5.43 kg"
+     ]
+    ]
+   ]
+  ],
+  "distintas": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "destacados": [
+   {
+    "titulo": "Pantalla",
+    "texto": "Panel lateral: Vidrio templado de 4 mm. Accesos frontales:. Botón de encendido.",
+    "foto": 1
+   },
+   {
+    "titulo": "Capacidad y velocidad",
+    "texto": "2 x 3.5″ / 2.5″ combinadas. 2 x 2.5″.",
+    "foto": 2
+   },
+   {
+    "titulo": "Iluminación ARGB",
+    "texto": "Botón de control LED. 3 x 120 mm ARGB 3-Pin (frontal). 1 x 120 mm ARGB 3-Pin (trasero).",
+    "foto": 3
+   },
+   {
+    "titulo": "Refrigeración",
+    "texto": "≤ 345 mm (con ventilador frontal). ≤ 320 mm (con ventilador trasero). ≤ 290 mm (con radiador de 360 mm en el frontal). Frontal: 120 / 240 / 360 mm.",
+    "foto": 4
+   }
+  ]
+ },
+ "p16629": {
+  "resumen": "Caja para PC Cougar MX600 Air Pro negra con vidrio templado, 5 ventiladores ARGB de 140 mm y 1 de 120 mm incluidos.",
+  "secciones": [
+   [
+    "Especificaciones técnicas",
+    [
+     [
+      "Formato de la caja",
+      "Media torre"
+     ],
+     [
+      "Placas base compatibles",
+      "Mini ITX / Micro ATX / ATX / E-ATX"
+     ],
+     [
+      "Medidas (ancho × alto × fondo)",
+      "210(W) x 485(H) x 460(D) (mm) · 8.3(W) x 19.1(H) x 18.1(D) (in)"
+     ],
+     [
+      "Panel de puertos",
+      "USB 3.2 Gen 2x1 (10Gbps) tipo C x 1, USB 3.0 Type-A x 2, 4 Pole Headset Audio Jack, RGB Button"
+     ],
+     [
+      "Bahías de 3,5\"",
+      "1"
+     ],
+     [
+      "Bahías de 2,5\"",
+      "2+1 (converted from 3.5\" drive bays)"
+     ],
+     [
+      "Ranuras de expansión",
+      "7"
+     ],
+     [
+      "Ventiladores frontales soportados",
+      "120mm x 3 / 140mm x 3"
+     ],
+     [
+      "Superior",
+      "120mm x 3 / 140mm x 2"
+     ],
+     [
+      "Trasero",
+      "120mm x 1"
+     ],
+     [
+      "Ventiladores preinstalados (frontal)",
+      "140mm ARGB PWM ventilador x 3"
+     ],
+     [
+      "Superior",
+      "140mm ARGB PWM ventilador x 2"
+     ],
+     [
+      "Trasero",
+      "120mm ARGB PWM ventilador x 1"
+     ],
+     [
+      "Velocidad",
+      "140mm ARGB PWM: 600-1000 ± 10% RPM · 120mm ARGB PWM: 600-1200 ± 10% RPM"
+     ],
+     [
+      "Conector",
+      "5V 3 Pin (ARGB) / 4 Pin PWM (ventilador)"
+     ],
+     [
+      "Máximo de ventiladores",
+      "7"
+     ],
+     [
+      "Refrigeración líquida soportada (frontal)",
+      "* 360mm / 280mm / 240mm / 140mm / 120mm"
+     ],
+     [
+      "Superior",
+      "* 360mm / 280mm / 240mm / 140mm / 120mm"
+     ],
+     [
+      "Trasero",
+      "120mm"
+     ],
+     [
+      "Sincronización RGB con la placa base",
+      "Sí"
+     ],
+     [
+      "Largo máximo de la tarjeta de video",
+      "400(mm) / 15.7(in)"
+     ],
+     [
+      "Altura máxima del disipador de CPU",
+      "165(mm) / 6.5(in)"
+     ],
+     [
+      "Largo máximo de la fuente",
+      "180(mm) / 7.1(in)"
+     ],
+     [
+      "Medidas sin empaque (ancho × alto × fondo)",
+      "210 x 485 x 460 mm"
+     ]
+    ]
+   ]
+  ],
+  "distintas": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "destacados": [
+   {
+    "titulo": "Refrigeración",
+    "texto": "Ventiladores frontales soportados: 120mm x 3 / 140mm x 3. Ventiladores preinstalados (frontal): 140mm ARGB PWM ventilador x 3. Máximo de ventiladores: 7. Refrigeración líquida soportada (frontal): * 360mm / 280mm / 240mm / 140mm / 120mm.",
+    "foto": 1
+   },
+   {
+    "titulo": "Compatibilidad",
+    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX / E-ATX. Bahías de 3,5\": 1. Bahías de 2,5\": 2+1 (converted from 3.5\" drive bays). Ranuras de expansión: 7.",
+    "foto": 2
+   },
+   {
+    "titulo": "Pantalla",
+    "texto": "Panel de puertos: USB 3.2 Gen 2x1 (10Gbps) tipo C x 1, USB 3.0 Type-A x 2, 4 Pole Headset Audio Jack, RGB Button.",
+    "foto": 3
+   },
+   {
+    "titulo": "Teclado y switches",
+    "texto": "Formato de la caja: Media torre.",
+    "foto": 4
+   }
+  ]
+ },
+ "p16598": {
+  "resumen": "Caja para PC Cougar Omnyx blanca con vidrio templado y 4 ventiladores ARGB de 160 mm incluidos.",
+  "secciones": [
+   [
+    "Especificaciones técnicas",
+    [
+     [
+      "Formato de la caja",
+      "Media torre"
+     ],
+     [
+      "Placas base compatibles",
+      "Mini ITX / Micro ATX / ATX"
+     ],
+     [
+      "Medidas (ancho × alto × fondo)",
+      "300(W) x 520(H) x 470(D) (mm) · 11.8(W) x 20.5(H) x 18.5(D) (in)"
+     ],
+     [
+      "Panel de puertos",
+      "USB 3.2 Gen 2 tipo C x 2, USB 3.0 Type-A x 4, 4 Pole Headset Audio Jack x 1, RGB Button"
+     ],
+     [
+      "Bahías de 3,5\"",
+      "2"
+     ],
+     [
+      "Bahías de 2,5\"",
+      "2"
+     ],
+     [
+      "Ranuras de expansión",
+      "7 (horizontal slots can be converted into vertical slots)"
+     ],
+     [
+      "Ventiladores frontales soportados",
+      "*120mm x 2 / *140mm x 2 / 160mm x 2"
+     ],
+     [
+      "Lado de la placa base",
+      "120mm x 3"
+     ],
+     [
+      "Trasero",
+      "*120mm x 2 / *140mm x 2 / 160mm x 2"
+     ],
+     [
+      "Ventiladores preinstalados (frontal)",
+      "160mm ARGB PWM ventilador x 2 (Forward Blade)"
+     ],
+     [
+      "Trasero",
+      "160mm ARGB PWM ventilador x 2 (Reverse Blade)"
+     ],
+     [
+      "Velocidad",
+      "300-1200 ± 10% RPM"
+     ],
+     [
+      "Conector",
+      "5V 3 Pin (ARGB) / 4 Pin PWM (ventilador)"
+     ],
+     [
+      "Máximo de ventiladores",
+      "7"
+     ],
+     [
+      "Refrigeración líquida soportada (frontal)",
+      "*280mm / *240 mm / *140 mm / *120mm"
+     ],
+     [
+      "Lado de la placa base",
+      "360mm / 240mm"
+     ],
+     [
+      "Trasero",
+      "*280mm / *240 mm / *140 mm / *120mm"
+     ],
+     [
+      "Sincronización RGB con la placa base",
+      "Sí"
+     ],
+     [
+      "Largo máximo de la tarjeta de video",
+      "380(mm) / 15(in)"
+     ],
+     [
+      "Altura máxima del disipador de CPU",
+      "170(mm) / 6.7(in)"
+     ],
+     [
+      "Largo máximo de la fuente",
+      "200(mm) / 7.9(in)"
+     ],
+     [
+      "Peso neto",
+      "12.6 (kg)"
+     ],
+     [
+      "Medidas sin empaque (ancho × alto × fondo)",
+      "300 x 520 x 470 (mm)"
+     ]
+    ]
+   ]
+  ],
+  "distintas": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "destacados": [
+   {
+    "titulo": "Refrigeración",
+    "texto": "Ventiladores frontales soportados: *120mm x 2 / *140mm x 2 / 160mm x 2. Ventiladores preinstalados (frontal): 160mm ARGB PWM ventilador x 2 (Forward Blade). Máximo de ventiladores: 7. Refrigeración líquida soportada (frontal): *280mm / *240 mm / *140 mm / *120mm.",
+    "foto": 1
+   },
+   {
+    "titulo": "Compatibilidad",
+    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX. Bahías de 3,5\": 2. Bahías de 2,5\": 2. Ranuras de expansión: 7 (horizontal slots can be converted into vertical slots).",
+    "foto": 2
+   },
+   {
+    "titulo": "Pantalla",
+    "texto": "Panel de puertos: USB 3.2 Gen 2 tipo C x 2, USB 3.0 Type-A x 4, 4 Pole Headset Audio Jack x 1, RGB Button.",
+    "foto": 3
+   },
+   {
+    "titulo": "Teclado y switches",
+    "texto": "Formato de la caja: Media torre.",
+    "foto": 4
+   }
+  ]
+ },
+ "p15412": {
+  "resumen": "Monitor gamer MSI MAG 274QF X24 de 27\" Fast IPS QHD (2K) a 240 Hz y 0,5 ms, nítido y muy fluido.",
+  "secciones": [
+   [
+    "Especificaciones",
+    [
+     [
+      "Tamaño del panel",
+      "27”"
+     ],
+     [
+      "Área de visualización activa (mm)",
+      "596.736 (H) x 335.664 (V)"
+     ],
+     [
+      "Curvatura",
+      "Plana"
+     ],
+     [
+      "Tipo de panel",
+      "Rapid IPS"
+     ],
+     [
+      "Resolución de la pantalla",
+      "2560 x 1440 (WQHD)"
+     ],
+     [
+      "Tamaño de píxel (H x V)",
+      "0.2331(H) x 0.2331(V)"
+     ],
+     [
+      "Relación de aspecto",
+      "16:9"
+     ],
+     [
+      "Brillo (Nits)",
+      "SDR: 250 nits"
+     ],
+     [
+      "Relación de contraste",
+      "1000:1"
+     ],
+     [
+      "DCR",
+      "100000000:1"
+     ],
+     [
+      "Rango tasa de refresco",
+      "48~240Hz"
+     ],
+     [
+      "Tasa de refresco",
+      "240Hz"
+     ],
+     [
+      "Tiempo de respuesta",
+      "0.5ms (GtG, Min)"
+     ],
+     [
+      "Admite HDR",
+      "HDR Ready"
+     ],
+     [
+      "Puertos de video",
+      "2x HDMI™ 2.0b (WQHD@144Hz) · 1x DisplayPort 1.4a (HBR3)"
+     ],
+     [
+      "Puertos de audio",
+      "1x Headphone-out"
+     ],
+     [
+      "Ángulo de visión",
+      "178° (H) / 178° (V)"
+     ],
+     [
+      "Adobe RGB / DCI-P3 / sRGB",
+      "93% / 96% / 130% (CIE1976 Standard)"
+     ],
+     [
+      "Tratamiento de la superficie",
+      "Anti-glare"
+     ],
+     [
+      "Colores de pantalla",
+      "1.07B, 10 bits (8 bits + FRC)"
+     ],
+     [
+      "Tipo de alimentación",
+      "Internal Power Board"
+     ],
+     [
+      "Entrada de alimentación",
+      "100~240V, 50/60Hz"
+     ],
+     [
+      "Regulable (inclinación)",
+      "-5°~20°"
+     ],
+     [
+      "Tecnología compatible",
+      "AMD FreeSync™ Premium"
+     ],
+     [
+      "Diseño sin marcos",
+      "Sí"
+     ],
+     [
+      "Soporte VESA",
+      "100 x 100 mm"
+     ],
+     [
+      "Peso",
+      "4.7 kg (10.4 lbs) / 6.55 kg (14.4 lbs)"
+     ],
+     [
+      "Medidas con base (An × Pr × Al)",
+      "613.5 x 249.7 x 438.5 mm · (24.15 x 9.83 x 17.26 inch)"
+     ],
+     [
+      "Medidas sin base (An × Pr × Al)",
+      "613.5 x 62.1 x 362.5 mm · (24.15 x 2.44 x 14.27 inch)"
+     ],
+     [
+      "Accesorios",
+      "1x DP Cable (1.4a), 1x Power Cord (C13), 1x Quick Guide"
+     ]
+    ]
+   ]
+  ],
+  "distintas": [
+   0,
+   1,
+   4
+  ],
+  "cifras": [
+   [
+    "240",
+    "Hz",
+    "De frecuencia de pantalla"
+   ],
+   [
+    "0.5",
+    "ms",
+    "De tiempo de respuesta"
+   ],
+   [
+    "250",
+    "nits",
+    "De brillo"
+   ],
+   [
+    "4.7",
+    "kg",
+    "De peso"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Pantalla de 27\" QHD",
+    "texto": "Tamaño del panel: 27”. Tipo de panel: Rapid IPS. Resolución de la pantalla: 2560 x 1440 (WQHD). Relación de aspecto: 16:9.",
+    "foto": 1
+   },
+   {
+    "titulo": "Batería y carga",
+    "texto": "Tipo de alimentación: Internal Power Board. Entrada de alimentación: 100~240V, 50/60Hz.",
+    "foto": 2
+   },
+   {
+    "titulo": "Compatibilidad",
+    "texto": "Tecnología compatible: AMD FreeSync™ Premium. Soporte VESA: 100 x 100 mm.",
+    "foto": 3
+   },
+   {
+    "titulo": "Diseño y medidas",
+    "texto": "Tamaño de píxel (H x V): 0.2331(H) x 0.2331(V). Peso: 4.7 kg (10.4 lbs) / 6.55 kg (14.4 lbs). Medidas con base (An × Pr × Al): 613.5 x 249.7 x 438.5 mm, (24.15 x 9.83 x 17.26 inch). Medidas sin base (An × Pr × Al): 613.5 x 62.1 x 362.5 mm, (24.15 x 2.44 x 14.27 inch).",
+    "foto": 4
+   }
+  ]
+ },
+ "p3731": {
+  "resumen": "VENTUS se centra en lo esencial para afrontar cualquier desafío. Su eficiente solución térmica está encapsulada en una carcasa resistente con una estética neutra, lo que permite que esta elegante tarjeta gráfica se integre a la perfección en cualquier sistema.",
+  "secciones": [
+   [
+    "Procesador",
+    [
+     [
+      "CUDA",
+      "Sí"
+     ],
+     [
+      "Núcleos CUDA",
+      "3840"
+     ],
+     [
+      "Familia de procesadores de gráficos",
+      "NVIDIA"
+     ],
+     [
+      "Procesador gráfico",
+      "GeForce RTX 5060"
+     ],
+     [
+      "Aumento de la velocidad de reloj del procesador",
+      "2527 MHz"
+     ],
+     [
+      "Máxima resolución",
+      "7680 x 4320 píxeles"
+     ],
+     [
+      "Máximas pantallas por tarjeta de video",
+      "4"
+     ]
+    ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Capacidad memoria de adaptador gráfico",
+      "8 GB"
+     ],
+     [
+      "Tipo de memoria de adaptador gráfico",
+      "GDDR7"
+     ],
+     [
+      "Ancho de datos",
+      "128 bit"
+     ],
+     [
+      "Velocidad de transferencia de datos",
+      "28 Gbit/s"
+     ]
+    ]
+   ],
+   [
+    "Puertos",
+    [
+     [
+      "Tipo de interfaz",
+      "PCI Express x16 5.0"
+     ],
+     [
+      "Número de puertos HDMI",
+      "1"
+     ],
+     [
+      "Versión HDMI",
+      "2.1b"
+     ],
+     [
+      "Cantidad de DisplayPorts",
+      "3"
+     ],
+     [
+      "Versión de DisplayPort",
+      "2.1b"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "511 g"
+     ],
+     [
+      "Longitud",
+      "197 mm"
+     ],
+     [
+      "Profundidad",
+      "41 mm"
+     ],
+     [
+      "Altura",
+      "120 mm"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Tipo de enfriamiento",
+      "Activo"
+     ],
+     [
+      "Tecnología  de enfriamiento",
+      "MSI TORX FAN 5.0"
+     ],
+     [
+      "Número de ventiladores",
+      "2 Ventilador(es)"
+     ],
+     [
+      "Diámetro de ventilador",
+      "12 cm"
+     ]
+    ]
+   ]
+  ],
+  "distintas": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ],
+  "cifras": [
+   [
+    "3840",
+    "núcleos CUDA",
+    "De la GPU"
+   ],
+   [
+    "8",
+    "GB",
+    "De memoria de video"
+   ],
+   [
+    "2",
+    "ventiladores",
+    "Incluidos"
+   ],
+   [
+    "511",
+    "g",
+    "De peso"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Pantalla",
+    "texto": "Máximas pantallas por tarjeta de video: 4. Cantidad de DisplayPorts: 3. Versión de DisplayPort: 2.1b.",
+    "foto": 1
+   },
+   {
+    "titulo": "GeForce RTX 5060",
+    "texto": "CUDA. Núcleos CUDA: 3840. Procesador gráfico: GeForce RTX 5060. Aumento de la velocidad de reloj del procesador: 2527 MHz.",
+    "foto": 2
+   },
+   {
+    "titulo": "Refrigeración",
+    "texto": "Tipo de enfriamiento: Activo. Tecnología  de enfriamiento: MSI TORX FAN 5.0. Número de ventiladores: 2 Ventilador(es). Diámetro de ventilador: 12 cm.",
+    "foto": 3
+   },
+   {
+    "titulo": "Conectividad",
+    "texto": "Tipo de interfaz: PCI Express x16 5.0. Número de puertos HDMI: 1. Versión HDMI: 2.1b.",
+    "foto": 4
+   }
+  ]
+ },
+ "p46106": {
+  "resumen": "Pad de mouse gamer XPG Frontline XL II, de gran tamaño para el teclado y el mouse.",
+  "secciones": [
+   [
+    "Desempeño",
+    [
+     [
+      "Material",
+      "Microfibra"
+     ],
+     [
+      "Alfombrilla de ratón para juegos",
+      "Sí"
+     ],
+     [
+      "Descansa muñecas",
+      "No"
+     ],
+     [
+      "Retroiluminación LED",
+      "No"
+     ],
+     [
+      "Puerto USB",
+      "No"
+     ],
+     [
+      "USB con suministro de corriente",
+      "No"
+     ],
+     [
+      "Cargador inalámbrico integrado",
+      "No"
+     ],
+     [
+      "Cargador incorporado",
+      "No"
+     ],
+     [
+      "Bordes rematados",
+      "Sí"
+     ],
+     [
+      "Tamaño",
+      "XL"
+     ]
+    ]
+   ],
+   [
+    "Peso y dimensiones",
+    [
+     [
+      "Ancho",
+      "900 mm"
+     ],
+     [
+      "Profundidad",
+      "400 mm"
+     ],
+     [
+      "Grosor",
+      "3 mm"
+     ]
+    ]
+   ]
+  ],
+  "distintas": [
+   0,
+   1,
+   2,
+   4,
+   6
+  ],
+  "destacados": [
+   {
+    "titulo": "Características",
+    "texto": "Alfombrilla de ratón para juegos. Bordes rematados.",
+    "foto": 1
+   },
+   {
+    "titulo": "Materiales y resistencia",
+    "texto": "Material: Microfibra.",
+    "foto": 2
+   },
+   {
+    "titulo": "Diseño y medidas",
+    "texto": "Tamaño: XL. Ancho: 900 mm. Profundidad: 400 mm. Grosor: 3 mm.",
+    "foto": 3
+   }
+  ]
+ },
+ "p45376": {
+  "resumen": "Eleva tus logros, con el escritorio Gamer AY1 con base de fibra de carbo, iluminiación RGB en sus laterales, porta vasos y diademas con placa de sistema electrico ajustable desde 73cm hasta 105cm de altura.",
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Características",
+      "Base de Fibra de carbono\nPalanca de ajuste, soporte de diadema y vaso\nPatas y soporte metálico\nIluminación RGB en los bordes\nSistema Eléctrico ajustable en altura desde 73cm hasta 105cm"
+     ]
+    ]
+   ],
+   [
+    "Medidas",
+    [
+     [
+      "Medidas",
+      "Altura Base 73cm\nAltura Max 105cm\nLargo1.60cm\nAncho 60cm"
+     ]
+    ]
+   ]
+  ],
+  "distintas": [
+   0,
+   1
+  ],
+  "destacados": [
+   {
+    "titulo": "Funciones",
+    "texto": "Base de Fibra de carbono. Patas y soporte metálico.",
+    "foto": 1
+   },
+   {
+    "titulo": "Iluminación RGB",
+    "texto": "Iluminación RGB en los bordes.",
+    "foto": 1
+   },
+   {
+    "titulo": "Comodidad y ajustes",
+    "texto": "Palanca de ajuste, soporte de diadema y vaso.",
+    "foto": 1
+   },
+   {
+    "titulo": "Diseño y medidas",
+    "texto": "Altura Base 73cm. Altura Max 105cm. Largo1.60cm. Ancho 60cm.",
+    "foto": 1
+   }
+  ]
+ },
+ "p62045": {
+  "resumen": "Cámara web Logitech Brio 100 negra, Full HD, con corrección de luz automática y obturador de privacidad.",
+  "secciones": [
+   [
+    "Medidas y peso",
+    [
+     [
+      "Altura (Cámara web)",
+      "31.91 mm"
+     ],
+     [
+      "Anchura (Cámara web)",
+      "72.91 mm"
+     ],
+     [
+      "Profundidad (Cámara web)",
+      "66.64 mm"
+     ],
+     [
+      "Peso (Cámara web)",
+      "75 g"
+     ],
+     [
+      "Longitud (Cable)",
+      "1.5 m"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "Cámara web",
+   "Documentación del usuario"
+  ],
+  "distintas": [
+   0,
+   1,
+   2
+  ],
+  "cifras": [
+   [
+    "1.5",
+    "m",
+    "De largo"
+   ],
+   [
+    "75",
+    "g",
+    "De peso"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Diseño y medidas",
+    "texto": "Altura (Cámara web): 31.91 mm. Anchura (Cámara web): 72.91 mm. Profundidad (Cámara web): 66.64 mm. Peso (Cámara web): 75 g.",
+    "foto": 1
+   }
+  ]
  }
 }

@@ -5088,6 +5088,86 @@
   ]
  },
  {
+  "id": "p51301",
+  "tienda": "pc",
+  "categoria": "escritorio",
+  "marca": "Gigabyte",
+  "nombre": "PC Ryzen 7 5700G con monitor Gigabyte 24.5\"",
+  "imagen": "fotos/p51301.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 3300000
+   }
+  ]
+ },
+ {
+  "id": "p51299",
+  "tienda": "pc",
+  "categoria": "escritorio",
+  "marca": "Gigabyte",
+  "nombre": "PC Ryzen 5 8500G con monitor Gigabyte 24.5\"",
+  "imagen": "fotos/p51299.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 3350000
+   }
+  ]
+ },
+ {
+  "id": "p51300",
+  "tienda": "pc",
+  "categoria": "escritorio",
+  "marca": "Gigabyte",
+  "nombre": "PC Ryzen 5 8600G con monitor Gigabyte 24.5\"",
+  "imagen": "fotos/p51300.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 3600000
+   }
+  ]
+ },
+ {
+  "id": "p51298",
+  "tienda": "pc",
+  "categoria": "escritorio",
+  "marca": "Gigabyte",
+  "nombre": "PC Ryzen 7 8700G con monitor Gigabyte 24.5\"",
+  "imagen": "fotos/p51298.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 3950000
+   }
+  ]
+ },
+ {
+  "id": "p51297",
+  "tienda": "pc",
+  "categoria": "escritorio",
+  "marca": "Gigabyte",
+  "nombre": "PC Ryzen 5 9600X con monitor Gigabyte 24.5\"",
+  "imagen": "fotos/p51297.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 4250000
+   }
+  ]
+ },
+ {
   "id": "p51281",
   "tienda": "pc",
   "categoria": "escritorio-gamer",
@@ -8724,6 +8804,59 @@
   ]
  },
  {
+  "id": "p2110",
+  "tienda": "comp",
+  "categoria": "procesadores",
+  "marca": "AMD",
+  "nombre": "AMD Ryzen 5 5500",
+  "imagen": "fotos/p2110.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "Socket AM4",
+   "6 núcleos",
+   "4,2 GHz",
+   "Sin gráficos integrados"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 640000
+   }
+  ]
+ },
+ {
+  "id": "p1121",
+  "tienda": "comp",
+  "categoria": "procesadores",
+  "marca": "Intel",
+  "nombre": "Intel Core i9 14900KF",
+  "imagen": "fotos/p1121.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 3050000
+   }
+  ]
+ },
+ {
+  "id": "p1137",
+  "tienda": "comp",
+  "categoria": "procesadores",
+  "marca": "Intel",
+  "nombre": "Intel Core Ultra 7 265KF",
+  "imagen": "fotos/p1137.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2050000
+   }
+  ]
+ },
+ {
   "id": "p33367",
   "tienda": "comp",
   "categoria": "madre",
@@ -8861,6 +8994,175 @@
    {
     "nombre": "",
     "precio": 970000
+   }
+  ]
+ },
+ {
+  "id": "p34217",
+  "tienda": "comp",
+  "categoria": "madre",
+  "marca": "ASUS",
+  "nombre": "ASUS TUF Gaming B550M-Plus WiFi II",
+  "imagen": "fotos/p34217.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 810000
+   }
+  ]
+ },
+ {
+  "id": "p34327",
+  "tienda": "comp",
+  "categoria": "madre",
+  "marca": "ASUS",
+  "nombre": "ASUS Prime B850M-A WiFi",
+  "imagen": "fotos/p34327.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 880000
+   }
+  ]
+ },
+ {
+  "id": "p34328",
+  "tienda": "comp",
+  "categoria": "madre",
+  "marca": "ASUS",
+  "nombre": "ASUS TUF Gaming B850-E WiFi",
+  "imagen": "fotos/p34328.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1250000
+   }
+  ]
+ },
+ {
+  "id": "p34282",
+  "tienda": "comp",
+  "categoria": "madre",
+  "marca": "ASUS",
+  "nombre": "ASUS Prime X870-P WiFi",
+  "imagen": "fotos/p34282.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1350000
+   }
+  ]
+ },
+ {
+  "id": "p34280",
+  "tienda": "comp",
+  "categoria": "madre",
+  "marca": "ASUS",
+  "nombre": "ASUS ROG Strix X870E-E Gaming WiFi",
+  "imagen": "fotos/p34280.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2450000
+   }
+  ]
+ },
+ {
+  "id": "p34340",
+  "tienda": "comp",
+  "categoria": "madre",
+  "marca": "Gigabyte",
+  "nombre": "Gigabyte X870 Aorus Elite WiFi 7",
+  "imagen": "fotos/p34340.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1550000
+   }
+  ]
+ },
+ {
+  "id": "p34325",
+  "tienda": "comp",
+  "categoria": "madre",
+  "marca": "MSI",
+  "nombre": "MSI PRO X870-P WiFi",
+  "imagen": "fotos/p34325.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1200000
+   }
+  ]
+ },
+ {
+  "id": "p33373",
+  "tienda": "comp",
+  "categoria": "madre",
+  "marca": "ASUS",
+  "nombre": "ASUS Prime B860M-A",
+  "imagen": "fotos/p33373.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 840000
+   }
+  ]
+ },
+ {
+  "id": "p33399",
+  "tienda": "comp",
+  "categoria": "madre",
+  "marca": "ASUS",
+  "nombre": "ASUS TUF B860-Plus WiFi",
+  "imagen": "fotos/p33399.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "Socket LGA1851",
+   "4 ranuras DDR5",
+   "PCIe 5.0",
+   "ATX"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1150000
+   }
+  ]
+ },
+ {
+  "id": "p33370",
+  "tienda": "comp",
+  "categoria": "madre",
+  "marca": "ASUS",
+  "nombre": "ASUS ROG B860-A Strix Gaming WiFi",
+  "imagen": "fotos/p33370.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "Socket LGA1851",
+   "4 ranuras DDR5",
+   "ATX"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1350000
    }
   ]
  },
@@ -9432,6 +9734,122 @@
   ]
  },
  {
+  "id": "p5357",
+  "tienda": "comp",
+  "categoria": "ram",
+  "marca": "Patriot",
+  "nombre": "Memoria Patriot Viper Steel 8GB DDR4 3200",
+  "imagen": "fotos/p5357.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 460000
+   }
+  ]
+ },
+ {
+  "id": "p5427",
+  "tienda": "comp",
+  "categoria": "ram",
+  "marca": "Patriot",
+  "nombre": "Memoria Patriot Viper Elite 5 RGB 16GB DDR5 5600 Blanca",
+  "imagen": "fotos/p5427.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1550000
+   }
+  ]
+ },
+ {
+  "id": "p5482",
+  "tienda": "comp",
+  "categoria": "ram",
+  "marca": "Patriot",
+  "nombre": "Memoria Patriot Viper Venom 16GB DDR5 6000",
+  "imagen": "fotos/p5482.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1500000
+   }
+  ]
+ },
+ {
+  "id": "p5437",
+  "tienda": "comp",
+  "categoria": "ram",
+  "marca": "Patriot",
+  "nombre": "Memoria Patriot Viper Elite 5 RGB 16GB DDR5 6000 Blanca",
+  "imagen": "fotos/p5437.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1600000
+   }
+  ]
+ },
+ {
+  "id": "p5439",
+  "tienda": "comp",
+  "categoria": "ram",
+  "marca": "Patriot",
+  "nombre": "Memoria Patriot Viper Elite 5 RGB 32GB DDR5 5600 Blanca",
+  "imagen": "fotos/p5439.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2900000
+   }
+  ]
+ },
+ {
+  "id": "p5438",
+  "tienda": "comp",
+  "categoria": "ram",
+  "marca": "Patriot",
+  "nombre": "Memoria Patriot Viper Elite 5 RGB 32GB DDR5 6000 Blanca",
+  "imagen": "fotos/p5438.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 3000000
+   }
+  ]
+ },
+ {
+  "id": "p6109",
+  "tienda": "comp",
+  "categoria": "ram",
+  "marca": "Samsung",
+  "nombre": "Memoria portátil Samsung 8GB DDR5",
+  "imagen": "fotos/p6109.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "DDR5",
+   "5600 MHz",
+   "SO-DIMM"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 690000
+   }
+  ]
+ },
+ {
   "id": "p12121",
   "tienda": "comp",
   "categoria": "almacenamiento",
@@ -9911,6 +10329,105 @@
   ]
  },
  {
+  "id": "p13222",
+  "tienda": "comp",
+  "categoria": "almacenamiento",
+  "marca": "Kingston",
+  "nombre": "SSD M.2 NVMe 500GB Kingston NV3",
+  "imagen": "fotos/p13222.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "Lectura 5000 MB/s",
+   "M.2 NVMe"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 490000
+   }
+  ]
+ },
+ {
+  "id": "p13226",
+  "tienda": "comp",
+  "categoria": "almacenamiento",
+  "marca": "Kingston",
+  "nombre": "SSD M.2 NVMe 4TB Kingston NV3",
+  "imagen": "fotos/p13226.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2650000
+   }
+  ]
+ },
+ {
+  "id": "p13231",
+  "tienda": "comp",
+  "categoria": "almacenamiento",
+  "marca": "Corsair",
+  "nombre": "SSD M.2 NVMe 2TB Corsair MP700 Pro Gen 5",
+  "imagen": "fotos/p13231.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2250000
+   }
+  ]
+ },
+ {
+  "id": "p7011",
+  "tienda": "comp",
+  "categoria": "almacenamiento",
+  "marca": "Western Digital",
+  "nombre": "Disco Duro Western Digital Caviar Purple 24/7 1TB",
+  "imagen": "fotos/p7011.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 380000
+   }
+  ]
+ },
+ {
+  "id": "p7039",
+  "tienda": "comp",
+  "categoria": "almacenamiento",
+  "marca": "Western Digital",
+  "nombre": "Disco Duro Western Digital Caviar Purple 24/7 2TB",
+  "imagen": "fotos/p7039.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 530000
+   }
+  ]
+ },
+ {
+  "id": "p7077",
+  "tienda": "comp",
+  "categoria": "almacenamiento",
+  "marca": "Western Digital",
+  "nombre": "Disco Duro Western Digital Caviar Purple 24/7 4TB",
+  "imagen": "fotos/p7077.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 860000
+   }
+  ]
+ },
+ {
   "id": "p14258",
   "tienda": "comp",
   "categoria": "fuentes",
@@ -10302,6 +10819,54 @@
    {
     "nombre": "",
     "precio": 570000
+   }
+  ]
+ },
+ {
+  "id": "p14267",
+  "tienda": "comp",
+  "categoria": "fuentes",
+  "marca": "ASUS",
+  "nombre": "Fuente ASUS ROG Thor 1200W 80 Plus Platinum III",
+  "imagen": "fotos/p14267.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2250000
+   }
+  ]
+ },
+ {
+  "id": "p14257",
+  "tienda": "comp",
+  "categoria": "fuentes",
+  "marca": "ASUS",
+  "nombre": "Fuente ASUS ROG Thor 1600W Titanium III",
+  "imagen": "fotos/p14257.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 3750000
+   }
+  ]
+ },
+ {
+  "id": "p14203",
+  "tienda": "comp",
+  "categoria": "fuentes",
+  "marca": "Cougar",
+  "nombre": "Fuente Cougar Atlas 750W 80 Plus Bronze",
+  "imagen": "fotos/p14203.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 290000
    }
   ]
  },
@@ -11112,6 +11677,80 @@
   ]
  },
  {
+  "id": "p16577",
+  "tienda": "comp",
+  "categoria": "cajas",
+  "marca": "Antec",
+  "nombre": "Caja Antec AX65 Vidrio Templado + 4 ARGB",
+  "imagen": "fotos/p16577.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 270000
+   }
+  ]
+ },
+ {
+  "id": "p16643",
+  "tienda": "comp",
+  "categoria": "cajas",
+  "marca": "ASUS",
+  "nombre": "Caja ASUS A31 Plus Vidrio Templado + 4 ARGB Negra",
+  "imagen": "fotos/p16643.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 410000
+   }
+  ]
+ },
+ {
+  "id": "p16629",
+  "tienda": "comp",
+  "categoria": "cajas",
+  "marca": "Cougar",
+  "nombre": "Caja Cougar MX600 Air Pro Vidrio Templado + 6 ARGB",
+  "etiqueta": "Color",
+  "imagen": "fotos/p16629.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "Blanco",
+    "precio": 380000
+   },
+   {
+    "nombre": "Negro",
+    "precio": 380000
+   }
+  ]
+ },
+ {
+  "id": "p16598",
+  "tienda": "comp",
+  "categoria": "cajas",
+  "marca": "Cougar",
+  "nombre": "Caja Cougar Omnyx Vidrio Templado + 4 ARGB 160 mm",
+  "etiqueta": "Color",
+  "imagen": "fotos/p16598.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "Negro",
+    "precio": 700000
+   },
+   {
+    "nombre": "Blanco",
+    "precio": 700000
+   }
+  ]
+ },
+ {
   "id": "p26140",
   "tienda": "comp",
   "categoria": "refrigeracion",
@@ -11834,6 +12473,43 @@
   ]
  },
  {
+  "id": "p11192",
+  "tienda": "comp",
+  "categoria": "refrigeracion",
+  "marca": "ASUS",
+  "nombre": "Refrigeración ASUS ROG Ryuo IV SLC 360 ARGB",
+  "etiqueta": "Color",
+  "imagen": "fotos/p11192.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "Negro",
+    "precio": 1900000
+   },
+   {
+    "nombre": "Blanco",
+    "precio": 1900000
+   }
+  ]
+ },
+ {
+  "id": "p11129",
+  "tienda": "comp",
+  "categoria": "refrigeracion",
+  "marca": "Cougar",
+  "nombre": "Refrigeración Cougar Poseidon Elite ARGB 240 Negra",
+  "imagen": "fotos/p11129.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 340000
+   }
+  ]
+ },
+ {
   "id": "p3650",
   "tienda": "comp",
   "categoria": "video",
@@ -12179,6 +12855,104 @@
    {
     "nombre": "",
     "precio": 3300000
+   }
+  ]
+ },
+ {
+  "id": "p3731",
+  "tienda": "comp",
+  "categoria": "video",
+  "marca": "MSI",
+  "nombre": "MSI GeForce RTX 5060 Ventus 2X OC 8GB",
+  "imagen": "fotos/p3731.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "8 GB de memoria"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2800000
+   }
+  ]
+ },
+ {
+  "id": "p3759",
+  "tienda": "comp",
+  "categoria": "video",
+  "marca": "ASUS",
+  "nombre": "ASUS Prime GeForce RTX 5060 OC 8GB",
+  "imagen": "fotos/p3759.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 3200000
+   }
+  ]
+ },
+ {
+  "id": "p3746",
+  "tienda": "comp",
+  "categoria": "video",
+  "marca": "ASUS",
+  "nombre": "ASUS Dual GeForce RTX 5060 Ti OC 8GB",
+  "imagen": "fotos/p3746.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 3400000
+   }
+  ]
+ },
+ {
+  "id": "p3720",
+  "tienda": "comp",
+  "categoria": "video",
+  "marca": "MSI",
+  "nombre": "MSI GeForce RTX 5070 Ventus 2X OC 12GB",
+  "imagen": "fotos/p3720.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 5800000
+   }
+  ]
+ },
+ {
+  "id": "p3763",
+  "tienda": "comp",
+  "categoria": "video",
+  "marca": "MSI",
+  "nombre": "MSI GeForce RTX 5060 Ti Shadow 2X OC Plus 16GB",
+  "imagen": "fotos/p3763.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 4250000
+   }
+  ]
+ },
+ {
+  "id": "p3728",
+  "tienda": "comp",
+  "categoria": "video",
+  "marca": "ASUS",
+  "nombre": "ASUS Dual GeForce RTX 5060 Ti OC 16GB",
+  "imagen": "fotos/p3728.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 4550000
    }
   ]
  },
@@ -12683,6 +13457,54 @@
    {
     "nombre": "",
     "precio": 470000
+   }
+  ]
+ },
+ {
+  "id": "p18034",
+  "tienda": "per",
+  "categoria": "energia",
+  "marca": "Unitec",
+  "nombre": "UPS Unitec 2500 Interactiva / 2000VA / 1200W / LED",
+  "imagen": "fotos/p18034.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 590000
+   }
+  ]
+ },
+ {
+  "id": "p18039",
+  "tienda": "per",
+  "categoria": "energia",
+  "marca": "Wattana",
+  "nombre": "UPS Wattana ST-U-1200 Ultra Interactiva / 1200VA / 600W",
+  "imagen": "fotos/p18039.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 360000
+   }
+  ]
+ },
+ {
+  "id": "p18035",
+  "tienda": "per",
+  "categoria": "energia",
+  "marca": "Wattana",
+  "nombre": "UPS Wattana ST-U-2200 Ultra Interactiva / 2200VA / 1100W",
+  "imagen": "fotos/p18035.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 610000
    }
   ]
  },
@@ -13601,6 +14423,57 @@
    {
     "nombre": "",
     "precio": 7250000
+   }
+  ]
+ },
+ {
+  "id": "p15429",
+  "tienda": "per",
+  "categoria": "monitores",
+  "marca": "ASUS",
+  "nombre": "Monitor ASUS TUF 27\" Fast IPS FHD 240Hz VG279QML5A",
+  "imagen": "fotos/p15429.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1150000
+   }
+  ]
+ },
+ {
+  "id": "p15340",
+  "tienda": "per",
+  "categoria": "monitores",
+  "marca": "ASUS",
+  "nombre": "Monitor ASUS ROG Strix 27\" WOLED QHD 240Hz XG27AQDMG",
+  "imagen": "fotos/p15340.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2450000
+   }
+  ]
+ },
+ {
+  "id": "p15412",
+  "tienda": "per",
+  "categoria": "monitores",
+  "marca": "MSI",
+  "nombre": "Monitor MSI 27\" Fast IPS 2K WQHD 274QF X24",
+  "imagen": "fotos/p15412.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "240 Hz",
+   "0,5 ms"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 960000
    }
   ]
  },
@@ -15614,6 +16487,70 @@
   ]
  },
  {
+  "id": "p46007",
+  "tienda": "per",
+  "categoria": "pads",
+  "marca": "Logitech",
+  "nombre": "Pad Mouse Logitech G440",
+  "imagen": "fotos/p46007.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 96000
+   }
+  ]
+ },
+ {
+  "id": "p46105",
+  "tienda": "per",
+  "categoria": "pads",
+  "marca": "Redragon",
+  "nombre": "Pad Mouse Redragon Kunlun P006A",
+  "imagen": "fotos/p46105.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 72000
+   }
+  ]
+ },
+ {
+  "id": "p46106",
+  "tienda": "per",
+  "categoria": "pads",
+  "marca": "XPG",
+  "nombre": "Pad Mouse Gamer XPG Frontline XL II",
+  "imagen": "fotos/p46106.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 59000
+   }
+  ]
+ },
+ {
+  "id": "p46111",
+  "tienda": "per",
+  "categoria": "pads",
+  "marca": "XPG",
+  "nombre": "Pad Mouse XPG Frontline Xl III",
+  "imagen": "fotos/p46111.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 59000
+   }
+  ]
+ },
+ {
   "id": "p21104",
   "tienda": "per",
   "categoria": "combos",
@@ -15964,6 +16901,38 @@
   ]
  },
  {
+  "id": "p45569",
+  "tienda": "con",
+  "categoria": "controles",
+  "marca": "MSI",
+  "nombre": "Control MSI Force GC300 Inalámbrico Negro",
+  "imagen": "fotos/p45569.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 240000
+   }
+  ]
+ },
+ {
+  "id": "p45515",
+  "tienda": "con",
+  "categoria": "controles",
+  "marca": "Redragon",
+  "nombre": "Control Redragon Juno G818 (PC, PS3 y PS4)",
+  "imagen": "fotos/p45515.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 160000
+   }
+  ]
+ },
+ {
   "id": "p30018",
   "tienda": "par",
   "categoria": "parlantes-pc",
@@ -16255,6 +17224,22 @@
   "linea": "1000 mAh"
  },
  {
+  "id": "p21088",
+  "tienda": "per",
+  "categoria": "combos",
+  "marca": "Logitech",
+  "nombre": "Combo Logitech MK470 Teclado + Mouse Inalámbrico Rosa",
+  "imagen": "fotos/p21088.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 210000
+   }
+  ]
+ },
+ {
   "id": "p31016",
   "tienda": "per",
   "categoria": "diademas",
@@ -16396,6 +17381,38 @@
   ]
  },
  {
+  "id": "p31168",
+  "tienda": "per",
+  "categoria": "diademas",
+  "marca": "Astro",
+  "nombre": "Diadema Astro A10 Gen 2 Gris (PC, Mac, PS5, Xbox y celular)",
+  "imagen": "fotos/p31168.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 300000
+   }
+  ]
+ },
+ {
+  "id": "p31292",
+  "tienda": "per",
+  "categoria": "diademas",
+  "marca": "Corsair",
+  "nombre": "Diadema Corsair HS65 Surround Negra",
+  "imagen": "fotos/p31292.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 230000
+   }
+  ]
+ },
+ {
   "id": "p20046",
   "tienda": "per",
   "categoria": "teclados",
@@ -16465,6 +17482,54 @@
    }
   ],
   "linea": "1500 mAh"
+ },
+ {
+  "id": "p20234",
+  "tienda": "per",
+  "categoria": "teclados",
+  "marca": "Logitech",
+  "nombre": "Teclado Logitech G915 X Lightspeed TKL Mecánico Inalámbrico RGB",
+  "imagen": "fotos/p20234.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 790000
+   }
+  ]
+ },
+ {
+  "id": "p20230",
+  "tienda": "per",
+  "categoria": "teclados",
+  "marca": "Redragon",
+  "nombre": "Teclado Redragon Ziggs K669 RGB Mecánico Switch Red",
+  "imagen": "fotos/p20230.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 210000
+   }
+  ]
+ },
+ {
+  "id": "p20285",
+  "tienda": "per",
+  "categoria": "teclados",
+  "marca": "Redragon",
+  "nombre": "Teclado Redragon K686WB Eisa Pro RGB Switch Red Blanco / Azul",
+  "imagen": "fotos/p20285.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 330000
+   }
+  ]
  },
  {
   "id": "p19246",
@@ -16768,6 +17833,155 @@
    }
   ],
   "linea": "650 mAh"
+ },
+ {
+  "id": "p19083",
+  "tienda": "per",
+  "categoria": "mouse",
+  "marca": "Redragon",
+  "nombre": "Mouse Redragon Griffin M607 RGB",
+  "imagen": "fotos/p19083.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 98000
+   }
+  ]
+ },
+ {
+  "id": "p19095",
+  "tienda": "per",
+  "categoria": "mouse",
+  "marca": "Redragon",
+  "nombre": "Mouse Redragon Impact M908",
+  "imagen": "fotos/p19095.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 130000
+   }
+  ]
+ },
+ {
+  "id": "p19160",
+  "tienda": "per",
+  "categoria": "mouse",
+  "marca": "Redragon",
+  "nombre": "Mouse Redragon Storm Pro M808-KS RGB Inalámbrico",
+  "imagen": "fotos/p19160.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 160000
+   }
+  ]
+ },
+ {
+  "id": "p19250",
+  "tienda": "per",
+  "categoria": "mouse",
+  "marca": "Redragon",
+  "nombre": "Mouse Redragon M916 King Pro 1K Bluetooth / USB 2.4 GHz",
+  "etiqueta": "Color",
+  "imagen": "fotos/p19250.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "Blanco",
+    "precio": 190000
+   },
+   {
+    "nombre": "Rosa",
+    "precio": 190000
+   }
+  ]
+ },
+ {
+  "id": "p19304",
+  "tienda": "per",
+  "categoria": "mouse",
+  "marca": "Redragon",
+  "nombre": "Mouse Redragon King Ultra M999 Inalámbrico / 6 Botones / Base para Recargar",
+  "imagen": "fotos/p19304.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 210000
+   }
+  ]
+ },
+ {
+  "id": "p19248",
+  "tienda": "per",
+  "categoria": "mouse",
+  "marca": "Redragon",
+  "nombre": "Mouse Redragon M916 King Pro 4K Bluetooth / USB 2.4 GHz Blanco",
+  "imagen": "fotos/p19248.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 250000
+   }
+  ]
+ },
+ {
+  "id": "p19278",
+  "tienda": "per",
+  "categoria": "mouse",
+  "marca": "Logitech",
+  "nombre": "Mouse Logitech Lift Vertical Ergonómico Blanco",
+  "imagen": "fotos/p19278.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 310000
+   }
+  ]
+ },
+ {
+  "id": "p19163",
+  "tienda": "per",
+  "categoria": "mouse",
+  "marca": "Trust",
+  "nombre": "Mouse Trust Verro Ergonómico Inalámbrico",
+  "imagen": "fotos/p19163.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 110000
+   }
+  ]
+ },
+ {
+  "id": "p19233",
+  "tienda": "per",
+  "categoria": "mouse",
+  "marca": "Trust",
+  "nombre": "Mouse Trust Verto Vertical Inalámbrico Blanco",
+  "imagen": "fotos/p19233.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 140000
+   }
+  ]
  },
  {
   "id": "p61110",
@@ -17084,6 +18298,107 @@
   ]
  },
  {
+  "id": "p61124",
+  "tienda": "per",
+  "categoria": "sillas",
+  "marca": "Cougar",
+  "nombre": "Silla Gamer Cougar Armor Elite Negra",
+  "imagen": "fotos/p61124.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 880000
+   }
+  ]
+ },
+ {
+  "id": "p61170",
+  "tienda": "per",
+  "categoria": "sillas",
+  "marca": "Cougar",
+  "nombre": "Silla Gamer Cougar Defensor Gris",
+  "imagen": "fotos/p61170.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1350000
+   }
+  ]
+ },
+ {
+  "id": "p61181",
+  "tienda": "per",
+  "categoria": "sillas",
+  "marca": "XPG",
+  "nombre": "Silla Gamer XPG Nexus",
+  "etiqueta": "Color",
+  "imagen": "fotos/p61181.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "Negro",
+    "precio": 900000
+   },
+   {
+    "nombre": "Negro / Rojo",
+    "precio": 900000
+   }
+  ]
+ },
+ {
+  "id": "p61205",
+  "tienda": "per",
+  "categoria": "sillas",
+  "marca": "Cougar",
+  "nombre": "Sofá Gamer Cougar Ranger Elite",
+  "imagen": "fotos/p61205.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 740000
+   }
+  ]
+ },
+ {
+  "id": "p61196",
+  "tienda": "per",
+  "categoria": "sillas",
+  "marca": "Cougar",
+  "nombre": "Sofá Gamer Cougar Ranger Elite Navy Blue",
+  "imagen": "fotos/p61196.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 850000
+   }
+  ]
+ },
+ {
+  "id": "p45376",
+  "tienda": "per",
+  "categoria": "sillas",
+  "marca": "Power Group",
+  "nombre": "Mesa Escritorio Gamer Power Group AY-1 RGB 160 mm",
+  "imagen": "fotos/p45376.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1050000
+   }
+  ]
+ },
+ {
   "id": "p62050",
   "tienda": "per",
   "categoria": "camaras-web",
@@ -17245,6 +18560,27 @@
   ]
  },
  {
+  "id": "p62045",
+  "tienda": "per",
+  "categoria": "camaras-web",
+  "marca": "Logitech",
+  "nombre": "Cámara Logitech Brio 100 FHD Web",
+  "etiqueta": "Color",
+  "imagen": "fotos/p62045.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "Blanco",
+    "precio": 160000
+   },
+   {
+    "nombre": "Negro",
+    "precio": 160000
+   }
+  ]
+ },
+ {
   "id": "p45457",
   "tienda": "per",
   "categoria": "streaming",
@@ -17401,6 +18737,22 @@
    {
     "nombre": "",
     "precio": 1350000
+   }
+  ]
+ },
+ {
+  "id": "p45191",
+  "tienda": "per",
+  "categoria": "streaming",
+  "marca": "HyperX",
+  "nombre": "Micrófono HyperX Solocast Negro",
+  "imagen": "fotos/p45191.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 220000
    }
   ]
  },
@@ -17930,6 +19282,56 @@
   ]
  },
  {
+  "id": "p25052",
+  "tienda": "per",
+  "categoria": "memorias",
+  "marca": "Kingston",
+  "nombre": "Micro SD 128GB Kingston Clase 10 Canvas Select Plus",
+  "imagen": "fotos/p25052.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 130000
+   }
+  ],
+  "linea": "128 GB"
+ },
+ {
+  "id": "p25061",
+  "tienda": "per",
+  "categoria": "memorias",
+  "marca": "Kingston",
+  "nombre": "USB 128GB Kingston DT Exodia M Negra-Roja",
+  "imagen": "fotos/p25061.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 68000
+   }
+  ],
+  "linea": "128 GB"
+ },
+ {
+  "id": "p9059",
+  "tienda": "per",
+  "categoria": "memorias",
+  "marca": "Kingston",
+  "nombre": "SSD externo USB-C 1TB Kingston XS1000",
+  "imagen": "fotos/p9059.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 750000
+   }
+  ]
+ },
+ {
   "id": "p24103",
   "tienda": "per",
   "categoria": "portatil-acc",
@@ -18077,6 +19479,22 @@
    {
     "nombre": "",
     "precio": 33000
+   }
+  ]
+ },
+ {
+  "id": "p45397",
+  "tienda": "per",
+  "categoria": "varios",
+  "marca": "",
+  "nombre": "Espuma Limpiadora 16 onzas",
+  "imagen": "fotos/p45397.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 30000
    }
   ]
  },
