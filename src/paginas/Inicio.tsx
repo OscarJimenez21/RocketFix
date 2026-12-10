@@ -21,6 +21,7 @@ import { BarraSecciones } from "./inicio/BarraSecciones";
 import { Envios } from "./inicio/Envios";
 import { Razones } from "./inicio/Razones";import { Escaparate } from "./inicio/Escaparate";
 import { TuCelular } from "./inicio/TuCelular";
+import { QueNecesitas } from "./inicio/QueNecesitas";
 import { useDespuesDePintar, vaARegresar } from "../lib/rutas";
 
 // Las secciones de cada fila son siempre las mismas listas: así la fila no se vuelve a calcular en cada dibujo
@@ -84,6 +85,8 @@ function Resto({ vistos, ancla }: { vistos: Producto[]; ancla?: string }) {
       {/* 25/11/2026: escaparate estilo apple.com (productos estrella grandes y la cinta de los más vendidos que se mueve sola) */}
       <Escaparate />
       <Carrusel id="vendidos" etiqueta={<><IconoLlama className="h-4 w-4 text-acento" />Lo más vendido</>} titulo="Los que todos quieren" productos={VENDIDOS} cinta="Top ventas" cintaEn={VENDIDOS_CINTA} gris />
+      {/* 09/12/2026: accesos para quien no sabe por dónde empezar */}
+      <QueNecesitas />
       <Categorias />
       {/* 26/11/2026: razones para comprar aquí (parte de pago, apartado, garantía y asesoría), como la franja de Mac Center */}
       <Razones />

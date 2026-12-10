@@ -47,6 +47,7 @@ type Enlace = { texto: string; href: string; nota?: string; archivo?: boolean };
 /** Accesos generales al final del menú */
 const AYUDA: Enlace[] = [
   { texto: "Inicio", href: INICIO },
+  { texto: "Conoce Rocket Fix", href: hrefDe("conoce-rocket-fix") },
   { texto: "Tus favoritos", href: hrefDe("favoritos") },
   { texto: "Cómo comprar", href: hrefDe("como-comprar") },
   { texto: "Busca por uso", href: hrefDe("busca-por-uso") },

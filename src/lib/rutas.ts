@@ -22,7 +22,7 @@ const POLITICAS_IDS = politicas.paginas.map(p => p.id);
 /** Páginas de ayuda (las mismas de data/ayuda.json; rutas.test.ts revisa que coincidan). Van aquí escritas para no cargar
     los textos de ayuda con la tienda: se bajan solo al abrir una de estas páginas */
 export const INFO_IDS = ["busca-por-uso", "todas-las-marcas", "sigue-tu-pedido", "preguntas-frecuentes", "glosario", "guia-de-originales",
-  "cuidado-de-tus-equipos", "antes-de-tu-reparacion", "diagnostico", "empresas"];
+  "cuidado-de-tus-equipos", "antes-de-tu-reparacion", "diagnostico", "empresas", "conoce-rocket-fix"];
 
 const decodificar = (s: string) => {
   try { return decodeURIComponent(s); } catch { return s; }

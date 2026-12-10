@@ -264,7 +264,7 @@ const enlace = "enlace-pie hover:text-white";
           {/* Páginas de ayuda (12/11) */}
           <SeccionPie titulo="Ayuda" className="sm:mt-6">
           <ul className="grid gap-2 text-sm">
-            {[["preguntas-frecuentes", "Preguntas frecuentes"], ["sigue-tu-pedido", "Sigue tu pedido"], ["diagnostico", "¿Qué le pasa a tu equipo?"],
+            {[["conoce-rocket-fix", "Conoce Rocket Fix"], ["preguntas-frecuentes", "Preguntas frecuentes"], ["sigue-tu-pedido", "Sigue tu pedido"], ["diagnostico", "¿Qué le pasa a tu equipo?"],
               ["busca-por-uso", "Busca por uso"], ["todas-las-marcas", "Todas las marcas"], ["guia-de-originales", "Cómo saber si es original"],
               ["cuidado-de-tus-equipos", "Cuida tus equipos"], ["glosario", "Glosario"], ["empresas", "Compras para empresas"]]
               .map(([id, t]) => <li key={id}><a href={hrefDe(id ?? "")} className={enlace}>{t}</a></li>)}

@@ -64,6 +64,35 @@
      ] }
     ] },
   { "id": "diagnostico", "menu": "Diagnóstico guiado", "titulo": "¿Qué le pasa a tu equipo?", "lead": "Responde dos preguntas y te decimos qué servicio corresponde y qué contarnos por WhatsApp para darte el valor aproximado." },
+  { "id": "conoce-rocket-fix", "menu": "Conoce Rocket Fix", "titulo": "Conoce Rocket Fix", "lead": "Hacemos despegar tu tecnología. Somos una tienda de tecnología con servicio técnico propio, en Bogotá y con envíos a todo Colombia.",
+    "secciones": [
+     { "titulo": "Quiénes somos", "parrafos": [
+       "Rocket Fix es una tienda de tecnología en línea que también repara. Nació en Bogotá con una idea sencilla: que la tecnología nunca te deje en tierra.",
+       "Nuestra misión es llevar hasta la puerta de cada persona y cada negocio la tecnología que necesita, con asesoría clara, precios a la vista y servicio técnico para que sus equipos sigan funcionando.",
+       "El nombre lo dice: Rocket, por la rapidez; Fix, porque también reparamos. La empresa es ROCKET FIX S.A.S., NIT 902.132.481-8, registrada en Bogotá."
+     ] },
+     { "titulo": "Qué hacemos", "lista": [
+       "Vendemos celulares, computadores, componentes, periféricos y gaming, consolas, tablets, relojes, audífonos, parlantes, televisores, patinetas eléctricas y accesorios. [Mira todas las categorías](categorias).",
+       "Reparamos celulares y computadores, y les hacemos mantenimiento. [Solicita un servicio](servicios).",
+       "Instalamos cámaras de seguridad en casas y negocios. [Así lo hacemos](blog-camaras).",
+       "Atendemos compras de empresas, colegios y oficinas con cotización. [Compras para empresas](empresas)."
+     ] },
+     { "titulo": "¿Por qué elegirnos?", "lista": [
+       "Más de mil productos con el precio a la vista y su ficha técnica. Cada uno dice si es nuevo, CPO, open box o usado.",
+       "Servicio técnico propio: no solo vendemos, también reparamos y mantenemos tus equipos.",
+       "Garantía por escrito: nuevos {plazoNuevos}; CPO {plazoCPO}; usados y open box {plazoUsados}. Lee la [garantía](garantia).",
+       "Pagas en línea con Bold (tarjeta o PSE), Bre-B o Daviplata, y en Bogotá también contra entrega en pedidos de hasta {contraEntregaHasta}.",
+       "Domicilio en Bogotá y envíos a todo Colombia, gratis desde {gratisBogota} en Bogotá y desde {gratisNacional} al resto del país.",
+       "Sigues tu pedido en línea y te avisamos por correo cada vez que avanza. [Sigue tu pedido](sigue-tu-pedido).",
+       "Recibimos tu celular, iPad o Mac como parte de pago, y puedes apartar productos desde $300.000 con un abono. [Preguntas frecuentes](preguntas-frecuentes)."
+     ] },
+     { "titulo": "Nuestros valores", "parrafos": [
+       "Honestidad, rapidez, cercanía, cumplimiento y criterio técnico. Ante una duda, elegimos lo que sea más honesto contigo."
+     ] },
+     { "titulo": "Hacia dónde vamos", "parrafos": [
+       "En 2030 queremos ser la tienda de tecnología en línea más recomendada de Bogotá y una marca reconocida en toda Colombia por su rapidez, su honestidad y su trato cercano."
+     ] }
+    ] },
   { "id": "empresas", "menu": "Empresas", "titulo": "Compras para empresas", "lead": "¿Necesitas varios equipos para tu empresa, colegio u oficina? Cuéntanos qué buscas y te enviamos la cotización por WhatsApp." }
  ],
  "faq": [
