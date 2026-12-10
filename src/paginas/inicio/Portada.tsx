@@ -62,7 +62,7 @@ function useSorpresa() {
     con una línea menta de atmósfera que se apaga hacia los lados. Va encima del cielo (las fugaces pasan por detrás del
     planeta) y debajo del contenido. Con preserveAspectRatio="none" se estira a lo ancho; las líneas no se deforman
     (vector-effect) */
-function Horizonte() {
+export function Horizonte() {
   const curva = "M0 60 Q720 -60 1440 60";
   return (
     <svg aria-hidden="true" viewBox="0 0 1440 60" preserveAspectRatio="none"
@@ -97,8 +97,7 @@ export function Portada() {
     <section className="relative isolate overflow-hidden bg-marca-oscuro text-white">
       <Despegue />
       {DecoracionPortada && <Suspense fallback={null}><DecoracionPortada donde="portada" /></Suspense>}
-      <Horizonte />
-      {/* Abajo deja espacio para la curva del horizonte (pb un poco más alto que pt) */}
+      {/* 10/12/2026: el horizonte (la curva blanca) pasó al final de la presentación, que sigue a la portada con el mismo cielo */}
       {/* 19/11/2026: en celular menos aire arriba y entre bloques, y el eslogan un poco más pequeño, para que el producto
           destacado de la vitrina alcance a asomarse en la primera pantalla */}
       <div className="contenedor grid items-center gap-5 pb-14 pt-5 sm:gap-8 sm:pb-20 sm:pt-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,420px)] lg:gap-12 lg:pb-24 lg:pt-16 xl:grid-cols-[minmax(0,1fr)_minmax(0,480px)] xl:gap-14">

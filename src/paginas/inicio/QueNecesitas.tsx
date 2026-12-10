@@ -2,7 +2,14 @@
    compras de empresa. Cada uno lleva a una página que ya existe.
    10/12/2026 (pedido del usuario: «que sea lo primero que vea el cliente para que nos conozca»): va justo debajo de la
    portada, dentro de la presentación de la empresa, en la franja verde noche. Solo texto e íconos de línea: no pesa. */
+import { lazy, Suspense } from "react";
 import { hrefDe } from "../../lib/rutas";
+import { CieloContinuo } from "../../components/Despegue";
+import { DECORAR } from "../../lib/temporada";
+import { Horizonte } from "./Portada";
+
+// La decoración de la temporada (en Navidad: nieve y esferas colgando), la misma que usan las franjas de la portada
+const Decoracion = DECORAR ? lazy(() => import("../../components/temporada/Decoracion")) : null;
 import { IconoBolsa, IconoCheck, IconoFlecha } from "../../components/Iconos";
 
 const base = { fill: "none", stroke: "currentColor", strokeWidth: 1.8, strokeLinecap: "round" as const, strokeLinejoin: "round" as const, "aria-hidden": true };
@@ -28,8 +35,13 @@ const DATOS = ["Más de mil productos con precio a la vista", "Servicio técnico
 /** Presentación de la empresa debajo de la portada: quiénes somos en dos líneas y qué puede hacer aquí el cliente */
 export function Presentacion() {
   return (
-    <section aria-labelledby="presentacion" className="bg-marca-noche text-white">
-      <div className="contenedor grid gap-10 py-10 lg:grid-cols-[1fr_1.05fr] lg:items-center lg:gap-14 lg:py-14">
+    <section aria-labelledby="presentacion" className="relative isolate overflow-hidden bg-marca-oscuro text-white">
+      {/* 10/12/2026: sigue el mismo cielo de la portada (estrellas, fugaces y la decoración de la temporada) y cierra con
+          el horizonte que antes tenía la portada: las dos se ven como una sola introducción a la empresa */}
+      <CieloContinuo />
+      {Decoracion && <Suspense fallback={null}><Decoracion donde="seccion" /></Suspense>}
+      <Horizonte />
+      <div className="contenedor grid gap-10 pb-16 pt-4 sm:pb-20 lg:grid-cols-[1fr_1.05fr] lg:items-center lg:gap-14 lg:pb-24 lg:pt-6">
         <div>
           <h2 id="presentacion" className="font-display text-[28px] font-extrabold leading-[1.12] tracking-tight text-white sm:text-4xl">
             Tecnología, servicio técnico y asesoría en un solo lugar

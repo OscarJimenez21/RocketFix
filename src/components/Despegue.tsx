@@ -272,3 +272,28 @@ export function Despegue() {
     </div>
   );
 }
+
+/** 10/12/2026: el mismo cielo, sin cohete ni estela, para la franja de presentación que sigue a la portada (quiénes somos y
+    «¿Qué necesitas hoy?»). Así la portada y la presentación se ven como un solo cielo: mismo tono según la hora, estrellas
+    (en espejo, para que no se repita el dibujo) y estrellas fugaces. Se detiene cuando no se ve. */
+export function CieloContinuo() {
+  const caja = useRef<HTMLDivElement>(null);
+  const visible = useEnPantalla(caja);
+  const fase = useFaseCielo();
+  const conHora = activa(43);
+  return (
+    <div ref={caja} aria-hidden="true" data-fuera={!visible || undefined} data-cielo={conHora ? fase : undefined} className="pointer-events-none absolute inset-0 -z-10 overflow-hidden">
+      <span className="tono-cielo absolute inset-0" />
+      <span className="absolute inset-0 bg-[radial-gradient(60%_50%_at_75%_40%,rgba(91,224,169,0.10),transparent_72%)]" />
+      <Capa clase="cielo-lejos">
+        {ESTRELLAS.map(([x, y, r, o], i) => (
+          <span key={i} className="absolute rounded-full bg-white" style={{ left: `${100 - x}%`, top: `${(y + 37) % 100}%`, width: r * 2.4, height: r * 2.4, opacity: Math.min(1, o * 1.5) }} />
+        ))}
+      </Capa>
+      <Capa clase="cielo-cerca">
+        {TITILAN.map(([x, y, s]) => <span key={`${x}-${y}`} className="estrella-titila" style={{ left: `${100 - x}%`, top: `${(y + 41) % 100}%`, "--t": `${s}s` } as React.CSSProperties} />)}
+      </Capa>
+      <Fugaces visible={visible} ritmo={conHora ? RITMO_FUGACES[fase] : 1} />
+    </div>
+  );
+}
