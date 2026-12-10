@@ -7769,6 +7769,22 @@
   ]
  },
  {
+  "id": "p52410",
+  "tienda": "pc",
+  "categoria": "portatiles-gamer",
+  "marca": "MSI",
+  "nombre": "Portátil MSI Thin A15 B7UC-669XCO",
+  "imagen": "fotos/p52410.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 3850000
+   }
+  ]
+ },
+ {
   "id": "p2095",
   "tienda": "comp",
   "categoria": "procesadores",
@@ -9308,6 +9324,70 @@
   ]
  },
  {
+  "id": "p34339",
+  "tienda": "comp",
+  "categoria": "madre",
+  "marca": "Gigabyte",
+  "nombre": "Gigabyte X870 Aorus Elite WiFi 7 Ice Blanca",
+  "imagen": "fotos/p34339.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1550000
+   }
+  ]
+ },
+ {
+  "id": "p34342",
+  "tienda": "comp",
+  "categoria": "madre",
+  "marca": "Gigabyte",
+  "nombre": "Gigabyte X870E Aero X3D Wood Edición Madera",
+  "imagen": "fotos/p34342.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2050000
+   }
+  ]
+ },
+ {
+  "id": "p33405",
+  "tienda": "comp",
+  "categoria": "madre",
+  "marca": "MSI",
+  "nombre": "MSI MAG B860 Tomahawk WiFi",
+  "imagen": "fotos/p33405.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1150000
+   }
+  ]
+ },
+ {
+  "id": "p33404",
+  "tienda": "comp",
+  "categoria": "madre",
+  "marca": "MSI",
+  "nombre": "MSI Z890 Gaming Plus WiFi 6E",
+  "imagen": "fotos/p33404.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1350000
+   }
+  ]
+ },
+ {
   "id": "p5014",
   "tienda": "comp",
   "categoria": "ram",
@@ -9991,6 +10071,22 @@
   ]
  },
  {
+  "id": "p5552",
+  "tienda": "comp",
+  "categoria": "ram",
+  "marca": "Klevv",
+  "nombre": "Kit de memoria Klevv Cras V RGB 64GB (2x32GB) DDR5 6000",
+  "imagen": "fotos/p5552.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 5950000
+   }
+  ]
+ },
+ {
   "id": "p12121",
   "tienda": "comp",
   "categoria": "almacenamiento",
@@ -10565,6 +10661,38 @@
    {
     "nombre": "",
     "precio": 860000
+   }
+  ]
+ },
+ {
+  "id": "p13265",
+  "tienda": "comp",
+  "categoria": "almacenamiento",
+  "marca": "Crucial",
+  "nombre": "SSD M.2 NVMe 2TB Crucial P510 Gen 5",
+  "imagen": "fotos/p13265.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2200000
+   }
+  ]
+ },
+ {
+  "id": "p13268",
+  "tienda": "comp",
+  "categoria": "almacenamiento",
+  "marca": "Corsair",
+  "nombre": "SSD M.2 NVMe 4TB Corsair MP700 Pro Gen 5",
+  "imagen": "fotos/p13268.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 4250000
    }
   ]
  },
@@ -12651,6 +12779,22 @@
   ]
  },
  {
+  "id": "p10114",
+  "tienda": "comp",
+  "categoria": "refrigeracion",
+  "marca": "MSI",
+  "nombre": "Disipador MSI MAG CoreFrozr AA13",
+  "imagen": "fotos/p10114.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 110000
+   }
+  ]
+ },
+ {
   "id": "p3650",
   "tienda": "comp",
   "categoria": "video",
@@ -13094,6 +13238,38 @@
    {
     "nombre": "",
     "precio": 4550000
+   }
+  ]
+ },
+ {
+  "id": "p3798",
+  "tienda": "comp",
+  "categoria": "video",
+  "marca": "Gigabyte",
+  "nombre": "Gigabyte GeForce RTX 5060 WindForce OC 8GB",
+  "imagen": "fotos/p3798.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2750000
+   }
+  ]
+ },
+ {
+  "id": "p3725",
+  "tienda": "comp",
+  "categoria": "video",
+  "marca": "Gigabyte",
+  "nombre": "Gigabyte GeForce RTX 5070 WindForce OC SFF 12GB",
+  "imagen": "fotos/p3725.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 5500000
    }
   ]
  },
@@ -14639,6 +14815,86 @@
    {
     "nombre": "",
     "precio": 960000
+   }
+  ]
+ },
+ {
+  "id": "p15465",
+  "tienda": "per",
+  "categoria": "monitores",
+  "marca": "AOC",
+  "nombre": "Monitor AOC 27\" VA FHD 180Hz G27B36N",
+  "imagen": "fotos/p15465.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 520000
+   }
+  ]
+ },
+ {
+  "id": "p15460",
+  "tienda": "per",
+  "categoria": "monitores",
+  "marca": "ASUS",
+  "nombre": "Monitor ASUS ProArt 27\" IPS QHD 120Hz PA278QGV",
+  "imagen": "fotos/p15460.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1400000
+   }
+  ]
+ },
+ {
+  "id": "p15462",
+  "tienda": "per",
+  "categoria": "monitores",
+  "marca": "Gigabyte",
+  "nombre": "Monitor Gigabyte 27\" SS IPS UHD 4K 160Hz G27U",
+  "imagen": "fotos/p15462.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1600000
+   }
+  ]
+ },
+ {
+  "id": "p15463",
+  "tienda": "per",
+  "categoria": "monitores",
+  "marca": "Gigabyte",
+  "nombre": "Monitor Gigabyte 32\" QD-OLED UHD 4K 240Hz MO32U24",
+  "imagen": "fotos/p15463.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 5250000
+   }
+  ]
+ },
+ {
+  "id": "p15443",
+  "tienda": "per",
+  "categoria": "monitores",
+  "marca": "MSI",
+  "nombre": "Monitor MSI 34\" Fast VA UWQHD Curvo 200Hz 346CQDF E20",
+  "imagen": "fotos/p15443.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1350000
    }
   ]
  },
@@ -17098,6 +17354,38 @@
   ]
  },
  {
+  "id": "p45653",
+  "tienda": "con",
+  "categoria": "controles",
+  "marca": "Sony",
+  "nombre": "Control Sony DualSense Cromado Azul / Verde PS5 Inalámbrico",
+  "imagen": "fotos/p45653.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 370000
+   }
+  ]
+ },
+ {
+  "id": "p45654",
+  "tienda": "con",
+  "categoria": "controles",
+  "marca": "Sony",
+  "nombre": "Control Sony DualSense Cromado Perla PS5 Inalámbrico",
+  "imagen": "fotos/p45654.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 370000
+   }
+  ]
+ },
+ {
   "id": "p30018",
   "tienda": "par",
   "categoria": "parlantes-pc",
@@ -17578,6 +17866,22 @@
   ]
  },
  {
+  "id": "p31361",
+  "tienda": "per",
+  "categoria": "diademas",
+  "marca": "Redragon",
+  "nombre": "Diadema Redragon Zeus Lite H510-LT 3,5 mm",
+  "imagen": "fotos/p31361.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 160000
+   }
+  ]
+ },
+ {
   "id": "p20046",
   "tienda": "per",
   "categoria": "teclados",
@@ -17693,6 +17997,22 @@
    {
     "nombre": "",
     "precio": 330000
+   }
+  ]
+ },
+ {
+  "id": "p20289",
+  "tienda": "per",
+  "categoria": "teclados",
+  "marca": "MSI",
+  "nombre": "Teclado MSI GK600 TKL Mecánico Inalámbrico RGB",
+  "imagen": "fotos/p20289.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 320000
    }
   ]
  },

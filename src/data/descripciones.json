@@ -155331,5 +155331,694 @@
  },
  "p31292": {
   "resumen": "Obtenga la mejor experiencia auditiva en juegos y música con los HS65 SURROUND con SoundID de Sonarworks. Integrado en el software CORSAIR iCUE, SoundID personaliza fácilmente el perfil de audio de los auriculares para juegos con el fin de adaptarse a sus preferencias auditivas únicas."
+ },
+ "p52410": {
+  "resumen": "Portátil gamer MSI Thin A15 con Ryzen 7 7735HS, 16 GB de RAM DDR5, SSD de 512 GB y tarjeta de video RTX 3050 de 4 GB. Incluye morral.",
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "Procesador",
+      "AMD Ryzen 7 7735HS"
+     ],
+     [
+      "Memoria RAM",
+      "16 GB DDR5"
+     ],
+     [
+      "Almacenamiento",
+      "SSD M.2 NVMe de 512 GB"
+     ],
+     [
+      "Tarjeta de video",
+      "NVIDIA GeForce RTX 3050 de 4 GB"
+     ],
+     [
+      "Pantalla",
+      "15,6\""
+     ],
+     [
+      "Color",
+      "Gris"
+     ],
+     [
+      "Incluye",
+      "Morral"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p34339": {
+  "resumen": "Tarjeta madre Gigabyte X870 Aorus Elite WiFi 7 Ice, en blanco, para procesadores AMD de socket AM5.",
+  "secciones": [
+   [
+    "Procesador",
+    [
+     [
+      "Chipset",
+      "AMD X870"
+     ],
+     [
+      "Socket",
+      "AM5"
+     ]
+    ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Tipo",
+      "DDR5"
+     ],
+     [
+      "Ranuras",
+      "4 DIMM"
+     ],
+     [
+      "Máximo",
+      "256 GB"
+     ],
+     [
+      "Canales",
+      "Doble canal"
+     ]
+    ]
+   ],
+   [
+    "Expansión",
+    [
+     [
+      "PCI Express",
+      "5.0"
+     ],
+     [
+      "Ranuras PCIe x16",
+      "3"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Wi-Fi",
+      "Wi-Fi 7"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "General",
+    [
+     [
+      "Formato",
+      "ATX"
+     ],
+     [
+      "BIOS Flashback",
+      "Sí"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p34342": {
+  "resumen": "Tarjeta madre Gigabyte X870E Aero X3D Wood, edición con detalles en madera, para procesadores AMD de socket AM5.",
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "Chipset",
+      "AMD X870E"
+     ],
+     [
+      "Socket",
+      "AM5"
+     ],
+     [
+      "Formato",
+      "ATX"
+     ],
+     [
+      "Memoria",
+      "DDR5, 4 ranuras"
+     ],
+     [
+      "Wi-Fi",
+      "Wi-Fi 7"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p33405": {
+  "resumen": "Tarjeta madre MSI MAG B860 Tomahawk WiFi para procesadores Intel de socket LGA 1851.",
+  "secciones": [
+   [
+    "Procesador",
+    [
+     [
+      "Chipset",
+      "Intel B860"
+     ],
+     [
+      "Socket",
+      "LGA 1851"
+     ]
+    ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Tipo",
+      "DDR5"
+     ],
+     [
+      "Ranuras",
+      "4"
+     ],
+     [
+      "Máximo",
+      "256 GB"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Red",
+      "Intel Killer E5000 de 5 Gbps"
+     ],
+     [
+      "Wi-Fi",
+      "Sí"
+     ],
+     [
+      "Puertos SATA",
+      "4"
+     ]
+    ]
+   ],
+   [
+    "General",
+    [
+     [
+      "Formato",
+      "ATX"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p33404": {
+  "resumen": "Tarjeta madre MSI Z890 Gaming Plus WiFi para procesadores Intel de socket LGA 1851.",
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "Chipset",
+      "Intel Z890"
+     ],
+     [
+      "Socket",
+      "LGA 1851"
+     ],
+     [
+      "Memoria",
+      "DDR5, 4 ranuras"
+     ],
+     [
+      "PCI Express",
+      "5.0"
+     ],
+     [
+      "Wi-Fi",
+      "Wi-Fi 6E"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p5552": {
+  "resumen": "Kit de memoria Klevv Cras V RGB de 64 GB (2 × 32 GB) DDR5 a 6000 MHz, con iluminación RGB.",
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "Capacidad",
+      "64 GB (2 × 32 GB)"
+     ],
+     [
+      "Tipo",
+      "DDR5"
+     ],
+     [
+      "Velocidad",
+      "6000 MHz"
+     ],
+     [
+      "Iluminación",
+      "RGB"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p13265": {
+  "resumen": "SSD Crucial P510 de 2 TB, M.2 NVMe PCIe 5.0, con lectura de hasta 10.000 MB/s.",
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "Capacidad",
+      "2 TB"
+     ],
+     [
+      "Interfaz",
+      "PCIe 5.0 NVMe"
+     ],
+     [
+      "Formato",
+      "M.2 2280"
+     ],
+     [
+      "Lectura",
+      "hasta 10.000 MB/s"
+     ],
+     [
+      "Escritura",
+      "hasta 8.700 MB/s"
+     ],
+     [
+      "Resistencia",
+      "1.200 TBW"
+     ],
+     [
+      "Temperatura de uso",
+      "0 °C a 70 °C"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p13268": {
+  "resumen": "SSD Corsair MP700 Pro de 4 TB, M.2 NVMe PCIe 5.0, con lectura de hasta 12.400 MB/s.",
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "Capacidad",
+      "4 TB"
+     ],
+     [
+      "Interfaz",
+      "PCIe 5.0 x4 NVMe 2.0"
+     ],
+     [
+      "Formato",
+      "M.2"
+     ],
+     [
+      "Lectura",
+      "hasta 12.400 MB/s"
+     ],
+     [
+      "Escritura",
+      "hasta 11.800 MB/s"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p10114": {
+  "resumen": "Disipador por aire MSI MAG CoreFrozr AA13 con ventilador de 120 mm, para procesadores AMD e Intel.",
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "Tipo",
+      "Disipador por aire"
+     ],
+     [
+      "Sockets",
+      "AM4, AM5, LGA1700, LGA1851"
+     ],
+     [
+      "Ventilador",
+      "120 mm, hasta 2.070 rpm"
+     ],
+     [
+      "Caudal",
+      "62,6 CFM"
+     ],
+     [
+      "Ruido",
+      "30,11 dB"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p15465": {
+  "resumen": "Monitor AOC G27B36N de 27\" VA Full HD a 180 Hz.",
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño",
+      "27\""
+     ],
+     [
+      "Panel",
+      "VA"
+     ],
+     [
+      "Resolución",
+      "Full HD"
+     ],
+     [
+      "Frecuencia",
+      "180 Hz"
+     ],
+     [
+      "Tiempo de respuesta",
+      "0,5 ms"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p15460": {
+  "resumen": "Monitor profesional ASUS ProArt PA278QGV de 27\" IPS QHD a 120 Hz, con 100 % sRGB, ajuste de altura y pivote.",
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño",
+      "27\""
+     ],
+     [
+      "Panel",
+      "IPS"
+     ],
+     [
+      "Resolución",
+      "2560 × 1440 (QHD)"
+     ],
+     [
+      "Frecuencia",
+      "120 Hz"
+     ],
+     [
+      "Color",
+      "100 % sRGB"
+     ],
+     [
+      "HDR",
+      "HDR 400"
+     ],
+     [
+      "Brillo",
+      "350 cd/m²"
+     ],
+     [
+      "Ángulo de visión",
+      "178°"
+     ],
+     [
+      "Sincronización",
+      "Adaptive Sync"
+     ]
+    ]
+   ],
+   [
+    "Conexiones",
+    [
+     [
+      "Entradas",
+      "HDMI, DisplayPort, USB-C"
+     ]
+    ]
+   ],
+   [
+    "Base",
+    [
+     [
+      "Ajustes",
+      "Altura, inclinación y pivote"
+     ],
+     [
+      "VESA",
+      "Sí"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p15462": {
+  "resumen": "Monitor Gigabyte G27U de 27\" SS IPS 4K UHD a 160 Hz y 1 ms.",
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño",
+      "27\""
+     ],
+     [
+      "Panel",
+      "SS IPS"
+     ],
+     [
+      "Resolución",
+      "4K UHD"
+     ],
+     [
+      "Frecuencia",
+      "160 Hz"
+     ],
+     [
+      "Tiempo de respuesta",
+      "1 ms"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p15463": {
+  "resumen": "Monitor Gigabyte MO32U24 de 32\" QD-OLED 4K UHD a 240 Hz y 0,03 ms.",
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño",
+      "32\""
+     ],
+     [
+      "Panel",
+      "QD-OLED"
+     ],
+     [
+      "Resolución",
+      "4K UHD"
+     ],
+     [
+      "Frecuencia",
+      "240 Hz"
+     ],
+     [
+      "Tiempo de respuesta",
+      "0,03 ms"
+     ],
+     [
+      "Relación de aspecto",
+      "16:9"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p15443": {
+  "resumen": "Monitor MSI MAG 346CQDF E20 de 34\" curvo, Fast VA UWQHD a 200 Hz.",
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño",
+      "34\""
+     ],
+     [
+      "Panel",
+      "Fast VA, curvo"
+     ],
+     [
+      "Resolución",
+      "UWQHD"
+     ],
+     [
+      "Frecuencia",
+      "200 Hz"
+     ],
+     [
+      "Tiempo de respuesta",
+      "0,5 ms"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p3798": {
+  "resumen": "Tarjeta de video Gigabyte GeForce RTX 5060 WindForce OC de 8 GB GDDR7.",
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "GPU",
+      "NVIDIA GeForce RTX 5060"
+     ],
+     [
+      "Memoria",
+      "8 GB GDDR7"
+     ],
+     [
+      "Interfaz",
+      "PCI Express 5.0"
+     ],
+     [
+      "Modelo",
+      "GV-N5060WF2OC-8GD"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p3725": {
+  "resumen": "Tarjeta de video Gigabyte GeForce RTX 5070 WindForce OC SFF de 12 GB GDDR7, de tamaño compacto.",
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "GPU",
+      "NVIDIA GeForce RTX 5070"
+     ],
+     [
+      "Memoria",
+      "12 GB GDDR7"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p31361": {
+  "resumen": "Diadema gamer Redragon Zeus Lite H510-LT con cable de 3,5 mm y micrófono desmontable.",
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "Conexión",
+      "Cable 3,5 mm de 1,8 m"
+     ],
+     [
+      "Micrófono",
+      "Desmontable"
+     ],
+     [
+      "Parlantes",
+      "53 mm"
+     ],
+     [
+      "Respuesta",
+      "20 Hz a 20 kHz"
+     ],
+     [
+      "Controles",
+      "Volumen, música, llamadas y silencio"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p20289": {
+  "resumen": "Teclado mecánico MSI Forge GK600 TKL inalámbrico, con iluminación RGB.",
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "Tipo",
+      "Mecánico, sin teclado numérico (TKL)"
+     ],
+     [
+      "Conexión",
+      "Inalámbrico y Bluetooth"
+     ],
+     [
+      "Iluminación",
+      "RGB"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p45653": {
+  "resumen": "Control inalámbrico DualSense para PS5, edición Chroma en azul verdoso.",
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "Compatible con",
+      "PlayStation 5"
+     ],
+     [
+      "Conexión",
+      "Inalámbrico, Bluetooth"
+     ],
+     [
+      "Barra de luz",
+      "Sí"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p45654": {
+  "resumen": "Control inalámbrico DualSense para PS5, edición Chroma Pearl (perla).",
+  "secciones": [
+   [
+    "General",
+    [
+     [
+      "Compatible con",
+      "PlayStation 5"
+     ],
+     [
+      "Conexión",
+      "Inalámbrico"
+     ]
+    ]
+   ]
+  ]
  }
 }
