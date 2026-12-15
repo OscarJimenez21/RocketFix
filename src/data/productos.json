@@ -5891,6 +5891,22 @@
   "linea": "15,3\" · 10 núcleos"
  },
  {
+  "id": "p52412",
+  "tienda": "pc",
+  "categoria": "portatiles",
+  "marca": "Acer",
+  "nombre": "Portátil Acer Nitro V 15 ANV15-A31-R48Y",
+  "imagen": "fotos/p52412.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 6050000
+   }
+  ]
+ },
+ {
   "id": "p52399",
   "tienda": "pc",
   "categoria": "portatiles-gamer",
@@ -9326,6 +9342,22 @@
   ]
  },
  {
+  "id": "p14282",
+  "tienda": "comp",
+  "categoria": "fuentes",
+  "marca": "ASUS",
+  "nombre": "Fuente ASUS ROG Thor 3000W Edición 20 años",
+  "imagen": "fotos/p14282.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 3350000
+   }
+  ]
+ },
+ {
   "id": "p16611",
   "tienda": "comp",
   "categoria": "cajas",
@@ -10184,6 +10216,27 @@
   ]
  },
  {
+  "id": "p16644",
+  "tienda": "comp",
+  "categoria": "cajas",
+  "marca": "XPG",
+  "nombre": "Caja XPG Invader X Mini Vidrio Templado + 5 ARGB",
+  "etiqueta": "Color",
+  "imagen": "fotos/p16644.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "Xenia Edition",
+    "precio": 350000
+   },
+   {
+    "nombre": "Mera Edition",
+    "precio": 350000
+   }
+  ]
+ },
+ {
   "id": "p26140",
   "tienda": "comp",
   "categoria": "refrigeracion",
@@ -10800,6 +10853,38 @@
   ]
  },
  {
+  "id": "p10115",
+  "tienda": "comp",
+  "categoria": "refrigeracion",
+  "marca": "XPG",
+  "nombre": "Disipador XPG Maestro 62DA ARGB",
+  "imagen": "fotos/p10115.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 250000
+   }
+  ]
+ },
+ {
+  "id": "p47045",
+  "tienda": "comp",
+  "categoria": "refrigeracion",
+  "marca": "Corsair",
+  "nombre": "Pasta Refrigerante Corsair XTM70 3 g",
+  "imagen": "fotos/p47045.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 140000
+   }
+  ]
+ },
+ {
   "id": "p3645",
   "tienda": "comp",
   "categoria": "video",
@@ -11094,6 +11179,22 @@
   ]
  },
  {
+  "id": "p3769",
+  "tienda": "comp",
+  "categoria": "video",
+  "marca": "Gigabyte",
+  "nombre": "Gigabyte GeForce RTX 5060 Ti Eagle Max OC 16GB",
+  "imagen": "fotos/p3769.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 5050000
+   }
+  ]
+ },
+ {
   "id": "p45585",
   "tienda": "con",
   "categoria": "consolas",
@@ -11168,6 +11269,22 @@
    {
     "nombre": "Con lector de discos · 1 TB",
     "precio": 4000000
+   }
+  ]
+ },
+ {
+  "id": "p60001",
+  "tienda": "con",
+  "categoria": "consolas",
+  "marca": "Sony",
+  "nombre": "PlayStation 5 1 TB con 2 juegos",
+  "imagen": "fotos/p60001.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 4100000
    }
   ]
  },
@@ -12460,6 +12577,54 @@
    {
     "nombre": "",
     "precio": 1350000
+   }
+  ]
+ },
+ {
+  "id": "p15466",
+  "tienda": "per",
+  "categoria": "monitores",
+  "marca": "AOC",
+  "nombre": "Monitor AOC 34\" VA WQHD 2K Curvo 200 Hz CU34G4H",
+  "imagen": "fotos/p15466.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1250000
+   }
+  ]
+ },
+ {
+  "id": "p15467",
+  "tienda": "per",
+  "categoria": "monitores",
+  "marca": "Gigabyte",
+  "nombre": "Monitor Gigabyte 24\" IPS FHD 144 Hz GS24F14",
+  "imagen": "fotos/p15467.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 400000
+   }
+  ]
+ },
+ {
+  "id": "p15461",
+  "tienda": "per",
+  "categoria": "monitores",
+  "marca": "LG",
+  "nombre": "Monitor LG 32\" VA UHD 4K UltraFine U7 32U700B",
+  "imagen": "fotos/p15461.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1650000
    }
   ]
  },
@@ -15142,6 +15307,48 @@
   ]
  },
  {
+  "id": "p31365",
+  "tienda": "per",
+  "categoria": "diademas",
+  "marca": "Corsair",
+  "nombre": "Diadema Gamer Corsair HS35 V3",
+  "etiqueta": "Color",
+  "imagen": "fotos/p31365.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "Blanco",
+    "precio": 190000
+   },
+   {
+    "nombre": "Negro",
+    "precio": 190000
+   }
+  ]
+ },
+ {
+  "id": "p31366",
+  "tienda": "per",
+  "categoria": "diademas",
+  "marca": "Corsair",
+  "nombre": "Diadema Gamer Corsair HS35 V3 Inalámbrica",
+  "etiqueta": "Color",
+  "imagen": "fotos/p31366.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "Negro",
+    "precio": 290000
+   },
+   {
+    "nombre": "Blanco",
+    "precio": 290000
+   }
+  ]
+ },
+ {
   "id": "p20046",
   "tienda": "per",
   "categoria": "teclados",
@@ -15256,6 +15463,59 @@
    {
     "nombre": "",
     "precio": 320000
+   }
+  ]
+ },
+ {
+  "id": "p20290",
+  "tienda": "per",
+  "categoria": "teclados",
+  "marca": "Corsair",
+  "nombre": "Teclado Corsair K70 RGB PRO Cherry MX",
+  "imagen": "fotos/p20290.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 340000
+   }
+  ]
+ },
+ {
+  "id": "p20286",
+  "tienda": "per",
+  "categoria": "teclados",
+  "marca": "Logitech",
+  "nombre": "Teclado Logitech G316 X 75 RGB",
+  "etiqueta": "Color",
+  "imagen": "fotos/p20286.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "Negro",
+    "precio": 450000
+   },
+   {
+    "nombre": "Blanco",
+    "precio": 450000
+   }
+  ]
+ },
+ {
+  "id": "p20261",
+  "tienda": "per",
+  "categoria": "teclados",
+  "marca": "T-Dagger",
+  "nombre": "Teclado T-Dagger Bora Lite Gris/Negro Switch Red",
+  "imagen": "fotos/p20261.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 120000
    }
   ]
  },
@@ -16074,6 +16334,59 @@
    {
     "nombre": "",
     "precio": 960000
+   }
+  ]
+ },
+ {
+  "id": "p61215",
+  "tienda": "per",
+  "categoria": "sillas",
+  "marca": "ASUS",
+  "nombre": "Silla Gamer ASUS ROG Aethon SL201 Negra",
+  "imagen": "fotos/p61215.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2100000
+   }
+  ]
+ },
+ {
+  "id": "p61213",
+  "tienda": "per",
+  "categoria": "sillas",
+  "marca": "ASUS",
+  "nombre": "Silla Gamer ASUS ROG Destrier Core SL400C Negra",
+  "etiqueta": "Color",
+  "imagen": "fotos/p61213.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "Negro",
+    "precio": 2950000
+   },
+   {
+    "nombre": "Blanco",
+    "precio": 2950000
+   }
+  ]
+ },
+ {
+  "id": "p61212",
+  "tienda": "per",
+  "categoria": "sillas",
+  "marca": "ASUS",
+  "nombre": "Silla Gamer ASUS ROG Courser SL302 Negra RGB",
+  "imagen": "fotos/p61212.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 4050000
    }
   ]
  },
@@ -17627,6 +17940,22 @@
    {
     "nombre": "",
     "precio": 140000
+   }
+  ]
+ },
+ {
+  "id": "p45660",
+  "tienda": "rel",
+  "categoria": "relojes",
+  "marca": "Xiaomi",
+  "nombre": "Xiaomi Smart Band 10 Pro Negro",
+  "imagen": "fotos/p45660.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 340000
    }
   ]
  },
