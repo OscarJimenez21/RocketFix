@@ -134946,5 +134946,257 @@
     ]
    ]
   ]
+ },
+ "p34341": {
+  "resumen": "Tarjeta madre Gigabyte B550 X Gaming con WiFi 7 para procesadores AMD AM4.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Socket",
+      "AMD AM4"
+     ],
+     [
+      "Chipset",
+      "B550"
+     ],
+     [
+      "Memoria",
+      "4 ranuras DDR4"
+     ],
+     [
+      "M.2",
+      "2 (PCIe 4.0 y PCIe 3.0)"
+     ],
+     [
+      "Ranuras PCIe",
+      "2 x16 PCIe 4.0"
+     ],
+     [
+      "Red",
+      "WiFi 7 y Ethernet"
+     ],
+     [
+      "Video",
+      "HDMI y DisplayPort"
+     ],
+     [
+      "Extras",
+      "USB-C y botón Q-Flash Plus"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p3799": {
+  "resumen": "Tarjeta de video Palit GeForce RTX 5070 Infinity 3 con 12 GB GDDR7 y tres ventiladores.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "GPU",
+      "NVIDIA GeForce RTX 5070"
+     ],
+     [
+      "Memoria",
+      "12 GB GDDR7, 192 bits"
+     ],
+     [
+      "Núcleos CUDA",
+      "6144"
+     ],
+     [
+      "Salidas",
+      "3 DisplayPort y 1 HDMI"
+     ],
+     [
+      "Alimentación",
+      "1 conector de 16 pines"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p47044": {
+  "resumen": "Pasta térmica Corsair TM40 de 3 g para procesador o tarjeta de video. No conduce electricidad.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Contenido",
+      "3 g"
+     ],
+     [
+      "Conductividad eléctrica",
+      "no conduce"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p31363": {
+  "resumen": "Diadema inalámbrica Logitech G PRO X3 Lightspeed en magenta: LIGHTSPEED, Bluetooth o cable, y hasta 70 horas de batería.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Parlantes",
+      "50 mm PRO-G de grafeno"
+     ],
+     [
+      "Conexión",
+      "LIGHTSPEED, Bluetooth 5.3 y 3,5 mm"
+     ],
+     [
+      "Batería",
+      "hasta 70 horas"
+     ],
+     [
+      "Micrófono",
+      "BLUE VO!CE desmontable"
+     ],
+     [
+      "Compatible con",
+      "PC, Mac, PS5 y PS4"
+     ],
+     [
+      "Color",
+      "magenta"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p20288": {
+  "resumen": "Teclado Logitech G PRO X2 Rapid con switches magnéticos analógicos y Rapid Trigger en todas las teclas.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Formato",
+      "TKL, con cable"
+     ],
+     [
+      "Switches",
+      "magnéticos analógicos"
+     ],
+     [
+      "Respuesta",
+      "8.000 Hz"
+     ],
+     [
+      "Extras",
+      "pantalla OLED, rueda de ajustes y reposamuñecas"
+     ],
+     [
+      "Color",
+      "negro"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p46112": {
+  "resumen": "Pad para mouse Logitech PRO X Control, de tela, para jugar con baja sensibilidad.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Medidas",
+      "40 × 46 cm"
+     ],
+     [
+      "Grosor",
+      "6 mm"
+     ],
+     [
+      "Base",
+      "antideslizante"
+     ],
+     [
+      "Bordes",
+      "cosidos por debajo"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p45662": {
+  "resumen": "Impresora de fotos portátil Xiaomi Pro: imprime fotos de 2 × 3 pulgadas por Bluetooth y las lamina automáticamente.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Impresión",
+      "sublimación de tinta, 313 dpi"
+     ],
+     [
+      "Tamaño de foto",
+      "5 × 7,6 cm"
+     ],
+     [
+      "Velocidad",
+      "cerca de 1 minuto por foto"
+     ],
+     [
+      "Conexión",
+      "Bluetooth 5.2, app Xiaomi Home"
+     ],
+     [
+      "Peso",
+      "308 g"
+     ],
+     [
+      "Incluye",
+      "10 hojas, cartucho y cable USB-C"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p15468": {
+  "resumen": "Monitor gamer Gigabyte de 27\" QHD con panel IPS a 275 Hz y base que gira a vertical.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Pantalla",
+      "27\" IPS"
+     ],
+     [
+      "Resolución",
+      "2560 × 1440 (QHD)"
+     ],
+     [
+      "Frecuencia",
+      "hasta 275 Hz"
+     ],
+     [
+      "Tiempo de respuesta",
+      "1 ms"
+     ],
+     [
+      "Color",
+      "95 % DCI-P3"
+     ],
+     [
+      "Puertos",
+      "2 HDMI 2.1 y DisplayPort 1.4"
+     ],
+     [
+      "Base",
+      "altura 130 mm y giro vertical"
+     ]
+    ]
+   ]
+  ]
  }
 }

@@ -7952,6 +7952,22 @@
   ]
  },
  {
+  "id": "p34341",
+  "tienda": "comp",
+  "categoria": "madre",
+  "marca": "Gigabyte",
+  "nombre": "Gigabyte B550 X Gaming WiFi 7",
+  "imagen": "fotos/p34341.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 780000
+   }
+  ]
+ },
+ {
   "id": "p5014",
   "tienda": "comp",
   "categoria": "ram",
@@ -10885,6 +10901,22 @@
   ]
  },
  {
+  "id": "p47044",
+  "tienda": "comp",
+  "categoria": "refrigeracion",
+  "marca": "Corsair",
+  "nombre": "Pasta Refrigerante Corsair TM40 3 g",
+  "imagen": "fotos/p47044.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 43000
+   }
+  ]
+ },
+ {
   "id": "p3645",
   "tienda": "comp",
   "categoria": "video",
@@ -11191,6 +11223,22 @@
    {
     "nombre": "",
     "precio": 5050000
+   }
+  ]
+ },
+ {
+  "id": "p3799",
+  "tienda": "comp",
+  "categoria": "video",
+  "marca": "Palit",
+  "nombre": "Palit GeForce RTX 5070 Infinity 3 12GB",
+  "imagen": "fotos/p3799.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 5700000
    }
   ]
  },
@@ -12625,6 +12673,22 @@
    {
     "nombre": "",
     "precio": 1650000
+   }
+  ]
+ },
+ {
+  "id": "p15468",
+  "tienda": "per",
+  "categoria": "monitores",
+  "marca": "Gigabyte",
+  "nombre": "Monitor Gigabyte 27\" QHD 2K IPS 275 Hz G27Q26",
+  "imagen": "fotos/p15468.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1050000
    }
   ]
  },
@@ -14393,6 +14457,22 @@
   ]
  },
  {
+  "id": "p46112",
+  "tienda": "per",
+  "categoria": "pads",
+  "marca": "Logitech",
+  "nombre": "Pad Mouse Logitech PRO X Control",
+  "imagen": "fotos/p46112.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 270000
+   }
+  ]
+ },
+ {
   "id": "p21104",
   "tienda": "per",
   "categoria": "combos",
@@ -15349,6 +15429,22 @@
   ]
  },
  {
+  "id": "p31363",
+  "tienda": "per",
+  "categoria": "diademas",
+  "marca": "Logitech",
+  "nombre": "Diadema Logitech G PRO X3 Lightspeed Bluetooth Magenta",
+  "imagen": "fotos/p31363.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1050000
+   }
+  ]
+ },
+ {
   "id": "p20046",
   "tienda": "per",
   "categoria": "teclados",
@@ -15516,6 +15612,22 @@
    {
     "nombre": "",
     "precio": 120000
+   }
+  ]
+ },
+ {
+  "id": "p20288",
+  "tienda": "per",
+  "categoria": "teclados",
+  "marca": "Logitech",
+  "nombre": "Teclado Logitech G PRO X2 Rapid Negro",
+  "imagen": "fotos/p20288.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 910000
    }
   ]
  },
@@ -17373,6 +17485,22 @@
    {
     "nombre": "",
     "precio": 30000
+   }
+  ]
+ },
+ {
+  "id": "p45662",
+  "tienda": "per",
+  "categoria": "varios",
+  "marca": "Xiaomi",
+  "nombre": "Impresora de fotos portátil Xiaomi Pro",
+  "imagen": "fotos/p45662.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 450000
    }
   ]
  },
