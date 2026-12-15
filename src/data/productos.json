@@ -13,10 +13,6 @@
    {
     "nombre": "512 GB",
     "precio": 5100000
-   },
-   {
-    "nombre": "1 TB",
-    "precio": 5650000
    }
   ],
   "linea": "13,6\" · 10 núcleos"
@@ -35,11 +31,11 @@
   "opciones": [
    {
     "nombre": "256 GB",
-    "precio": 3100000
+    "precio": 3150000
    },
    {
     "nombre": "512 GB",
-    "precio": 3300000
+    "precio": 3700000
    }
   ]
  },
@@ -57,7 +53,7 @@
   "opciones": [
    {
     "nombre": "256 GB",
-    "precio": 9350000
+    "precio": 9300000
    },
    {
     "nombre": "512 GB",
@@ -120,74 +116,6 @@
   ]
  },
  {
-  "id": "ip17pm",
-  "tienda": "cel",
-  "marca": "Apple",
-  "nombre": "iPhone 17 Pro Max",
-  "imagen": "fotos/ip17pm.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "256 GB · eSIM",
-    "precio": 4650000
-   },
-   {
-    "nombre": "512 GB · eSIM",
-    "precio": 5500000
-   },
-   {
-    "nombre": "1 TB · eSIM",
-    "precio": 6300000
-   }
-  ],
-  "linea": "6,9\" · 48 MP"
- },
- {
-  "id": "ip17p",
-  "tienda": "cel",
-  "marca": "Apple",
-  "nombre": "iPhone 17 Pro",
-  "imagen": "fotos/ip17p.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "256 GB · eSIM",
-    "precio": 4450000
-   },
-   {
-    "nombre": "256 GB · SIM física",
-    "precio": 4450000
-   },
-   {
-    "nombre": "512 GB · eSIM",
-    "precio": 5100000
-   }
-  ],
-  "linea": "6,3\" · 48 MP"
- },
- {
-  "id": "ip15pm",
-  "tienda": "cel",
-  "marca": "Apple",
-  "nombre": "iPhone 15 Pro Max",
-  "specs": [],
-  "estado": "CPO",
-  "imagen": "fotos/ip15pm.jpg",
-  "opciones": [
-   {
-    "nombre": "256 GB",
-    "precio": 3300000
-   },
-   {
-    "nombre": "512 GB",
-    "precio": 3450000
-   }
-  ],
-  "linea": "6,7\" · 48 MP · 4.422 mAh"
- },
- {
   "id": "ip16pex",
   "tienda": "cel",
   "marca": "Apple",
@@ -201,60 +129,7 @@
   "opciones": [
    {
     "nombre": "128 GB · SIM física",
-    "precio": 2800000
-   }
-  ]
- },
- {
-  "id": "ip16pmex",
-  "tienda": "cel",
-  "marca": "Apple",
-  "nombre": "iPhone 16 Pro Max de exhibición",
-  "imagen": "fotos/ip16pmex.jpg",
-  "estado": "Open box",
-  "specs": [
-   "Como nuevo, de exhibición",
-   "Batería 90 % o más"
-  ],
-  "opciones": [
-   {
-    "nombre": "256 GB · eSIM",
-    "precio": 3200000
-   }
-  ]
- },
- {
-  "id": "ip15pmex",
-  "tienda": "cel",
-  "marca": "Apple",
-  "nombre": "iPhone 15 Pro Max de exhibición",
-  "imagen": "fotos/ip15pmex.jpg",
-  "estado": "Open box",
-  "specs": [
-   "Como nuevo, de exhibición",
-   "Batería 100 %, cero ciclos"
-  ],
-  "opciones": [
-   {
-    "nombre": "1 TB",
-    "precio": 2850000
-   }
-  ]
- },
- {
-  "id": "ip13",
-  "tienda": "cel",
-  "marca": "Apple",
-  "nombre": "iPhone 13",
-  "specs": [
-   "256 GB"
-  ],
-  "estado": "CPO",
-  "imagen": "fotos/ip13.jpg",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2100000
+    "precio": 2700000
    }
   ]
  },
@@ -270,16 +145,12 @@
   "estado": "Nuevo",
   "opciones": [
    {
-    "nombre": "64 GB",
-    "precio": 430000
-   },
-   {
     "nombre": "128 GB · 6 GB RAM",
-    "precio": 600000
+    "precio": 580000
    },
    {
     "nombre": "128 GB · 4 GB RAM",
-    "precio": 560000
+    "precio": 550000
    }
   ]
  },
@@ -312,18 +183,41 @@
   "opciones": [
    {
     "nombre": "128 GB · Duos",
-    "precio": 680000
+    "precio": 700000
    },
    {
     "nombre": "256 GB · 4G · Duos",
-    "precio": 940000
+    "precio": 950000
    },
    {
     "nombre": "256 GB · 5G · 1 SIM",
-    "precio": 1000000
+    "precio": 1050000
    }
   ],
   "linea": "50 MP · 5.000 mAh"
+ },
+ {
+  "id": "sa18",
+  "tienda": "cel",
+  "marca": "Samsung",
+  "nombre": "Samsung Galaxy A18",
+  "imagen": "fotos/sa18.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "128 GB",
+   "4 GB RAM",
+   "4G"
+  ],
+  "opciones": [
+   {
+    "nombre": "128 GB · 1 SIM",
+    "precio": 910000
+   },
+   {
+    "nombre": "128 GB · Duos",
+    "precio": 920000
+   }
+  ]
  },
  {
   "id": "sa27",
@@ -360,7 +254,7 @@
    },
    {
     "nombre": "256 GB",
-    "precio": 1350000
+    "precio": 1400000
    }
   ],
   "linea": "50 MP · 5.000 mAh · 5G"
@@ -374,10 +268,6 @@
   "imagen": "fotos/sa57.jpg",
   "estado": "Nuevo",
   "opciones": [
-   {
-    "nombre": "128 GB",
-    "precio": 1450000
-   },
    {
     "nombre": "256 GB",
     "precio": 1850000
@@ -397,10 +287,6 @@
    {
     "nombre": "256 GB",
     "precio": 2350000
-   },
-   {
-    "nombre": "512 GB",
-    "precio": 2350000
    }
   ],
   "linea": "6,7\" · 50 MP · 4.900 mAh"
@@ -415,15 +301,7 @@
   "specs": [],
   "opciones": [
    {
-    "nombre": "256 GB",
-    "precio": 3450000
-   },
-   {
     "nombre": "512 GB",
-    "precio": 3700000
-   },
-   {
-    "nombre": "1 TB",
     "precio": 3700000
    }
   ],
@@ -458,14 +336,36 @@
   "opciones": [
    {
     "nombre": "256 GB",
-    "precio": 4050000
+    "precio": 4300000
    },
    {
     "nombre": "512 GB",
-    "precio": 4650000
+    "precio": 4800000
+   },
+   {
+    "nombre": "1 TB",
+    "precio": 5900000
    }
   ],
   "linea": "6,9\" · 200 MP · 5.000 mAh"
+ },
+ {
+  "id": "ss26",
+  "tienda": "cel",
+  "marca": "Samsung",
+  "nombre": "Samsung Galaxy S26",
+  "imagen": "fotos/ss26.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "256 GB",
+   "12 GB RAM"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 3200000
+   }
+  ]
  },
  {
   "id": "szflip8",
@@ -473,15 +373,18 @@
   "marca": "Samsung",
   "nombre": "Samsung Galaxy Z Flip 8",
   "specs": [
-   "512 GB",
    "Plegable"
   ],
   "imagen": "fotos/szflip8.jpg",
   "estado": "Nuevo",
   "opciones": [
    {
-    "nombre": "",
-    "precio": 4300000
+    "nombre": "256 GB",
+    "precio": 4100000
+   },
+   {
+    "nombre": "512 GB",
+    "precio": 4800000
    }
   ]
  },
@@ -496,30 +399,14 @@
   "opciones": [
    {
     "nombre": "64 GB",
-    "precio": 490000
+    "precio": 510000
    },
    {
     "nombre": "128 GB",
-    "precio": 580000
+    "precio": 600000
    }
   ],
   "linea": "13 MP · 6.000 mAh"
- },
- {
-  "id": "xr14c",
-  "tienda": "cel",
-  "marca": "Xiaomi",
-  "nombre": "Redmi 14C",
-  "specs": [],
-  "imagen": "fotos/xr14c.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "128 GB",
-    "precio": 480000
-   }
-  ],
-  "linea": "6,88\" · 4 GB · 120 Hz"
  },
  {
   "id": "xrn14pro",
@@ -535,10 +422,6 @@
    {
     "nombre": "4G",
     "precio": 920000
-   },
-   {
-    "nombre": "5G",
-    "precio": 950000
    }
   ]
  },
@@ -557,7 +440,7 @@
    },
    {
     "nombre": "256 GB · 8 + 8 GB RAM",
-    "precio": 670000
+    "precio": 720000
    }
   ],
   "linea": "50 MP · 6.000 mAh"
@@ -575,7 +458,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 740000
+    "precio": 730000
    }
   ]
  },
@@ -599,29 +482,9 @@
    {
     "nombre": "256 GB · 6 + 6 GB RAM",
     "precio": 800000
-   },
-   {
-    "nombre": "256 GB · 4 + 4 GB RAM · 5G",
-    "precio": 830000
    }
   ],
   "linea": "50 MP · 7.500 mAh"
- },
- {
-  "id": "xrn15",
-  "tienda": "cel",
-  "marca": "Xiaomi",
-  "nombre": "Redmi Note 15",
-  "specs": [],
-  "imagen": "fotos/xrn15.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "512 GB",
-    "precio": 940000
-   }
-  ],
-  "linea": "6,77\" · 108 MP · 5.520 mAh"
  },
  {
   "id": "xrn15pro",
@@ -662,12 +525,8 @@
     "precio": 910000
    },
    {
-    "nombre": "256 GB · 8 + 8 GB RAM",
-    "precio": 900000
-   },
-   {
     "nombre": "128 GB · 6 + 6 GB RAM",
-    "precio": 800000
+    "precio": 780000
    },
    {
     "nombre": "128 GB · 6 + 6 GB RAM · 5G",
@@ -675,7 +534,7 @@
    },
    {
     "nombre": "256 GB · 4 + 4 GB RAM",
-    "precio": 850000
+    "precio": 890000
    },
    {
     "nombre": "256 GB · 6 + 6 GB RAM · 5G",
@@ -698,10 +557,6 @@
    {
     "nombre": "256 GB",
     "precio": 1450000
-   },
-   {
-    "nombre": "512 GB",
-    "precio": 1750000
    }
   ]
  },
@@ -722,7 +577,7 @@
    },
    {
     "nombre": "512 GB",
-    "precio": 1400000
+    "precio": 1500000
    },
    {
     "nombre": "128 GB · 6 GB RAM",
@@ -744,10 +599,6 @@
    {
     "nombre": "256 GB",
     "precio": 1700000
-   },
-   {
-    "nombre": "512 GB",
-    "precio": 1900000
    }
   ]
  },
@@ -765,23 +616,6 @@
    {
     "nombre": "",
     "precio": 3000000
-   }
-  ]
- },
- {
-  "id": "x17t",
-  "tienda": "cel",
-  "marca": "Xiaomi",
-  "nombre": "Xiaomi 17T",
-  "imagen": "fotos/x17t.jpg",
-  "specs": [
-   "512 GB"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2200000
    }
   ]
  },
@@ -823,22 +657,6 @@
   ]
  },
  {
-  "id": "pocox8pro",
-  "tienda": "cel",
-  "marca": "Xiaomi",
-  "nombre": "POCO X8 Pro",
-  "specs": [],
-  "imagen": "fotos/pocox8pro.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "512 GB · 12 GB RAM",
-    "precio": 1650000
-   }
-  ],
-  "linea": "50 MP · 6.500 mAh · 5G"
- },
- {
   "id": "pocox8",
   "tienda": "cel",
   "marca": "Xiaomi",
@@ -871,50 +689,9 @@
    {
     "nombre": "256 GB",
     "precio": 2600000
-   },
-   {
-    "nombre": "512 GB",
-    "precio": 2750000
    }
   ],
   "linea": "6,59\" · 6.330 mAh · 200 MP"
- },
- {
-  "id": "pocof8pro",
-  "tienda": "cel",
-  "marca": "Xiaomi",
-  "nombre": "POCO F8 Pro",
-  "imagen": "fotos/pocof8pro.jpg",
-  "estado": "Nuevo",
-  "specs": [
-   "256 GB",
-   "12 GB RAM",
-   "5G"
-  ],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2050000
-   }
-  ],
-  "consultar": true
- },
- {
-  "id": "pocof9u",
-  "tienda": "cel",
-  "marca": "Xiaomi",
-  "nombre": "POCO F9 Ultra",
-  "imagen": "fotos/pocof9u.jpg",
-  "estado": "Nuevo",
-  "specs": [
-   "512 GB"
-  ],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3300000
-   }
-  ]
  },
  {
   "id": "pococ71",
@@ -927,7 +704,7 @@
   "opciones": [
    {
     "nombre": "64 GB",
-    "precio": 430000
+    "precio": 450000
    },
    {
     "nombre": "128 GB",
@@ -973,23 +750,6 @@
    }
   ],
   "linea": "6,83\" · 50 MP · 6.500 mAh"
- },
- {
-  "id": "medge60",
-  "tienda": "cel",
-  "marca": "Motorola",
-  "nombre": "Motorola Edge 60",
-  "specs": [
-   "512 GB"
-  ],
-  "imagen": "fotos/medge60.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1500000
-   }
-  ]
  },
  {
   "id": "medge60f",
@@ -1097,7 +857,7 @@
   "opciones": [
    {
     "nombre": "256 GB",
-    "precio": 560000
+    "precio": 570000
    },
    {
     "nombre": "128 GB",
@@ -1105,25 +865,6 @@
    }
   ],
   "linea": "50 MP · 5.200 mAh"
- },
- {
-  "id": "mg5g",
-  "tienda": "cel",
-  "marca": "Motorola",
-  "nombre": "Moto G 5G",
-  "specs": [
-   "64 GB",
-   "4 GB RAM",
-   "5G"
-  ],
-  "imagen": "fotos/mg5g.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 430000
-   }
-  ]
  },
  {
   "id": "mg17p",
@@ -1139,7 +880,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 680000
+    "precio": 670000
    }
   ]
  },
@@ -1158,60 +899,6 @@
    {
     "nombre": "",
     "precio": 670000
-   }
-  ]
- },
- {
-  "id": "hmagic8l",
-  "tienda": "cel",
-  "marca": "Honor",
-  "nombre": "Honor Magic 8 Lite",
-  "imagen": "fotos/hmagic8l.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "256 GB",
-    "precio": 1200000
-   },
-   {
-    "nombre": "512 GB",
-    "precio": 1400000
-   }
-  ],
-  "linea": "6,7\" · 108 MP · 8.300 mAh"
- },
- {
-  "id": "hx8d",
-  "tienda": "cel",
-  "marca": "Honor",
-  "nombre": "Honor X8 D",
-  "specs": [
-   "512 GB"
-  ],
-  "imagen": "fotos/hx8d.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1150000
-   }
-  ]
- },
- {
-  "id": "h400s",
-  "tienda": "cel",
-  "marca": "Honor",
-  "nombre": "Honor 400 Smart",
-  "specs": [
-   "256 GB"
-  ],
-  "imagen": "fotos/h400s.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 810000
    }
   ]
  },
@@ -1284,7 +971,7 @@
    },
    {
     "nombre": "256 GB",
-    "precio": 600000
+    "precio": 590000
    }
   ],
   "linea": "13 MP · 5.260 mAh"
@@ -1319,7 +1006,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 380000
+    "precio": 390000
    }
   ]
  },
@@ -1336,7 +1023,7 @@
   "opciones": [
    {
     "nombre": "64 GB",
-    "precio": 460000
+    "precio": 490000
    },
    {
     "nombre": "128 GB",
@@ -1353,10 +1040,6 @@
   "estado": "Nuevo",
   "specs": [],
   "opciones": [
-   {
-    "nombre": "32 GB · 3 GB RAM",
-    "precio": 310000
-   },
    {
     "nombre": "64 GB · 4 + 3 GB RAM",
     "precio": 390000
@@ -1431,7 +1114,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1600000
+    "precio": 1400000
    }
   ]
  },
@@ -1448,11 +1131,7 @@
   "opciones": [
    {
     "nombre": "4G",
-    "precio": 760000
-   },
-   {
-    "nombre": "5G",
-    "precio": 970000
+    "precio": 750000
    }
   ]
  },
@@ -1467,7 +1146,7 @@
   "opciones": [
    {
     "nombre": "64 GB",
-    "precio": 460000
+    "precio": 510000
    },
    {
     "nombre": "128 GB",
@@ -1496,23 +1175,6 @@
   ]
  },
  {
-  "id": "itela50",
-  "tienda": "cel",
-  "marca": "itel",
-  "nombre": "itel A50cs",
-  "specs": [
-   "64 GB"
-  ],
-  "imagen": "fotos/itela50.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 320000
-   }
-  ]
- },
- {
   "id": "itela100",
   "tienda": "cel",
   "marca": "itel",
@@ -1523,10 +1185,6 @@
   "imagen": "fotos/itela100.jpg",
   "estado": "Nuevo",
   "opciones": [
-   {
-    "nombre": "A100c",
-    "precio": 350000
-   },
    {
     "nombre": "A100cs",
     "precio": 400000
@@ -1545,10 +1203,6 @@
    {
     "nombre": "64 GB · 3 + 5 GB RAM",
     "precio": 390000
-   },
-   {
-    "nombre": "128 GB · 8 GB RAM",
-    "precio": 430000
    }
   ],
   "linea": "6.75\" · 5000 mAh · 13 MP"
@@ -1572,24 +1226,6 @@
   ]
  },
  {
-  "id": "vy31",
-  "tienda": "cel",
-  "marca": "Vivo",
-  "nombre": "Vivo Y31 5G",
-  "specs": [
-   "256 GB",
-   "5G"
-  ],
-  "imagen": "fotos/vy31.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1200000
-   }
-  ]
- },
- {
   "id": "vy21d",
   "tienda": "cel",
   "marca": "Vivo",
@@ -1603,23 +1239,6 @@
    {
     "nombre": "",
     "precio": 1050000
-   }
-  ]
- },
- {
-  "id": "oreno11",
-  "tienda": "cel",
-  "marca": "Oppo",
-  "nombre": "Oppo Reno 11 5G",
-  "specs": [
-   "5G"
-  ],
-  "imagen": "fotos/oreno11.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1100000
    }
   ]
  },
@@ -1638,24 +1257,6 @@
    {
     "nombre": "",
     "precio": 1300000
-   }
-  ]
- },
- {
-  "id": "oa5",
-  "tienda": "cel",
-  "marca": "Oppo",
-  "nombre": "Oppo A5 5G",
-  "specs": [
-   "256 GB",
-   "5G"
-  ],
-  "imagen": "fotos/oa5.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1050000
    }
   ]
  },
@@ -1797,25 +1398,9 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1150000
+    "precio": 1100000
    }
   ]
- },
- {
-  "id": "zta56pro",
-  "tienda": "cel",
-  "marca": "ZTE",
-  "nombre": "ZTE A56 Pro",
-  "imagen": "fotos/zta56pro.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 430000
-   }
-  ],
-  "linea": "6,7\" · 50 MP"
  },
  {
   "id": "zta35e",
@@ -1828,7 +1413,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 350000
+    "precio": 370000
    }
   ],
   "linea": "6,5\" · 8 MP"
@@ -1847,7 +1432,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 450000
+    "precio": 440000
    }
   ]
  },
@@ -1865,7 +1450,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 540000
+    "precio": 520000
    }
   ]
  },
@@ -1902,7 +1487,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 570000
+    "precio": 600000
    }
   ]
  },
@@ -1957,7 +1542,25 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 570000
+    "precio": 580000
+   }
+  ]
+ },
+ {
+  "id": "nfocuspro",
+  "tienda": "cel",
+  "marca": "ZTE",
+  "nombre": "Nubia Focus Pro 5G",
+  "imagen": "fotos/nfocuspro.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "256 GB",
+   "8 GB RAM"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 870000
    }
   ]
  },
@@ -1975,7 +1578,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 910000
+    "precio": 900000
    }
   ]
  },
@@ -1994,7 +1597,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 900000
+    "precio": 990000
    }
   ]
  },
@@ -2013,7 +1616,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1100000
+    "precio": 1150000
    }
   ]
  },
@@ -2032,7 +1635,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1500000
+    "precio": 1200000
    }
   ]
  },
@@ -2082,7 +1685,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 600000
+    "precio": 590000
    }
   ]
  },
@@ -2100,7 +1703,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 750000
+    "precio": 740000
    }
   ]
  },
@@ -2123,24 +1726,6 @@
   ]
  },
  {
-  "id": "rmc71",
-  "tienda": "cel",
-  "marca": "Realme",
-  "nombre": "Realme C71",
-  "specs": [
-   "256 GB",
-   "16 + 8 GB RAM"
-  ],
-  "imagen": "fotos/rmc71.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 740000
-   }
-  ]
- },
- {
   "id": "rmc100",
   "tienda": "cel",
   "marca": "Realme",
@@ -2155,24 +1740,6 @@
    {
     "nombre": "",
     "precio": 1050000
-   }
-  ]
- },
- {
-  "id": "kblackz2",
-  "tienda": "cel",
-  "marca": "Kalley",
-  "nombre": "Kalley Black Z2",
-  "specs": [
-   "256 GB",
-   "8 GB RAM"
-  ],
-  "imagen": "fotos/kblackz2.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 480000
    }
   ]
  },
@@ -2250,42 +1817,6 @@
   ]
  },
  {
-  "id": "corngt22",
-  "tienda": "cel",
-  "marca": "Corn",
-  "nombre": "Corn GT 22",
-  "specs": [
-   "Celular básico"
-  ],
-  "ilustracion": "basico",
-  "imagen": "fotos/corngt22.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 65000
-   }
-  ]
- },
- {
-  "id": "corngt32",
-  "tienda": "cel",
-  "marca": "Corn",
-  "nombre": "Corn GT 32",
-  "specs": [
-   "Celular básico"
-  ],
-  "ilustracion": "basico",
-  "imagen": "fotos/corngt32.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 65000
-   }
-  ]
- },
- {
   "id": "corngt50",
   "tienda": "cel",
   "marca": "Corn",
@@ -2305,44 +1836,6 @@
   ]
  },
  {
-  "id": "cornpkpro",
-  "tienda": "cel",
-  "marca": "Corn",
-  "nombre": "Corn Power K Pro 4G",
-  "specs": [
-   "4G",
-   "Celular básico"
-  ],
-  "ilustracion": "basico",
-  "imagen": "fotos/cornpkpro.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 110000
-   }
-  ]
- },
- {
-  "id": "cornpk",
-  "tienda": "cel",
-  "marca": "Corn",
-  "nombre": "Corn Power K 4G",
-  "specs": [
-   "4G",
-   "Celular básico"
-  ],
-  "ilustracion": "basico",
-  "imagen": "fotos/cornpk.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 120000
-   }
-  ]
- },
- {
   "id": "ip17",
   "tienda": "cel",
   "marca": "Apple",
@@ -2357,7 +1850,7 @@
    },
    {
     "nombre": "256 GB · SIM física",
-    "precio": 3650000
+    "precio": 3700000
    }
   ],
   "linea": "6,3\" · 48 MP · 5G"
@@ -2447,25 +1940,7 @@
    },
    {
     "nombre": "512 GB",
-    "precio": 6150000
-   }
-  ]
- },
- {
-  "id": "szfold8u",
-  "tienda": "cel",
-  "marca": "Samsung",
-  "nombre": "Samsung Galaxy Z Fold 8 Ultra",
-  "imagen": "fotos/szfold8u.jpg",
-  "specs": [
-   "512 GB",
-   "12 GB RAM"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 7250000
+    "precio": 6750000
    }
   ]
  },
@@ -2481,10 +1956,6 @@
    {
     "nombre": "256 GB",
     "precio": 1500000
-   },
-   {
-    "nombre": "512 GB",
-    "precio": 1700000
    }
   ],
   "linea": "12 GB · 120 Hz · 6.500 mAh"
@@ -2503,7 +1974,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 490000
+    "precio": 480000
    }
   ]
  },
@@ -2526,24 +1997,6 @@
   ]
  },
  {
-  "id": "hx7d",
-  "tienda": "cel",
-  "marca": "Honor",
-  "nombre": "Honor X7D",
-  "imagen": "fotos/hx7d.jpg",
-  "estado": "Nuevo",
-  "specs": [
-   "256 GB",
-   "8 GB RAM"
-  ],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 820000
-   }
-  ]
- },
- {
   "id": "mg56",
   "tienda": "cel",
   "marca": "Motorola",
@@ -2557,7 +2010,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 930000
+    "precio": 910000
    }
   ]
  },
@@ -2631,7 +2084,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2300000
+    "precio": 2250000
    }
   ]
  },
@@ -2651,7 +2104,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3300000
+    "precio": 3250000
    }
   ]
  },
@@ -2743,96 +2196,6 @@
   ]
  },
  {
-  "id": "ularmor34p",
-  "tienda": "cel",
-  "marca": "Ulefone",
-  "nombre": "Ulefone Armor 34 Pro",
-  "imagen": "fotos/ularmor34p.jpg",
-  "specs": [
-   "512 GB",
-   "Con proyector"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3400000
-   }
-  ]
- },
- {
-  "id": "ularmor30p",
-  "tienda": "cel",
-  "marca": "Ulefone",
-  "nombre": "Ulefone Armor 30 Pro",
-  "imagen": "fotos/ularmor30p.jpg",
-  "specs": [
-   "512 GB",
-   "Doble pantalla"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2450000
-   }
-  ]
- },
- {
-  "id": "ularmor21",
-  "tienda": "cel",
-  "marca": "Ulefone",
-  "nombre": "Ulefone Armor 21",
-  "imagen": "fotos/ularmor21.jpg",
-  "specs": [
-   "256 GB"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1100000
-   }
-  ]
- },
- {
-  "id": "ularmor22",
-  "tienda": "cel",
-  "marca": "Ulefone",
-  "nombre": "Ulefone Armor 22",
-  "imagen": "fotos/ularmor22.jpg",
-  "specs": [],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "128 GB",
-    "precio": 900000
-   },
-   {
-    "nombre": "256 GB",
-    "precio": 1000000
-   }
-  ],
-  "linea": "6,58\" · 64 MP · 6.600 mAh"
- },
- {
-  "id": "ularmorx32",
-  "tienda": "cel",
-  "marca": "Ulefone",
-  "nombre": "Ulefone Armor X32",
-  "imagen": "fotos/ularmorx32.jpg",
-  "specs": [
-   "128 GB"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 760000
-   }
-  ]
- },
- {
   "id": "ularmorx13",
   "tienda": "cel",
   "marca": "Ulefone",
@@ -2897,11 +2260,7 @@
   "opciones": [
    {
     "nombre": "128 GB",
-    "precio": 3200000
-   },
-   {
-    "nombre": "256 GB",
-    "precio": 3400000
+    "precio": 3250000
    }
   ],
   "linea": "11\" · 8 núcleos · 12 GB"
@@ -2919,10 +2278,6 @@
    {
     "nombre": "128 GB",
     "precio": 3850000
-   },
-   {
-    "nombre": "256 GB",
-    "precio": 4300000
    }
   ]
  },
@@ -2938,11 +2293,7 @@
   "opciones": [
    {
     "nombre": "128 GB",
-    "precio": 1950000
-   },
-   {
-    "nombre": "256 GB",
-    "precio": 2150000
+    "precio": 1800000
    }
   ],
   "linea": "11\" · 16 núcleos"
@@ -3071,32 +2422,10 @@
    },
    {
     "nombre": "64 GB",
-    "precio": 600000
-   },
-   {
-    "nombre": "128 GB · con funda",
-    "precio": 680000
+    "precio": 570000
    }
   ],
   "linea": "4 GB · 9000 mAh · 8 MP"
- },
- {
-  "id": "tabtecno",
-  "tienda": "tab",
-  "categoria": "tablets",
-  "marca": "Tecno",
-  "nombre": "Tablet Tecno",
-  "specs": [
-   "256 GB"
-  ],
-  "imagen": "fotos/tabtecno.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 560000
-   }
-  ]
  },
  {
   "id": "tmegapad",
@@ -3221,27 +2550,6 @@
   ]
  },
  {
-  "id": "lenideatab",
-  "tienda": "tab",
-  "categoria": "tablets",
-  "marca": "Lenovo",
-  "nombre": "Lenovo Idea Tab 5G con teclado, funda y lápiz",
-  "imagen": "fotos/lenideatab.jpg",
-  "estado": "Nuevo",
-  "specs": [
-   "128 GB",
-   "5G",
-   "Teclado, funda y lápiz"
-  ],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1100000
-   }
-  ],
-  "consultar": true
- },
- {
   "id": "awultra3",
   "tienda": "rel",
   "categoria": "relojes",
@@ -3271,29 +2579,11 @@
   "opciones": [
    {
     "nombre": "42 mm",
-    "precio": 1800000
+    "precio": 1750000
    },
    {
     "nombre": "46 mm",
     "precio": 1950000
-   }
-  ]
- },
- {
-  "id": "awse",
-  "tienda": "rel",
-  "categoria": "relojes",
-  "marca": "Apple",
-  "nombre": "Apple Watch SE",
-  "imagen": "fotos/awse.jpg",
-  "estado": "Nuevo",
-  "specs": [
-   "44 mm"
-  ],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1200000
    }
   ]
  },
@@ -3316,22 +2606,6 @@
   ]
  },
  {
-  "id": "hwatch2i",
-  "tienda": "rel",
-  "categoria": "relojes",
-  "marca": "Honor",
-  "nombre": "Honor Choice Watch 2i",
-  "imagen": "fotos/hwatch2i.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 170000
-   }
-  ]
- },
- {
   "id": "gw8",
   "tienda": "rel",
   "categoria": "relojes",
@@ -3341,10 +2615,6 @@
   "specs": [],
   "estado": "Nuevo",
   "opciones": [
-   {
-    "nombre": "40 mm",
-    "precio": 950000
-   },
    {
     "nombre": "44 mm",
     "precio": 1050000
@@ -3366,24 +2636,6 @@
    {
     "nombre": "",
     "precio": 1400000
-   }
-  ]
- },
- {
-  "id": "gw6c",
-  "tienda": "rel",
-  "categoria": "relojes",
-  "marca": "Samsung",
-  "nombre": "Samsung Galaxy Watch 6 Classic",
-  "specs": [
-   "47 mm"
-  ],
-  "imagen": "fotos/gw6c.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 990000
    }
   ]
  },
@@ -3436,22 +2688,6 @@
   ]
  },
  {
-  "id": "hfit5pro",
-  "tienda": "rel",
-  "categoria": "relojes",
-  "marca": "Huawei",
-  "nombre": "Huawei Watch Fit 5 Pro",
-  "imagen": "fotos/hfit5pro.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 760000
-   }
-  ]
- },
- {
   "id": "rw5active",
   "tienda": "rel",
   "categoria": "relojes",
@@ -3498,7 +2734,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1900000
+    "precio": 1800000
    }
   ]
  },
@@ -3566,6 +2802,22 @@
    {
     "nombre": "",
     "precio": 220000
+   }
+  ]
+ },
+ {
+  "id": "jbltune530",
+  "tienda": "aud",
+  "categoria": "audio-diadema",
+  "marca": "JBL",
+  "nombre": "Audífonos JBL Tune 530",
+  "imagen": "fotos/jbltune530.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 200000
    }
   ]
  },
@@ -3831,41 +3083,6 @@
   "linea": "57 mAh"
  },
  {
-  "id": "hfreeclip2",
-  "tienda": "aud",
-  "categoria": "audio",
-  "marca": "Huawei",
-  "nombre": "Huawei FreeClip 2",
-  "imagen": "fotos/hfreeclip2.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 690000
-   }
-  ],
-  "linea": "60 mAh"
- },
- {
-  "id": "hfbse4",
-  "tienda": "aud",
-  "categoria": "audio",
-  "marca": "Huawei",
-  "nombre": "Huawei FreeBuds SE 4 ANC",
-  "specs": [
-   "Cancelación de ruido"
-  ],
-  "imagen": "fotos/hfbse4.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 210000
-   }
-  ]
- },
- {
   "id": "hclip",
   "tienda": "aud",
   "categoria": "audio",
@@ -3910,7 +3127,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 610000
+    "precio": 680000
    }
   ]
  },
@@ -3947,22 +3164,6 @@
   ]
  },
  {
-  "id": "jblbb4",
-  "tienda": "par",
-  "categoria": "parlantes",
-  "marca": "JBL",
-  "nombre": "JBL Boombox 4",
-  "imagen": "fotos/jblbb4.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1750000
-   }
-  ]
- },
- {
   "id": "boses1pp",
   "tienda": "par",
   "categoria": "parlantes",
@@ -3974,7 +3175,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3150000
+    "precio": 3250000
    }
   ]
  },
@@ -4222,24 +3423,6 @@
   ]
  },
  {
-  "id": "scubo",
-  "tienda": "acc",
-  "categoria": "cargadores",
-  "marca": "Samsung",
-  "nombre": "Cubo cargador Samsung",
-  "specs": [
-   "Solo el cubo"
-  ],
-  "imagen": "fotos/scubo.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 39000
-   }
-  ]
- },
- {
   "id": "adata35",
   "tienda": "acc",
   "categoria": "cargadores",
@@ -4470,22 +3653,6 @@
   ]
  },
  {
-  "id": "mkbpro11",
-  "tienda": "acc",
-  "categoria": "lapices",
-  "marca": "Apple",
-  "nombre": "Magic Keyboard para iPad Pro 11\"",
-  "imagen": "fotos/mkbpro11.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1150000
-   }
-  ]
- },
- {
   "id": "tecipad11",
   "tienda": "acc",
   "categoria": "lapices",
@@ -4590,25 +3757,6 @@
   ]
  },
  {
-  "id": "xpatineta",
-  "tienda": "mov",
-  "categoria": "movilidad",
-  "marca": "Xiaomi",
-  "nombre": "Patineta eléctrica Xiaomi 5 Plus",
-  "specs": [
-   "Con sillín"
-  ],
-  "ilustracion": "patineta",
-  "imagen": "fotos/xpatineta.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2250000
-   }
-  ]
- },
- {
   "id": "xsc6e",
   "tienda": "mov",
   "categoria": "movilidad",
@@ -4660,23 +3808,6 @@
   "linea": "400 W"
  },
  {
-  "id": "xsc6m",
-  "tienda": "mov",
-  "categoria": "movilidad",
-  "marca": "Xiaomi",
-  "nombre": "Patineta eléctrica Xiaomi 6 Max",
-  "imagen": "fotos/xsc6m.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2750000
-   }
-  ],
-  "linea": "450 W"
- },
- {
   "id": "tvs32",
   "tienda": "tv",
   "categoria": "televisores",
@@ -4692,26 +3823,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 760000
-   }
-  ]
- },
- {
-  "id": "tvs40f6",
-  "tienda": "tv",
-  "categoria": "televisores",
-  "marca": "Samsung",
-  "nombre": "Televisor Samsung 40\" F600",
-  "imagen": "fotos/tvs40f6.jpg",
-  "specs": [
-   "40\"",
-   "Smart TV"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 960000
+    "precio": 710000
    }
   ]
  },
@@ -4794,25 +3906,6 @@
   ]
  },
  {
-  "id": "tvfly40",
-  "tienda": "tv",
-  "categoria": "televisores",
-  "marca": "Fly",
-  "nombre": "Televisor Fly 40\"",
-  "specs": [
-   "40\"",
-   "Smart TV Android"
-  ],
-  "imagen": "fotos/tvfly40.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 740000
-   }
-  ]
- },
- {
   "id": "tvfly43",
   "tienda": "tv",
   "categoria": "televisores",
@@ -4886,45 +3979,6 @@
   ]
  },
  {
-  "id": "xvacs40c",
-  "tienda": "tv",
-  "categoria": "hogar",
-  "marca": "Xiaomi",
-  "nombre": "Aspiradora robot Xiaomi S40C",
-  "imagen": "fotos/xvacs40c.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 670000
-   }
-  ]
- },
- {
-  "id": "p51283",
-  "tienda": "pc",
-  "categoria": "escritorio",
-  "nombre": "PC Ryzen 5 5600GT",
-  "specs": [
-   "16GB DDR4 RGB",
-   "SSD NVMe 512GB",
-   "Board B550M WiFi",
-   "Fuente 650W 80 Plus Bronze",
-   "Monitor MSI 24\" IPS FHD (1 ms-144 Hz)",
-   "Teclado y mouse EVC MK102R",
-   "Caja Cougar Airface Pure"
-  ],
-  "imagen": "fotos/p51283.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2800000
-   }
-  ]
- },
- {
   "id": "p51295",
   "tienda": "pc",
   "categoria": "escritorio",
@@ -4967,7 +4021,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3200000
+    "precio": 3150000
    }
   ]
  },
@@ -4990,30 +4044,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3100000
-   }
-  ]
- },
- {
-  "id": "p51261",
-  "tienda": "pc",
-  "categoria": "escritorio",
-  "nombre": "PC Ryzen 7 5700G con monitor MSI 24\" 200 Hz",
-  "specs": [
-   "16GB DDR4 RGB",
-   "SSD NVMe 512GB",
-   "Board B550 WiFi",
-   "Fuente 650W 80 Plus Bronze",
-   "Monitor MSI 24\" IPS FHD (0,5 ms-200 Hz)",
-   "Teclado y mouse EVC MK102R",
-   "Caja Cougar Airface"
-  ],
-  "imagen": "fotos/p51261.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3150000
+    "precio": 3050000
    }
   ]
  },
@@ -5037,30 +4068,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3400000
-   }
-  ]
- },
- {
-  "id": "p51268",
-  "tienda": "pc",
-  "categoria": "escritorio",
-  "nombre": "PC Ryzen 5 8600G con monitor Gigabyte 24\"",
-  "specs": [
-   "16GB DDR5",
-   "SSD NVMe 512GB",
-   "Board B650EM-A WiFi",
-   "Fuente 650W 80 Plus Bronze",
-   "Monitor Gigabyte 24\" SS IPS FHD (1 ms-144 Hz)",
-   "Teclado y mouse EVC MK102R",
-   "Caja Cougar MX110"
-  ],
-  "imagen": "fotos/p51268.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3450000
+    "precio": 3350000
    }
   ]
  },
@@ -5083,7 +4091,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3550000
+    "precio": 3450000
    }
   ]
  },
@@ -5106,30 +4114,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3750000
-   }
-  ]
- },
- {
-  "id": "p51266",
-  "tienda": "pc",
-  "categoria": "escritorio",
-  "nombre": "PC Ryzen 5 9600X con monitor MSI 24\"",
-  "specs": [
-   "16GB DDR5 RGB",
-   "SSD NVMe 512GB",
-   "Board B650M WiFi",
-   "Fuente 750W 80 Plus Bronze",
-   "Monitor MSI 24\" IPS FHD (1 ms-144 Hz)",
-   "Teclado y mouse 801 RGB",
-   "Caja Power CL-L48"
-  ],
-  "imagen": "fotos/p51266.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3850000
+    "precio": 3700000
    }
   ]
  },
@@ -5153,7 +4138,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 4200000
+    "precio": 3950000
    }
   ]
  },
@@ -5177,7 +4162,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 4400000
+    "precio": 4300000
    }
   ]
  },
@@ -5200,31 +4185,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 4550000
-   }
-  ]
- },
- {
-  "id": "p51282",
-  "tienda": "pc",
-  "categoria": "escritorio",
-  "nombre": "PC Ryzen 7 9700X",
-  "specs": [
-   "16GB DDR5",
-   "SSD NVMe 512GB",
-   "Board B650EM WiFi",
-   "Fuente 650W 80 Plus Bronze",
-   "Monitor MSI 24\" IPS FHD (1 ms-144 Hz)",
-   "Disipador AA13",
-   "Teclado y mouse EVC MK102R",
-   "Caja Cougar Airface Pure"
-  ],
-  "imagen": "fotos/p51282.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 4650000
+    "precio": 4500000
    }
   ]
  },
@@ -5240,7 +4201,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3300000
+    "precio": 3250000
    }
   ]
  },
@@ -5256,7 +4217,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3350000
+    "precio": 3300000
    }
   ]
  },
@@ -5272,7 +4233,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3600000
+    "precio": 3550000
    }
   ]
  },
@@ -5288,7 +4249,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3950000
+    "precio": 3850000
    }
   ]
  },
@@ -5304,126 +4265,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 4250000
-   }
-  ]
- },
- {
-  "id": "p51281",
-  "tienda": "pc",
-  "categoria": "escritorio-gamer",
-  "nombre": "PC Ryzen 5 5600XT + RTX 3050",
-  "specs": [
-   "16GB DDR4",
-   "SSD NVMe 512GB",
-   "RTX 3050 6GB",
-   "Board B550 WiFi",
-   "Fuente 600W 80 Plus Bronze",
-   "Monitor ASUS 27\" IPS FHD (1 ms-146 Hz)",
-   "Teclado y mouse 801 RGB",
-   "Caja Power CL-W78"
-  ],
-  "imagen": "fotos/p51281.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 4250000
-   }
-  ]
- },
- {
-  "id": "p51280",
-  "tienda": "pc",
-  "categoria": "escritorio-gamer",
-  "nombre": "PC Ryzen 5 5600XT + RTX 5050",
-  "specs": [
-   "16GB DDR4",
-   "SSD NVMe 512GB",
-   "RTX 5050 8GB",
-   "Board B550 WiFi",
-   "Fuente 600W 80 Plus Bronze",
-   "Monitor ASUS 27\" IPS FHD (1 ms-146 Hz)",
-   "Teclado y mouse 801 RGB",
-   "Caja Power CL-W78"
-  ],
-  "imagen": "fotos/p51280.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 4750000
-   }
-  ]
- },
- {
-  "id": "p51294",
-  "tienda": "pc",
-  "categoria": "escritorio-gamer",
-  "nombre": "PC Ryzen 5 5600X + RTX 5060",
-  "specs": [
-   "16GB DDR4",
-   "SSD NVMe 500GB",
-   "RTX 5060 8GB",
-   "Board B550M WiFi",
-   "Monitor Gigabyte 24.5\" SS IPS FHD (1 ms-144 Hz)",
-   "Teclado y mouse EVC GMK301",
-   "Caja Cougar FV150"
-  ],
-  "imagen": "fotos/p51294.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 5200000
-   }
-  ]
- },
- {
-  "id": "p51279",
-  "tienda": "pc",
-  "categoria": "escritorio-gamer",
-  "nombre": "PC Ryzen 7 5700X + RTX 5060 con caja MSI PAG Pano",
-  "specs": [
-   "16GB",
-   "SSD NVMe 512GB",
-   "RTX 5060 8GB",
-   "Board B550M",
-   "Fuente 750W 80 Plus Bronze",
-   "Monitor MSI 24\" IPS FHD (1 ms-144 Hz)",
-   "Teclado y mouse Force GK100 RGB",
-   "Caja MSI PAG Pano M110A"
-  ],
-  "imagen": "fotos/p51279.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 5400000
-   }
-  ]
- },
- {
-  "id": "p51290",
-  "tienda": "pc",
-  "categoria": "escritorio-gamer",
-  "nombre": "PC Ryzen 7 8700F + RTX 5060 con monitor MSI 24\"",
-  "specs": [
-   "16GB DDR5",
-   "SSD NVMe 512GB",
-   "RTX 5060 8GB",
-   "Board B650M-F",
-   "Fuente 750W 80 Plus Bronze",
-   "Monitor MSI 24\" IPS FHD (1 ms-144 Hz)",
-   "Teclado y mouse KM-170",
-   "Caja Power CL-W28"
-  ],
-  "imagen": "fotos/p51290.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 5650000
+    "precio": 4050000
    }
   ]
  },
@@ -5576,27 +4418,6 @@
   ]
  },
  {
-  "id": "p52390",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "Lenovo",
-  "nombre": "Portátil Lenovo V15 G5 IRL",
-  "specs": [
-   "Core i5 13420H",
-   "16GB",
-   "SSD NVMe 512GB",
-   "Pantalla 15,6\" FHD Gris"
-  ],
-  "imagen": "fotos/p52390.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2400000
-   }
-  ]
- },
- {
   "id": "acag1571p57kn",
   "tienda": "pc",
   "categoria": "portatiles",
@@ -5729,29 +4550,6 @@
   ]
  },
  {
-  "id": "p52407",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "Acer",
-  "nombre": "Portátil Acer Aspire Go 15 AG15-52P-56CQ",
-  "imagen": "fotos/p52407.jpg",
-  "specs": [
-   "Core Ultra 5 115U",
-   "16GB DDR5",
-   "SSD 1TB",
-   "Pantalla 15,6\" FHD IPS",
-   "Windows 11 Home",
-   "Color Gris"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2650000
-   }
-  ]
- },
- {
   "id": "p52406",
   "tienda": "pc",
   "categoria": "portatiles",
@@ -5769,7 +4567,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2950000
+    "precio": 3000000
    }
   ]
  },
@@ -7093,28 +5891,6 @@
   "linea": "15,3\" · 10 núcleos"
  },
  {
-  "id": "p52397",
-  "tienda": "pc",
-  "categoria": "portatiles-gamer",
-  "marca": "ASUS",
-  "nombre": "Portátil ASUS Gaming V3607VH-RP010",
-  "specs": [
-   "Core 7 240H",
-   "16GB DDR5",
-   "SSD NVMe 1TB",
-   "RTX 5050 8GB",
-   "Pantalla 16\" WUXGA Negro"
-  ],
-  "imagen": "fotos/p52397.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 6100000
-   }
-  ]
- },
- {
   "id": "p52399",
   "tienda": "pc",
   "categoria": "portatiles-gamer",
@@ -7202,74 +5978,6 @@
    {
     "nombre": "",
     "precio": 8950000
-   }
-  ]
- },
- {
-  "id": "p52387",
-  "tienda": "pc",
-  "categoria": "portatiles-gamer",
-  "marca": "Lenovo",
-  "nombre": "Portátil Lenovo LOQ 15IRX9",
-  "specs": [
-   "Core i7 13645HX",
-   "16GB DDR5",
-   "SSD NVMe 512GB",
-   "RTX 4050 6GB",
-   "Pantalla 15,6\" IPS FHD 144 Hz Gris"
-  ],
-  "imagen": "fotos/p52387.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 5300000
-   }
-  ]
- },
- {
-  "id": "p52367",
-  "tienda": "pc",
-  "categoria": "portatiles-gamer",
-  "marca": "Lenovo",
-  "nombre": "Portátil Lenovo Legion 5 15AHP10",
-  "specs": [
-   "Ryzen 7 260",
-   "16GB DDR5",
-   "SSD NVMe 1TB",
-   "RTX 5060 8GB",
-   "Pantalla 15,1\" WQXGA OLED Negro"
-  ],
-  "imagen": "fotos/p52367.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 6950000
-   }
-  ]
- },
- {
-  "id": "p52347",
-  "tienda": "pc",
-  "categoria": "portatiles-gamer",
-  "marca": "MSI",
-  "nombre": "Portátil MSI Thin 15 B13UC-3256XCO",
-  "specs": [
-   "Core i5 13420H",
-   "16GB DDR4",
-   "SSD NVMe 512GB",
-   "RTX 3050 4GB",
-   "Pantalla 15,6\" FHD",
-   "Incluye morral",
-   "Garantía de 2 años"
-  ],
-  "imagen": "fotos/p52347.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3200000
    }
   ]
  },
@@ -7785,6 +6493,31 @@
   ]
  },
  {
+  "id": "p51250",
+  "tienda": "pc",
+  "categoria": "escritorio-gamer",
+  "marca": "ASUS",
+  "nombre": "PC Ryzen 7 8700F + RTX 3050 con monitor ASUS 24\"",
+  "imagen": "fotos/p51250.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "16GB DDR5 RGB",
+   "SSD NVMe 512GB",
+   "RTX 3050 6GB",
+   "Board B650M WiFi",
+   "Fuente 600W 80 Plus Bronze",
+   "Monitor ASUS 24\" IPS FHD (1 ms-146 Hz)",
+   "Teclado y mouse 801 RGB",
+   "Caja Power CLW82"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 4800000
+   }
+  ]
+ },
+ {
   "id": "p2095",
   "tienda": "comp",
   "categoria": "procesadores",
@@ -8238,87 +6971,6 @@
   ]
  },
  {
-  "id": "p34251",
-  "tienda": "comp",
-  "categoria": "madre",
-  "marca": "Gigabyte",
-  "nombre": "Gigabyte A520M-K V2",
-  "specs": [
-   "Socket AM4",
-   "2 ranuras DDR4",
-   "Micro-ATX"
-  ],
-  "imagen": "fotos/p34251.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 310000
-   }
-  ]
- },
- {
-  "id": "p34238",
-  "tienda": "comp",
-  "categoria": "madre",
-  "marca": "Gigabyte",
-  "nombre": "Gigabyte B550M-K",
-  "specs": [
-   "Socket AM4",
-   "4 ranuras DDR4",
-   "Micro-ATX"
-  ],
-  "imagen": "fotos/p34238.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 450000
-   }
-  ]
- },
- {
-  "id": "p34312",
-  "tienda": "comp",
-  "categoria": "madre",
-  "marca": "Gigabyte",
-  "nombre": "Gigabyte B550M DS3H AC R2 WiFi",
-  "specs": [
-   "Socket AM4",
-   "4 ranuras DDR4",
-   "Micro-ATX"
-  ],
-  "imagen": "fotos/p34312.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 520000
-   }
-  ]
- },
- {
-  "id": "p33403",
-  "tienda": "comp",
-  "categoria": "madre",
-  "marca": "Gigabyte",
-  "nombre": "Gigabyte B860M Eagle Plus WiFi 6E",
-  "specs": [
-   "Socket LGA1851",
-   "4 ranuras DDR5",
-   "PCIe 5.0",
-   "Micro-ATX"
-  ],
-  "imagen": "fotos/p33403.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 940000
-   }
-  ]
- },
- {
   "id": "p34243",
   "tienda": "comp",
   "categoria": "madre",
@@ -8546,47 +7198,6 @@
   ]
  },
  {
-  "id": "p34338",
-  "tienda": "comp",
-  "categoria": "video",
-  "marca": "ASUS",
-  "nombre": "Combo ASUS ROG Astral RTX 5090 32GB + Board ROG Crosshair X870E",
-  "specs": [
-   "32 GB de memoria",
-   "Incluye board ASUS ROG Crosshair X870E Edition 20",
-   "Pantalla LED"
-  ],
-  "imagen": "fotos/p34338.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 48050000
-   }
-  ]
- },
- {
-  "id": "p34337",
-  "tienda": "comp",
-  "categoria": "madre",
-  "marca": "Gigabyte",
-  "nombre": "Gigabyte X870 Eagle WiFi 7",
-  "specs": [
-   "Socket AM5",
-   "4 ranuras DDR5",
-   "PCIe 5.0",
-   "ATX"
-  ],
-  "imagen": "fotos/p34337.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1150000
-   }
-  ]
- },
- {
   "id": "p34283",
   "tienda": "comp",
   "categoria": "madre",
@@ -8603,27 +7214,6 @@
    {
     "nombre": "",
     "precio": 710000
-   }
-  ]
- },
- {
-  "id": "p34329",
-  "tienda": "comp",
-  "categoria": "madre",
-  "marca": "MSI",
-  "nombre": "MSI B850M Gaming Plus WiFi 6E",
-  "specs": [
-   "Socket AM5",
-   "4 ranuras DDR5",
-   "PCIe 5.0",
-   "Micro-ATX"
-  ],
-  "imagen": "fotos/p34329.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 920000
    }
   ]
  },
@@ -8728,28 +7318,6 @@
    {
     "nombre": "",
     "precio": 1350000
-   }
-  ]
- },
- {
-  "id": "p1126",
-  "tienda": "comp",
-  "categoria": "procesadores",
-  "marca": "Intel",
-  "nombre": "Intel Core i7 14700KF",
-  "specs": [
-   "Socket LGA1700",
-   "20 núcleos",
-   "3,4 GHz",
-   "Sin gráficos integrados",
-   "Sin disipador"
-  ],
-  "imagen": "fotos/p1126.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2250000
    }
   ]
  },
@@ -9094,26 +7662,6 @@
   ]
  },
  {
-  "id": "p33349",
-  "tienda": "comp",
-  "categoria": "madre",
-  "marca": "MSI",
-  "nombre": "MSI Pro Z790-P WiFi",
-  "specs": [
-   "Socket LGA1700",
-   "4 ranuras DDR5",
-   "ATX"
-  ],
-  "imagen": "fotos/p33349.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1250000
-   }
-  ]
- },
- {
   "id": "p33368",
   "tienda": "comp",
   "categoria": "madre",
@@ -9425,25 +7973,6 @@
   ]
  },
  {
-  "id": "p5328",
-  "tienda": "comp",
-  "categoria": "ram",
-  "marca": "Corsair",
-  "nombre": "Memoria Corsair Vengeance RGB RS 8GB DDR4",
-  "specs": [
-   "DDR4",
-   "3200 MHz"
-  ],
-  "imagen": "fotos/p5328.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 440000
-   }
-  ]
- },
- {
   "id": "p5360",
   "tienda": "comp",
   "categoria": "ram",
@@ -9501,45 +8030,6 @@
   ]
  },
  {
-  "id": "p5480",
-  "tienda": "comp",
-  "categoria": "ram",
-  "marca": "Patriot",
-  "nombre": "Memoria Viper Patriot Venom 16GB DDR5",
-  "specs": [
-   "DDR5",
-   "5600 MHz"
-  ],
-  "imagen": "fotos/p5480.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1200000
-   }
-  ]
- },
- {
-  "id": "p5527",
-  "tienda": "comp",
-  "categoria": "ram",
-  "marca": "Kingston",
-  "nombre": "Memoria Kingston 16GB DDR5",
-  "specs": [
-   "DDR5",
-   "5600 MHz",
-   "Sin disipador"
-  ],
-  "imagen": "fotos/p5527.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1050000
-   }
-  ]
- },
- {
   "id": "p5544",
   "tienda": "comp",
   "categoria": "ram",
@@ -9578,45 +8068,6 @@
   ]
  },
  {
-  "id": "p5455",
-  "tienda": "comp",
-  "categoria": "ram",
-  "marca": "Kingston",
-  "nombre": "Memoria Kingston Fury Beast RGB 16GB DDR5",
-  "specs": [
-   "DDR5",
-   "6000 MHz"
-  ],
-  "imagen": "fotos/p5455.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1400000
-   }
-  ]
- },
- {
-  "id": "p5545",
-  "tienda": "comp",
-  "categoria": "ram",
-  "marca": "Klevv",
-  "nombre": "Kit memoria Klevv Bolt V 32GB DDR5",
-  "specs": [
-   "DDR5",
-   "6000 MHz",
-   "2 × 16GB"
-  ],
-  "imagen": "fotos/p5545.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2300000
-   }
-  ]
- },
- {
   "id": "p5547",
   "tienda": "comp",
   "categoria": "ram",
@@ -9628,46 +8079,6 @@
    "2 × 16GB"
   ],
   "imagen": "fotos/p5547.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2800000
-   }
-  ]
- },
- {
-  "id": "p5400",
-  "tienda": "comp",
-  "categoria": "ram",
-  "marca": "Corsair",
-  "nombre": "Kit memoria Corsair Vengeance 32GB DDR5",
-  "specs": [
-   "DDR5",
-   "6000 MHz",
-   "2 × 16GB"
-  ],
-  "imagen": "fotos/p5400.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2800000
-   }
-  ]
- },
- {
-  "id": "p5546",
-  "tienda": "comp",
-  "categoria": "ram",
-  "marca": "Klevv",
-  "nombre": "Kit memoria Klevv Cras V RGB 32GB DDR5",
-  "specs": [
-   "DDR5",
-   "6000 MHz",
-   "2 × 16GB"
-  ],
-  "imagen": "fotos/p5546.jpg",
   "estado": "Nuevo",
   "opciones": [
    {
@@ -9817,86 +8228,6 @@
   ]
  },
  {
-  "id": "p6135",
-  "tienda": "comp",
-  "categoria": "ram",
-  "marca": "Crucial",
-  "nombre": "Memoria portátil Crucial 16GB DDR5 4800 MHz",
-  "specs": [
-   "DDR5",
-   "4800 MHz",
-   "SO-DIMM"
-  ],
-  "imagen": "fotos/p6135.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 990000
-   }
-  ]
- },
- {
-  "id": "p6138",
-  "tienda": "comp",
-  "categoria": "ram",
-  "marca": "Lexar",
-  "nombre": "Memoria portátil Lexar 16GB DDR5",
-  "specs": [
-   "DDR5",
-   "5600 MHz",
-   "SO-DIMM"
-  ],
-  "imagen": "fotos/p6138.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 990000
-   }
-  ]
- },
- {
-  "id": "p6136",
-  "tienda": "comp",
-  "categoria": "ram",
-  "marca": "Crucial",
-  "nombre": "Memoria portátil Crucial 16GB DDR5 5600 MHz",
-  "specs": [
-   "DDR5",
-   "5600 MHz",
-   "SO-DIMM"
-  ],
-  "imagen": "fotos/p6136.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1000000
-   }
-  ]
- },
- {
-  "id": "p6140",
-  "tienda": "comp",
-  "categoria": "ram",
-  "marca": "Samsung",
-  "nombre": "Memoria portátil Samsung 32GB DDR5",
-  "specs": [
-   "DDR5",
-   "4800 MHz",
-   "SO-DIMM"
-  ],
-  "imagen": "fotos/p6140.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1750000
-   }
-  ]
- },
- {
   "id": "p5463",
   "tienda": "comp",
   "categoria": "ram",
@@ -9911,7 +8242,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1350000
+    "precio": 1400000
    }
   ]
  },
@@ -9931,26 +8262,6 @@
    {
     "nombre": "",
     "precio": 2650000
-   }
-  ]
- },
- {
-  "id": "p5523",
-  "tienda": "comp",
-  "categoria": "ram",
-  "marca": "Corsair",
-  "nombre": "Kit memoria Corsair Dominator Platinum RGB 64GB DDR5",
-  "imagen": "fotos/p5523.jpg",
-  "specs": [
-   "DDR5",
-   "5200 MHz",
-   "2 × 32GB"
-  ],
-  "estado": "Open box",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 4650000
    }
   ]
  },
@@ -10087,6 +8398,22 @@
   ]
  },
  {
+  "id": "p5382",
+  "tienda": "comp",
+  "categoria": "ram",
+  "marca": "Kingston",
+  "nombre": "Memoria Kingston Fury Beast 16GB DDR4 3200 MHz",
+  "imagen": "fotos/p5382.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 650000
+   }
+  ]
+ },
+ {
   "id": "p12121",
   "tienda": "comp",
   "categoria": "almacenamiento",
@@ -10101,24 +8428,6 @@
    {
     "nombre": "",
     "precio": 290000
-   }
-  ]
- },
- {
-  "id": "p12027",
-  "tienda": "comp",
-  "categoria": "almacenamiento",
-  "marca": "Kingston",
-  "nombre": "SSD SATA 480GB Kingston A400",
-  "specs": [
-   "SATA 2,5\""
-  ],
-  "imagen": "fotos/p12027.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 440000
    }
   ]
  },
@@ -10229,7 +8538,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 520000
+    "precio": 510000
    }
   ]
  },
@@ -10417,64 +8726,6 @@
   ]
  },
  {
-  "id": "p13238",
-  "tienda": "comp",
-  "categoria": "almacenamiento",
-  "marca": "Samsung",
-  "nombre": "SSD M.2 NVMe 4TB Samsung 990 EVO Plus",
-  "specs": [
-   "Lectura 7250 MB/s",
-   "M.2 NVMe"
-  ],
-  "ilustracion": "nvme",
-  "imagen": "fotos/p13238.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3500000
-   }
-  ]
- },
- {
-  "id": "p13221",
-  "tienda": "comp",
-  "categoria": "almacenamiento",
-  "marca": "Western Digital",
-  "nombre": "SSD M.2 NVMe 4TB SN850X Western Digital Black",
-  "specs": [
-   "Lectura 7300 MB/s",
-   "M.2 NVMe"
-  ],
-  "ilustracion": "nvme",
-  "imagen": "fotos/p13221.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3700000
-   }
-  ]
- },
- {
-  "id": "p7076",
-  "tienda": "comp",
-  "categoria": "almacenamiento",
-  "marca": "Western Digital",
-  "nombre": "Disco Duro Western Digital Caviar Purple 24/7 6TB",
-  "specs": [
-   "SATA 3,5\""
-  ],
-  "imagen": "fotos/p7076.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1100000
-   }
-  ]
- },
- {
   "id": "p12142",
   "tienda": "comp",
   "categoria": "almacenamiento",
@@ -10580,7 +8831,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 490000
+    "precio": 470000
    }
   ]
  },
@@ -10697,22 +8948,6 @@
   ]
  },
  {
-  "id": "p14258",
-  "tienda": "comp",
-  "categoria": "fuentes",
-  "marca": "Antec",
-  "nombre": "Fuente Antec CSK 650W 80 Plus Bronze",
-  "imagen": "fotos/p14258.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 260000
-   }
-  ]
- },
- {
   "id": "p14273",
   "tienda": "comp",
   "categoria": "fuentes",
@@ -10725,39 +8960,6 @@
    {
     "nombre": "",
     "precio": 280000
-   }
-  ]
- },
- {
-  "id": "p14259",
-  "tienda": "comp",
-  "categoria": "fuentes",
-  "marca": "Antec",
-  "nombre": "Fuente Antec CSK 750W 80 Plus Bronze",
-  "imagen": "fotos/p14259.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 310000
-   }
-  ],
-  "linea": "750 W"
- },
- {
-  "id": "p14243",
-  "tienda": "comp",
-  "categoria": "fuentes",
-  "marca": "Antec",
-  "nombre": "Fuente Antec G750W 80 Plus Gold Semi Modular",
-  "imagen": "fotos/p14243.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 420000
    }
   ]
  },
@@ -10963,22 +9165,6 @@
   "linea": "1500 W"
  },
  {
-  "id": "p14202",
-  "tienda": "comp",
-  "categoria": "fuentes",
-  "marca": "Cougar",
-  "nombre": "Fuente Cougar Atlas 650W 80 Plus Bronze",
-  "imagen": "fotos/p14202.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 250000
-   }
-  ]
- },
- {
   "id": "p14239",
   "tienda": "comp",
   "categoria": "fuentes",
@@ -11023,38 +9209,6 @@
    {
     "nombre": "",
     "precio": 320000
-   }
-  ]
- },
- {
-  "id": "p14254",
-  "tienda": "comp",
-  "categoria": "fuentes",
-  "marca": "XPG",
-  "nombre": "Fuente XPG 1000W Core Reactor II 80 Plus Gold Modular",
-  "imagen": "fotos/p14254.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 730000
-   }
-  ]
- },
- {
-  "id": "p14271",
-  "tienda": "comp",
-  "categoria": "fuentes",
-  "marca": "XPG",
-  "nombre": "Fuente XPG 1200W Core Reactor II 80 Plus Gold",
-  "imagen": "fotos/p14271.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 870000
    }
   ]
  },
@@ -11140,18 +9294,34 @@
   ]
  },
  {
-  "id": "p16576",
+  "id": "p14247",
   "tienda": "comp",
-  "categoria": "cajas",
-  "marca": "Antec",
-  "nombre": "Caja Antec AX20 Extreme Vidrio Templado + 5 RGB Fijo",
-  "imagen": "fotos/p16576.jpg",
+  "categoria": "fuentes",
+  "marca": "Corsair",
+  "nombre": "Fuente Corsair RM850e 850W 80 Plus Gold Modular PCIe 5.1",
+  "imagen": "fotos/p14247.jpg",
   "estado": "Nuevo",
   "specs": [],
   "opciones": [
    {
     "nombre": "",
-    "precio": 240000
+    "precio": 570000
+   }
+  ]
+ },
+ {
+  "id": "p14246",
+  "tienda": "comp",
+  "categoria": "fuentes",
+  "marca": "Corsair",
+  "nombre": "Fuente Corsair RM1000e 1000W 80 Plus Gold Modular PCIe 5.1",
+  "imagen": "fotos/p14246.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 780000
    }
   ]
  },
@@ -11188,22 +9358,6 @@
   ]
  },
  {
-  "id": "p16607",
-  "tienda": "comp",
-  "categoria": "cajas",
-  "marca": "Antec",
-  "nombre": "Caja Antec AX67 Vidrio Templado + 4 ARGB",
-  "imagen": "fotos/p16607.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 280000
-   }
-  ]
- },
- {
   "id": "p16513",
   "tienda": "comp",
   "categoria": "cajas",
@@ -11221,22 +9375,6 @@
    {
     "nombre": "Blanco",
     "precio": 320000
-   }
-  ]
- },
- {
-  "id": "p16579",
-  "tienda": "comp",
-  "categoria": "cajas",
-  "marca": "Antec",
-  "nombre": "Caja Antec CX300 Vidrio Templado + 3 ARGB Blanco",
-  "imagen": "fotos/p16579.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 370000
    }
   ]
  },
@@ -11342,38 +9480,6 @@
   ]
  },
  {
-  "id": "p16544",
-  "tienda": "comp",
-  "categoria": "cajas",
-  "marca": "Antec",
-  "nombre": "Caja Antec CX600M Wood Madera Vidrio Templado + 3ARGB Negra",
-  "imagen": "fotos/p16544.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 510000
-   }
-  ]
- },
- {
-  "id": "p16546",
-  "tienda": "comp",
-  "categoria": "cajas",
-  "marca": "Antec",
-  "nombre": "Caja Antec CX800 Wood Madera Vidrio Templado + 4 ARGB Negro",
-  "imagen": "fotos/p16546.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 520000
-   }
-  ]
- },
- {
   "id": "p16554",
   "tienda": "comp",
   "categoria": "cajas",
@@ -11438,27 +9544,6 @@
   ]
  },
  {
-  "id": "p16492",
-  "tienda": "comp",
-  "categoria": "cajas",
-  "marca": "Antec",
-  "nombre": "Caja Antec Torque BE Explosive Vidrio Templado",
-  "etiqueta": "Color",
-  "imagen": "fotos/p16492.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "Negra blanca",
-    "precio": 1850000
-   },
-   {
-    "nombre": "Negra roja",
-    "precio": 1850000
-   }
-  ]
- },
- {
   "id": "p16595",
   "tienda": "comp",
   "categoria": "cajas",
@@ -11487,22 +9572,6 @@
    {
     "nombre": "",
     "precio": 610000
-   }
-  ]
- },
- {
-  "id": "p16597",
-  "tienda": "comp",
-  "categoria": "cajas",
-  "marca": "ASUS",
-  "nombre": "Caja ASUS ProArt PA602 Wood Edition Negra Vidrio Templado",
-  "imagen": "fotos/p16597.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1350000
    }
   ]
  },
@@ -11930,22 +9999,6 @@
   ]
  },
  {
-  "id": "p16618",
-  "tienda": "comp",
-  "categoria": "cajas",
-  "marca": "Antec",
-  "nombre": "Caja Antec VCX300 Vidrio Templado + 5 ARGB",
-  "imagen": "fotos/p16618.jpg",
-  "specs": [],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 260000
-   }
-  ]
- },
- {
   "id": "p16577",
   "tienda": "comp",
   "categoria": "cajas",
@@ -12020,6 +10073,117 @@
   ]
  },
  {
+  "id": "p16493",
+  "tienda": "comp",
+  "categoria": "cajas",
+  "marca": "Antec",
+  "nombre": "Caja Antec Torque BE Explosive Vidrio Templado",
+  "imagen": "fotos/p16493.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1850000
+   }
+  ]
+ },
+ {
+  "id": "p16585",
+  "tienda": "comp",
+  "categoria": "cajas",
+  "marca": "Corsair",
+  "nombre": "Caja Corsair 3500X Vidrio Templado + 3 ARGB RS120R",
+  "etiqueta": "Color",
+  "imagen": "fotos/p16585.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "Negro",
+    "precio": 550000
+   },
+   {
+    "nombre": "Blanco",
+    "precio": 550000
+   }
+  ]
+ },
+ {
+  "id": "p16583",
+  "tienda": "comp",
+  "categoria": "cajas",
+  "marca": "Corsair",
+  "nombre": "Caja Corsair 4500X RS-R Frame Vidrio Templado + 3 RS120R ARGB",
+  "etiqueta": "Color",
+  "imagen": "fotos/p16583.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "Blanco",
+    "precio": 820000
+   },
+   {
+    "nombre": "Negro",
+    "precio": 820000
+   }
+  ]
+ },
+ {
+  "id": "p16594",
+  "tienda": "comp",
+  "categoria": "cajas",
+  "marca": "Corsair",
+  "nombre": "Caja Corsair Frame 5000D RS Vidrio Templado + 4 RS140 ARGB Negra",
+  "imagen": "fotos/p16594.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 970000
+   }
+  ]
+ },
+ {
+  "id": "p16605",
+  "tienda": "comp",
+  "categoria": "cajas",
+  "marca": "Corsair",
+  "nombre": "Caja Corsair Air 5400 Vidrio Templado + 3 RS120R ARGB",
+  "etiqueta": "Color",
+  "imagen": "fotos/p16605.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "Negro",
+    "precio": 1050000
+   },
+   {
+    "nombre": "Blanco",
+    "precio": 1050000
+   }
+  ]
+ },
+ {
+  "id": "p16328",
+  "tienda": "comp",
+  "categoria": "cajas",
+  "marca": "Corsair",
+  "nombre": "Caja Corsair 7000D Airflow Vidrio Templado + 3 Ventiladores Negra",
+  "imagen": "fotos/p16328.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1350000
+   }
+  ]
+ },
+ {
   "id": "p26140",
   "tienda": "comp",
   "categoria": "refrigeracion",
@@ -12032,22 +10196,6 @@
    {
     "nombre": "",
     "precio": 85000
-   }
-  ]
- },
- {
-  "id": "p26092",
-  "tienda": "comp",
-  "categoria": "refrigeracion",
-  "marca": "Cooler Master",
-  "nombre": "Ventilador Cooler Master SickleFlow 120 ARGB Blanco",
-  "imagen": "fotos/p26092.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 46000
    }
   ]
  },
@@ -12101,22 +10249,6 @@
    {
     "nombre": "Blanco",
     "precio": 64000
-   }
-  ]
- },
- {
-  "id": "p26124",
-  "tienda": "comp",
-  "categoria": "refrigeracion",
-  "marca": "Antec",
-  "nombre": "Kit X3 Ventilador X3 Antec Connect 120 ARGB Negro",
-  "imagen": "fotos/p26124.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 130000
    }
   ]
  },
@@ -12259,64 +10391,6 @@
   ]
  },
  {
-  "id": "p10112",
-  "tienda": "comp",
-  "categoria": "refrigeracion",
-  "marca": "Arctic",
-  "nombre": "Disipador Arctic Freezer 36-S A-RGB",
-  "etiqueta": "Color",
-  "imagen": "fotos/p10112.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "Blanco",
-    "precio": 150000
-   },
-   {
-    "nombre": "Negro",
-    "precio": 150000
-   }
-  ]
- },
- {
-  "id": "p10103",
-  "tienda": "comp",
-  "categoria": "refrigeracion",
-  "marca": "Arctic",
-  "nombre": "Disipador Arctic Freezer 36 CO 24/7",
-  "imagen": "fotos/p10103.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 210000
-   }
-  ]
- },
- {
-  "id": "p10097",
-  "tienda": "comp",
-  "categoria": "refrigeracion",
-  "marca": "Arctic",
-  "nombre": "Disipador Arctic Freezer 36 ARGB",
-  "etiqueta": "Color",
-  "imagen": "fotos/p10097.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "Negro",
-    "precio": 220000
-   },
-   {
-    "nombre": "Blanco",
-    "precio": 220000
-   }
-  ]
- },
- {
   "id": "p10079",
   "tienda": "comp",
   "categoria": "refrigeracion",
@@ -12329,59 +10403,6 @@
    {
     "nombre": "",
     "precio": 230000
-   }
-  ]
- },
- {
-  "id": "p10104",
-  "tienda": "comp",
-  "categoria": "refrigeracion",
-  "marca": "XPG",
-  "nombre": "Disipador XPG Maestro Plus 42SA ARGB Pantalla LED",
-  "imagen": "fotos/p10104.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 160000
-   }
-  ]
- },
- {
-  "id": "p10106",
-  "tienda": "comp",
-  "categoria": "refrigeracion",
-  "marca": "XPG",
-  "nombre": "Disipador XPG Maestro Plus 62DA ARGB",
-  "imagen": "fotos/p10106.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 250000
-   }
-  ]
- },
- {
-  "id": "p11194",
-  "tienda": "comp",
-  "categoria": "refrigeracion",
-  "marca": "Antec",
-  "nombre": "Refrigeración Antec Skeleton 360 ARGB",
-  "etiqueta": "Color",
-  "imagen": "fotos/p11194.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "Blanca",
-    "precio": 440000
-   },
-   {
-    "nombre": "Negra",
-    "precio": 440000
    }
   ]
  },
@@ -12467,22 +10488,6 @@
   "linea": "2,1\""
  },
  {
-  "id": "p11173",
-  "tienda": "comp",
-  "categoria": "refrigeracion",
-  "marca": "ASUS",
-  "nombre": "Refrigeración ASUS ROG Ryujin III 360 ARGB Extreme",
-  "imagen": "fotos/p11173.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1900000
-   }
-  ]
- },
- {
   "id": "p11131",
   "tienda": "comp",
   "categoria": "refrigeracion",
@@ -12531,22 +10536,6 @@
   ]
  },
  {
-  "id": "p11151",
-  "tienda": "comp",
-  "categoria": "refrigeracion",
-  "marca": "MSI",
-  "nombre": "Refrigeración MSI MAG CoreLiquid E360 ARGB",
-  "imagen": "fotos/p11151.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 640000
-   }
-  ]
- },
- {
   "id": "p47041",
   "tienda": "comp",
   "categoria": "refrigeracion",
@@ -12575,22 +10564,6 @@
    {
     "nombre": "",
     "precio": 120000
-   }
-  ]
- },
- {
-  "id": "p47003",
-  "tienda": "comp",
-  "categoria": "refrigeracion",
-  "marca": "Arctic",
-  "nombre": "Pasta Refrigerante Arctic MX4 4 g Espátula",
-  "imagen": "fotos/p47003.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 38000
    }
   ]
  },
@@ -12638,23 +10611,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 120000
-   }
-  ]
- },
- {
-  "id": "p47031",
-  "tienda": "comp",
-  "categoria": "refrigeracion",
-  "marca": "Arctic",
-  "nombre": "Pasta Refrigerante Arctic MX6 2 g",
-  "imagen": "fotos/p47031.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 34000
+    "precio": 140000
    }
   ]
  },
@@ -12686,7 +10643,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 48000
+    "precio": 57000
    }
   ]
  },
@@ -12702,7 +10659,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 64000
+    "precio": 72000
    }
   ]
  },
@@ -12795,20 +10752,50 @@
   ]
  },
  {
-  "id": "p3650",
+  "id": "p10113",
   "tienda": "comp",
-  "categoria": "video",
-  "marca": "MSI",
-  "nombre": "MSI GeForce RTX 3050 LP OC Bracket Incluido 6GB",
-  "specs": [
-   "6 GB de memoria"
-  ],
-  "imagen": "fotos/p3650.jpg",
+  "categoria": "refrigeracion",
+  "marca": "Arctic",
+  "nombre": "Disipador Arctic Freezer 36-S A-RGB Blanco",
+  "imagen": "fotos/p10113.jpg",
   "estado": "Nuevo",
+  "specs": [],
   "opciones": [
    {
     "nombre": "",
-    "precio": 1600000
+    "precio": 150000
+   }
+  ]
+ },
+ {
+  "id": "p10098",
+  "tienda": "comp",
+  "categoria": "refrigeracion",
+  "marca": "Arctic",
+  "nombre": "Disipador Arctic Freezer 36 ARGB Blanco",
+  "imagen": "fotos/p10098.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 220000
+   }
+  ]
+ },
+ {
+  "id": "p11193",
+  "tienda": "comp",
+  "categoria": "refrigeracion",
+  "marca": "Antec",
+  "nombre": "Refrigeración Antec Skeleton 360 ARGB Blanca",
+  "imagen": "fotos/p11193.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 410000
    }
   ]
  },
@@ -12921,24 +10908,6 @@
   ]
  },
  {
-  "id": "p3751",
-  "tienda": "comp",
-  "categoria": "video",
-  "marca": "MSI",
-  "nombre": "MSI GeForce RTX 5060 Shadow 2X OC 8GB",
-  "specs": [
-   "8 GB de memoria"
-  ],
-  "imagen": "fotos/p3751.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2750000
-   }
-  ]
- },
- {
   "id": "p3745",
   "tienda": "comp",
   "categoria": "video",
@@ -12953,120 +10922,6 @@
    {
     "nombre": "",
     "precio": 2850000
-   }
-  ]
- },
- {
-  "id": "p3743",
-  "tienda": "comp",
-  "categoria": "video",
-  "marca": "MSI",
-  "nombre": "MSI GeForce RTX 5060 Ti Gaming OC 2X 8GB",
-  "specs": [
-   "8 GB de memoria"
-  ],
-  "imagen": "fotos/p3743.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2700000
-   }
-  ]
- },
- {
-  "id": "p3739",
-  "tienda": "comp",
-  "categoria": "video",
-  "marca": "ASUS",
-  "nombre": "ASUS Dual GeForce RTX 5070 OC 12GB",
-  "specs": [
-   "12 GB de memoria"
-  ],
-  "imagen": "fotos/p3739.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 5050000
-   }
-  ]
- },
- {
-  "id": "p3791",
-  "tienda": "comp",
-  "categoria": "video",
-  "marca": "MSI",
-  "nombre": "MSI RTX 5070 Ti ED Frieren OC 16GB",
-  "specs": [
-   "16 GB de memoria",
-   "Incluye teclado, mouse y pad"
-  ],
-  "imagen": "fotos/p3791.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 8450000
-   }
-  ]
- },
- {
-  "id": "p3786",
-  "tienda": "comp",
-  "categoria": "video",
-  "marca": "MSI",
-  "nombre": "MSI GeForce RTX 5080 Inspire 3X OC 16GB",
-  "specs": [
-   "16 GB de memoria"
-  ],
-  "etiqueta": "Color",
-  "imagen": "fotos/p3786.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "Dorado",
-    "precio": 9100000
-   },
-   {
-    "nombre": "Black",
-    "precio": 9100000
-   }
-  ]
- },
- {
-  "id": "p3789",
-  "tienda": "comp",
-  "categoria": "video",
-  "marca": "Gigabyte",
-  "nombre": "Gigabyte GeForce RTX 5080 Aorus Xtreme Waterforce 16GB",
-  "specs": [
-   "16 GB de memoria"
-  ],
-  "imagen": "fotos/p3789.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 9400000
-   }
-  ]
- },
- {
-  "id": "p3771",
-  "tienda": "comp",
-  "categoria": "video",
-  "marca": "ASUS",
-  "nombre": "ASUS TUF Gaming GeForce RTX 5090 OC 32GB",
-  "specs": [
-   "32 GB de memoria"
-  ],
-  "imagen": "fotos/p3771.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 25600000
    }
   ]
  },
@@ -13102,26 +10957,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 4500000
-   }
-  ]
- },
- {
-  "id": "p3702",
-  "tienda": "comp",
-  "categoria": "video",
-  "marca": "ASUS",
-  "nombre": "ASUS Prime GeForce RTX 5070 Ti OC 16GB",
-  "imagen": "fotos/p3702.jpg",
-  "specs": [
-   "16 GB de memoria",
-   "3 ventiladores"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 7400000
+    "precio": 4900000
    }
   ]
  },
@@ -13221,7 +11057,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 4250000
+    "precio": 4750000
    }
   ]
  },
@@ -13237,23 +11073,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 4550000
-   }
-  ]
- },
- {
-  "id": "p3798",
-  "tienda": "comp",
-  "categoria": "video",
-  "marca": "Gigabyte",
-  "nombre": "Gigabyte GeForce RTX 5060 WindForce OC 8GB",
-  "imagen": "fotos/p3798.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2750000
+    "precio": 4900000
    }
   ]
  },
@@ -13269,7 +11089,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 5500000
+    "precio": 5800000
    }
   ]
  },
@@ -13289,26 +11109,6 @@
    }
   ],
   "linea": "7\" · 1 TB · 120 Hz"
- },
- {
-  "id": "xboxss",
-  "tienda": "con",
-  "categoria": "consolas",
-  "marca": "Microsoft",
-  "nombre": "Xbox Series S",
-  "imagen": "fotos/xboxss.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "512 GB",
-    "precio": 2550000
-   },
-   {
-    "nombre": "1 TB",
-    "precio": 3050000
-   }
-  ]
  },
  {
   "id": "switch2",
@@ -13340,16 +11140,34 @@
   "specs": [],
   "opciones": [
    {
-    "nombre": "Digital · 825 GB",
-    "precio": 3450000
-   },
-   {
     "nombre": "Con lector de discos · 1 TB",
     "precio": 3900000
    },
    {
     "nombre": "Con lector de discos · 1 TB + Fortnite",
     "precio": 4250000
+   }
+  ]
+ },
+ {
+  "id": "xboxsx",
+  "tienda": "con",
+  "categoria": "consolas",
+  "marca": "Microsoft",
+  "nombre": "Xbox Series X",
+  "imagen": "fotos/xboxsx.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "1 TB"
+  ],
+  "opciones": [
+   {
+    "nombre": "Digital · 1 TB",
+    "precio": 3700000
+   },
+   {
+    "nombre": "Con lector de discos · 1 TB",
+    "precio": 4000000
    }
   ]
  },
@@ -13636,22 +11454,6 @@
   "linea": "256 GB"
  },
  {
-  "id": "p9076",
-  "tienda": "per",
-  "categoria": "memorias",
-  "marca": "Toshiba",
-  "nombre": "Disco Duro Externo 1 TB Toshiba Canvio Ready 2,5\" USB 3.0",
-  "imagen": "fotos/p9076.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 430000
-   }
-  ]
- },
- {
   "id": "p9004",
   "tienda": "per",
   "categoria": "memorias",
@@ -13663,7 +11465,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 560000
+    "precio": 590000
    }
   ]
  },
@@ -13717,22 +11519,6 @@
   ]
  },
  {
-  "id": "p18032",
-  "tienda": "per",
-  "categoria": "energia",
-  "marca": "Wattana",
-  "nombre": "Regulador Wattana 2000VA / 1000W / 8 tomas",
-  "imagen": "fotos/p18032.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 90000
-   }
-  ]
- },
- {
   "id": "p18043",
   "tienda": "per",
   "categoria": "energia",
@@ -13764,23 +11550,6 @@
    }
   ],
   "linea": "60 Hz"
- },
- {
-  "id": "p18042",
-  "tienda": "per",
-  "categoria": "energia",
-  "marca": "Forza",
-  "nombre": "UPS Forza Interactiva 2200VA /1200W LCD",
-  "imagen": "fotos/p18042.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 770000
-   }
-  ],
-  "linea": "1200 W"
  },
  {
   "id": "p18031",
@@ -13963,24 +11732,6 @@
   "linea": "60 Hz"
  },
  {
-  "id": "p15396",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "AOC",
-  "nombre": "Monitor AOC 22\" VA Full HD 22B35HM23",
-  "specs": [
-   "120 Hz"
-  ],
-  "imagen": "fotos/p15396.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 330000
-   }
-  ]
- },
- {
   "id": "p15413",
   "tienda": "per",
   "categoria": "monitores",
@@ -14057,61 +11808,6 @@
   ]
  },
  {
-  "id": "p15398",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "ASUS",
-  "nombre": "Monitor ASUS 27″ TUF Fast IPS QHD 2K VG27AQL5A Pivot",
-  "specs": [
-   "210 Hz",
-   "0,3 ms"
-  ],
-  "imagen": "fotos/p15398.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1000000
-   }
-  ]
- },
- {
-  "id": "pmonitorasu",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "ASUS",
-  "nombre": "Monitor ASUS 27\" Fast IPS QHD 2K G-Sync Pivot XG27ACS GEN2",
-  "specs": [
-   "220 Hz",
-   "1 ms"
-  ],
-  "imagen": "fotos/pmonitorasu.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1200000
-   }
-  ]
- },
- {
-  "id": "p15255",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "ASUS",
-  "nombre": "Monitor ASUS 27\" IPS WQHD 2K PA278QV ProArt Profesional",
-  "imagen": "fotos/p15255.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1250000
-   }
-  ],
-  "linea": "27\" · 4 W"
- },
- {
   "id": "p15418",
   "tienda": "per",
   "categoria": "monitores",
@@ -14159,30 +11855,10 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2150000
+    "precio": 2050000
    }
   ],
   "linea": "60 Hz"
- },
- {
-  "id": "p15450",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "ASUS",
-  "nombre": "Monitor ASUS 27\" ROG Strix XG27AQDMES Pivot",
-  "specs": [
-   "QD-OLED",
-   "240 Hz",
-   "0,03 ms"
-  ],
-  "imagen": "fotos/p15450.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2350000
-   }
-  ]
  },
  {
   "id": "p15440",
@@ -14197,60 +11873,6 @@
    {
     "nombre": "",
     "precio": 3450000
-   }
-  ],
-  "linea": "60 Hz"
- },
- {
-  "id": "pmonitorasub",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "ASUS",
-  "nombre": "Monitor ASUS 27\" QHD 2K Pivot PG27AQWP-G Edition 20",
-  "specs": [
-   "WOLED",
-   "540 Hz",
-   "0,02 ms"
-  ],
-  "imagen": "fotos/pmonitorasub.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 5850000
-   }
-  ]
- },
- {
-  "id": "p15342",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "ASUS",
-  "nombre": "Monitor ASUS 32\" ProArt IPS 4K UHD PA329CV",
-  "imagen": "fotos/p15342.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2650000
-   }
-  ],
-  "linea": "60 Hz"
- },
- {
-  "id": "p15325",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "ASUS",
-  "nombre": "Monitor ASUS 32″ ProArt PA329CRV 4K IPS UHD Profesional",
-  "imagen": "fotos/p15325.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2850000
    }
   ],
   "linea": "60 Hz"
@@ -14310,25 +11932,6 @@
    {
     "nombre": "",
     "precio": 1100000
-   }
-  ]
- },
- {
-  "id": "p15454",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "LG",
-  "nombre": "Monitor LG 24\" IPS FHD 24U411B-B",
-  "specs": [
-   "144 Hz",
-   "1 ms"
-  ],
-  "imagen": "fotos/p15454.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 410000
    }
   ]
  },
@@ -14577,25 +12180,6 @@
   ]
  },
  {
-  "id": "p15453",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "MSI",
-  "nombre": "Monitor MSI 32\" Fast VA 2K WQHD Curvo MAG 321CQF E18",
-  "specs": [
-   "180 Hz",
-   "0,5 ms"
-  ],
-  "imagen": "fotos/p15453.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1200000
-   }
-  ]
- },
- {
   "id": "p15441",
   "tienda": "per",
   "categoria": "monitores",
@@ -14631,25 +12215,6 @@
    {
     "nombre": "",
     "precio": 650000
-   }
-  ]
- },
- {
-  "id": "p15442",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "Xiaomi",
-  "nombre": "Monitor Xiaomi 27\" Fast IPS 2K G27QI 2026",
-  "specs": [
-   "200 Hz",
-   "1 ms"
-  ],
-  "imagen": "fotos/p15442.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 870000
    }
   ]
  },
@@ -14931,38 +12496,6 @@
   ]
  },
  {
-  "id": "p45529",
-  "tienda": "per",
-  "categoria": "soportes",
-  "marca": "NB",
-  "nombre": "Soporte Monitor NB 17\"- 32\" F80 Negro/Mate",
-  "imagen": "fotos/p45529.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 140000
-   }
-  ]
- },
- {
-  "id": "p45555",
-  "tienda": "per",
-  "categoria": "soportes",
-  "marca": "NB",
-  "nombre": "Soporte Monitor NB F80-XE 17\"- 32\" Multifuncional Blanco",
-  "imagen": "fotos/p45555.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 140000
-   }
-  ]
- },
- {
   "id": "p45615",
   "tienda": "per",
   "categoria": "soportes",
@@ -15085,27 +12618,6 @@
    {
     "nombre": "Negra",
     "precio": 380000
-   }
-  ]
- },
- {
-  "id": "p31252",
-  "tienda": "per",
-  "categoria": "diademas",
-  "marca": "Logitech",
-  "nombre": "Diadema Logitech G Pro X 2 Lightspeed Bluetooth",
-  "etiqueta": "Color",
-  "imagen": "fotos/p31252.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "Blanco",
-    "precio": 930000
-   },
-   {
-    "nombre": "Negro",
-    "precio": 930000
    }
   ]
  },
@@ -15410,39 +12922,6 @@
   ]
  },
  {
-  "id": "p31319",
-  "tienda": "per",
-  "categoria": "diademas",
-  "marca": "Redragon",
-  "nombre": "Diadema Redragon H510W Zeus Pro Inalámbrico Blanco",
-  "imagen": "fotos/p31319.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 270000
-   }
-  ]
- },
- {
-  "id": "p31300",
-  "tienda": "per",
-  "categoria": "diademas",
-  "marca": "Redragon",
-  "nombre": "Diadema Redragon H510 Zeus Pro Inalámbrico Negro",
-  "imagen": "fotos/p31300.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 270000
-   }
-  ],
-  "linea": "750 mAh"
- },
- {
   "id": "p31322",
   "tienda": "per",
   "categoria": "diademas",
@@ -15508,22 +12987,6 @@
    {
     "nombre": "",
     "precio": 190000
-   }
-  ]
- },
- {
-  "id": "p20265",
-  "tienda": "per",
-  "categoria": "teclados",
-  "marca": "Corsair",
-  "nombre": "Teclado Corsair K70 RGB Core Mecánico SW Red ING",
-  "imagen": "fotos/p20265.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 310000
    }
   ]
  },
@@ -16020,22 +13483,6 @@
   ]
  },
  {
-  "id": "p20058",
-  "tienda": "per",
-  "categoria": "teclados",
-  "marca": "Redragon",
-  "nombre": "Teclado Redragon K551 Mitra RGB SP-Red Mecánico",
-  "imagen": "fotos/p20058.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 260000
-   }
-  ]
- },
- {
   "id": "p20223",
   "tienda": "per",
   "categoria": "teclados",
@@ -16089,77 +13536,12 @@
   ]
  },
  {
-  "id": "p20241",
-  "tienda": "per",
-  "categoria": "teclados",
-  "marca": "Redragon",
-  "nombre": "Teclado Redragon K673 Ucal Pro Blanco/Negro Inalámbrico RGB",
-  "imagen": "fotos/p20241.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 300000
-   }
-  ]
- },
- {
-  "id": "p20272",
-  "tienda": "per",
-  "categoria": "teclados",
-  "marca": "Redragon",
-  "nombre": "Teclado Redragon K673 Ucal Magnético RGB-M",
-  "imagen": "fotos/p20272.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 270000
-   }
-  ]
- },
- {
-  "id": "p20273",
-  "tienda": "per",
-  "categoria": "teclados",
-  "marca": "Redragon",
-  "nombre": "Teclado Redragon K673 Ucal Pro Negro Inalámbrico RGB",
-  "imagen": "fotos/p20273.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 270000
-   }
-  ],
-  "linea": "4000 mAh"
- },
- {
   "id": "p20248",
   "tienda": "per",
   "categoria": "teclados",
   "marca": "Redragon",
   "nombre": "Teclado Redragon K668 WBO Trundle SP-Red RGB Mecánico",
   "imagen": "fotos/p20248.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 300000
-   }
-  ]
- },
- {
-  "id": "p20270",
-  "tienda": "per",
-  "categoria": "teclados",
-  "marca": "Redragon",
-  "nombre": "Teclado Redragon K686 Eisa Pro RGB Mecánico Inalámbrico / USB-C",
-  "imagen": "fotos/p20270.jpg",
   "estado": "Nuevo",
   "specs": [],
   "opciones": [
@@ -16218,23 +13600,6 @@
   ]
  },
  {
-  "id": "p20274",
-  "tienda": "per",
-  "categoria": "teclados",
-  "marca": "Redragon",
-  "nombre": "Teclado Redragon K724 Ucal Pro LCD TKL Inalámbrico / USB-C RGB",
-  "imagen": "fotos/p20274.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 320000
-   }
-  ],
-  "linea": "1.14\" · 4000 mAh"
- },
- {
   "id": "p20197",
   "tienda": "per",
   "categoria": "teclados",
@@ -16273,22 +13638,6 @@
   "marca": "Redragon",
   "nombre": "Teclado Redragon K621 Horus TKL RGB SP-Red Mecánico",
   "imagen": "fotos/p20217.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 350000
-   }
-  ]
- },
- {
-  "id": "p20253",
-  "tienda": "per",
-  "categoria": "teclados",
-  "marca": "Redragon",
-  "nombre": "Teclado Redragon K686SP Eisa Max Negro/Gris Inalámbrico RGB",
-  "imagen": "fotos/p20253.jpg",
   "estado": "Nuevo",
   "specs": [],
   "opciones": [
@@ -16408,35 +13757,6 @@
   ]
  },
  {
-  "id": "p19036",
-  "tienda": "per",
-  "categoria": "mouse",
-  "marca": "Logitech",
-  "nombre": "Mouse Logitech G305 Inalámbrico",
-  "etiqueta": "Color",
-  "imagen": "fotos/p19036.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "Blanco",
-    "precio": 180000
-   },
-   {
-    "nombre": "Azul",
-    "precio": 180000
-   },
-   {
-    "nombre": "Negra",
-    "precio": 180000
-   },
-   {
-    "nombre": "Lila",
-    "precio": 180000
-   }
-  ]
- },
- {
   "id": "p19066",
   "tienda": "per",
   "categoria": "mouse",
@@ -16518,22 +13838,6 @@
    {
     "nombre": "",
     "precio": 440000
-   }
-  ]
- },
- {
-  "id": "p19221",
-  "tienda": "per",
-  "categoria": "mouse",
-  "marca": "Logitech",
-  "nombre": "Mouse Logitech G Pro X Superlight 2 Negro Inalámbrico",
-  "imagen": "fotos/p19221.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 540000
    }
   ]
  },
@@ -16669,22 +13973,6 @@
   ]
  },
  {
-  "id": "p19272",
-  "tienda": "per",
-  "categoria": "mouse",
-  "marca": "Redragon",
-  "nombre": "Mouse Redragon King 1K M724",
-  "imagen": "fotos/p19272.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 96000
-   }
-  ]
- },
- {
   "id": "p19263",
   "tienda": "per",
   "categoria": "mouse",
@@ -16766,22 +14054,6 @@
   ]
  },
  {
-  "id": "p19269",
-  "tienda": "per",
-  "categoria": "mouse",
-  "marca": "Redragon",
-  "nombre": "Mouse Redragon M917 Pro RGB Star Bluetooth | USB 2.4G | USB",
-  "imagen": "fotos/p19269.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 180000
-   }
-  ]
- },
- {
   "id": "p19305",
   "tienda": "per",
   "categoria": "mouse",
@@ -16810,22 +14082,6 @@
    {
     "nombre": "",
     "precio": 51000
-   }
-  ]
- },
- {
-  "id": "p19291",
-  "tienda": "per",
-  "categoria": "mouse",
-  "marca": "T-Dagger",
-  "nombre": "Mouse T-Dagger Darkangel Lite RGB",
-  "imagen": "fotos/p19291.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 52000
    }
   ]
  },
@@ -17002,39 +14258,6 @@
     "precio": 210000
    }
   ]
- },
- {
-  "id": "p21097",
-  "tienda": "per",
-  "categoria": "combos",
-  "marca": "Redragon",
-  "nombre": "Combo 2 en 1 Redragon Teclado + Mouse S145 Wired RGB SP-Red",
-  "imagen": "fotos/p21097.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 240000
-   }
-  ]
- },
- {
-  "id": "p21093",
-  "tienda": "per",
-  "categoria": "combos",
-  "marca": "Redragon",
-  "nombre": "Combo 2 en 1 Redragon S146 Teclado + Mouse RGB",
-  "imagen": "fotos/p21093.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 280000
-   }
-  ],
-  "linea": "1000 Hz"
  },
  {
   "id": "p21092",
@@ -17483,22 +14706,6 @@
   ]
  },
  {
-  "id": "p30011",
-  "tienda": "par",
-  "categoria": "parlantes-pc",
-  "marca": "Trust",
-  "nombre": "Trust Avora (2,1) 18W",
-  "imagen": "fotos/p30011.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 110000
-   }
-  ]
- },
- {
   "id": "p30029",
   "tienda": "par",
   "categoria": "parlantes-pc",
@@ -17575,7 +14782,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 110000
+    "precio": 100000
    }
   ],
   "linea": "1000 mAh"
@@ -17689,6 +14896,22 @@
    {
     "nombre": "",
     "precio": 210000
+   }
+  ]
+ },
+ {
+  "id": "p21094",
+  "tienda": "per",
+  "categoria": "combos",
+  "marca": "Logitech",
+  "nombre": "Combo Logitech Teclado + Mouse MK250 Inalámbrico",
+  "imagen": "fotos/p21094.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 130000
    }
   ]
  },
@@ -17882,6 +15105,43 @@
   ]
  },
  {
+  "id": "p31324",
+  "tienda": "per",
+  "categoria": "diademas",
+  "marca": "Corsair",
+  "nombre": "Diadema Corsair Void V2 Inalámbrico",
+  "etiqueta": "Color",
+  "imagen": "fotos/p31324.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "Blanco",
+    "precio": 580000
+   },
+   {
+    "nombre": "Negro",
+    "precio": 580000
+   }
+  ]
+ },
+ {
+  "id": "p31253",
+  "tienda": "per",
+  "categoria": "diademas",
+  "marca": "Logitech",
+  "nombre": "Diadema Logitech G PRO X 2 Lightspeed Bluetooth Blanco",
+  "imagen": "fotos/p31253.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 960000
+   }
+  ]
+ },
+ {
   "id": "p20046",
   "tienda": "per",
   "categoria": "teclados",
@@ -17896,23 +15156,6 @@
     "precio": 180000
    }
   ]
- },
- {
-  "id": "p20264",
-  "tienda": "per",
-  "categoria": "teclados",
-  "marca": "Logitech",
-  "nombre": "Teclado Logitech MX Keys S Retroiluminado Inalámbrico",
-  "imagen": "fotos/p20264.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 540000
-   }
-  ],
-  "linea": "1500 mAh"
  },
  {
   "id": "p20220",
@@ -18162,23 +15405,6 @@
     "precio": 310000
    }
   ]
- },
- {
-  "id": "p19216",
-  "tienda": "per",
-  "categoria": "mouse",
-  "marca": "Logitech",
-  "nombre": "Mouse Logitech MX Anywhere 3S Grafito Bluetooth",
-  "imagen": "fotos/p19216.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 370000
-   }
-  ],
-  "linea": "500 mAh"
  },
  {
   "id": "p19211",
@@ -18469,6 +15695,43 @@
   ]
  },
  {
+  "id": "p19144",
+  "tienda": "per",
+  "categoria": "mouse",
+  "marca": "Corsair",
+  "nombre": "Mouse Corsair Katar PRO RGB",
+  "imagen": "fotos/p19144.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 110000
+   }
+  ]
+ },
+ {
+  "id": "p19125",
+  "tienda": "per",
+  "categoria": "mouse",
+  "marca": "Logitech",
+  "nombre": "Mouse Logitech G305 Inalámbrico",
+  "etiqueta": "Color",
+  "imagen": "fotos/p19125.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "Lila",
+    "precio": 200000
+   },
+   {
+    "nombre": "Azul",
+    "precio": 200000
+   }
+  ]
+ },
+ {
   "id": "p61110",
   "tienda": "per",
   "categoria": "sillas",
@@ -18602,38 +15865,6 @@
   ]
  },
  {
-  "id": "p61177",
-  "tienda": "per",
-  "categoria": "sillas",
-  "marca": "Cougar",
-  "nombre": "Silla Gamer Cougar Terminator Elite",
-  "imagen": "fotos/p61177.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2750000
-   }
-  ]
- },
- {
-  "id": "p61176",
-  "tienda": "per",
-  "categoria": "sillas",
-  "marca": "Cougar",
-  "nombre": "Silla Gamer Cougar Terminator Elite Gold",
-  "imagen": "fotos/p61176.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2750000
-   }
-  ]
- },
- {
   "id": "p61145",
   "tienda": "per",
   "categoria": "sillas",
@@ -18730,27 +15961,6 @@
   ]
  },
  {
-  "id": "p61159",
-  "tienda": "per",
-  "categoria": "sillas",
-  "marca": "Cougar",
-  "nombre": "Sofá Gamer Cougar Ranger One",
-  "etiqueta": "Color",
-  "imagen": "fotos/p61159.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "Gris",
-    "precio": 940000
-   },
-   {
-    "nombre": "Estándar",
-    "precio": 940000
-   }
-  ]
- },
- {
   "id": "p45179",
   "tienda": "per",
   "categoria": "sillas",
@@ -18767,22 +15977,6 @@
   ]
  },
  {
-  "id": "p45542",
-  "tienda": "per",
-  "categoria": "sillas",
-  "marca": "Cougar",
-  "nombre": "Mesa Escritorio Gamer Cougar Desk E-Grav 160",
-  "imagen": "fotos/p45542.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1250000
-   }
-  ]
- },
- {
   "id": "p61124",
   "tienda": "per",
   "categoria": "sillas",
@@ -18795,22 +15989,6 @@
    {
     "nombre": "",
     "precio": 880000
-   }
-  ]
- },
- {
-  "id": "p61170",
-  "tienda": "per",
-  "categoria": "sillas",
-  "marca": "Cougar",
-  "nombre": "Silla Gamer Cougar Defensor Gris",
-  "imagen": "fotos/p61170.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1350000
    }
   ]
  },
@@ -18880,6 +16058,22 @@
    {
     "nombre": "",
     "precio": 1050000
+   }
+  ]
+ },
+ {
+  "id": "p61158",
+  "tienda": "per",
+  "categoria": "sillas",
+  "marca": "Cougar",
+  "nombre": "Sofá Gamer Cougar Ranger One Gris",
+  "imagen": "fotos/p61158.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 960000
    }
   ]
  },
@@ -18976,38 +16170,6 @@
    {
     "nombre": "",
     "precio": 410000
-   }
-  ]
- },
- {
-  "id": "p62007",
-  "tienda": "per",
-  "categoria": "camaras-web",
-  "marca": "Logitech",
-  "nombre": "Cámara Web Logitech Brio 4K Ultra HD",
-  "imagen": "fotos/p62007.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 700000
-   }
-  ]
- },
- {
-  "id": "p62046",
-  "tienda": "per",
-  "categoria": "camaras-web",
-  "marca": "Logitech",
-  "nombre": "Cámara Web Logitech Brio 705 4K Ultra HD",
-  "imagen": "fotos/p62046.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 750000
    }
   ]
  },
@@ -19194,22 +16356,6 @@
   ]
  },
  {
-  "id": "p45597",
-  "tienda": "per",
-  "categoria": "streaming",
-  "marca": "HyperX",
-  "nombre": "Micrófono HyperX QuadCast 2 Negro",
-  "imagen": "fotos/p45597.jpg",
-  "specs": [],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 520000
-   }
-  ]
- },
- {
   "id": "p59018",
   "tienda": "per",
   "categoria": "streaming",
@@ -19224,73 +16370,6 @@
     "precio": 1350000
    }
   ]
- },
- {
-  "id": "p45191",
-  "tienda": "per",
-  "categoria": "streaming",
-  "marca": "HyperX",
-  "nombre": "Micrófono HyperX SoloCast Negro",
-  "imagen": "fotos/p45191.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 220000
-   }
-  ]
- },
- {
-  "id": "p45601",
-  "tienda": "con",
-  "categoria": "vr",
-  "marca": "Meta",
-  "nombre": "VR Meta Quest 3S 128GB",
-  "imagen": "fotos/p45601.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1950000
-   }
-  ],
-  "linea": "128 GB"
- },
- {
-  "id": "p45518",
-  "tienda": "con",
-  "categoria": "vr",
-  "marca": "Meta",
-  "nombre": "VR Meta Quest 3S 256GB",
-  "imagen": "fotos/p45518.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2800000
-   }
-  ],
-  "linea": "256 GB"
- },
- {
-  "id": "p45577",
-  "tienda": "con",
-  "categoria": "vr",
-  "marca": "Meta",
-  "nombre": "VR Meta Quest 3 512GB 4K",
-  "imagen": "fotos/p45577.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3500000
-   }
-  ],
-  "linea": "8 GB"
  },
  {
   "id": "p45130",
@@ -19437,22 +16516,6 @@
   ]
  },
  {
-  "id": "p45173b",
-  "tienda": "con",
-  "categoria": "simuladores",
-  "marca": "Logitech",
-  "nombre": "Timón + Pedales + Palanca Logitech G923 (Xbox-PC)",
-  "imagen": "fotos/p45173b.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1550000
-   }
-  ]
- },
- {
   "id": "p45131b",
   "tienda": "con",
   "categoria": "simuladores",
@@ -19565,22 +16628,6 @@
   ]
  },
  {
-  "id": "p45638",
-  "tienda": "con",
-  "categoria": "simuladores",
-  "marca": "PXN",
-  "nombre": "Soporte PXN A11 Plegable para Volante",
-  "imagen": "fotos/p45638.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 500000
-   }
-  ]
- },
- {
   "id": "p45650b",
   "tienda": "con",
   "categoria": "simuladores",
@@ -19595,6 +16642,23 @@
     "precio": 3600000
    }
   ]
+ },
+ {
+  "id": "p45652",
+  "tienda": "con",
+  "categoria": "vr",
+  "marca": "Meta",
+  "nombre": "VR Meta Quest 3S 256GB",
+  "imagen": "fotos/p45652.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2800000
+   }
+  ],
+  "linea": "256 GB"
  },
  {
   "id": "p24139",
@@ -19718,22 +16782,6 @@
   ]
  },
  {
-  "id": "p45622",
-  "tienda": "per",
-  "categoria": "memorias",
-  "marca": "Hiksemi",
-  "nombre": "Caja Externa Hiksemi HS-Hub-MD202 M.2 NVMe/SATA/USB-C",
-  "imagen": "fotos/p45622.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 81000
-   }
-  ]
- },
- {
   "id": "p45560",
   "tienda": "per",
   "categoria": "memorias",
@@ -19817,6 +16865,38 @@
   ]
  },
  {
+  "id": "p9001",
+  "tienda": "per",
+  "categoria": "memorias",
+  "marca": "Toshiba",
+  "nombre": "Disco Duro Externo 1 TB Toshiba Canvio Basics 2,5\" USB 3.0",
+  "imagen": "fotos/p9001.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 490000
+   }
+  ]
+ },
+ {
+  "id": "p9025",
+  "tienda": "per",
+  "categoria": "memorias",
+  "marca": "Toshiba",
+  "nombre": "Disco Duro Externo 4 TB Toshiba Canvio Basics 2,5\" USB 3.0",
+  "imagen": "fotos/p9025.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 900000
+   }
+  ]
+ },
+ {
   "id": "p24103",
   "tienda": "per",
   "categoria": "portatil-acc",
@@ -19844,7 +16924,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 220000
+    "precio": 210000
    }
   ]
  },
@@ -20046,22 +17126,6 @@
   ]
  },
  {
-  "id": "p24081",
-  "tienda": "per",
-  "categoria": "cables",
-  "marca": "SolidView",
-  "nombre": "Cable HDMI 3 m SolidView 4K 3D Cobre Certificado",
-  "imagen": "fotos/p24081.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 48000
-   }
-  ]
- },
- {
   "id": "p24107",
   "tienda": "per",
   "categoria": "cables",
@@ -20236,22 +17300,6 @@
   ]
  },
  {
-  "id": "p22032",
-  "tienda": "per",
-  "categoria": "redes",
-  "marca": "TP-Link",
-  "nombre": "Adaptador USB TP-Link Archer T2U AC600 1ANT Inalámbrico",
-  "imagen": "fotos/p22032.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 110000
-   }
-  ]
- },
- {
   "id": "p22038",
   "tienda": "per",
   "categoria": "redes",
@@ -20377,7 +17425,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3550000
+    "precio": 3700000
    }
   ],
   "linea": "500 W"
@@ -20412,22 +17460,6 @@
    {
     "nombre": "",
     "precio": 140000
-   }
-  ]
- },
- {
-  "id": "p45629",
-  "tienda": "rel",
-  "categoria": "relojes",
-  "marca": "Xiaomi",
-  "nombre": "Xiaomi Redmi Watch 6 Active Midnight Negro",
-  "imagen": "fotos/p45629.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 180000
    }
   ]
  },
@@ -20721,23 +17753,6 @@
   "linea": "54 mAh"
  },
  {
-  "id": "p31302",
-  "tienda": "aud",
-  "categoria": "audio",
-  "marca": "Xiaomi",
-  "nombre": "Xiaomi Redmi Buds 6 Coral Verde",
-  "imagen": "fotos/p31302.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 170000
-   }
-  ],
-  "linea": "54 mAh"
- },
- {
   "id": "p31351",
   "tienda": "aud",
   "categoria": "audio",
@@ -20809,7 +17824,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 330000
+    "precio": 310000
    }
   ]
  },
@@ -20894,22 +17909,6 @@
    {
     "nombre": "",
     "precio": 39000
-   }
-  ]
- },
- {
-  "id": "p45616",
-  "tienda": "acc",
-  "categoria": "powerbank",
-  "marca": "Hora",
-  "nombre": "Power Bank Hora 10000 mAh 10.5W Max/Luz/Cable USB-C-Lightning",
-  "imagen": "fotos/p45616.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 72000
    }
   ]
  },

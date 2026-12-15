@@ -15,9 +15,9 @@ export interface InfoTienda {
 }
 
 export const TIENDAS: InfoTienda[] = [
-  { id: "cel", vista: "celulares", menu: "Celulares", titulo: "Celulares", texto: "iPhone, Samsung, Xiaomi, Motorola, Honor y más. Eliges capacidad y versión.", foto: "ip17pm", ejemploBusqueda: "iPhone 17, S25 Ultra, 5G…" },
+  { id: "cel", vista: "celulares", menu: "Celulares", titulo: "Celulares", texto: "iPhone, Samsung, Xiaomi, Motorola, Honor y más. Eliges capacidad y versión.", foto: "ip18pm", ejemploBusqueda: "iPhone 17, S25 Ultra, 5G…" },
   { id: "pc", vista: "computadores", menu: "Computadores", titulo: "Computadores", texto: "Portátiles, PC de oficina y PC gamer listos para usar. También MacBook.", foto: "mbairm5", ejemploBusqueda: "Ryzen 7, RTX 5060, MacBook…" },
-  { id: "comp", vista: "componentes", menu: "Componentes", titulo: "Componentes", texto: "Procesadores, RAM, SSD, tarjetas de video, tarjetas madre y fuentes.", foto: "p3751", ejemploBusqueda: "RTX 5060, DDR5, Ryzen…" },
+  { id: "comp", vista: "componentes", menu: "Componentes", titulo: "Componentes", texto: "Procesadores, RAM, SSD, tarjetas de video, tarjetas madre y fuentes.", foto: "p3763", ejemploBusqueda: "RTX 5060, DDR5, Ryzen…" },
   { id: "per", vista: "perifericos", menu: "Periféricos", titulo: "Periféricos y gaming", texto: "Monitores, teclados, mouse, diademas, sillas gamer, redes y cables.", foto: "p15455", ejemploBusqueda: "Monitor 27, teclado, Logitech…" },
   { id: "con", vista: "consolas", menu: "Consolas", titulo: "Consolas", texto: "ROG Xbox Ally, controles para PlayStation, Xbox y Switch, realidad virtual y timones.", foto: "p45585", ejemploBusqueda: "DualSense, timón, Meta Quest…" },
   { id: "tab", vista: "tablets", menu: "Tablets", titulo: "Tablets", texto: "iPad, Samsung Galaxy Tab, Redmi Pad y Tecno.", foto: "ipad11", ejemploBusqueda: "iPad, Galaxy Tab…" },
@@ -26,7 +26,7 @@ export const TIENDAS: InfoTienda[] = [
   { id: "par", vista: "parlantes", menu: "Parlantes", titulo: "Parlantes", texto: "Parlantes JBL y Xiaomi para llevar, y parlantes para computador.", foto: "jblflip7", ejemploBusqueda: "JBL, Xiaomi…" },
   { id: "tv", vista: "televisores", menu: "TV y hogar", titulo: "TV y hogar", texto: "Smart TV Samsung, Xiaomi, Fly y Corn, y aspiradoras.", foto: "tvs43u", ejemploBusqueda: "Samsung 43, Smart TV…" },
   { id: "acc", vista: "accesorios", menu: "Accesorios", titulo: "Accesorios", texto: "Cargadores originales, cables, power banks, Apple Pencil y teclados para iPad.", foto: "p45648", ejemploBusqueda: "Cargador, cable USB-C…" },
-  { id: "mov", vista: "patinetas", menu: "Patinetas", titulo: "Patinetas", texto: "Patinetas eléctricas Xiaomi para moverte por la ciudad.", foto: "xpatineta", ejemploBusqueda: "Xiaomi…" }
+  { id: "mov", vista: "patinetas", menu: "Patinetas", titulo: "Patinetas", texto: "Patinetas eléctricas Xiaomi para moverte por la ciudad.", foto: "xsc6u", ejemploBusqueda: "Xiaomi…" }
 ];
 
 /** Producto recortado (sin fondo, public/fotos/recortes) que representa cada sección en el menú, el buscador y las migas
