@@ -7968,6 +7968,27 @@
   ]
  },
  {
+  "id": "p34335",
+  "tienda": "comp",
+  "categoria": "madre",
+  "marca": "MSI",
+  "nombre": "MSI B550M Gaming Plus WiFi 6E",
+  "imagen": "fotos/p34335.jpg",
+  "estado": "Nuevo",
+  "specs": [
+   "Socket AM4",
+   "4 ranuras DDR4",
+   "PCIe 4.0",
+   "Micro-ATX"
+  ],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 560000
+   }
+  ]
+ },
+ {
   "id": "p5014",
   "tienda": "comp",
   "categoria": "ram",
@@ -8442,6 +8463,70 @@
    {
     "nombre": "",
     "precio": 650000
+   }
+  ]
+ },
+ {
+  "id": "p5542",
+  "tienda": "comp",
+  "categoria": "ram",
+  "marca": "Patriot",
+  "nombre": "Kit memoria Patriot Viper Steel 5 Infinite RGB 64GB (2x32) DDR5 6000 MHz",
+  "imagen": "fotos/p5542.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 6100000
+   }
+  ]
+ },
+ {
+  "id": "p6143",
+  "tienda": "comp",
+  "categoria": "ram",
+  "marca": "SK Hynix",
+  "nombre": "Memoria portátil SK Hynix 16GB DDR5 4800 MHz",
+  "imagen": "fotos/p6143.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1100000
+   }
+  ]
+ },
+ {
+  "id": "p6118",
+  "tienda": "comp",
+  "categoria": "ram",
+  "marca": "Samsung",
+  "nombre": "Memoria portátil Samsung 16GB DDR5 5600 MHz",
+  "imagen": "fotos/p6118.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1150000
+   }
+  ]
+ },
+ {
+  "id": "p6141",
+  "tienda": "comp",
+  "categoria": "ram",
+  "marca": "Samsung",
+  "nombre": "Memoria portátil Samsung 32GB DDR5 5600 MHz",
+  "imagen": "fotos/p6141.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1800000
    }
   ]
  },
@@ -11243,6 +11328,22 @@
   ]
  },
  {
+  "id": "p3800",
+  "tienda": "comp",
+  "categoria": "video",
+  "marca": "Zotac",
+  "nombre": "Zotac Gaming GeForce RTX 5070 Ti Solid Core OC White 16GB",
+  "imagen": "fotos/p3800.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 9400000
+   }
+  ]
+ },
+ {
   "id": "p45585",
   "tienda": "con",
   "categoria": "consolas",
@@ -11275,6 +11376,22 @@
    {
     "nombre": "",
     "precio": 2550000
+   }
+  ]
+ },
+ {
+  "id": "switch2z",
+  "tienda": "con",
+  "categoria": "consolas",
+  "marca": "Nintendo",
+  "nombre": "Nintendo Switch 2 Edición The Legend of Zelda 40 aniversario",
+  "imagen": "fotos/switch2z.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 3050000
    }
   ]
  },
@@ -16503,6 +16620,38 @@
   ]
  },
  {
+  "id": "p61217",
+  "tienda": "per",
+  "categoria": "sillas",
+  "marca": "ASUS",
+  "nombre": "Silla Gamer ASUS ROG Courser Core SL302C Negra",
+  "imagen": "fotos/p61217.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 3150000
+   }
+  ]
+ },
+ {
+  "id": "p45659",
+  "tienda": "per",
+  "categoria": "sillas",
+  "marca": "Power Group",
+  "nombre": "Escritorio Gamer Power Group AY-1 Fibra de Carbono Eléctrico 160 cm RGB",
+  "imagen": "fotos/p45659.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1200000
+   }
+  ]
+ },
+ {
   "id": "p62050",
   "tienda": "per",
   "categoria": "camaras-web",
@@ -16797,6 +16946,22 @@
   ]
  },
  {
+  "id": "p45658",
+  "tienda": "per",
+  "categoria": "streaming",
+  "marca": "Kalley",
+  "nombre": "Micrófono Kalley K-MGE RGB con Brazo Articulado",
+  "imagen": "fotos/p45658.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 170000
+   }
+  ]
+ },
+ {
   "id": "p45130",
   "tienda": "con",
   "categoria": "simuladores",
@@ -17065,6 +17230,22 @@
    {
     "nombre": "",
     "precio": 3600000
+   }
+  ]
+ },
+ {
+  "id": "p45657",
+  "tienda": "con",
+  "categoria": "simuladores",
+  "marca": "Kalley",
+  "nombre": "Simulador de Carreras Kalley K-SC",
+  "imagen": "fotos/p45657.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1850000
    }
   ]
  },

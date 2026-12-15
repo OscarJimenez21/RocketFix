@@ -135198,5 +135198,271 @@
     ]
    ]
   ]
+ },
+ "p34335": {
+  "resumen": "Tarjeta madre MSI B550M Gaming Plus con WiFi 6E para procesadores AMD AM4.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Socket",
+      "AMD AM4"
+     ],
+     [
+      "Chipset",
+      "B550"
+     ],
+     [
+      "Formato",
+      "Micro ATX"
+     ],
+     [
+      "Memoria",
+      "4 ranuras DDR4, hasta 128 GB"
+     ],
+     [
+      "M.2",
+      "2 (PCIe 4.0 y PCIe 3.0)"
+     ],
+     [
+      "SATA",
+      "4"
+     ],
+     [
+      "Red",
+      "WiFi 6E, Bluetooth y Ethernet 1 Gbps"
+     ],
+     [
+      "Video",
+      "HDMI 2.1 y DisplayPort 1.4"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p5542": {
+  "resumen": "Kit de memoria Patriot Viper Steel 5 Infinite RGB de 64 GB (2 × 32 GB) DDR5 a 6000 MHz.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Capacidad",
+      "64 GB (2 × 32 GB)"
+     ],
+     [
+      "Tipo",
+      "DDR5"
+     ],
+     [
+      "Velocidad",
+      "6000 MHz"
+     ],
+     [
+      "Iluminación",
+      "RGB"
+     ],
+     [
+      "Uso",
+      "PC de escritorio"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p6143": {
+  "resumen": "Memoria SK Hynix de 16 GB DDR5 a 4800 MHz para portátil.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Capacidad",
+      "16 GB"
+     ],
+     [
+      "Tipo",
+      "DDR5 SO-DIMM (portátil)"
+     ],
+     [
+      "Velocidad",
+      "4800 MHz"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p6118": {
+  "resumen": "Memoria Samsung de 16 GB DDR5 a 5600 MHz para portátil.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Capacidad",
+      "16 GB"
+     ],
+     [
+      "Tipo",
+      "DDR5 SO-DIMM (portátil)"
+     ],
+     [
+      "Velocidad",
+      "5600 MHz"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p6141": {
+  "resumen": "Memoria Samsung de 32 GB DDR5 a 5600 MHz para portátil.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Capacidad",
+      "32 GB"
+     ],
+     [
+      "Tipo",
+      "DDR5 SO-DIMM (portátil)"
+     ],
+     [
+      "Velocidad",
+      "5600 MHz"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p3800": {
+  "resumen": "Tarjeta de video Zotac GeForce RTX 5070 Ti Solid Core OC en blanco, con 16 GB GDDR7 y tres ventiladores.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "GPU",
+      "NVIDIA GeForce RTX 5070 Ti"
+     ],
+     [
+      "Memoria",
+      "16 GB GDDR7, 256 bits"
+     ],
+     [
+      "Núcleos CUDA",
+      "8960"
+     ],
+     [
+      "Salidas",
+      "3 DisplayPort 2.1b y 1 HDMI 2.1b"
+     ],
+     [
+      "Alimentación",
+      "16 pines, fuente recomendada de 750 W"
+     ],
+     [
+      "Color",
+      "blanco"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p61217": {
+  "resumen": "Silla gamer ASUS ROG Courser Core negra con apoyabrazos 4D.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Apoyabrazos",
+      "4D"
+     ],
+     [
+      "Color",
+      "negro"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p45659": {
+  "resumen": "Escritorio gamer Power Group AY-1 de 160 cm con acabado en fibra de carbono, altura eléctrica y luces RGB.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Ancho",
+      "160 cm"
+     ],
+     [
+      "Altura",
+      "eléctrica"
+     ],
+     [
+      "Acabado",
+      "fibra de carbono"
+     ],
+     [
+      "Iluminación",
+      "RGB"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p45658": {
+  "resumen": "Micrófono Kalley K-MGE con luces RGB y brazo articulado, para streaming.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Iluminación",
+      "RGB"
+     ],
+     [
+      "Incluye",
+      "brazo articulado"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p45657": {
+  "resumen": "Simulador de carreras Kalley K-SC con asiento, para volante y pedales.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Incluye",
+      "estructura y asiento"
+     ]
+    ]
+   ]
+  ]
+ },
+ "switch2z": {
+  "resumen": "Consola Nintendo Switch 2 en edición especial de The Legend of Zelda por los 40 años de la saga.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Consola",
+      "Nintendo Switch 2"
+     ],
+     [
+      "Edición",
+      "The Legend of Zelda, 40 aniversario"
+     ]
+    ]
+   ]
+  ]
  }
 }
