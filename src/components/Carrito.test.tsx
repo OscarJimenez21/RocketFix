@@ -80,7 +80,8 @@ describe("carrito", () => {
       // Sin datos: avisa qué falta (también el celular), y los campos marcados apuntan al aviso; no envía nada
       await usuario.click(enviar);
       const aviso = await screen.findByRole("alert");
-      expect(aviso).toHaveTextContent(/completa .*tu celular.*tu correo/i);
+      expect(aviso).toHaveTextContent(/completa .*tu celular.*tu correo.*tu número de documento/i);
+      expect(screen.getByLabelText("Número de documento")).toHaveAttribute("aria-required", "true");
       expect(screen.getByLabelText(/tu correo/i)).toHaveAttribute("aria-required", "true");
       expect(screen.getByLabelText("Tu nombre")).toHaveAccessibleDescription(aviso.textContent ?? "");
       expect(enviados).toHaveLength(0);
@@ -88,6 +89,15 @@ describe("carrito", () => {
       await usuario.type(screen.getByLabelText("Tu nombre"), "Laura Gómez");
       await usuario.type(screen.getByLabelText(/tu celular/i), "322 326 2404");
       await usuario.type(screen.getByLabelText(/dirección y barrio/i), "Calle 1 # 2-3");
+      // 15/12/2026: el documento es obligatorio y una cédula con letras no vale
+      await usuario.type(screen.getByLabelText("Número de documento"), "1.020.304AB");
+      await usuario.type(screen.getByLabelText(/tu correo/i), "laura@gmail.com");
+      await usuario.click(enviar);
+      expect(await screen.findByRole("alert")).toHaveTextContent(/número de documento válido/i);
+      expect(enviados).toHaveLength(0);
+      await usuario.clear(screen.getByLabelText("Número de documento"));
+      await usuario.type(screen.getByLabelText("Número de documento"), "1.020.304.050");
+      await usuario.clear(screen.getByLabelText(/tu correo/i));
       // El correo es obligatorio y, si está mal escrito, lo avisa
       await usuario.type(screen.getByLabelText(/tu correo/i), "laura@gmail");
       await usuario.click(enviar);
@@ -104,6 +114,8 @@ describe("carrito", () => {
       expect(c.tel).toBe("3223262404");
       expect(c.nombre).toBe("Laura Gómez");
       expect(c.correo).toBe("laura@gmail.com");
+      expect(c.tipoDoc).toBe("Cédula de ciudadanía");
+      expect(c.doc).toBe("1020304050");
       expect(screen.getByText("laura@gmail.com")).toBeInTheDocument();
       // Sin 5 % automático: el total es productos + envío
       expect(c.total).toBe(precio + envio);

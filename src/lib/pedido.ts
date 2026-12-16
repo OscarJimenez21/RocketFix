@@ -26,6 +26,22 @@ export interface DatosPedido {
   nota: string;
   /** Idea 34: franja de entrega preferida (Mañana, Tarde o vacío = sin preferencia) */
   franja?: string;
+  /** 15/12/2026 (usuario): tipo y número de documento, obligatorios para hacer la factura sin volver a escribirle al cliente */
+  tipoDoc?: string;
+  doc?: string;
+}
+
+/** 15/12/2026: tipos de documento que se pueden elegir en el carrito (el primero es el que viene marcado) */
+export const TIPOS_DOC = ["Cédula de ciudadanía", "Cédula de extranjería", "NIT", "Pasaporte", "PPT (Permiso por Protección Temporal)"];
+/** El número sin puntos ni espacios (el guion del NIT se deja) y en mayúsculas */
+export const docLimpio = (n: string) => n.replace(/[\s.]/g, "").toUpperCase();
+/** Revisa que el número tenga la forma del tipo: cédula, NIT y PPT solo con números; pasaporte y cédula de extranjería pueden llevar letras */
+export function docValido(tipo: string, n: string) {
+  const x = docLimpio(n);
+  if (tipo === "NIT") return /^\d{8,10}(-?\d)?$/.test(x);
+  if (tipo === "Cédula de ciudadanía") return /^\d{5,10}$/.test(x);
+  if (tipo.startsWith("PPT")) return /^\d{5,12}$/.test(x);
+  return /^[A-Z0-9-]{4,20}$/.test(x);
 }
 
 /** Datos del pedido guardados en el navegador (para no volver a escribirlos al reabrir el carrito). Se leen campo por
@@ -38,7 +54,7 @@ export function leerDatosPedido(guardado: string | null): DatosPedido {
     const d: unknown = JSON.parse(guardado || "null");
     if (!d || typeof d !== "object") return vacio;
     const x = d as Record<string, unknown>;
-    return { nombre: texto(x.nombre, 120), ...(texto(x.tel, 20) ? { tel: texto(x.tel, 20) } : {}), ...(texto(x.correo, 120) ? { correo: texto(x.correo, 120) } : {}), entrega: x.entrega === "nacional" ? "nacional" : "bogota", dir: texto(x.dir, 240), pago: texto(x.pago, 120) || vacio.pago, nota: texto(x.nota, 500), ...(FRANJAS.includes(texto(x.franja, 40)) ? { franja: texto(x.franja, 40) } : {}) };
+    return { nombre: texto(x.nombre, 120), ...(texto(x.tel, 20) ? { tel: texto(x.tel, 20) } : {}), ...(texto(x.correo, 120) ? { correo: texto(x.correo, 120) } : {}), entrega: x.entrega === "nacional" ? "nacional" : "bogota", dir: texto(x.dir, 240), pago: texto(x.pago, 120) || vacio.pago, nota: texto(x.nota, 500), ...(FRANJAS.includes(texto(x.franja, 40)) ? { franja: texto(x.franja, 40) } : {}), ...(TIPOS_DOC.includes(texto(x.tipoDoc, 60)) ? { tipoDoc: texto(x.tipoDoc, 60) } : {}), ...(texto(x.doc, 24) ? { doc: texto(x.doc, 24) } : {}) };
   } catch {
     return vacio;
   }
@@ -70,6 +86,7 @@ export function mensajePedido(lineas: LineaCarrito[], d: DatosPedido, pagoEnLine
   if (envioGratisPorCodigo(codigo, s) && envioDe(d.entrega, s)) l.push(`Código ${codigo?.trim().toUpperCase()}: envío gratis`);
   if (t.descuentoPago) l.push(`Descuento 5% por pago en efectivo o transferencia: -${dinero(t.descuentoPago)}`);
   l.push(`Envío: ${envio ? dinero(envio) : "gratis"}`, `Total: ${dinero(t.total)}`, "", `Nombre: ${d.nombre || "(sin escribir)"}`);
+  if (d.doc) l.push(`Documento: ${d.tipoDoc || TIPOS_DOC[0]} ${docLimpio(d.doc)}`);
   l.push(`Entrega: ${d.entrega === "bogota" ? "Domicilio en Bogotá y alrededores" : "Envío a otra ciudad"}`);
   l.push(`Dirección: ${d.dir || "(sin escribir)"}`);
   if (d.franja) l.push(`Prefiere recibirlo: en la ${d.franja.toLowerCase()}`);

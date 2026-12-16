@@ -6,7 +6,7 @@ import { useTienda } from "../estado/TiendaContext";
 import { abrirBold, boldActivo, clavePago, nuevaReferencia, PreciosCambiaron } from "../lib/bold";
 import { dinero, lista } from "../lib/formato";
 import { usePanelModal } from "../lib/panel";
-import { FRANJAS, envioDe, leerDatosPedido, mensajePedido, nuevoNumeroPedido, reglaEnvio, subtotalDe, type DatosPedido } from "../lib/pedido";
+import { FRANJAS, TIPOS_DOC, docValido, envioDe, leerDatosPedido, mensajePedido, nuevoNumeroPedido, reglaEnvio, subtotalDe, type DatosPedido } from "../lib/pedido";
 import { PAGO_BOLD, calcularTotales, envioGratisPorCodigo, pagoConDescuento, revisarCodigo } from "../lib/descuentos";
 import { enlaceCarrito, leerCarritoCompartido } from "../lib/carritoCompartido";
 import { alCambiarPagina, hrefProducto, hrefDe } from "../lib/rutas";
@@ -117,7 +117,7 @@ export function Carrito() {
       window.setTimeout(() => avisar(`Tienes ${unidades} ${unidades === 1 ? "producto" : "productos"} en tu carrito`, { texto: "Ver carrito", hacer: abrirCarrito }), 1500);
     }
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
-  const [errores, setErrores] = useState<{ nombre?: boolean; tel?: boolean; correo?: boolean; dir?: boolean; texto?: string }>({});
+  const [errores, setErrores] = useState<{ nombre?: boolean; tel?: boolean; correo?: boolean; doc?: boolean; dir?: boolean; texto?: string }>({});
   // 05/12/2026: pedido enviado desde la página (sin WhatsApp): número con que quedó guardado y si se está enviando
   const [recibido, setRecibido] = useState<{ numero: string; tel: string; correo: string } | null>(null);
   const [enviando, setEnviando] = useState(false);
@@ -156,7 +156,8 @@ export function Carrito() {
   // 26/11/2026: con Bold activo, pagar con tarjeta en línea es una opción más de la lista (sin descuento)
   const pagos = [...CONFIG.pagos[zona].filter(p => !(sinContraEntrega && /contra entrega/i.test(p))), ...(boldActivo() ? [PAGO_BOLD] : [])];
   const pago = pagos.includes(d.pago) ? d.pago : pagos[0] ?? "";
-  const datos = { ...d, pago };
+  const tipoDoc = d.tipoDoc && TIPOS_DOC.includes(d.tipoDoc) ? d.tipoDoc : TIPOS_DOC[0] ?? "";
+  const datos = { ...d, pago, tipoDoc };
   const conBold = pago === PAGO_BOLD;
   const conDescuento = pagoConDescuento(pago);
   const totales = calcularTotales(subtotal, envio, pago, codigo);
@@ -265,8 +266,8 @@ export function Carrito() {
   // Al escribir en un campo que estaba marcado, se quita su marca y el aviso (se vuelve a validar al enviar)
   const poner = <K extends keyof DatosPedido>(k: K, v: DatosPedido[K]) => {
     setD(x => ({ ...x, [k]: v }));
-    if (k === "nombre" || k === "dir" || k === "tel" || k === "correo") {
-      const campo = k as "nombre" | "dir" | "tel" | "correo";
+    if (k === "nombre" || k === "dir" || k === "tel" || k === "correo" || k === "doc" || k === "tipoDoc") {
+      const campo = (k === "tipoDoc" ? "doc" : k) as "nombre" | "dir" | "tel" | "correo" | "doc";
       setErrores(e => (e[campo] ? { ...e, [campo]: false, texto: undefined } : e));
     }
   };
@@ -275,11 +276,13 @@ export function Carrito() {
   function validar(conTel = false) {
     // 05/12/2026 (usuario): el correo es obligatorio para que al cliente siempre le llegue la confirmación del pedido
     const correo = (d.correo ?? "").trim();
-    const e = { nombre: !d.nombre.trim(), tel: conTel && !telefonoValido(d.tel ?? ""), correo: conTel && !correoValido(correo), dir: !d.dir.trim() };
-    const faltan = [e.nombre && "tu nombre", e.tel && "tu celular", e.correo && (correo ? "un correo válido" : "tu correo"), e.dir && (nacional ? "la ciudad y la dirección" : "la dirección de entrega")].filter(Boolean) as string[];
+    // 15/12/2026 (usuario): tipo y número de documento obligatorios, para hacer la factura sin volver a pedirlos
+    const doc = (d.doc ?? "").trim();
+    const e = { nombre: !d.nombre.trim(), tel: conTel && !telefonoValido(d.tel ?? ""), correo: conTel && !correoValido(correo), doc: conTel && !docValido(tipoDoc, doc), dir: !d.dir.trim() };
+    const faltan = [e.nombre && "tu nombre", e.tel && "tu celular", e.correo && (correo ? "un correo válido" : "tu correo"), e.doc && (doc ? "un número de documento válido" : "tu número de documento"), e.dir && (nacional ? "la ciudad y la dirección" : "la dirección de entrega")].filter(Boolean) as string[];
     setErrores({ ...e, texto: faltan.length ? `Completa ${lista(faltan)} para enviar el pedido.` : undefined });
     if (faltan.length) setIntento(n => n + 1);
-    if (faltan.length) document.getElementById(`${id}-${e.nombre ? "nombre" : e.tel ? "tel" : e.correo ? "correo" : "dir"}`)?.focus();
+    if (faltan.length) document.getElementById(`${id}-${e.nombre ? "nombre" : e.tel ? "tel" : e.correo ? "correo" : e.doc ? "doc" : "dir"}`)?.focus();
     return !faltan.length;
   }
 
@@ -319,7 +322,7 @@ export function Carrito() {
     }
   }
 
-  const campo = (k: "nombre" | "dir" | "tel" | "correo") => `campo ${errores[k] ? "campo-invalido" : ""}${temblor(Boolean(errores[k]), intento)}`;
+  const campo = (k: "nombre" | "dir" | "tel" | "correo" | "doc") => `campo ${errores[k] ? "campo-invalido" : ""}${temblor(Boolean(errores[k]), intento)}`;
 
   // Cada vez que cambia el total, se ilumina en verde un instante
   const [cambiosTotal, setCambiosTotal] = useState({ total, n: 0 });
@@ -439,9 +442,22 @@ export function Carrito() {
                     aria-required="true" aria-invalid={errores.correo || undefined} aria-describedby={[errores.correo && `${id}-error`, `${id}-correo-ayuda`].filter(Boolean).join(" ")} onChange={e => poner("correo", e.target.value)} />
                   <p id={`${id}-correo-ayuda`} className="mt-1.5 text-xs text-tinta-2">Te enviamos ahí la confirmación con el resumen de tu pedido.</p>
                 </div>
+                {/* 15/12/2026 (usuario): tipo y número de documento obligatorios, para la factura */}
                 <fieldset>
-                  <legend className="rotulo">Entrega</legend>
-                  <OpcionesEntrega zona={zona} nombre={`${id}-entrega`} elegir={v => poner("entrega", v)} />
+                  <legend className="rotulo">Tu documento</legend>
+                  {/* Uno debajo del otro: lado a lado, en celular «Cédula de ciudadanía» se cortaba */}
+                  <div className="grid gap-2">
+                    <select id={`${id}-tipodoc`} name="tipo-documento" className="campo" aria-label="Tipo de documento" value={tipoDoc} onChange={e => poner("tipoDoc", e.target.value)}>
+                      {TIPOS_DOC.map(t => <option key={t}>{t}</option>)}
+                    </select>
+                    <input id={`${id}-doc`} name="documento" className={campo("doc")} inputMode={tipoDoc === "Pasaporte" || tipoDoc === "Cédula de extranjería" ? "text" : "numeric"} autoComplete="off" autoCapitalize="characters" spellCheck={false} enterKeyHint="next"
+                      placeholder="Número de documento" value={d.doc ?? ""} aria-label="Número de documento" aria-required="true" aria-invalid={errores.doc || undefined}
+                      aria-describedby={[errores.doc && `${id}-error`, `${id}-doc-ayuda`].filter(Boolean).join(" ")} onChange={e => poner("doc", e.target.value)} />
+                  </div>
+                  <p id={`${id}-doc-ayuda`} className="mt-1.5 text-xs text-tinta-2">Lo necesitamos para hacer tu factura.</p>
+                </fieldset>
+                <fieldset>
+                  <legend className="rotulo">Entrega</legend>                  <OpcionesEntrega zona={zona} nombre={`${id}-entrega`} elegir={v => poner("entrega", v)} />
                 </fieldset>
                 <div>
                   <label htmlFor={`${id}-dir`} className="rotulo">{nacional ? "Ciudad, dirección y barrio" : "Dirección y barrio"}</label>

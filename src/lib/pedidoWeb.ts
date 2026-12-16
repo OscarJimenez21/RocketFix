@@ -3,7 +3,7 @@
    y lo guarda para verlo en el panel privado (<url>admin, pestaña Pedidos). */
 import { CONFIG } from "../data/catalogo";
 import type { LineaCarrito } from "../types";
-import type { DatosPedido } from "./pedido";
+import { docLimpio, TIPOS_DOC, type DatosPedido } from "./pedido";
 import { paseTurnstile } from "./turnstile";
 
 const URL_PANEL = CONFIG.resenas?.url ?? "";
@@ -19,7 +19,9 @@ export const correoValido = (t: string) => /^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[a
 /** Lo que se envía: productos por id, versión (índice) y cantidad; el servicio los vuelve a calcular */
 export function cuerpoPedido(lineas: LineaCarrito[], d: DatosPedido, numero: string, subtotal: number, total: number, codigo?: string, boldRef?: string) {
   return {
-    numero, nombre: d.nombre.trim(), tel: telefonoLimpio(d.tel ?? ""), correo: (d.correo ?? "").trim(), zona: d.entrega, dir: d.dir.trim(), franja: d.franja ?? "", pago: d.pago, nota: d.nota.trim(),
+    numero, nombre: d.nombre.trim(), tel: telefonoLimpio(d.tel ?? ""), correo: (d.correo ?? "").trim(),
+    // 15/12/2026: documento para la factura
+    tipoDoc: d.tipoDoc || TIPOS_DOC[0], doc: docLimpio(d.doc ?? ""), zona: d.entrega, dir: d.dir.trim(), franja: d.franja ?? "", pago: d.pago, nota: d.nota.trim(),
     codigo: codigo ?? "", items: lineas.map(l => ({ id: l.producto.id, opcion: l.indice, cantidad: l.cantidad })), subtotal, total,
     // 06/12/2026: con la referencia de Bold, el panel revisa el pago con Bold y marca el pedido como «Pagado» solo
     ...(boldRef ? { boldRef } : {})
