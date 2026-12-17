@@ -4,8 +4,8 @@
   { "id": "busca-por-uso", "menu": "Busca por uso", "titulo": "Busca por uso", "lead": "¿No sabes qué modelo buscar? Empieza por lo que vas a hacer con el equipo y te mostramos por dónde mirar." },
   { "id": "todas-las-marcas", "menu": "Todas las marcas", "titulo": "Todas las marcas", "lead": "Las marcas que tenemos en la tienda, de la A a la Z, con cuántos productos hay de cada una." },
   { "id": "sigue-tu-pedido", "menu": "Sigue tu pedido o reparación", "titulo": "Sigue tu pedido o tu reparación", "lead": "Escribe tu número de pedido y tu celular y mira en qué va. Para reparaciones e instalaciones, escríbenos." },
-  { "id": "preguntas-frecuentes", "menu": "Preguntas frecuentes", "titulo": "Preguntas frecuentes", "lead": "Envíos, pagos, estados de los equipos, garantía y servicio técnico. Escribe tu duda para encontrarla más rápido." },
-  { "id": "glosario", "menu": "Glosario", "titulo": "Glosario de tecnología", "lead": "Qué significan las palabras y siglas que ves en las fichas: CPO, eSIM, RAM, SSD, Hz y más, explicadas en corto." },
+  { "id": "preguntas-frecuentes", "menu": "Preguntas frecuentes", "titulo": "Preguntas frecuentes", "lead": "Envíos, pagos, equipos usados, garantía y servicio técnico. Escribe tu duda para encontrarla más rápido." },
+  { "id": "glosario", "menu": "Glosario", "titulo": "Glosario de tecnología", "lead": "Qué significan las palabras y siglas que ves en las fichas: eSIM, RAM, SSD, Hz y más, explicadas en corto." },
   { "id": "guia-de-originales", "menu": "Cómo saber si un equipo es original", "titulo": "Cómo saber si un equipo es original", "lead": "Revisiones sencillas que puedes hacer tú mismo antes y después de comprar un celular o un computador, en cualquier tienda.",
     "secciones": [
      { "titulo": "Celulares: revisa el IMEI", "parrafos": [
@@ -14,7 +14,7 @@
        "En iPhone, el número de serie (Ajustes → General → Información) se puede consultar en la página de cobertura de Apple, [checkcoverage.apple.com](https://checkcoverage.apple.com/)."
      ] },
      { "titulo": "La caja y los accesorios", "parrafos": [
-       "Un equipo nuevo llega en su caja sellada, con el modelo y los números de serie impresos en ella. Si el producto es open box, la página lo dice en su estado y te contamos qué accesorios trae. Los CPO y usados traen solo el equipo, sin caja ni accesorios; si es un celular, incluye forro y vidrio templado para la pantalla.",
+       "Un equipo nuevo llega en su caja sellada, con el modelo y los números de serie impresos en ella. En esta página todos los productos son nuevos. Los usados, CPO y open box los vendemos solo por WhatsApp y traen solo el equipo, sin caja ni accesorios; si es un celular, incluye forro y vidrio templado para la pantalla.",
        "Desconfía de cajas con etiquetas despegadas, impresión borrosa o un número de serie que no coincide con el del equipo."
      ] },
      { "titulo": "El equipo por dentro", "parrafos": [
@@ -78,9 +78,9 @@
        "Atendemos compras de empresas, colegios y oficinas con cotización. [Compras para empresas](empresas)."
      ] },
      { "titulo": "¿Por qué elegirnos?", "lista": [
-       "Más de mil productos con el precio a la vista y su ficha técnica. Cada uno dice si es nuevo, CPO, open box o usado.",
+       "Más de mil productos nuevos, en caja sellada, con el precio a la vista y su ficha técnica. Los equipos usados los vendemos solo por WhatsApp.",
        "Servicio técnico propio: no solo vendemos, también reparamos y mantenemos tus equipos.",
-       "Garantía por escrito: nuevos {plazoNuevos}; CPO {plazoCPO}; usados y open box {plazoUsados}. Lee la [garantía](garantia).",
+       "Garantía por escrito: {plazoNuevos} en productos nuevos. Lee la [garantía](garantia).",
        "Pagas en línea con Bold (tarjeta o PSE), Bre-B o Daviplata, y en Bogotá también contra entrega en pedidos de hasta {contraEntregaHasta}.",
        "Domicilio en Bogotá y envíos a todo Colombia, gratis desde {gratisBogota} en Bogotá y desde {gratisNacional} al resto del país.",
        "Sigues tu pedido en línea y te avisamos por correo cada vez que avanza. [Sigue tu pedido](sigue-tu-pedido).",
@@ -106,9 +106,9 @@
   { "tema": "Pagos", "p": "¿Puedo pagar en línea?", "r": "Sí, con Bold: en el carrito elige «Tarjeta en línea con Bold» (acepta tarjeta, PSE y más) y paga. Al volver a la tienda tu pedido nos llega solo, con el comprobante, y te contactamos para coordinar la entrega." },
   { "tema": "Pagos", "p": "¿Reciben mi equipo usado como parte de pago?", "r": "Sí, pero solo celulares, iPads y Mac. Escríbenos por WhatsApp con el modelo y cómo está: revisamos el equipo y te decimos cuánto te reconocemos por él. No recibimos otros equipos, como computadores que no sean Mac, televisores, consolas o accesorios." },
   { "tema": "Pagos", "p": "¿Puedo apartar un producto?", "r": "Sí, en productos desde $300.000. Lo apartas con mínimo el 40% de su precio y tienes un mes para pagar el resto; te damos una factura con el abono, el saldo y la fecha límite. Si no alcanzas, te damos una sola prórroga de 15 días. Si al final no completas el pago, el abono no se devuelve en dinero: queda como saldo a favor por 6 meses para comprar cualquier producto de la tienda." },
-  { "tema": "Equipos", "p": "¿Qué diferencia hay entre nuevo, CPO, open box y usado?", "r": "Cada producto dice su estado en la ficha. Nuevo es de fábrica, en su caja; CPO es reacondicionado certificado; open box es un equipo cuya caja ya se abrió; usado es de segunda mano. Mira el [glosario](glosario) para más detalle." },
+  { "tema": "Equipos", "p": "¿Venden celulares o computadores usados?", "r": "Sí, pero solo por WhatsApp. En esta página todos los productos son nuevos, en caja sellada. Los equipos usados, CPO (reacondicionados certificados) y open box no se compran en la página porque lo que tenemos disponible cambia cada semana: escríbenos por WhatsApp con el modelo que buscas y te contamos qué hay, su estado y su precio. Mira el [glosario](glosario) para saber qué significa cada estado." },
   { "tema": "Equipos", "p": "¿Cómo sé si un celular es original?", "r": "Revisa el IMEI con *#06# y consúltalo en imeicolombia.com.co. Te lo explicamos paso a paso en [cómo saber si un equipo es original](guia-de-originales)." },
-  { "tema": "Garantía", "p": "¿Los productos tienen garantía?", "r": "Sí. Los productos nuevos tienen garantía de {plazoNuevos}: los primeros {plazoDirecto} la atiendes directamente con nosotros y después con el servicio técnico autorizado de la marca. Usados y open box: {plazoUsados}. CPO: {plazoCPO}. Reparaciones: {plazoReparaciones}. Lo que cubre está en la página de [garantía](garantia)." },
+  { "tema": "Garantía", "p": "¿Los productos tienen garantía?", "r": "Sí. Los productos nuevos tienen garantía de {plazoNuevos}: los primeros {plazoDirecto} la atiendes directamente con nosotros y después con el servicio técnico autorizado de la marca. Usados y open box (venta por WhatsApp): {plazoUsados}. CPO (venta por WhatsApp): {plazoCPO}. Reparaciones: {plazoReparaciones}. Lo que cubre está en la página de [garantía](garantia)." },
   { "tema": "Garantía", "p": "¿Puedo devolver un producto?", "r": "Tienes derecho de retracto por 5 días hábiles desde la entrega. Las condiciones están en [cambios y devoluciones](cambios-y-devoluciones)." },
   { "tema": "Servicio técnico", "p": "¿Qué reparan?", "r": "Celulares, computadores (portátiles y de escritorio) e instalamos cámaras de seguridad. Cuéntanos qué le pasa al equipo y te damos el valor aproximado por WhatsApp: [solicitar un servicio](servicios)." },
   { "tema": "Servicio técnico", "p": "¿Qué debo hacer antes de llevar mi equipo?", "r": "Haz una copia de tus datos, saca la SIM y la memoria, y ten el cargador a mano. La lista completa está en [antes de tu reparación](antes-de-tu-reparacion)." },

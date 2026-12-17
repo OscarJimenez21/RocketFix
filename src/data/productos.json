@@ -116,24 +116,6 @@
   ]
  },
  {
-  "id": "ip16pex",
-  "tienda": "cel",
-  "marca": "Apple",
-  "nombre": "iPhone 16 Pro de exhibición",
-  "imagen": "fotos/ip16pex.jpg",
-  "estado": "Open box",
-  "specs": [
-   "Como nuevo, de exhibición",
-   "Batería 89 % o más"
-  ],
-  "opciones": [
-   {
-    "nombre": "128 GB · SIM física",
-    "precio": 2700000
-   }
-  ]
- },
- {
   "id": "sa07",
   "tienda": "cel",
   "marca": "Samsung",
@@ -1869,39 +1851,6 @@
    {
     "nombre": "",
     "precio": 3100000
-   }
-  ]
- },
- {
-  "id": "ip16cpo",
-  "tienda": "cel",
-  "marca": "Apple",
-  "nombre": "iPhone 16 CPO",
-  "specs": [],
-  "imagen": "fotos/ip16.jpg",
-  "estado": "CPO",
-  "opciones": [
-   {
-    "nombre": "256 GB",
-    "precio": 3200000
-   }
-  ],
-  "linea": "6,1\" · 48 MP · 3.561 mAh"
- },
- {
-  "id": "ip16ecpo",
-  "tienda": "cel",
-  "marca": "Apple",
-  "nombre": "iPhone 16e CPO",
-  "imagen": "fotos/ip16ecpo.jpg",
-  "specs": [
-   "128 GB"
-  ],
-  "estado": "CPO",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2100000
    }
   ]
  },
@@ -7989,24 +7938,6 @@
   ]
  },
  {
-  "id": "p5014",
-  "tienda": "comp",
-  "categoria": "ram",
-  "nombre": "Memoria OEM 4GB DDR3",
-  "specs": [
-   "DDR3",
-   "1600 MHz"
-  ],
-  "estado": "Usado",
-  "imagen": "fotos/p5014.jpg",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 64000
-   }
-  ]
- },
- {
   "id": "p5356",
   "tienda": "comp",
   "categoria": "ram",
@@ -8177,26 +8108,6 @@
    {
     "nombre": "",
     "precio": 120000
-   }
-  ]
- },
- {
-  "id": "p6084",
-  "tienda": "comp",
-  "categoria": "ram",
-  "marca": "Samsung",
-  "nombre": "Memoria portátil Samsung OEM 8GB DDR4",
-  "specs": [
-   "DDR4",
-   "3200 MHz",
-   "SO-DIMM"
-  ],
-  "estado": "Usado",
-  "imagen": "fotos/p6084.jpg",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 230000
    }
   ]
  },
@@ -9848,22 +9759,6 @@
    {
     "nombre": "",
     "precio": 220000
-   }
-  ]
- },
- {
-  "id": "p16565",
-  "tienda": "comp",
-  "categoria": "cajas",
-  "marca": "Cougar",
-  "nombre": "Caja Cougar Airface Pure Vidrio Templado + 4 RGB Negra Open Box",
-  "estado": "Open box",
-  "imagen": "fotos/p16565.jpg",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 210000
    }
   ]
  },

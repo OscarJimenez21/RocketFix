@@ -8,9 +8,9 @@ import { EncabezadoVista } from "../components/EncabezadoVista";
 import { IconoBuscar, IconoCuadricula, IconoLista, IconoWhatsApp } from "../components/Iconos";
 import { TarjetaProducto } from "../components/TarjetaProducto";
 import { TarjetaCategoria } from "../components/TarjetaCategoria";
+import { AvisoUsados } from "../components/AvisoUsados";
 import { activa, reducirMovimiento } from "../lib/animaciones";
 import { norm, recurso } from "../lib/formato";
-import { useMarco } from "../lib/movimiento";
 import { waLink } from "../lib/whatsapp";
 import { CohetePerdido } from "./NoEncontrada";
 import type { Producto, TiendaId } from "../types";
@@ -147,7 +147,7 @@ export function Tienda({ vista, tienda }: { vista: string; tienda: TiendaId }) {
   // «Filtros»; a la vista quedan las pastillas, la búsqueda y el orden. Así los productos suben a la primera pantalla.
   // En tableta y computador se ven siempre, como antes. El botón cuenta los filtros puestos que esconde
   const [verFiltros, setVerFiltros] = useState(false);
-  const escondidos = [!esCel ? false : f.cond !== "todos", !esCel && f.marca !== "todas", conPrecio, f.capacidad, f.ram, f.cpu, f.pantalla, f.red].filter(Boolean).length;
+  const escondidos = [!esCel && f.marca !== "todas", conPrecio, f.capacidad, f.ram, f.cpu, f.pantalla, f.red].filter(Boolean).length;
   const elegirVista = (v: Vista) => { setVistaLista(v); try { localStorage.setItem(CLAVE_VISTA, v); } catch { /* sin almacenamiento */ } };
 
   const visibles = useMemo(() => {
@@ -155,7 +155,6 @@ export function Tienda({ vista, tienda }: { vista: string; tienda: TiendaId }) {
     let vis = base.filter((p: Producto) =>
       (esCel || f.cat === "todos" || p.categoria === f.cat) &&
       (f.marca === "todas" || p.marca === f.marca) &&
-      (!esCel || f.cond === "todos" || norm(p.estado) === f.cond) &&
       (!q || (TEXTO_BUSQUEDA[p.id] ?? "").includes(q)) &&
       ((f.piso == null && f.tope == null) || (!p.consultar && enRango(desde(p), f.piso, f.tope))) &&
       (!f.capacidad || capacidades(p).includes(f.capacidad)) &&
@@ -182,15 +181,12 @@ export function Tienda({ vista, tienda }: { vista: string; tienda: TiendaId }) {
   }, [f.limite]);
   const quedan = visibles.length - mostrados.length;
 
-  // Animación 15: en Todos / Nuevos / CPO, la pastilla oscura se desliza hasta la opción elegida
-  const estados = [["todos", "Todos"], ["nuevo", "Nuevos"], ["cpo", "CPO"]] as const;
-  const segmento = useRef<HTMLDivElement>(null);
-  const marcoEstado = useMarco(segmento, Math.max(0, estados.findIndex(([v]) => v === f.cond)));
-  const pastilla = activa(15) ? marcoEstado : null;
+  // 16/12/2026: ya no hay filtro de estado (Todos / Nuevos / CPO): en la página solo se venden productos nuevos
 
   return (
     <>
-      <EncabezadoVista migas={[{ texto: "Inicio", href: hrefDe("inicio") }, { texto: info?.titulo ?? VISTAS[vista] ?? "" }]} titulo={cab?.titulo ?? VISTAS[vista] ?? ""} lead={cab?.lead} nota={cab?.nota} />
+      <EncabezadoVista migas={[{ texto: "Inicio", href: hrefDe("inicio") }, { texto: info?.titulo ?? VISTAS[vista] ?? "" }]} titulo={cab?.titulo ?? VISTAS[vista] ?? ""} lead={cab?.lead} nota={cab?.nota}
+        extra={tienda === "cel" ? <AvisoUsados que="celular" /> : tienda === "pc" ? <AvisoUsados que="computador" /> : undefined} />
       <div className="contenedor py-6">
         {/* Tipo de producto (o marca, en celulares) */}
         {(esCel ? marcas.length > 1 : cats.length > 1) && (
@@ -228,15 +224,6 @@ export function Tienda({ vista, tienda }: { vista: string; tienda: TiendaId }) {
           </button>
           {/* display: contents: en tableta y computador estos controles siguen en la misma fila de siempre */}
           <div id="filtros-seccion" className={verFiltros ? "contents" : "contents max-sm:hidden"}>
-          {esCel && (
-            <div ref={segmento} role="group" aria-label="Estado del equipo" className="relative inline-flex rounded border border-linea-fuerte p-0.5">
-              {pastilla && <span aria-hidden="true" className="pointer-events-none absolute left-0 top-0 rounded-sm bg-oscuro" style={pastilla} />}
-              {estados.map(([v, t]) => (
-                <button key={v} data-opcion type="button" aria-pressed={f.cond === v} onClick={() => poner({ cond: v })}
-                  className={`presionable relative min-h-[42px] rounded-sm px-3 py-1.5 text-sm font-semibold transition-colors sm:min-h-[34px] ${f.cond === v ? `text-white ${pastilla ? "" : "bg-oscuro"}` : "text-tinta-2 hover:text-tinta"}`}>{t}</button>
-              ))}
-            </div>
-          )}
           {!esCel && marcas.length > 1 && (
             <label className="flex items-center gap-2 text-sm text-tinta-2">Marca
               <select value={f.marca} onChange={e => poner({ marca: e.target.value })} className="campo h-10 w-auto py-0 text-sm">

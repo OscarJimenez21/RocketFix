@@ -24,8 +24,8 @@
      "bloques": [
       { "lista": [
        "Productos nuevos: {plazoNuevos}, contados desde el día en que recibes el producto. Los primeros {plazoDirecto} la atiendes directamente con nosotros; después, con el servicio técnico autorizado de la marca, y te orientamos en el proceso.",
-       "Productos usados y open box: {plazoUsados}, contados desde la entrega.",
-        "Productos CPO (reacondicionados certificados): {plazoCPO}, contados desde la entrega.",
+       "Productos usados y open box (se venden solo por WhatsApp): {plazoUsados}, contados desde la entrega.",
+        "Productos CPO, reacondicionados certificados (se venden solo por WhatsApp): {plazoCPO}, contados desde la entrega.",
        "Reparaciones del servicio técnico: {plazoReparaciones} sobre el repuesto y el trabajo realizado, contados desde que te entregamos el equipo."
       ] }
      ]
