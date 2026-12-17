@@ -81,7 +81,7 @@
    },
    {
     "nombre": "256 GB · SIM física",
-    "precio": 5950000
+    "precio": 6450000
    },
    {
     "nombre": "512 GB · eSIM",
@@ -253,6 +253,10 @@
    {
     "nombre": "256 GB",
     "precio": 1850000
+   },
+   {
+    "nombre": "512 GB · 12 GB RAM",
+    "precio": 2350000
    }
   ],
   "linea": "50 MP · 5.000 mAh · 5G"
@@ -282,6 +286,10 @@
   "estado": "Nuevo",
   "specs": [],
   "opciones": [
+   {
+    "nombre": "256 GB",
+    "precio": 3500000
+   },
    {
     "nombre": "512 GB",
     "precio": 3700000
@@ -1890,6 +1898,24 @@
    {
     "nombre": "512 GB",
     "precio": 6750000
+   }
+  ]
+ },
+ {
+  "id": "szfold8u",
+  "tienda": "cel",
+  "marca": "Samsung",
+  "nombre": "Samsung Galaxy Z Fold 8 Ultra",
+  "imagen": "fotos/szfold8u.jpg",
+  "specs": [
+   "1 TB",
+   "16 GB RAM"
+  ],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 9200000
    }
   ]
  },

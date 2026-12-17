@@ -61627,7 +61627,7 @@
   ]
  },
  "sa57": {
-  "resumen": "Samsung Galaxy A57 en 128 GB o 256 GB, con pantalla Super AMOLED Plus FHD+, batería de 5000 mAh con carga de 45 W y resistencia IP67, lo mejor de la serie A de Samsung.",
+  "resumen": "Samsung Galaxy A57 en 256 GB o 512 GB, con pantalla Super AMOLED Plus FHD+, batería de 5000 mAh con carga de 45 W y resistencia IP67, lo mejor de la serie A de Samsung.",
   "ficha": [
    [
     "Pantalla",
@@ -134781,6 +134781,115 @@
      ]
     ]
    ]
+  ]
+ },
+ "szfold8u": {
+  "resumen": "Samsung Galaxy Z Fold 8 Ultra de 1 TB y 16 GB de RAM, la versión Ultra del plegable Galaxy Z Fold 8.",
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño",
+      "7,6 pulgadas"
+     ],
+     [
+      "Tipo",
+      "AMOLED"
+     ],
+     [
+      "Resolución",
+      "2448 × 1080"
+     ]
+    ]
+   ],
+   [
+    "Procesador y memoria",
+    [
+     [
+      "Procesador",
+      "Qualcomm Snapdragon"
+     ]
+    ]
+   ],
+   [
+    "Cámaras",
+    [
+     [
+      "Cámara principal",
+      "50 MP"
+     ],
+     [
+      "Cámara frontal",
+      "10 MP"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Red",
+      "5G"
+     ],
+     [
+      "Conexiones",
+      "Bluetooth, Wi-Fi"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Resistencia",
+      "IP48 al agua y al polvo"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "7,6",
+    "pulgadas",
+    "Pantalla AMOLED"
+   ],
+   [
+    "50",
+    "MP",
+    "Cámara principal"
+   ],
+   [
+    "10",
+    "MP",
+    "Cámara frontal"
+   ],
+   [
+    "5G",
+    "",
+    "Conexión de quinta generación"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Pantalla de 7,6 pulgadas",
+    "texto": "Pantalla AMOLED de 7,6 pulgadas, con resolución 2448 × 1080.",
+    "foto": 1
+   },
+   {
+    "titulo": "Cámara de 50 MP",
+    "texto": "Cámara principal de 50 MP y cámara frontal de 10 MP para selfies y videollamadas.",
+    "foto": 3
+   }
+  ],
+  "distintas": [
+   0,
+   1,
+   3,
+   4,
+   5,
+   10,
+   12
   ]
  }
 }
