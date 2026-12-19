@@ -120031,18 +120031,50 @@
   ]
  },
  "xrn17pm": {
-  "resumen": "Xiaomi Redmi Note 17 Pro Max, el modelo más completo de la serie Note, con 8 + 8 GB de RAM. Disponible en 256 GB y 512 GB.",
+  "resumen": "Xiaomi Redmi Note 17 Pro Max de 256 GB y 8 GB de RAM: pantalla AMOLED de 6,83\" a 120 Hz, batería de silicio-carbono de 9.210 mAh con carga de 100 W (cargador incluido), Snapdragon 6 Gen 5 y protección IP68/IP69K.",
   "secciones": [
    [
     "Pantalla",
     [
      [
-      "Tamaño",
-      "6,83 pulgadas"
+      "Tamaño y tipo",
+      "AMOLED de 6,83 pulgadas"
      ],
      [
-      "Tipo",
-      "AMOLED Gorilla glass Dolby Vision"
+      "Resolución",
+      "1.5K (2772 × 1280), 447 ppi"
+     ],
+     [
+      "Frecuencia de actualización",
+      "Hasta 120 Hz"
+     ],
+     [
+      "Muestreo táctil",
+      "Hasta 240 Hz (3200 Hz instantáneo en modo turbo)"
+     ],
+     [
+      "Brillo",
+      "1060 nits típico, 2000 nits en HBM, hasta 3500 nits"
+     ],
+     [
+      "Color",
+      "12 bits, gama DCI-P3, contraste 8.000.000:1"
+     ],
+     [
+      "HDR",
+      "HDR10+ y Dolby Vision"
+     ],
+     [
+      "Protección",
+      "Corning Gorilla Glass Victus 2"
+     ],
+     [
+      "Cuidado de la vista",
+      "Atenuación PWM de 3840 Hz y atenuación DC; certificados TÜV Rheinland Low Blue Light, Flicker Free y Circadian Friendly"
+     ],
+     [
+      "Pantalla con manos mojadas",
+      "Wet Touch Technology 2.0"
      ]
     ]
    ],
@@ -120051,29 +120083,82 @@
     [
      [
       "Procesador",
-      "MediaTek Dimensity"
-     ]
-    ]
-   ],
-   [
-    "Cámaras",
-    [
-     [
-      "Cámara principal",
-      "200 MP"
+      "Qualcomm Snapdragon 6 Gen 5 (4 nm)"
      ],
      [
-      "Cámara frontal",
-      "32 MP"
+      "CPU",
+      "Ocho núcleos, hasta 2,6 GHz"
+     ],
+     [
+      "GPU",
+      "Adreno"
+     ],
+     [
+      "RAM",
+      "8 GB LPDDR5X (hasta 6400 Mbps)"
+     ],
+     [
+      "Almacenamiento",
+      "256 GB UFS 4.1 (lectura secuencial de hasta 2.100 MB/s)"
+     ],
+     [
+      "Ranura para memoria",
+      "No tiene"
      ]
     ]
    ],
    [
-    "Batería",
+    "Cámaras traseras",
     [
      [
-      "Capacidad",
-      "8.500 mAh"
+      "Principal",
+      "50 MP, f/1.5, píxel de 0,8 μm, estabilización óptica (OIS), lente 6P"
+     ],
+     [
+      "Ultra gran angular",
+      "8 MP, f/2.2, píxel de 1,12 μm"
+     ],
+     [
+      "Video",
+      "4K a 30 fps, 1080p a 30/60 fps, 720p a 30 fps"
+     ],
+     [
+      "Modos",
+      "Live Moment, HDR, retrato, Ultra HD, panorámica, documentos, Pro y submarino (por actualización)"
+     ]
+    ]
+   ],
+   [
+    "Cámara frontal",
+    [
+     [
+      "Resolución",
+      "32 MP, f/2.2, píxel de 0,61 μm, lente 4P"
+     ],
+     [
+      "Video",
+      "4K a 30 fps, 1080p a 30/60 fps"
+     ]
+    ]
+   ],
+   [
+    "Batería y carga",
+    [
+     [
+      "Batería",
+      "9.210 mAh de silicio-carbono (típica)"
+     ],
+     [
+      "Carga rápida",
+      "HyperCharge de 100 W (PPS, PD3.0 / PD2.0)"
+     ],
+     [
+      "Carga inversa",
+      "Por cable, hasta 27 W"
+     ],
+     [
+      "Puerto",
+      "USB-C"
      ]
     ]
    ],
@@ -120082,69 +120167,152 @@
     [
      [
       "Red",
-      "5G"
+      "5G, 4G, 3G y 2G"
+     ],
+     [
+      "SIM",
+      "Dual SIM: nano SIM + nano SIM, nano SIM + eSIM o eSIM + eSIM"
+     ],
+     [
+      "Wi-Fi",
+      "Wi-Fi 6, 2,4 GHz y 5 GHz, Wi-Fi Direct"
+     ],
+     [
+      "Bluetooth",
+      "6.0"
+     ],
+     [
+      "Navegación",
+      "GPS, GLONASS, BeiDou, Galileo y QZSS"
+     ],
+     [
+      "Infrarrojo",
+      "Sí (sirve como control remoto)"
      ]
     ]
    ],
    [
-    "Diseño",
+    "Sonido",
+    [
+     [
+      "Parlantes",
+      "Estéreo duales, Dolby Atmos, volumen hasta 400% más alto"
+     ],
+     [
+      "Audio",
+      "Hi-Res"
+     ]
+    ]
+   ],
+   [
+    "Diseño y resistencia",
     [
      [
       "Resistencia",
-      "IP69 al agua y al polvo"
+      "IP66, IP68, IP69 e IP69K al polvo y al agua"
+     ],
+     [
+      "Dimensiones",
+      "163,44 × 78,27 × 8,65 mm (8,57 mm en Rosa Nube)"
+     ],
+     [
+      "Peso",
+      "225,1 g"
+     ],
+     [
+      "Colores de la marca",
+      "Negro, Verde, Morado y Rosa Nube"
+     ]
+    ]
+   ],
+   [
+    "Seguridad y sensores",
+    [
+     [
+      "Desbloqueo",
+      "Huella en pantalla y desbloqueo facial"
+     ],
+     [
+      "Sensores",
+      "Proximidad, luz ambiental, acelerómetro, brújula, giroscopio e infrarrojo"
+     ]
+    ]
+   ],
+   [
+    "Sistema e inteligencia artificial",
+    [
+     [
+      "Sistema operativo",
+      "Xiaomi HyperOS 3"
+     ],
+     [
+      "Funciones de IA",
+      "Borrado Pro AI, eliminación de reflejos, expansión de imagen, AI Sky, recortes AI, Circle to Search con Google y Google Gemini"
      ]
     ]
    ]
   ],
+  "caja": [
+   "Teléfono",
+   "Cargador de 100 W",
+   "Cable USB-C",
+   "Herramienta para la SIM",
+   "Funda protectora",
+   "Guía de inicio rápido",
+   "Tarjeta de garantía"
+  ],
   "cifras": [
+   [
+    "9.210",
+    "mAh",
+    "Batería de silicio-carbono"
+   ],
+   [
+    "100",
+    "W",
+    "Carga rápida, cargador incluido"
+   ],
    [
     "6,83",
     "pulgadas",
-    "Pantalla AMOLED Gorilla glass Dolby Vision"
+    "Pantalla AMOLED a 120 Hz"
    ],
    [
-    "200",
+    "50",
     "MP",
-    "Cámara principal"
-   ],
-   [
-    "8.500",
-    "mAh",
-    "De batería"
-   ],
-   [
-    "32",
-    "MP",
-    "Cámara frontal"
+    "Cámara principal con OIS"
    ]
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 6,83 pulgadas",
-    "texto": "Pantalla AMOLED Gorilla glass Dolby Vision de 6,83 pulgadas.",
+    "titulo": "Batería de 9.210 mAh",
+    "texto": "Batería de silicio-carbono de 9.210 mAh con carga HyperCharge de 100 W. El cargador viene en la caja.",
     "foto": 1
    },
    {
-    "titulo": "Cámara de 200 MP",
-    "texto": "Cámara principal de 200 MP y cámara frontal de 32 MP para selfies y videollamadas.",
+    "titulo": "Pantalla AMOLED de 6,83\"",
+    "texto": "Resolución 1.5K, 120 Hz, hasta 3500 nits, HDR10+ y Dolby Vision, protegida con Gorilla Glass Victus 2.",
+    "foto": 4
+   },
+   {
+    "titulo": "Cámara de 50 MP con OIS",
+    "texto": "Principal de 50 MP con estabilización óptica, ultra gran angular de 8 MP y video 4K. Frontal de 32 MP.",
     "foto": 2
    },
    {
-    "titulo": "Batería de 8.500 mAh",
-    "texto": "Batería de 8.500 mAh y procesador MediaTek Dimensity.",
-    "foto": 4
+    "titulo": "Resiste agua y polvo",
+    "texto": "Certificado IP68 e IP69K: aguanta chorros de agua a presión e inmersión de hasta 2 metros.",
+    "foto": 3
    }
   ],
   "distintas": [
    0,
    1,
    2,
+   3,
    4,
    5,
-   6,
-   7,
-   8,
-   9
+   6
   ]
  },
  "medge70f": {
