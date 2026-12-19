@@ -134891,5 +134891,148 @@
    10,
    12
   ]
+ },
+ "rbuds6a": {
+  "resumen": "Audífonos inalámbricos Xiaomi Redmi Buds 6 Active, con Bluetooth 5.4, cancelación de ruido en llamadas y hasta 30 horas de batería con el estuche.",
+  "secciones": [
+   [
+    "Sonido",
+    [
+     [
+      "Controlador",
+      "Dinámico de 14,2 mm"
+     ],
+     [
+      "Llamadas",
+      "Cancelación de ruido en llamadas con IA"
+     ],
+     [
+      "Latencia",
+      "Modo de baja latencia"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Bluetooth",
+      "5.4"
+     ],
+     [
+      "Aplicación",
+      "Xiaomi Earbuds"
+     ],
+     [
+      "Controles",
+      "Táctiles"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Duración con el estuche",
+      "Hasta 30 horas"
+     ],
+     [
+      "Puerto de carga",
+      "USB Tipo C"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Resistencia",
+      "IPX4 a salpicaduras"
+     ],
+     [
+      "Peso de cada audífono",
+      "Aprox. 4 g"
+     ],
+     [
+      "Peso del estuche con los audífonos",
+      "36 g"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "5.4",
+    "",
+    "Bluetooth"
+   ],
+   [
+    "30",
+    "h",
+    "Con el estuche de carga"
+   ],
+   [
+    "14,2",
+    "mm",
+    "Controlador dinámico"
+   ],
+   [
+    "IPX4",
+    "",
+    "Resistentes a salpicaduras"
+   ]
+  ]
+ },
+ "misspk": {
+  "resumen": "Parlante inteligente Xiaomi Mi Smart Speaker de 12 W con Google Assistant, Chromecast integrado y sonido ajustado con HARMAN AudioEFX.",
+  "secciones": [
+   [
+    "Sonido",
+    [
+     [
+      "Potencia",
+      "12 W"
+     ],
+     [
+      "Ajuste de sonido",
+      "HARMAN AudioEFX"
+     ]
+    ]
+   ],
+   [
+    "Funciones inteligentes",
+    [
+     [
+      "Asistente",
+      "Google Assistant"
+     ],
+     [
+      "Transmisión",
+      "Chromecast integrado"
+     ],
+     [
+      "Control",
+      "Por voz y con los botones de la parte de arriba"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "12",
+    "W",
+    "Potencia"
+   ],
+   [
+    "Google",
+    "",
+    "Assistant"
+   ],
+   [
+    "Chromecast",
+    "",
+    "Integrado"
+   ]
+  ]
  }
 }
