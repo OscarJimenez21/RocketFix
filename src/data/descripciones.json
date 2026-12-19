@@ -68305,29 +68305,30 @@
   ]
  },
  "hx5d": {
-  "resumen": "Honor X5 D, celular económico de Honor para el día a día. Disponible en 128 GB y 256 GB.",
-  "ficha": [
-   [
-    "Seguridad",
-    "Lector de huella y reconocimiento facial"
-   ]
-  ],
+  "resumen": "Honor X5 D (128 GB, 256 GB): pantalla de 6,74\", MediaTek Helio G81, cámara de 13 MP, batería de 5.130 mAh con carga de 15 W.",
   "secciones": [
-   [
-    "Lo principal",
-    [
-     [
-      "Seguridad",
-      "Lector de huella y reconocimiento facial"
-     ]
-    ]
-   ],
    [
     "Pantalla",
     [
      [
+      "Tamaño",
+      "6.74 pulgadas"
+     ],
+     [
+      "Colores",
+      "16.7 millones de colores"
+     ],
+     [
+      "Tipo",
+      "TFTLCD"
+     ],
+     [
+      "Tecnología de cuidado visual",
+      "Confort Visual / Atenuación Dinámica"
+     ],
+     [
       "Resolución",
-      "720 × 1600 (HD+)"
+      "720x1600"
      ]
     ]
    ],
@@ -68335,34 +68336,107 @@
     "Procesador y memoria",
     [
      [
-      "Procesador",
-      "MediaTek Helio"
+      "Modelo de CPU",
+      "MediaTek Helio G81"
      ],
      [
-      "Núcleos",
+      "Tipo de CPU",
       "Ocho núcleos"
+     ],
+     [
+      "Frecuencia dominante de CPU",
+      "2*A75 2,0 GHz + 6*A55 1,7 GHz"
+     ],
+     [
+      "GPU",
+      "ARM Mali G52 MC2"
+     ],
+     [
+      "Versiones en Rocket Fix",
+      "128 GB · 256 GB"
      ]
     ]
    ],
    [
-    "Cámaras",
+    "Cámaras traseras",
     [
      [
-      "Cámara principal",
-      "13 MP"
+      "Cámara trasera",
+      "Cámara principal de 13MP (f/2.2) QVGA de 0,08MP"
      ],
      [
-      "Cámara frontal",
-      "5 MP"
+      "Grabación de videos",
+      "Soporta 1920x1080 píxeles"
+     ],
+     [
+      "Modo de enfoque",
+      "Zoom digital 10X"
+     ],
+     [
+      "Resolución de imagen",
+      "Compatible con 4160×3120 píxeles"
+     ],
+     [
+      "Resolución de video",
+      "Soporta 1920x1080 píxeles"
+     ],
+     [
+      "Linterna trasera",
+      "Flash LED trasero único"
+     ],
+     [
+      "Modo de captura",
+      "Retrato (incluye modo Belleza y Bokeh), Foto, Video"
      ]
     ]
    ],
    [
-    "Batería",
+    "Cámara frontal",
+    [
+     [
+      "Cámara frontal",
+      "Cámara de 5MP (apertura f/2.2)"
+     ],
+     [
+      "Resolución de imagen",
+      "Soporta 2592x1936 píxeles"
+     ],
+     [
+      "Resolución de video",
+      "Soporta 1920x1080 píxeles"
+     ],
+     [
+      "Vídeo",
+      "Soporte para grabación de video en 1080P (1920x1080)"
+     ],
+     [
+      "Modo de captura",
+      "Retrato (incluye modo belleza y bokeh), foto, video"
+     ],
+     [
+      "Reconocimiento facial",
+      "Compatible"
+     ]
+    ]
+   ],
+   [
+    "Batería y carga",
     [
      [
       "Capacidad",
-      "5.260 mAh"
+      "5130mAh (valor nominal), 5260mAh (valor típico)"
+     ],
+     [
+      "Tipo",
+      "Batería de polímero de iones de litio"
+     ],
+     [
+      "Carga por cable",
+      "Compatible con 15W"
+     ],
+     [
+      "Carga estándar",
+      "HONOR adaptador de corriente conmutado de 15W"
      ]
     ]
    ],
@@ -68370,43 +68444,139 @@
     "Conectividad",
     [
      [
-      "Red",
-      "4G"
+      "Internet",
+      "4G (LTE FDD/LTE TDD) 3G (WCDMA) 2G (GSM)"
      ],
      [
-      "Conexiones",
-      "Bluetooth, USB"
+      "Tarjeta SIM",
+      "Tarjeta Nano SIM · Tarjeta Nano SIM"
+     ],
+     [
+      "Wi-Fi",
+      "Soporte para 802.11 a/b/g/n/ac 2.4GHz y 5GHz, Zona Wi-Fi/Wi-Fi Direct"
+     ],
+     [
+      "Bluetooth",
+      "BT5.1, Compatible con BLE, SBC, AAC, LDAC, APTX, APTX HD"
+     ],
+     [
+      "Otros",
+      "Sincronización de datos con PC (Requiere instalar HonorSuite en la computadora) OTG (La corriente de salida máxima es de 0,5A/5V) USB: Tipo C, USB 2.0 Conector de audio: 3,5 mm Videollamada (operador y software de terceros)"
+     ],
+     [
+      "Posicionamiento",
+      "Compatible con GPS/AGPS/Glonass/BeiDou/Galileo"
+     ]
+    ]
+   ],
+   [
+    "Sonido y multimedia",
+    [
+     [
+      "Vídeo",
+      "3gp/mp4/webm/mkv"
+     ],
+     [
+      "Audio",
+      "mp3/mid/amr/awb/3gp/mp4/m4a/aac/wav/ogg/flac/mkv"
+     ],
+     [
+      "Efecto de sonido",
+      "Sonido HONOR"
+     ]
+    ]
+   ],
+   [
+    "Diseño y resistencia",
+    [
+     [
+      "Altura",
+      "167.00mm"
+     ],
+     [
+      "Base",
+      "77.00mm"
+     ],
+     [
+      "Profundidad",
+      "7.89mm"
+     ],
+     [
+      "Peso",
+      "Aprox. 186g (con batería incluida)"
+     ]
+    ]
+   ],
+   [
+    "Seguridad y sensores",
+    [
+     [
+      "Sensores",
+      "Sensor de gravedad Sensor de huella dactilar Sensor de aceleración Sensor de luz ambiental Sensor de proximidad"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo",
+      "MagicOS 9.0 (Android 15)"
+     ],
+     [
+      "Interfaz de usuario",
+      "MagicOS 9.0"
      ]
     ]
    ]
   ],
+  "caja": [
+   "Celular (batería incluida)",
+   "Cargador",
+   "Cable USB tipo C",
+   "Guía de inicio rápido",
+   "Pin de expulsión",
+   "Funda protectora de TPU",
+   "Película protectora TP",
+   "Tarjeta de garantía"
+  ],
   "cifras": [
+   [
+    "6,74",
+    "pulgadas",
+    "Pantalla"
+   ],
    [
     "13",
     "MP",
     "Cámara principal"
    ],
    [
-    "5.260",
+    "5.130",
     "mAh",
     "De batería"
    ],
    [
-    "5",
-    "MP",
-    "Cámara frontal"
+    "15",
+    "W",
+    "Carga rápida"
    ]
   ],
   "destacados": [
    {
-    "titulo": "Cámara de 13 MP",
-    "texto": "Cámara principal de 13 MP y cámara frontal de 5 MP para selfies y videollamadas.",
+    "titulo": "Pantalla de 6,74\"",
+    "texto": "Tamaño: 6.74 pulgadas. Colores: 16.7 millones de colores. Tipo: TFTLCD.",
     "foto": 1
    },
    {
-    "titulo": "Batería de 5.260 mAh",
-    "texto": "Batería de 5.260 mAh y procesador MediaTek Helio.",
+    "titulo": "Cámara de 13 MP",
+    "texto": "Cámara trasera: Cámara principal de 13MP (f/2.2) QVGA de 0,08MP. Grabación de videos: Soporta 1920x1080 píxeles.",
     "foto": 2
+   },
+   {
+    "titulo": "Batería de 5.130 mAh",
+    "texto": "Capacidad: 5130mAh (valor nominal), 5260mAh (valor típico). Tipo: Batería de polímero de iones de litio. Carga por cable: Compatible con 15W.",
+    "foto": 3
    }
   ],
   "distintas": [
@@ -68617,69 +68787,30 @@
   ]
  },
  "hplay10": {
-  "resumen": "Honor Play 10 de 64 GB con pantalla de 6,74\", batería de 5000 mAh y procesador MediaTek Helio G81.",
-  "ficha": [
-   [
-    "Pantalla",
-    "6,74\""
-   ],
-   [
-    "Procesador",
-    "MediaTek Helio G81"
-   ],
-   [
-    "Cámara trasera",
-    "13 MP"
-   ],
-   [
-    "Cámara frontal",
-    "5 MP"
-   ],
-   [
-    "Batería",
-    "5000 mAh"
-   ],
-   [
-    "Seguridad",
-    "Lector de huella"
-   ]
-  ],
+  "resumen": "Honor Play 10: pantalla de 6,74\", MediaTek Helio G81, cámara de 13 MP, batería de 5.000 mAh con carga de 10 W.",
   "secciones": [
-   [
-    "Lo principal",
-    [
-     [
-      "Pantalla",
-      "6,74\""
-     ],
-     [
-      "Procesador",
-      "MediaTek Helio G81"
-     ],
-     [
-      "Cámara trasera",
-      "13 MP"
-     ],
-     [
-      "Cámara frontal",
-      "5 MP"
-     ],
-     [
-      "Batería",
-      "5000 mAh"
-     ],
-     [
-      "Seguridad",
-      "Lector de huella"
-     ]
-    ]
-   ],
    [
     "Pantalla",
     [
      [
       "Tamaño",
-      "6,56 pulgadas"
+      "6.74 pulgadas"
+     ],
+     [
+      "Colores",
+      "16.7 millones de colores, 70% NTSC"
+     ],
+     [
+      "Tipo",
+      "TFT-LCD"
+     ],
+     [
+      "Resolución",
+      "1600 × 720"
+     ],
+     [
+      "Gestos",
+      "Gestos multitáctiles, con soporte de 10 puntos táctiles"
      ]
     ]
    ],
@@ -68687,12 +68818,107 @@
     "Procesador y memoria",
     [
      [
-      "Núcleos",
-      "Ocho núcleos"
+      "Modelo de CPU",
+      "MediaTek Helio G81"
      ],
      [
-      "Sistema operativo",
-      "Android 14"
+      "Tipo de CPU",
+      "Octa-core"
+     ],
+     [
+      "Frecuencia dominante de CPU",
+      "2xA75@2.0GHz + 6xA55@1.7GHz"
+     ],
+     [
+      "GPU",
+      "Mali-G52 MC"
+     ],
+     [
+      "Tipo de teclado",
+      "Gestos, tres teclas"
+     ],
+     [
+      "Versiones en Rocket Fix",
+      "64 GB"
+     ]
+    ]
+   ],
+   [
+    "Cámaras traseras",
+    [
+     [
+      "Cámara trasera",
+      "13MP Main Camera(f/2.2)"
+     ],
+     [
+      "Grabación de videos",
+      "Soporta grabación en video de hasta 1080P"
+     ],
+     [
+      "Modo de enfoque",
+      "Zoom digital hasta 4x"
+     ],
+     [
+      "Resolución de imagen",
+      "Soporta hasta 3120 × 4160 pixeles"
+     ],
+     [
+      "Resolución de video",
+      "Soporta hasta 1080 × 1920 pixeles"
+     ],
+     [
+      "Modo de captura",
+      "Foto y video"
+     ]
+    ]
+   ],
+   [
+    "Cámara frontal",
+    [
+     [
+      "Cámara frontal",
+      "Cámara de 5MP (f/2.2)"
+     ],
+     [
+      "Resolución de imagen",
+      "Soporta hasta 1944 × 2592 pixeles"
+     ],
+     [
+      "Resolución de video",
+      "Soporta hasta 1080 × 1920 pixeles"
+     ],
+     [
+      "Vídeo",
+      "Soporta grabación de video hasta 1080P"
+     ],
+     [
+      "Modo de captura",
+      "Foto y video"
+     ],
+     [
+      "Reconocimiento facial",
+      "Foto y video"
+     ]
+    ]
+   ],
+   [
+    "Batería y carga",
+    [
+     [
+      "Capacidad",
+      "5000mAh (valor típico)"
+     ],
+     [
+      "Tipo",
+      "Batería de polimero de iones de litio"
+     ],
+     [
+      "Carga por cable",
+      "Soporta carga hasta 5V/2A"
+     ],
+     [
+      "Carga estándar",
+      "Carga de 10W"
      ]
     ]
    ],
@@ -68700,19 +68926,92 @@
     "Conectividad",
     [
      [
-      "Red",
-      "4G"
+      "Internet",
+      "4G LTE-FDD/LTE-TDD 3G WCDMA 2G GSM"
      ],
      [
-      "Conexiones",
-      "Bluetooth, USB, Wi-Fi"
+      "Tarjeta SIM",
+      "Nano SIM card · Nano SIM card · Soporta tarjeta MicroSD (hasta 1TB)"
+     ],
+     [
+      "Wi-Fi",
+      "Soporta 802.11 a/b/g/n/ac Soporta 2.4 GHz y 5 GHz Soporta Wi-Fi Hotspot Soporta Wi-Fi Direct"
+     ],
+     [
+      "Bluetooth",
+      "BT5.1"
+     ],
+     [
+      "Otros",
+      "Soporta OTG USB: USB Tipo C, USB 2.0 Entrada de audio: 3.5mm Soporta llamadas en video (operadores y software de terceros)"
+     ],
+     [
+      "Posicionamiento",
+      "Soporta GPS/AGPS/GLONASS/BeiDou/Galileo Soporta posicionamiento por red Soporta posicionamiento por WLAN"
+     ]
+    ]
+   ],
+   [
+    "Diseño y resistencia",
+    [
+     [
+      "Altura",
+      "167.69mm"
+     ],
+     [
+      "Base",
+      "77.69mm"
+     ],
+     [
+      "Profundidad",
+      "8.55mm"
+     ],
+     [
+      "Peso",
+      "189g aproximadamente (incluyendo la batería)"
+     ],
+     [
+      "Más",
+      "IP52"
+     ]
+    ]
+   ],
+   [
+    "Seguridad y sensores",
+    [
+     [
+      "Sensores",
+      "Sensor de gravedad Sensor de huella dactilar Sensor de luz ambiental Sensor de proximidad"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo",
+      "Android 15 (Go edition)"
+     ],
+     [
+      "Interfaz de usuario",
+      "Android 15 (Go edition)"
      ]
     ]
    ]
   ],
+  "caja": [
+   "Teléfono (incluye la batería)",
+   "Guía de inicio rápido",
+   "Cargador",
+   "Cable tipo USB C",
+   "Herramienta de expulsión",
+   "Película protectora TP",
+   "(Instalada en el teléfono)",
+   "Funda protectora PC"
+  ],
   "cifras": [
    [
-    "6,56",
+    "6,74",
     "pulgadas",
     "Pantalla"
    ],
@@ -68727,21 +69026,26 @@
     "De batería"
    ],
    [
-    "5",
-    "MP",
-    "Cámara frontal"
+    "10",
+    "W",
+    "Carga rápida"
    ]
   ],
   "destacados": [
    {
+    "titulo": "Pantalla de 6,74\"",
+    "texto": "Tamaño: 6.74 pulgadas. Colores: 16.7 millones de colores, 70% NTSC. Tipo: TFT-LCD.",
+    "foto": 1
+   },
+   {
     "titulo": "Cámara de 13 MP",
-    "texto": "Cámara principal de 13 MP y cámara frontal de 5 MP para selfies y videollamadas.",
-    "foto": 3
+    "texto": "Cámara trasera: 13MP Main Camera(f/2.2). Grabación de videos: Soporta grabación en video de hasta 1080P.",
+    "foto": 2
    },
    {
     "titulo": "Batería de 5.000 mAh",
-    "texto": "Batería de 5.000 mAh y procesador Helio G36, con Android 14.",
-    "foto": 4
+    "texto": "Capacidad: 5000mAh (valor típico). Tipo: Batería de polimero de iones de litio. Carga por cable: Soporta carga hasta 5V/2A.",
+    "foto": 3
    }
   ],
   "distintas": [
@@ -115132,36 +115436,38 @@
   ]
  },
  "hx6e": {
-  "ficha": [
-   [
-    "Seguridad",
-    "Lector de huella y reconocimiento facial"
-   ]
-  ],
+  "resumen": "Honor X6E: pantalla de 6,61\", MediaTek Helio G81 Ultra, cámara de 50 MP, batería de 7.000 o 7.500 mAh según el modelo con carga de 45 W.",
   "secciones": [
-   [
-    "Lo principal",
-    [
-     [
-      "Seguridad",
-      "Lector de huella y reconocimiento facial"
-     ]
-    ]
-   ],
    [
     "Pantalla",
     [
      [
       "Tamaño",
-      "6,5 pulgadas"
+      "6.61 pulgadas"
+     ],
+     [
+      "Colores",
+      "16.7 millones de colores"
      ],
      [
       "Tipo",
-      "LCD"
+      "TFT LCD"
+     ],
+     [
+      "Tecnología de cuidado visual",
+      "Comodidad visual/Atenuación dinámica"
      ],
      [
       "Resolución",
       "1604 × 720"
+     ],
+     [
+      "Gestos",
+      "Compatibilidad con gestos multitáctiles, hasta 10 puntos de contacto"
+     ],
+     [
+      "Material del vidrio de la pantalla",
+      "Vidrio de aluminosilicato"
      ]
     ]
    ],
@@ -115169,30 +115475,115 @@
     "Procesador y memoria",
     [
      [
-      "Procesador",
-      "MediaTek Helio G81"
-     ]
-    ]
-   ],
-   [
-    "Cámaras",
-    [
-     [
-      "Cámara principal",
-      "50 MP"
+      "Modelo de CPU",
+      "MediaTek Helio G81 Ultra"
      ],
      [
-      "Cámara frontal",
-      "5 MP"
+      "Tipo de CPU",
+      "Octa-core"
+     ],
+     [
+      "Frecuencia dominante de CPU",
+      "2xA75 × 2,0 GHz + 6xA55 × 1.7 GHz"
+     ],
+     [
+      "GPU",
+      "ARM Mali G52 MC2"
+     ],
+     [
+      "Tipo de teclado",
+      "Gestos, tres teclas, dock de navegación"
+     ],
+     [
+      "Características",
+      "Clonación de dispositivos/Copia de seguridad y restauración/Linterna/Calendario/Galería/Calculadora/Cápsula Mágica"
+     ],
+     [
+      "Versiones en Rocket Fix",
+      "256 GB · 4 GB RAM"
      ]
     ]
    ],
    [
-    "Batería",
+    "Cámaras traseras",
+    [
+     [
+      "Cámara trasera",
+      "Cámara principal de 50MP (F1.8) cámara auxiliar"
+     ],
+     [
+      "Grabación de videos",
+      "Soporta grabación de video en 1080p"
+     ],
+     [
+      "Modo de enfoque",
+      "Zoom digital de hasta 10x"
+     ],
+     [
+      "Resolución de imagen",
+      "Soporta hasta 8160 x 6112 píxeles"
+     ],
+     [
+      "Resolución de video",
+      "Soporta hasta 1920 x 1080 píxeles"
+     ],
+     [
+      "Linterna trasera",
+      "Soporte"
+     ],
+     [
+      "Modo de captura",
+      "Retrato, (incluyendo el modo belleza y bokeh), video, alta resolución, foto, etc."
+     ]
+    ]
+   ],
+   [
+    "Cámara frontal",
+    [
+     [
+      "Cámara frontal",
+      "5MP (f/2.2)"
+     ],
+     [
+      "Resolución de imagen",
+      "Soporta hasta 2592x1936 píxeles"
+     ],
+     [
+      "Resolución de video",
+      "Soporta hasta 1920 × 1080 píxeles"
+     ],
+     [
+      "Vídeo",
+      "Soporta grabación de 1080p"
+     ],
+     [
+      "Modo de captura",
+      "Retrato (incluye belleza y desenfoque), foto, video, entre otros."
+     ],
+     [
+      "Reconocimiento facial",
+      "Compatible con reconocimiento facial 2D"
+     ]
+    ]
+   ],
+   [
+    "Batería y carga",
     [
      [
       "Capacidad",
-      "7.500 mAh"
+      "LBU-LX1: 7000mAh (valor típico) LBU-LX2&LBU-LX3: 7500mAh (valor típico) · LBU-LX1:"
+     ],
+     [
+      "Tipo",
+      "Batería de polímero de iones de litio"
+     ],
+     [
+      "Carga por cable",
+      "Soporta hasta 45W (11V/4.1A) de super carga"
+     ],
+     [
+      "Carga estándar",
+      "45W HONOR SuperCharge"
      ]
     ]
    ],
@@ -115200,30 +115591,107 @@
     "Conectividad",
     [
      [
-      "Red",
-      "4G"
+      "Internet",
+      "LBU-LX1 4G (LTE FDD) 3G (WCDMA) 2G (GSM) LBU-LX2&LBU-LX3 4G (LTE TDD/LTE FDD) 3G (WCDMA) 2G (GSM)"
      ],
      [
-      "SIM",
-      "Doble SIM"
+      "Tarjeta SIM",
+      "Tarjeta Nano SIM · Tarjeta Nano SIM o tarjeta microSD"
+     ],
+     [
+      "Wi-Fi",
+      "802.11 a/b/g/n/ac 2.4 GHz y 5 GHz Zona Wi-Fi Wi-Fi Direct"
+     ],
+     [
+      "Bluetooth",
+      "BT5.1"
+     ],
+     [
+      "Otros",
+      "Sincronización de datos con PC (Requiere instalar HonorSuite en el computador) OTG (La corriente de salida máxima es de 0,5A/5V) USB: Tipo C, USB 2.0 Conector de audio: 3.5 mm Videollamada (operador y software de terceros)"
+     ],
+     [
+      "Posicionamiento",
+      "Compatible con GPS/AGPS/GLONASS/BeiDou/Galileo"
      ]
     ]
    ],
    [
-    "Diseño",
+    "Sonido y multimedia",
     [
      [
-      "Resistencia",
-      "IP64 al agua y al polvo"
+      "Efecto de sonido",
+      "HONOR Audio"
+     ]
+    ]
+   ],
+   [
+    "Diseño y resistencia",
+    [
+     [
+      "Altura",
+      "163.9mm"
+     ],
+     [
+      "Base",
+      "75.9mm"
+     ],
+     [
+      "Profundidad",
+      "8.29mm"
+     ],
+     [
+      "Peso",
+      "LBU-LX1: Peso aproximado: 204g (incluida la batería) LBU-LX2 y LBU-LX3: Peso aproximado: 207g (incluida la batería)"
+     ],
+     [
+      "Más",
+      "IP64"
+     ]
+    ]
+   ],
+   [
+    "Seguridad y sensores",
+    [
+     [
+      "Sensores",
+      "Sensor de gravedad Sensor de huella dactilar Sensor de luz ambiental Sensor de proximidad"
+     ],
+     [
+      "NFC",
+      "Sí, solo con LBU-LX1&LBU-LX2(Labu-L52BX/Labu-L52CX)"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo",
+      "MagicOS 10.0 (basado en Android 16)"
+     ],
+     [
+      "Interfaz de usuario",
+      "MagicOS 10.0"
      ]
     ]
    ]
   ],
+  "caja": [
+   "Teléfono (batería incluida)",
+   "Guía de inicio rápido",
+   "HONOR SuperCharge",
+   "Cable Tipo-C",
+   "Pin de expulsión",
+   "Tarjeta de garantía",
+   "Película protectora TP (Adherida al teléfono antes de la entrega)",
+   "Funda protectora TPU"
+  ],
   "cifras": [
    [
-    "6,5",
+    "6,61",
     "pulgadas",
-    "Pantalla LCD"
+    "Pantalla"
    ],
    [
     "50",
@@ -115231,37 +115699,39 @@
     "Cámara principal"
    ],
    [
-    "7.500",
+    "7.000",
     "mAh",
-    "De batería"
+    "Batería (7.500 mAh en los modelos LBU-LX2 y LX3)"
    ],
    [
-    "5",
-    "MP",
-    "Cámara frontal"
+    "45",
+    "W",
+    "Carga rápida"
    ]
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 6,5 pulgadas",
-    "texto": "Pantalla LCD de 6,5 pulgadas, con resolución 1604 × 720.",
+    "titulo": "Pantalla de 6,61\"",
+    "texto": "Tamaño: 6.61 pulgadas. Colores: 16.7 millones de colores. Tipo: TFT LCD.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 50 MP",
-    "texto": "Cámara principal de 50 MP y cámara frontal de 5 MP para selfies y videollamadas.",
-    "foto": 1
+    "texto": "Cámara trasera: Cámara principal de 50MP (F1.8) cámara auxiliar. Grabación de videos: Soporta grabación de video en 1080p.",
+    "foto": 2
    },
    {
-    "titulo": "Batería de 7.500 mAh",
-    "texto": "Batería de 7.500 mAh y procesador MediaTek Helio G81.",
-    "foto": 1
+    "titulo": "Batería de hasta 7.500 mAh",
+    "texto": "Capacidad: LBU-LX1: 7000mAh (valor típico) LBU-LX2&LBU-LX3: 7500mAh (valor típico) · LBU-LX1:. Tipo: Batería de polímero de iones de litio. Carga por cable: Soporta hasta 45W (11V/4.1A) de super carga.",
+    "foto": 3
    }
   ],
   "distintas": [
    0,
    1,
-   2
+   2,
+   3,
+   4
   ]
  },
  "oa6k": {
@@ -126149,17 +126619,569 @@
   ]
  },
  "hplay20a": {
-  "resumen": "Honor Play 20a con 4 GB de RAM. Disponible en 64 GB y 128 GB.",
+  "resumen": "Honor Play 20a (64 GB, 128 GB): pantalla de 6,9\", MediaTek Helio G81, cámara de 50 MP, batería de 5.850 mAh con carga de 15 W.",
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño",
+      "Pantalla principal: 6.9 pulgadas Pantalla secundaria: 2 pulgadas"
+     ],
+     [
+      "Colores",
+      "Pantalla principal: 16.7 millones de colores Pantalla secundaria: 262.000 colores"
+     ],
+     [
+      "Tipo",
+      "LCD"
+     ],
+     [
+      "Resolución",
+      "Pantalla principal: 720 x 1600 Pantalla secundaria: 240 x 296"
+     ],
+     [
+      "Brightness",
+      "Pantalla principal: 600 nits (típ.)"
+     ],
+     [
+      "Material del vidrio de la pantalla",
+      "Pantalla principal: Vidrio de aluminosilicato"
+     ]
+    ]
+   ],
+   [
+    "Procesador y memoria",
+    [
+     [
+      "Modelo de CPU",
+      "MediaTek Helio G81"
+     ],
+     [
+      "Tipo de CPU",
+      "Octa-core"
+     ],
+     [
+      "Frecuencia dominante de CPU",
+      "2*A75 2,0 GHz + 6*A55 1,7 GHz"
+     ],
+     [
+      "GPU",
+      "ARM Mali-G52 MC2"
+     ],
+     [
+      "Versiones en Rocket Fix",
+      "64 GB · 128 GB"
+     ]
+    ]
+   ],
+   [
+    "Cámaras traseras",
+    [
+     [
+      "Cámara trasera",
+      "Cámara principal de 50 MP (f/1.8)"
+     ],
+     [
+      "Grabación de videos",
+      "Soporta 1920 x 1080 píxeles"
+     ],
+     [
+      "Modo de enfoque",
+      "Zoom digital 5x"
+     ],
+     [
+      "Resolución de imagen",
+      "Compatible con 4080 x 3072 píxeles"
+     ],
+     [
+      "Resolución de video",
+      "Soporta 1920 x 1080 píxeles"
+     ],
+     [
+      "Linterna trasera",
+      "Flash LED trasero"
+     ],
+     [
+      "Modo de captura",
+      "Foto, Video"
+     ]
+    ]
+   ],
+   [
+    "Cámara frontal",
+    [
+     [
+      "Cámara frontal",
+      "Cámara de 5 MP (apertura f/2.2)"
+     ],
+     [
+      "Resolución de imagen",
+      "Compatible con 2592 x 1944 píxeles"
+     ],
+     [
+      "Resolución de video",
+      "Compatible con 1920 x 1080 píxeles"
+     ],
+     [
+      "Vídeo",
+      "Soporte para grabación de video en 1080p (1920 x 1080)"
+     ],
+     [
+      "Modo de captura",
+      "Foto, Video"
+     ],
+     [
+      "Reconocimiento facial",
+      "Soportado"
+     ]
+    ]
+   ],
+   [
+    "Batería y carga",
+    [
+     [
+      "Capacidad",
+      "5850 mAh (valor nominal), 6000 mAh (valor típico)"
+     ],
+     [
+      "Tipo",
+      "Batería de polímero de iones de litio"
+     ],
+     [
+      "Carga por cable",
+      "Compatible con carga de 15 W"
+     ],
+     [
+      "Carga estándar",
+      "Adaptador de corriente de 15 W."
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Internet",
+      "4G (LTE FDD/LTE TDD):B1/B2/B3/B4/B5/B7/B8/B13/B26/B28/B66/B38/B40/B41 3G (WCDMA):B1/B2/B4/B5/B8 2G (GSM):B2/B3/B5/B8"
+     ],
+     [
+      "Tarjeta SIM",
+      "Tarjeta nano SIM · Tarjeta nano SIM"
+     ],
+     [
+      "Wi-Fi",
+      "Soporte para 802.11a/b/g/n/ac 2.4GHz y 5GHz"
+     ],
+     [
+      "Bluetooth",
+      "Bluetooth 5.1, Compatible con BLE, SBC, AAC"
+     ],
+     [
+      "Otros",
+      "Sincronización de datos con PC (Requiere instalar HonorSuite en la computadora) OTG (La corriente de salida máxima es de 2A/5V) USB: Tipo C, USB 2.0 Conector de audio: 3,5 mm Videollamada (operador y software de terceros)"
+     ],
+     [
+      "Posicionamiento",
+      "GPS, AGPS, Glonass, BeiDou y Galileo"
+     ]
+    ]
+   ],
+   [
+    "Sonido y multimedia",
+    [
+     [
+      "Efecto de sonido",
+      "Algoritmo OCS"
+     ]
+    ]
+   ],
+   [
+    "Diseño y resistencia",
+    [
+     [
+      "Altura",
+      "171,1 mm"
+     ],
+     [
+      "Base",
+      "79,0 mm"
+     ],
+     [
+      "Profundidad",
+      "8,4 mm"
+     ],
+     [
+      "Peso",
+      "206,5 g"
+     ],
+     [
+      "Más",
+      "IP52"
+     ]
+    ]
+   ],
+   [
+    "Seguridad y sensores",
+    [
+     [
+      "Sensores",
+      "Sensor de huella dactilar Sensor de aceleración Sensor de luz ambiental"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo",
+      "Android 16 (Edición Go)"
+     ],
+     [
+      "Interfaz de usuario",
+      "AOSP puro"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "Celular (batería incluida)",
+   "Cargador",
+   "Cable USB tipo C",
+   "Guía de inicio rápido",
+   "Pin de expulsión",
+   "Funda protectora de TPU",
+   "Película protectora TP",
+   "Tarjeta de garantía"
+  ],
+  "cifras": [
+   [
+    "6,9",
+    "pulgadas",
+    "Pantalla"
+   ],
+   [
+    "50",
+    "MP",
+    "Cámara principal"
+   ],
+   [
+    "5.850",
+    "mAh",
+    "De batería"
+   ],
+   [
+    "15",
+    "W",
+    "Carga rápida"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Pantalla de 6,9\"",
+    "texto": "Tamaño: Pantalla principal: 6.9 pulgadas Pantalla secundaria: 2 pulgadas. Colores: Pantalla principal: 16.7 millones de colores Pantalla secundaria: 262.000 colores. Tipo: LCD.",
+    "foto": 1
+   },
+   {
+    "titulo": "Cámara de 50 MP",
+    "texto": "Cámara trasera: Cámara principal de 50 MP (f/1.8). Grabación de videos: Soporta 1920 x 1080 píxeles.",
+    "foto": 1
+   },
+   {
+    "titulo": "Batería de 5.850 mAh",
+    "texto": "Capacidad: 5850 mAh (valor nominal), 6000 mAh (valor típico). Tipo: Batería de polímero de iones de litio. Carga por cable: Compatible con carga de 15 W.",
+    "foto": 1
+   }
+  ],
   "distintas": [
    0,
    1
   ]
  },
  "h600e": {
-  "resumen": "Honor 600 Elite 5G de 256 GB y 8 GB de RAM.",
+  "resumen": "Honor 600 Elite: pantalla de 6,872\", Qualcomm Snapdragon 4 Gen4, cámara de 108 MP, batería de 7.900 mAh con carga de 45 W.",
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño",
+      "6,872 pulgadas"
+     ],
+     [
+      "Colores",
+      "16,7 millones de colores, 85%NTSC"
+     ],
+     [
+      "Tipo",
+      "TFT LCD"
+     ],
+     [
+      "Tecnología de cuidado visual",
+      "Comodidad visual/Atenuación dinámica"
+     ],
+     [
+      "Resolución",
+      "1592 × 720"
+     ],
+     [
+      "Brightness",
+      "860nit (típico)/1020nit (HBM)"
+     ]
+    ]
+   ],
+   [
+    "Procesador y memoria",
+    [
+     [
+      "Modelo de CPU",
+      "Qualcomm Snapdragon 4 Gen4"
+     ],
+     [
+      "Tipo de CPU",
+      "Ocho núcleos"
+     ],
+     [
+      "Frecuencia dominante de CPU",
+      "2XA78 @2,3 GHz 6XA55 @1,95 GHz"
+     ],
+     [
+      "GPU",
+      "Adreno 613"
+     ],
+     [
+      "Versiones en Rocket Fix",
+      "256 GB · 8 GB RAM"
+     ]
+    ]
+   ],
+   [
+    "Cámaras traseras",
+    [
+     [
+      "Cámara trasera",
+      "Cámara principal de 108MP (f/1.75) Lente auxiliar (f/3.0)"
+     ],
+     [
+      "Grabación de videos",
+      "1080P"
+     ],
+     [
+      "Modo de enfoque",
+      "Zoom digital 8x"
+     ],
+     [
+      "Resolución de imagen",
+      "12000 × 9000"
+     ],
+     [
+      "Resolución de video",
+      "Resolución admitida de 1920x1080 píxeles"
+     ],
+     [
+      "Linterna trasera",
+      "Flash LED trasero único"
+     ],
+     [
+      "Modo de captura",
+      "Retrato (belleza, bokeh), Cámara rápida, Noche, Video, Cámara lenta, Alta Resolución, Panorámica, PRO, Foto, etc."
+     ]
+    ]
+   ],
+   [
+    "Cámara frontal",
+    [
+     [
+      "Cámara frontal",
+      "Cámara de 5 MP (apertura f/2.2)"
+     ],
+     [
+      "Resolución de imagen",
+      "2592X1944"
+     ],
+     [
+      "Resolución de video",
+      "1920x1080"
+     ],
+     [
+      "Vídeo",
+      "1080P@30fps"
+     ],
+     [
+      "Modo de captura",
+      "Retrato (incluye modo Belleza y Bokeh), Foto, Video, etc."
+     ],
+     [
+      "Reconocimiento facial",
+      "Compatible"
+     ]
+    ]
+   ],
+   [
+    "Batería y carga",
+    [
+     [
+      "Capacidad",
+      "7900 mAh (valor nominal), 8100 mAh (valor típico)"
+     ],
+     [
+      "Tipo",
+      "Batería de polímero de iones de litio"
+     ],
+     [
+      "Carga por cable",
+      "Admite 45 W"
+     ],
+     [
+      "Carga estándar",
+      "45W HONOR SuperCharge"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Internet",
+      "GSM/WCDMA/4G(LTE FDD)/4G(LTE TDD)/5G(NR)"
+     ],
+     [
+      "Tarjeta SIM",
+      "Tarjeta Nano SIM · Tarjeta Nano SIM"
+     ],
+     [
+      "Wi-Fi",
+      "802.11 a/b/g/n/ac, soporte para WLAN de 2.4GHz y 5GHz, punto de acceso WLAN y WLAN Direct."
+     ],
+     [
+      "Bluetooth",
+      "BT5.1, Compatible con BLE, SBC, AAC, LDAC, aptX, aptX HD"
+     ],
+     [
+      "Otros",
+      "Sincronización de datos con PC (Requiere instalar HonorSuite en la computadora) OTG (La corriente de salida máxima es de 1,5A/5V) USB: Tipo C, USB 2.0 Conector de audio: Tipo C Videollamada (operador y software de terceros)"
+     ],
+     [
+      "Posicionamiento",
+      "Soporte para BeiDou(B1I+B1C), GPS (L1), GLONASS (G1), Galileo(E1), A-GNSS, posicionamiento en red celular y posicionamiento en red Wi-Fi."
+     ]
+    ]
+   ],
+   [
+    "Sonido y multimedia",
+    [
+     [
+      "Efecto de sonido",
+      "HONOR Sound 7.3"
+     ],
+     [
+      "Amplificador de sonido estéreo",
+      "Soportado"
+     ]
+    ]
+   ],
+   [
+    "Diseño y resistencia",
+    [
+     [
+      "Altura",
+      "168,3 mm"
+     ],
+     [
+      "Base",
+      "78,54 mm"
+     ],
+     [
+      "Profundidad",
+      "8,30 mm"
+     ],
+     [
+      "Peso",
+      "218,5 g"
+     ],
+     [
+      "Más",
+      "IP68/69/69K"
+     ]
+    ]
+   ],
+   [
+    "Seguridad y sensores",
+    [
+     [
+      "Sensores",
+      "Sensor de gravedad Sensor de huella dactilar Sensor de brújula Sensor de aceleración Sensor de luz ambiental Sensor de proximidad"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo",
+      "Android 16+Magic OS 10"
+     ],
+     [
+      "Interfaz de usuario",
+      "MagicOS 10"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "Celular (batería incluida)",
+   "Cargador",
+   "Guía de inicio rápido",
+   "Cable USB tipo C",
+   "Pin de expulsión",
+   "Tarjeta de garantía",
+   "Película protectora TP",
+   "Película protectora para la cubierta de la batería",
+   "Funda protectora de TPU"
+  ],
+  "cifras": [
+   [
+    "6,87",
+    "pulgadas",
+    "Pantalla"
+   ],
+   [
+    "108",
+    "MP",
+    "Cámara principal"
+   ],
+   [
+    "7.900",
+    "mAh",
+    "De batería"
+   ],
+   [
+    "45",
+    "W",
+    "Carga rápida"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Pantalla de 6,872\"",
+    "texto": "Tamaño: 6,872 pulgadas. Colores: 16,7 millones de colores, 85%NTSC. Tipo: TFT LCD.",
+    "foto": 1
+   },
+   {
+    "titulo": "Cámara de 108 MP",
+    "texto": "Cámara trasera: Cámara principal de 108MP (f/1.75) Lente auxiliar (f/3.0). Grabación de videos: 1080P.",
+    "foto": 2
+   },
+   {
+    "titulo": "Batería de 7.900 mAh",
+    "texto": "Capacidad: 7900 mAh (valor nominal), 8100 mAh (valor típico). Tipo: Batería de polímero de iones de litio. Carga por cable: Admite 45 W.",
+    "foto": 3
+   }
+  ],
   "distintas": [
    0,
    1,
+   2,
    3,
    4
   ]
