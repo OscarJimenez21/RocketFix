@@ -9,6 +9,7 @@ import { precargarDescripcion } from "../lib/descripcion";
 import { envioGratis } from "../lib/envio";
 import { dinero, recurso, srcsetFoto } from "../lib/formato";
 import { hrefProducto } from "../lib/rutas";
+import { textoTeclado } from "../lib/filtros";
 import { tinteDe } from "../lib/tinte";
 import { abrirConVuelo } from "../lib/transicion";
 import { volarAlCarrito } from "../lib/vuelo";
@@ -194,7 +195,8 @@ export const TarjetaProducto = memo(function TarjetaProducto({ producto: p, prio
         <h3 className="relative font-sans text-[15px] font-semibold leading-snug tracking-normal">
           <a href={hrefProducto(p.id)} onClick={e => abrirConVuelo(e, foto.current)} title={p.nombre} className="line-clamp-2 before:absolute before:inset-x-0 before:-inset-y-0.5 hover:text-marca">{p.nombre}</a>
         </h3>
-        {(p.specs.length > 0 || p.linea) && <p className="line-clamp-1 text-[13px] text-tinta-2">{p.specs.length ? p.specs.join(" · ") : p.linea}</p>}
+        {/* 20/12/2026: en teclados y combos va primero si el teclado es mecánico o de membrana */}
+        {(p.specs.length > 0 || p.linea || p.teclado) && <p className="line-clamp-1 text-[13px] text-tinta-2">{[p.teclado && textoTeclado(p.teclado), p.specs.length ? p.specs.join(" · ") : p.linea].filter(Boolean).join(" · ")}</p>}
         {p.nota && <p><NotaProducto nota={p.nota} /></p>}
         <div className="mt-auto pt-2">
           {p.opciones.length > 1 && <ElegirVersion producto={p} i={i} elegir={j => elegirVersion(p.id, j)} />}

@@ -58,6 +58,9 @@ export const ordenPulgadas = (a: string, b: string) => ORDEN_PULGADAS.indexOf(a)
 /** Idea 29: el producto dice que tiene 5G (en el nombre, las características o alguna versión) */
 export const tiene5G = (p: Producto) => /\b5g\b/.test(norm(`${p.nombre} ${p.specs.join(" ")} ${p.opciones.map(o => o.nombre).join(" ")}`));
 
+/** 20/12/2026: «Teclado mecánico» / «Teclado de membrana» (tarjeta y página del producto) */
+export const textoTeclado = (t: NonNullable<Producto["teclado"]>) => (t === "Mecánico" ? "Teclado mecánico" : "Teclado de membrana");
+
 /** Ordena capacidades de menor a mayor (64 GB, 128 GB, 1 TB) */
 export const enGB = (c: string) => { const [n = "0", u = "GB"] = c.split(" "); return Number(n) * (u === "TB" ? 1024 : 1); };
 
@@ -65,8 +68,8 @@ export const enGB = (c: string) => { const [n = "0", u = "GB"] = c.split(" "); r
    /RocketFix/celulares/?marca=Apple&capacidad=256+GB&orden=menor. Se puede compartir o guardar la búsqueda tal cual.
    Solo se escriben los que no están en su valor de siempre. */
 /** piso y tope: rango de precio que escribe la persona (01/12/2026: «desde tal precio hasta tal precio») */
-export interface FiltrosUrl { cat: string; marca: string; cond: string; q: string; orden: string; piso: number | null; tope: number | null; capacidad: string; ram: string; cpu: string; pantalla: string; red: string }
-export const FILTROS_VACIOS: FiltrosUrl = { cat: "todos", marca: "todas", cond: "todos", q: "", orden: "rel", piso: null, tope: null, capacidad: "", ram: "", cpu: "", pantalla: "", red: "" };
+export interface FiltrosUrl { cat: string; marca: string; cond: string; q: string; orden: string; piso: number | null; tope: number | null; capacidad: string; ram: string; cpu: string; pantalla: string; red: string; teclado: string }
+export const FILTROS_VACIOS: FiltrosUrl = { cat: "todos", marca: "todas", cond: "todos", q: "", orden: "rel", piso: null, tope: null, capacidad: "", ram: "", cpu: "", pantalla: "", red: "", teclado: "" };
 
 /** «$ 1.250.000», «1250000» o «1,2 millones» no: solo dígitos. Vacío o 0 = sin límite */
 export function leerPrecio(texto: string): number | null {
@@ -95,7 +98,7 @@ export function filtrosDeUrl(busqueda: string): Partial<FiltrosUrl> {
   if (q.has("hasta") && Number.isFinite(tope) && tope > 0) r.tope = tope;
   const piso = Number(q.get("desde"));
   if (q.has("desde") && Number.isFinite(piso) && piso > 0) r.piso = piso;
-  for (const k of ["capacidad", "ram", "cpu", "pantalla", "red"] as const) if (q.has(k)) r[k] = texto(k);
+  for (const k of ["capacidad", "ram", "cpu", "pantalla", "red", "teclado"] as const) if (q.has(k)) r[k] = texto(k);
   return r;
 }
 
@@ -108,7 +111,7 @@ export function urlDeFiltros(f: FiltrosUrl): string {
   if (f.orden !== "rel") q.set("orden", f.orden);
   if (f.piso != null) q.set("desde", String(f.piso));
   if (f.tope != null) q.set("hasta", String(f.tope));
-  for (const k of ["capacidad", "ram", "cpu", "pantalla", "red"] as const) if (f[k]) q.set(k, f[k]);
+  for (const k of ["capacidad", "ram", "cpu", "pantalla", "red", "teclado"] as const) if (f[k]) q.set(k, f[k]);
   const s = q.toString();
   return s ? `?${s}` : "";
 }

@@ -3658,7 +3658,8 @@
     "nombre": "",
     "precio": 1100000
    }
-  ]
+  ],
+  "teclado": "Membrana"
  },
  {
   "id": "mmouse",
@@ -13276,7 +13277,8 @@
     "nombre": "",
     "precio": 190000
    }
-  ]
+  ],
+  "teclado": "Membrana"
  },
  {
   "id": "p20266",
@@ -13292,7 +13294,8 @@
     "nombre": "",
     "precio": 310000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20280",
@@ -13318,7 +13321,8 @@
     "precio": 180000
    }
   ],
-  "linea": "1000 mAh"
+  "linea": "1000 mAh",
+  "teclado": "Membrana"
  },
  {
   "id": "p20008",
@@ -13334,7 +13338,8 @@
     "nombre": "",
     "precio": 220000
    }
-  ]
+  ],
+  "teclado": "Membrana"
  },
  {
   "id": "p20160",
@@ -13350,7 +13355,8 @@
     "nombre": "",
     "precio": 410000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20152",
@@ -13366,7 +13372,8 @@
     "nombre": "",
     "precio": 430000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20237",
@@ -13382,7 +13389,8 @@
     "nombre": "",
     "precio": 390000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20277",
@@ -13403,7 +13411,8 @@
     "nombre": "Blanco",
     "precio": 460000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20282",
@@ -13424,7 +13433,8 @@
     "nombre": "Negro",
     "precio": 830000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20226",
@@ -13440,7 +13450,8 @@
     "nombre": "",
     "precio": 970000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20267",
@@ -13456,7 +13467,8 @@
     "nombre": "",
     "precio": 180000
    }
-  ]
+  ],
+  "teclado": "Membrana"
  },
  {
   "id": "p20196",
@@ -13472,7 +13484,8 @@
     "nombre": "",
     "precio": 400000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20256",
@@ -13488,7 +13501,8 @@
     "nombre": "",
     "precio": 520000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20090",
@@ -13504,7 +13518,8 @@
     "nombre": "",
     "precio": 130000
    }
-  ]
+  ],
+  "teclado": "Membrana"
  },
  {
   "id": "p20129",
@@ -13520,7 +13535,8 @@
     "nombre": "",
     "precio": 150000
    }
-  ]
+  ],
+  "teclado": "Membrana"
  },
  {
   "id": "p20103",
@@ -13536,7 +13552,8 @@
     "nombre": "",
     "precio": 150000
    }
-  ]
+  ],
+  "teclado": "Membrana"
  },
  {
   "id": "p20276",
@@ -13553,7 +13570,8 @@
     "precio": 150000
    }
   ],
-  "linea": "4000 mAh"
+  "linea": "4000 mAh",
+  "teclado": "Membrana"
  },
  {
   "id": "p20268",
@@ -13569,7 +13587,8 @@
     "nombre": "",
     "precio": 170000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20084",
@@ -13585,7 +13604,8 @@
     "nombre": "",
     "precio": 180000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20187",
@@ -13601,7 +13621,8 @@
     "nombre": "",
     "precio": 180000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20138",
@@ -13618,7 +13639,8 @@
     "precio": 180000
    }
   ],
-  "linea": "1000 Hz"
+  "linea": "1000 Hz",
+  "teclado": "Mecánico"
  },
  {
   "id": "p20275",
@@ -13634,7 +13656,8 @@
     "nombre": "",
     "precio": 190000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20222",
@@ -13650,7 +13673,8 @@
     "nombre": "",
     "precio": 200000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20186",
@@ -13666,7 +13690,8 @@
     "nombre": "",
     "precio": 200000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20141",
@@ -13682,7 +13707,8 @@
     "nombre": "",
     "precio": 230000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20140",
@@ -13698,7 +13724,8 @@
     "nombre": "",
     "precio": 230000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20143",
@@ -13719,7 +13746,8 @@
     "nombre": "Blanco gris",
     "precio": 230000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20162",
@@ -13736,7 +13764,8 @@
     "precio": 230000
    }
   ],
-  "linea": "1000 Hz"
+  "linea": "1000 Hz",
+  "teclado": "Mecánico"
  },
  {
   "id": "p20086",
@@ -13752,7 +13781,8 @@
     "nombre": "",
     "precio": 230000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20104",
@@ -13768,7 +13798,8 @@
     "nombre": "",
     "precio": 230000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20223",
@@ -13789,7 +13820,8 @@
     "nombre": "Blanco",
     "precio": 280000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20198",
@@ -13805,7 +13837,8 @@
     "nombre": "",
     "precio": 260000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20240",
@@ -13821,7 +13854,8 @@
     "nombre": "",
     "precio": 300000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20248",
@@ -13837,7 +13871,8 @@
     "nombre": "",
     "precio": 300000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20269",
@@ -13853,7 +13888,8 @@
     "nombre": "",
     "precio": 300000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20251",
@@ -13869,7 +13905,8 @@
     "nombre": "",
     "precio": 300000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20244",
@@ -13885,7 +13922,8 @@
     "nombre": "",
     "precio": 320000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20197",
@@ -13901,7 +13939,8 @@
     "nombre": "",
     "precio": 320000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20201",
@@ -13917,7 +13956,8 @@
     "nombre": "",
     "precio": 330000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20217",
@@ -13933,7 +13973,8 @@
     "nombre": "",
     "precio": 340000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20250",
@@ -13949,7 +13990,8 @@
     "nombre": "",
     "precio": 220000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20249",
@@ -13965,7 +14007,8 @@
     "nombre": "",
     "precio": 260000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p19290",
@@ -14545,7 +14588,8 @@
     "nombre": "",
     "precio": 280000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p21095",
@@ -14561,7 +14605,8 @@
     "nombre": "",
     "precio": 210000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p21092",
@@ -14577,7 +14622,8 @@
     "nombre": "",
     "precio": 270000
    }
-  ]
+  ],
+  "teclado": "Membrana"
  },
  {
   "id": "p21105",
@@ -14593,7 +14639,8 @@
     "nombre": "",
     "precio": 410000
    }
-  ]
+  ],
+  "teclado": "Membrana"
  },
  {
   "id": "p45579",
@@ -15056,7 +15103,8 @@
     "nombre": "",
     "precio": 77000
    }
-  ]
+  ],
+  "teclado": "Membrana"
  },
  {
   "id": "p21082",
@@ -15072,7 +15120,8 @@
     "nombre": "",
     "precio": 94000
    }
-  ]
+  ],
+  "teclado": "Membrana"
  },
  {
   "id": "p21008",
@@ -15089,7 +15138,8 @@
     "precio": 100000
    }
   ],
-  "linea": "1000 mAh"
+  "linea": "1000 mAh",
+  "teclado": "Membrana"
  },
  {
   "id": "p21009",
@@ -15106,7 +15156,8 @@
     "precio": 130000
    }
   ],
-  "linea": "1000 mAh"
+  "linea": "1000 mAh",
+  "teclado": "Membrana"
  },
  {
   "id": "p21059",
@@ -15123,7 +15174,8 @@
     "precio": 150000
    }
   ],
-  "linea": "2000 mAh"
+  "linea": "2000 mAh",
+  "teclado": "Membrana"
  },
  {
   "id": "p21050",
@@ -15139,7 +15191,8 @@
     "nombre": "",
     "precio": 180000
    }
-  ]
+  ],
+  "teclado": "Membrana"
  },
  {
   "id": "p21038",
@@ -15155,7 +15208,8 @@
     "nombre": "",
     "precio": 250000
    }
-  ]
+  ],
+  "teclado": "Membrana"
  },
  {
   "id": "p21101",
@@ -15185,7 +15239,8 @@
     "precio": 280000
    }
   ],
-  "linea": "1000 mAh"
+  "linea": "1000 mAh",
+  "teclado": "Membrana"
  },
  {
   "id": "p21088",
@@ -15201,7 +15256,8 @@
     "nombre": "",
     "precio": 210000
    }
-  ]
+  ],
+  "teclado": "Membrana"
  },
  {
   "id": "p21094",
@@ -15217,7 +15273,8 @@
     "nombre": "",
     "precio": 130000
    }
-  ]
+  ],
+  "teclado": "Membrana"
  },
  {
   "id": "p31016",
@@ -15517,7 +15574,8 @@
     "nombre": "",
     "precio": 180000
    }
-  ]
+  ],
+  "teclado": "Membrana"
  },
  {
   "id": "p20220",
@@ -15538,7 +15596,8 @@
     "nombre": "Blanco",
     "precio": 290000
    }
-  ]
+  ],
+  "teclado": "Membrana"
  },
  {
   "id": "p20284",
@@ -15555,7 +15614,8 @@
     "precio": 770000
    }
   ],
-  "linea": "1500 mAh"
+  "linea": "1500 mAh",
+  "teclado": "Mecánico"
  },
  {
   "id": "p20234",
@@ -15571,7 +15631,8 @@
     "nombre": "",
     "precio": 790000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20230",
@@ -15587,7 +15648,8 @@
     "nombre": "",
     "precio": 210000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20285",
@@ -15603,7 +15665,8 @@
     "nombre": "",
     "precio": 330000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20289",
@@ -15619,7 +15682,8 @@
     "nombre": "",
     "precio": 320000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20290",
@@ -15635,7 +15699,8 @@
     "nombre": "",
     "precio": 340000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20286",
@@ -15656,7 +15721,8 @@
     "nombre": "Blanco",
     "precio": 450000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20261",
@@ -15672,7 +15738,8 @@
     "nombre": "",
     "precio": 120000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p20288",
@@ -15688,7 +15755,8 @@
     "nombre": "",
     "precio": 910000
    }
-  ]
+  ],
+  "teclado": "Mecánico"
  },
  {
   "id": "p19246",

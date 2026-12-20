@@ -18,7 +18,7 @@ import { armarDescripcion, useDescripcion, type DescripcionArmada } from "../lib
 import { useVisto } from "../lib/enPantalla";
 import { dinero, lista, recurso, tituloCorto } from "../lib/formato";
 import { explicarEstado, garantiaDe } from "../lib/estados";
-import { tiene5G } from "../lib/filtros";
+import { textoTeclado, tiene5G } from "../lib/filtros";
 import { useDireccion, useMarco } from "../lib/movimiento";
 import { tinteDe } from "../lib/tinte";
 import { volarAlCarrito } from "../lib/vuelo";
@@ -259,6 +259,8 @@ export default function Producto({ id }: { id: string }) {
           )}
           {/* Idea 29: «5G» a la vista cuando el producto lo dice en el nombre o una versión, pero no en las características */}
           {con5G && <p className="mt-2 inline-flex items-center rounded-sm bg-marca-suave px-2 py-1 text-[13px] font-semibold text-marca">Compatible con 5G</p>}
+          {/* 20/12/2026: en teclados y combos, si el teclado es mecánico o de membrana (el detalle va en la ficha) */}
+          {p.teclado && <p className="mt-2 inline-flex items-center rounded-sm bg-marca-suave px-2 py-1 text-[13px] font-semibold text-marca">{textoTeclado(p.teclado)}</p>}
           {p.nota && <NotaProducto nota={p.nota} className="mt-3" />}
           {/* Idea 22: qué quiere decir CPO, Open box o Usado, sin salir del producto */}
           {estadoTexto && (

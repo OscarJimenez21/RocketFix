@@ -22,6 +22,9 @@ export interface Producto {
   /** Línea corta para las tarjetas cuando no hay specs (ej.: 6,9" · 48 MP · 5G). Sale de las cifras de la ficha con
       .trabajo\fichas\lineas-tarjeta.mjs (20/11/2026) */
   linea?: string;
+  /** Teclados y combos (20/12/2026): si el teclado es mecánico o de membrana. Sale en la tarjeta, en el producto y
+      como filtro «Tipo de teclado». Se pone con .trabajo\teclados\tipo-teclado.mjs */
+  teclado?: "Mecánico" | "Membrana";
   /** Siempre hay al menos una versión (scripts/verificar-catalogo.mjs lo comprueba): por eso opciones[0] existe sin tener que jurarlo con «!» */
   opciones: [Opcion, ...Opcion[]];
   estado: EstadoProducto | string;

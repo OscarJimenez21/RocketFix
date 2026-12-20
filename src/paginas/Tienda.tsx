@@ -17,7 +17,7 @@ import type { Producto, TiendaId } from "../types";
 import { hrefDe } from "../lib/rutas";
 
 const PAGINA = 24;
-interface Filtros { cat: string; marca: string; cond: string; q: string; orden: "rel" | "menor" | "mayor" | "nuevos"; limite: number; piso: number | null; tope: number | null; capacidad: string; ram: string; cpu: string; pantalla: string; red: string }
+interface Filtros { cat: string; marca: string; cond: string; q: string; orden: "rel" | "menor" | "mayor" | "nuevos"; limite: number; piso: number | null; tope: number | null; capacidad: string; ram: string; cpu: string; pantalla: string; red: string; teclado: string }
 
 /** 01/12/2026 (usuario): rango de precio que elige la persona, «desde tal precio hasta tal precio». Dos casillas con
     formato de pesos; el filtro se aplica mientras escribe. Vacío = sin límite. Si pone el mínimo por encima del máximo,
@@ -131,7 +131,7 @@ export function Tienda({ vista, tienda }: { vista: string; tienda: TiendaId }) {
   }, [f.marca, f.cat]);
   // Mejora: «Quitar filtros» se ofrece en cuanto hay alguno puesto (antes solo cuando no quedaba ningún producto)
   const conFiltros = f.cat !== inicial.cat || f.marca !== inicial.marca || f.cond !== inicial.cond || f.q.trim() !== "" || conPrecio || f.orden !== inicial.orden ||
-    Boolean(f.capacidad || f.ram || f.cpu || f.pantalla || f.red);
+    Boolean(f.capacidad || f.ram || f.cpu || f.pantalla || f.red || f.teclado);
   // Ideas 4, 6, 7 y 29: filtros que salen de los datos de cada producto (solo los que tienen dos valores o más en la sección)
   const extra = useMemo(() => {
     const deCat = base.filter(p => esCel || f.cat === "todos" || p.categoria === f.cat);
@@ -140,6 +140,8 @@ export function Tienda({ vista, tienda }: { vista: string; tienda: TiendaId }) {
       ram: valoresDe(deCat, p => { const r = ramDe(p); return r && tienda === "pc" ? [`${r} GB`] : []; }, (a, b) => parseInt(a) - parseInt(b)),
       cpu: valoresDe(deCat, p => { const c = procesadorDe(p); return c && tienda === "pc" ? [c] : []; }, (a, b) => a.localeCompare(b, "es", { numeric: true })),
       pantalla: valoresDe(deCat, p => { const n = pulgadasDe(p); return n && (tienda === "tv" || tienda === "pc" || p.categoria === "monitores") ? [rangoPulgadas(n)] : []; }, ordenPulgadas),
+      // 20/12/2026: teclados y combos, mecánico o de membrana
+      teclado: valoresDe(deCat, p => (p.teclado ? [p.teclado] : []), (a, b) => a.localeCompare(b, "es")),
       red: esCel && base.some(tiene5G) ? base.filter(tiene5G).length : 0
     };
   }, [base, esCel, f.cat, tienda]);
@@ -147,7 +149,7 @@ export function Tienda({ vista, tienda }: { vista: string; tienda: TiendaId }) {
   // «Filtros»; a la vista quedan las pastillas, la búsqueda y el orden. Así los productos suben a la primera pantalla.
   // En tableta y computador se ven siempre, como antes. El botón cuenta los filtros puestos que esconde
   const [verFiltros, setVerFiltros] = useState(false);
-  const escondidos = [!esCel && f.marca !== "todas", conPrecio, f.capacidad, f.ram, f.cpu, f.pantalla, f.red].filter(Boolean).length;
+  const escondidos = [!esCel && f.marca !== "todas", conPrecio, f.capacidad, f.ram, f.cpu, f.pantalla, f.red, f.teclado].filter(Boolean).length;
   const elegirVista = (v: Vista) => { setVistaLista(v); try { localStorage.setItem(CLAVE_VISTA, v); } catch { /* sin almacenamiento */ } };
 
   const visibles = useMemo(() => {
@@ -161,7 +163,8 @@ export function Tienda({ vista, tienda }: { vista: string; tienda: TiendaId }) {
       (!f.ram || `${ramDe(p) ?? ""} GB` === f.ram) &&
       (!f.cpu || procesadorDe(p) === f.cpu) &&
       (!f.pantalla || (pulgadasDe(p) != null && rangoPulgadas(pulgadasDe(p) ?? 0) === f.pantalla)) &&
-      (!f.red || tiene5G(p)));
+      (!f.red || tiene5G(p)) &&
+      (!f.teclado || p.teclado === f.teclado));
     if (f.orden === "rel" && !esCel) vis = [...vis].sort((a, b) => (ORDEN_CAT[a.categoria ?? ""] ?? 999) - (ORDEN_CAT[b.categoria ?? ""] ?? 999));
     if (f.orden === "menor") vis = [...vis].sort((a, b) => desde(a) - desde(b));
     if (f.orden === "mayor") vis = [...vis].sort((a, b) => desde(b) - desde(a));
@@ -260,13 +263,13 @@ export function Tienda({ vista, tienda }: { vista: string; tienda: TiendaId }) {
         </div>
 
         {/* Ideas 4, 6, 7 y 29: capacidad, RAM, procesador, pantalla y 5G (solo los que aplican en esta sección) */}
-        {(extra.capacidad.length > 0 || extra.ram.length > 0 || extra.cpu.length > 0 || extra.pantalla.length > 0 || extra.red > 0) && (
+        {(extra.capacidad.length > 0 || extra.ram.length > 0 || extra.cpu.length > 0 || extra.pantalla.length > 0 || extra.teclado.length > 0 || extra.red > 0) && (
           <div role="group" aria-label="Más filtros" className={`mt-3 flex flex-wrap items-center gap-3 border-b border-linea pb-4${verFiltros ? "" : " max-sm:hidden"}`}>
-            {([["capacidad", "Capacidad", extra.capacidad], ["ram", "Memoria RAM", extra.ram], ["cpu", "Procesador", extra.cpu], ["pantalla", "Pantalla", extra.pantalla]] as const).map(([k, rotulo, valores]) =>
+            {([["capacidad", "Capacidad", extra.capacidad], ["ram", "Memoria RAM", extra.ram], ["cpu", "Procesador", extra.cpu], ["pantalla", "Pantalla", extra.pantalla], ["teclado", "Tipo de teclado", extra.teclado]] as const).map(([k, rotulo, valores]) =>
               valores.length > 0 && (
                 <label key={k} className="flex items-center gap-2 text-sm text-tinta-2">{rotulo}
                   <select value={f[k]} onChange={e => poner({ [k]: e.target.value })} className="campo h-10 w-auto py-0 text-sm">
-                    <option value="">Todas</option>
+                    <option value="">{k === "teclado" ? "Todos" : "Todas"}</option>
                     {valores.map(([v, n]) => <option key={v} value={v}>{v} ({n})</option>)}
                   </select>
                 </label>
