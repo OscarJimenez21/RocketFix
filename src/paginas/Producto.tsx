@@ -6,7 +6,7 @@ import { IconoCaracteristica, LoPrincipal, tipoDe } from "../components/Destacad
 import { FilaProductos } from "../components/FilaProductos";
 import { FotoProducto } from "../components/FotoProducto";
 import { Galeria } from "../components/Galeria";
-import { IconoCamion, IconoCheck, IconoCompartir, IconoMoto, IconoTarjeta, IconoWhatsApp } from "../components/Iconos";
+import { IconoCamion, IconoCheck, IconoCompartir, IconoEscudo, IconoMoto, IconoTarjeta, IconoWhatsApp } from "../components/Iconos";
 import { Comparador, EnvioGratis, FichaTecnica, Recientes } from "../components/ProductoExtras";
 import { EsencialProducto, FichaInteractiva, NavProducto } from "../components/FichaPro";
 import { ExperienciaProducto } from "../components/Experiencia";
@@ -17,7 +17,7 @@ import { complementosDe } from "../lib/complementos";
 import { armarDescripcion, useDescripcion, type DescripcionArmada } from "../lib/descripcion";
 import { useVisto } from "../lib/enPantalla";
 import { dinero, lista, recurso, tituloCorto } from "../lib/formato";
-import { explicarEstado, garantiaDe } from "../lib/estados";
+import { PLAZOS, explicarEstado, garantiaDe } from "../lib/estados";
 import { textoTeclado, tiene5G } from "../lib/filtros";
 import { useDireccion, useMarco } from "../lib/movimiento";
 import { tinteDe } from "../lib/tinte";
@@ -149,6 +149,26 @@ function Caja({ d, arriba = false }: { d: DescripcionArmada; arriba?: boolean })
   );
 }
 
+/** 22/12/2026: debajo del precio, lo que el cliente pregunta antes de comprar (garantía, estado y pago), en una fila corta.
+    Solo textos que la página ya tiene: los plazos de la política de garantía y la explicación de cada estado */
+function Confianza({ estado }: { estado: string }) {
+  const plazo = estado === "CPO" ? PLAZOS.cpo : estado === "Usado" || estado === "Open box" ? PLAZOS.usados : PLAZOS.nuevos;
+  const items = [
+    { icono: <IconoEscudo className="h-4 w-4" />, texto: `Garantía de ${plazo}`, href: hrefDe("garantia") },
+    ...(estado === "Nuevo" ? [{ icono: <IconoCheck className="h-4 w-4" />, texto: "Nuevo, en su caja original", href: undefined }] : []),
+    { icono: <IconoTarjeta className="h-4 w-4" />, texto: "Pago seguro con Bold", href: undefined }
+  ];
+  return (
+    <ul aria-label="Lo que incluye tu compra" className="mt-3 flex flex-wrap gap-x-4 gap-y-1.5 text-[13px] font-semibold text-tinta-2">
+      {items.map(x => (
+        <li key={x.texto} className="inline-flex items-center gap-1.5">
+          <span aria-hidden="true" className="shrink-0 text-marca">{x.icono}</span>
+          {x.href ? <a href={x.href} className="underline decoration-linea-fuerte underline-offset-2 hover:decoration-current">{x.texto}</a> : x.texto}
+        </li>
+      ))}
+    </ul>
+  );
+}
 function Precio({ valor }: { valor: number }) {
   const dir = useDireccion(valor);
   const clase = !activa(20) || !dir ? "motion-safe:animate-entrar" : dir > 0 ? "precio-sube" : "precio-baja";
@@ -294,6 +314,7 @@ export default function Producto({ id }: { id: string }) {
             <div className="tarjeta mt-6 p-5">
               {/* Al cambiar de versión, el precio nuevo entra rodando (la clave lo vuelve a montar) */}
               <Precio valor={o.precio} />
+              <Confianza estado={p.estado} />
               <p className="mt-2 text-[13px] text-tinta-3">Precio en pesos colombianos. Pagas en línea con Bold, o envías tu pedido y te contactamos para el pago.</p>
               <EnvioGratis precio={o.precio} />
               {/* En tableta la columna es angosta: un botón por renglón (en dos columnas «Agregar al carrito» se partía) */}

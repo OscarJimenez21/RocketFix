@@ -2095,7 +2095,11 @@
  "p19083": [
   "fotos/galeria/p19083-2.jpg",
   "fotos/galeria/p19083-3.jpg",
-  "fotos/galeria/p19083-4.jpg"
+  "fotos/galeria/p19083-4.jpg",
+  "fotos/galeria/p19083-m4.jpg",
+  "fotos/galeria/p19083-m5.jpg",
+  "fotos/galeria/p19083-m6.jpg",
+  "fotos/galeria/p19083-m7.jpg"
  ],
  "p19095": [
   "fotos/galeria/p19095-2.jpg",
@@ -2361,7 +2365,8 @@
  "p19301": [
   "fotos/galeria/p19301-of1.jpg",
   "fotos/galeria/p19301-of2.jpg",
-  "fotos/galeria/p19301-of3.jpg"
+  "fotos/galeria/p19301-of3.jpg",
+  "fotos/galeria/p19301-m4.jpg"
  ],
  "p19302": [
   "fotos/galeria/p19302-a1.jpg",
@@ -5920,7 +5925,9 @@
  ],
  "p16605": [
   "fotos/galeria/p16605-w1.jpg",
-  "fotos/galeria/p16605-w2.jpg"
+  "fotos/galeria/p16605-w2.jpg",
+  "fotos/galeria/p16605-m3.jpg",
+  "fotos/galeria/p16605-m4.jpg"
  ],
  "p21094": [
   "fotos/galeria/p21094-w1.jpg",
@@ -6080,7 +6087,9 @@
  "msicyborgc13we093": [
   "fotos/galeria/msicyborgc13we093-z1.jpg",
   "fotos/galeria/msicyborgc13we093-z2.jpg",
-  "fotos/galeria/msicyborgc13we093-z3.jpg"
+  "fotos/galeria/msicyborgc13we093-z3.jpg",
+  "fotos/galeria/msicyborgc13we093-m4.jpg",
+  "fotos/galeria/msicyborgc13we093-m5.jpg"
  ],
  "acanv15a31r5aq": [
   "fotos/galeria/acanv15a31r5aq-z1.jpg",
@@ -6121,6 +6130,11 @@
  ],
  "lnb210": [
   "fotos/galeria/lnb210-z1.jpg",
-  "fotos/galeria/lnb210-z2.jpg"
+  "fotos/galeria/lnb210-z2.jpg",
+  "fotos/galeria/lnb210-m3.jpg",
+  "fotos/galeria/lnb210-m4.jpg"
+ ],
+ "p13226": [
+  "fotos/galeria/p13226-m1.jpg"
  ]
 }

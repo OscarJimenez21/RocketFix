@@ -1,5 +1,6 @@
 {
  "p51287": {
+  "resumen": "PC armado con Intel Core i5 12400, 16 GB DDR4, SSD NVMe de 512 GB, board B760M con Wi-Fi y fuente de 600 W. Incluye monitor ASUS de 27\" IPS FHD a 146 Hz, teclado y mouse.",
   "ficha": [
    [
     "Procesador",
@@ -104,6 +105,7 @@
   ]
  },
  "p51265": {
+  "resumen": "PC armado con AMD Ryzen 5 9600X, 16 GB DDR5, SSD NVMe de 512 GB, board B650EM-A y fuente de 750 W en caja Cougar FV150. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
   "ficha": [
    [
     "Procesador",
@@ -216,6 +218,7 @@
   ]
  },
  "p51286": {
+  "resumen": "PC armado con Intel Core i7 14700, 16 GB DDR4, SSD NVMe de 512 GB, board B760M con Wi-Fi y fuente de 600 W. Incluye monitor ASUS de 27\" IPS FHD a 146 Hz, teclado y mouse.",
   "ficha": [
    [
     "Procesador",
@@ -288,6 +291,7 @@
   ]
  },
  "p51285": {
+  "resumen": "PC armado con Intel Core i7 14700, 16 GB DDR5, SSD NVMe de 512 GB, board B760GP con Wi-Fi y fuente de 750 W en caja Cougar Airface Pure. Incluye monitor Gigabyte de 24\" a 144 Hz, teclado y mouse.",
   "ficha": [
    [
     "Procesador",
@@ -392,6 +396,7 @@
   ]
  },
  "p52264": {
+  "resumen": "Portátil Lenovo V14 G4 AMN con AMD Ryzen 5 7520U de 4 núcleos, 16 GB DDR5, SSD NVMe de 512 GB y pantalla antirreflectante de 14\" Full HD.",
   "ficha": [
    [
     "Procesador",
@@ -758,6 +763,7 @@
   ]
  },
  "p52395": {
+  "resumen": "Portátil Lenovo IdeaPad Slim 3 en color azul con AMD Ryzen 5 7520U, 16 GB DDR5, SSD NVMe de 512 GB y pantalla de 15,6\".",
   "ficha": [
    [
     "Procesador",
@@ -846,6 +852,7 @@
   ]
  },
  "p52399": {
+  "resumen": "Portátil gamer ASUS TUF Gaming A16 con AMD Ryzen 9 8940HX, tarjeta gráfica RTX 5060 de 8 GB, 16 GB DDR5, SSD NVMe de 512 GB y pantalla de 16\" WUXGA.",
   "ficha": [
    [
     "Procesador",
@@ -935,6 +942,7 @@
   ]
  },
  "p52400": {
+  "resumen": "Portátil ASUS ROG Zephyrus Duo 16 con Intel Core Ultra 386H, gráfica RTX 5090 de 24 GB, 64 GB DDR5, SSD NVMe de 2 TB, pantalla OLED 3K de 16\" y Windows 11 Home.",
   "ficha": [
    [
     "Procesador",
@@ -1015,6 +1023,7 @@
   ]
  },
  "p52339": {
+  "resumen": "Portátil MSI Thin 15 con Intel Core i7 13620H, gráfica RTX 3050 de 4 GB, 16 GB DDR4, SSD NVMe de 512 GB y pantalla de 15,6\" Full HD. Incluye morral.",
   "ficha": [
    [
     "Procesador",
@@ -1092,6 +1101,7 @@
   ]
  },
  "p52393": {
+  "resumen": "Portátil gamer MSI Cyborg 15 con Intel Core i7 13620H, gráfica RTX 5060 de 8 GB, 16 GB DDR5, SSD NVMe de 512 GB y pantalla de 15,6\" Full HD. Incluye morral.",
   "ficha": [
    [
     "Procesador",
@@ -7677,6 +7687,35 @@
       "Total de bytes escritos (TBW), equivalente a 65 GB por día"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "CT500BX500SSD1"
+     ],
+     [
+      "Formato",
+      "2,5\""
+     ],
+     [
+      "Interfaz",
+      "SATA III"
+     ],
+     [
+      "Memoria",
+      "3D NAND"
+     ],
+     [
+      "Grosor",
+      "7 mm"
+     ],
+     [
+      "Temperatura de funcionamiento",
+      "0 °C – 70 °C"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -7728,6 +7767,35 @@
      [
       "Más",
       "Controlador SATA 3 más reciente\nSATA 3 de 2,5′ compatible con versiones anteriores de SATA 2\nCompatibilidad con información de salud S.M.A.R.T.\nComando TRIM compatible\nPuede requerir conductor"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "P220S512G25"
+     ],
+     [
+      "Formato",
+      "2,5\""
+     ],
+     [
+      "Interfaz",
+      "SATA"
+     ],
+     [
+      "Lectura",
+      "Hasta 550 MB/s"
+     ],
+     [
+      "Escritura",
+      "Hasta 500 MB/s"
+     ],
+     [
+      "Resistencia",
+      "240 TBW"
      ]
     ]
    ]
@@ -14452,6 +14520,31 @@
       "0.2 g"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "MS100"
+     ],
+     [
+      "Lectura",
+      "Hasta 100 MB/s"
+     ],
+     [
+      "Escritura",
+      "Hasta 30 MB/s"
+     ],
+     [
+      "Clase",
+      "Clase 10, UHS-I U3"
+     ],
+     [
+      "Video",
+      "Hasta 4K"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -19768,6 +19861,19 @@
       "2 m"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Transductores",
+      "50 mm"
+     ],
+     [
+      "Formato",
+      "Over-ear"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -19830,6 +19936,23 @@
      [
       "Largo del cable",
       "2 m"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "H260-RGB"
+     ],
+     [
+      "Transductores",
+      "50 mm"
+     ],
+     [
+      "Formato",
+      "Over-ear"
      ]
     ]
    ]
@@ -20361,6 +20484,39 @@
      [
       "Patrón",
       "Omnidireccional"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "H510-RGB"
+     ],
+     [
+      "Sonido",
+      "7.1 virtual"
+     ],
+     [
+      "Transductores",
+      "53 mm"
+     ],
+     [
+      "Micrófono",
+      "Sí, flexible"
+     ],
+     [
+      "Iluminación",
+      "RGB"
+     ],
+     [
+      "Largo del cable",
+      "2 m"
+     ],
+     [
+      "Controles",
+      "Volumen, silenciar e iluminación"
      ]
     ]
    ]
@@ -21306,6 +21462,39 @@
      [
       "Peso",
       "932 g ± 20 g"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "K512"
+     ],
+     [
+      "Tipo",
+      "Membrana"
+     ],
+     [
+      "Tamaño",
+      "Completo, con teclado numérico"
+     ],
+     [
+      "Idioma",
+      "Español latinoamericano"
+     ],
+     [
+      "Iluminación",
+      "7 colores"
+     ],
+     [
+      "Anti-ghosting",
+      "Sí"
+     ],
+     [
+      "Cable",
+      "1,8 m"
      ]
     ]
    ]
@@ -22281,6 +22470,47 @@
      [
       "Características",
       "Diseño compacto/portátil de 60+N teclas\nInterruptor duradero con una vida útil de 50 millones de clics\nTapa de tecla extraíble e interruptor mecánico\nN-Key rollover\nRetroiluminación RGB"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "K632-RGB"
+     ],
+     [
+      "Switches",
+      "Redragon Red (mecánicos)"
+     ],
+     [
+      "Hot-swap",
+      "Sí"
+     ],
+     [
+      "Distribución",
+      "QWERTY en inglés"
+     ],
+     [
+      "Conexión",
+      "USB-C"
+     ],
+     [
+      "Cable",
+      "1,5 m, removible"
+     ],
+     [
+      "Anti-ghosting",
+      "Sí"
+     ],
+     [
+      "Medidas",
+      "29,6 × 17,3 × 2,6 cm"
+     ],
+     [
+      "Peso",
+      "419 g"
      ]
     ]
    ]
@@ -24662,6 +24892,15 @@
       "220 x 150 x 228 mm"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Parlantes",
+      "3 (sistema 2.1)"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -24872,6 +25111,39 @@
      [
       "Peso",
       "640 ± 15 g"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "GS570"
+     ],
+     [
+      "Potencia",
+      "3 W RMS"
+     ],
+     [
+      "Canales",
+      "2.0 estéreo"
+     ],
+     [
+      "Respuesta de frecuencia",
+      "150 Hz – 20 kHz"
+     ],
+     [
+      "Conexión",
+      "Bluetooth y 3,5 mm"
+     ],
+     [
+      "Alimentación",
+      "USB (5 V)"
+     ],
+     [
+      "Iluminación",
+      "LED RGB"
      ]
     ]
    ]
@@ -28526,6 +28798,43 @@
       "Clip universal para monitores, pantallas LCD o laptops."
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Resolución de video",
+      "1280 × 720 (HD)"
+     ],
+     [
+      "Foto",
+      "3 MP"
+     ],
+     [
+      "Ángulo de visión",
+      "55°"
+     ],
+     [
+      "Micrófono",
+      "Sí, con reducción de ruido"
+     ],
+     [
+      "Conexión",
+      "USB-A 2.0"
+     ],
+     [
+      "Cable",
+      "1,5 m"
+     ],
+     [
+      "Peso",
+      "75 g"
+     ],
+     [
+      "Compatible con",
+      "Windows, macOS, Chrome OS y Android"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -28683,6 +28992,51 @@
      [
       "Más",
       "Clip universal acoplable a tripié, para monitores, pantallas LCD o laptops"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Resolución de video",
+      "1920 × 1080 (Full HD)"
+     ],
+     [
+      "Foto",
+      "3 MP"
+     ],
+     [
+      "Enfoque",
+      "Automático"
+     ],
+     [
+      "Ángulo de visión",
+      "78°"
+     ],
+     [
+      "Micrófono",
+      "Sí, con cancelación de ruido"
+     ],
+     [
+      "Conexión",
+      "USB-A 2.0"
+     ],
+     [
+      "Cable",
+      "1,5 m"
+     ],
+     [
+      "Accesorios incluidos",
+      "Trípode y clip de montaje"
+     ],
+     [
+      "Peso",
+      "162 g"
+     ],
+     [
+      "Compatible con",
+      "Windows, macOS y Chrome OS"
      ]
     ]
    ]
@@ -41997,6 +42351,35 @@
       "Ventiladores y filtro de polvo"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "AX1000"
+     ],
+     [
+      "Formato",
+      "Torre media"
+     ],
+     [
+      "Material",
+      "Acero y plástico"
+     ],
+     [
+      "Boards compatibles",
+      "ATX, Micro-ATX y Mini-ITX"
+     ],
+     [
+      "Ventiladores",
+      "Hasta 6"
+     ],
+     [
+      "Filtro de polvo",
+      "Incluido"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -46332,6 +46715,31 @@
       "PS-1006B"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Largo del cable",
+      "3 m"
+     ],
+     [
+      "Voltaje",
+      "110 V"
+     ],
+     [
+      "Corriente máxima",
+      "15 A"
+     ],
+     [
+      "Potencia",
+      "1.680 W"
+     ],
+     [
+      "Protección",
+      "Contra sobrecarga y ruido eléctrico"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -48997,6 +49405,39 @@
       "Omnidireccional"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "H510-RGB blanco"
+     ],
+     [
+      "Sonido",
+      "7.1 virtual"
+     ],
+     [
+      "Transductores",
+      "53 mm"
+     ],
+     [
+      "Micrófono",
+      "Sí"
+     ],
+     [
+      "Conexión",
+      "USB"
+     ],
+     [
+      "Largo del cable",
+      "2 m"
+     ],
+     [
+      "Iluminación",
+      "LED"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -49880,6 +50321,31 @@
       "USB 2.0"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "K585RGB"
+     ],
+     [
+      "Formato",
+      "Teclado de una mano"
+     ],
+     [
+      "Iluminación",
+      "RGB"
+     ],
+     [
+      "Anti-ghosting",
+      "Sí"
+     ],
+     [
+      "Cable",
+      "Removible"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -49929,6 +50395,47 @@
      [
       "Software",
       "Compatible con el software de Redragon"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "K630W"
+     ],
+     [
+      "Color",
+      "Blanco"
+     ],
+     [
+      "Hot-swap",
+      "Sí"
+     ],
+     [
+      "Tamaño",
+      "60%"
+     ],
+     [
+      "Frecuencia de sondeo",
+      "1.000 Hz"
+     ],
+     [
+      "Anti-ghosting",
+      "Sí"
+     ],
+     [
+      "Cable",
+      "1,8 m, removible"
+     ],
+     [
+      "Medidas",
+      "29,17 × 10,17 × 3,6 cm"
+     ],
+     [
+      "Peso",
+      "570 g"
      ]
     ]
    ]
@@ -50600,6 +51107,27 @@
      [
       "Peso",
       "380 g"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "K632-RGB-PRO"
+     ],
+     [
+      "Switches",
+      "Redragon Red (mecánicos)"
+     ],
+     [
+      "Distribución",
+      "QWERTY en inglés"
+     ],
+     [
+      "Anti-ghosting",
+      "Sí"
      ]
     ]
    ]
@@ -97708,6 +98236,7 @@
   ]
  },
  "xrn15pp": {
+  "resumen": "Redmi Note 15 Pro+ con pantalla 1,5K de hasta 120 Hz y 3.200 nits, procesador Snapdragon 7s Gen 4 de 4 nm, 12 GB de RAM y cámara principal de 200 MP con estabilización óptica.",
   "ficha": [
    [
     "Seguridad",
@@ -97916,6 +98445,7 @@
   ]
  },
  "mg56": {
+  "resumen": "Moto G56 con pantalla Full HD+ de 6,7 pulgadas a 120 Hz con HDR10+, chip MediaTek Dimensity 7060, cámara principal Sony Lytia 600 de 50 MP y batería de 5200 mAh.",
   "ficha": [
    [
     "Seguridad",
@@ -98358,6 +98888,7 @@
   ]
  },
  "oa6k": {
+  "resumen": "Oppo A6K con procesador Snapdragon de ocho núcleos, Android 15, cámara principal de 50 MP, batería de 6.100 mAh y desbloqueo con huella lateral o reconocimiento facial.",
   "ficha": [
    [
     "Seguridad",
@@ -98479,6 +99010,7 @@
   ]
  },
  "igt50pro": {
+  "resumen": "Infinix GT 50 Pro con pantalla de 6,78 pulgadas, procesador MediaTek Dimensity 8400 Ultimate, red 5G, doble SIM, huella en la pantalla y resistencia IP64 al agua y al polvo.",
   "ficha": [
    [
     "Seguridad",
@@ -98630,6 +99162,7 @@
   ]
  },
  "inote60u": {
+  "resumen": "Infinix Note 60 Ultra edición Pininfarina con pantalla 1,5K de hasta 144 Hz, procesador Dimensity 8400 Ultimate de 4 nm, 512 GB UFS 4.0 y cámara principal de 200 MP con estabilización óptica.",
   "ficha": [
    [
     "Seguridad",
@@ -98838,6 +99371,7 @@
   ]
  },
  "kblackz1": {
+  "resumen": "Kalley Black Z1 con 256 GB de almacenamiento ampliable hasta 512 GB, 4 GB de RAM, procesador Unisoc de ocho núcleos y Android 16.",
   "ficha": [
    [
     "Seguridad",
@@ -99021,6 +99555,7 @@
   ]
  },
  "kblack3": {
+  "resumen": "Kalley Black 3 con 512 GB de almacenamiento, 8 GB de RAM, procesador MediaTek de ocho núcleos a 2,2 GHz y Android 14.",
   "ficha": [
    [
     "Seguridad",
@@ -99212,6 +99747,7 @@
   ]
  },
  "ularmorx13": {
+  "resumen": "Ulefone Armor X13, celular resistente con pantalla HD+ de 6,52 pulgadas, batería de 6.320 mAh, cámara principal de 50 MP y desbloqueo con huella lateral o reconocimiento facial.",
   "ficha": [
    [
     "Seguridad",
@@ -99358,6 +99894,7 @@
   ]
  },
  "ularmorx12p": {
+  "resumen": "Ulefone Armor X12 Pro, celular resistente y compacto con pantalla de 5,45 pulgadas, procesador de ocho núcleos, 64 GB de almacenamiento y reconocimiento facial.",
   "ficha": [
    [
     "Seguridad",
@@ -108846,6 +109383,7 @@
   ]
  },
  "kblacke2": {
+  "resumen": "Kalley Black E2 con pantalla de 6,5 pulgadas, procesador UNISOC de 1,6 GHz, cámara principal dual, 128 GB de almacenamiento y 4 GB de RAM.",
   "ficha": [
    [
     "Seguridad",
@@ -109501,6 +110039,33 @@
    4,
    5,
    6
+  ],
+  "secciones": [
+   [
+    "Más detalles",
+    [
+     [
+      "Sistema operativo",
+      "Android"
+     ],
+     [
+      "Procesador",
+      "Unisoc T8300 de 2,2 GHz"
+     ],
+     [
+      "SIM",
+      "Dual SIM"
+     ],
+     [
+      "Memoria",
+      "128 GB y 8 GB de RAM"
+     ],
+     [
+      "Red",
+      "5G"
+     ]
+    ]
+   ]
   ]
  },
  "jblgo5": {
@@ -113294,6 +113859,7 @@
   ]
  },
  "p51301": {
+  "resumen": "PC armado con AMD Ryzen 7 5700G, 16 GB DDR4, SSD NVMe de 500 GB, board B550M con Wi-Fi y fuente de 650 W en caja ASUS A32 Plus. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
   "secciones": [
    [
     "Características",
@@ -113335,6 +113901,7 @@
   ]
  },
  "p51299": {
+  "resumen": "PC armado con AMD Ryzen 5 8500G, 16 GB DDR5, SSD NVMe de 500 GB, board B840M con Wi-Fi y fuente de 650 W en caja ASUS A32 Plus. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
   "secciones": [
    [
     "Características",
@@ -113376,6 +113943,7 @@
   ]
  },
  "p51300": {
+  "resumen": "PC armado con AMD Ryzen 5 8600G, 16 GB DDR5, SSD NVMe de 500 GB, board B650EM con Wi-Fi y fuente de 650 W en caja ASUS A32 Plus. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
   "secciones": [
    [
     "Características",
@@ -113417,6 +113985,7 @@
   ]
  },
  "p51298": {
+  "resumen": "PC armado con AMD Ryzen 7 8700G, 16 GB DDR5, SSD NVMe de 500 GB, board B840M con Wi-Fi y fuente de 750 W en caja ASUS A32 Plus. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
   "secciones": [
    [
     "Características",
@@ -113458,6 +114027,7 @@
   ]
  },
  "p51297": {
+  "resumen": "PC armado con AMD Ryzen 5 9600X, 16 GB DDR5, SSD NVMe de 500 GB, board B840M con Wi-Fi y fuente de 650 W en caja ASUS A32 Plus. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
   "secciones": [
    [
     "Características",
@@ -113499,6 +114069,7 @@
   ]
  },
  "p2110": {
+  "resumen": "Procesador AMD Ryzen 5 5500 para socket AM4, con arquitectura Zen 3, 6 núcleos y 12 hilos, hasta 4,2 GHz. No tiene gráficos integrados: necesita tarjeta de video.",
   "secciones": [
    [
     "Características",
@@ -113669,6 +114240,7 @@
   ]
  },
  "p1137": {
+  "resumen": "Procesador Intel Core Ultra 7 265KF con 20 núcleos (8 de rendimiento y 12 de eficiencia), hasta 5,5 GHz y 30 MB de caché Intel Smart Cache. No trae gráficos integrados.",
   "secciones": [
    [
     "Características",
@@ -113868,6 +114440,7 @@
   ]
  },
  "p33373": {
+  "resumen": "Board ASUS Prime B860M-A para procesadores Intel Core Ultra (serie 2) en socket LGA1851, con dos DisplayPort, HDMI, ranuras M.2 y red Realtek de 2,5 Gb.",
   "secciones": [
    [
     "CPU",
@@ -114011,6 +114584,7 @@
   ]
  },
  "p33370": {
+  "resumen": "Board ASUS ROG Strix B860-A Gaming WiFi para Intel Core Ultra (serie 2) en socket LGA1851, con red Intel de 2,5 Gb, USB4 de 20 Gbps y ranuras M.2 PCIe.",
   "secciones": [
    [
     "CPU",
@@ -114176,6 +114750,7 @@
   ]
  },
  "p5427": {
+  "resumen": "Memoria RAM Patriot Viper Elite 5 RGB de 16 GB DDR5 en color blanco, formato U-DIMM para PC de escritorio, con iluminación RGB.",
   "secciones": [
    [
     "Características",
@@ -114229,6 +114804,7 @@
   ]
  },
  "p5482": {
+  "resumen": "Memoria RAM Patriot Viper Venom de 16 GB DDR5 a 6000 MHz, con chips seleccionados para overclocking, perfiles probados a mano y PMIC desbloqueado.",
   "secciones": [
    [
     "Características",
@@ -114298,6 +114874,7 @@
   ]
  },
  "p5437": {
+  "resumen": "Memoria RAM Patriot Viper Elite 5 RGB de 16 GB DDR5 a 6000 MHz en color blanco, formato U-DIMM para PC de escritorio, con iluminación RGB.",
   "secciones": [
    [
     "Características",
@@ -114351,6 +114928,7 @@
   ]
  },
  "p5439": {
+  "resumen": "Memoria RAM Patriot Viper Elite 5 RGB de 32 GB DDR5 a 5600 MHz en color blanco (un módulo), compatible con Intel XMP 3.0 y con ECC integrado en el chip.",
   "secciones": [
    [
     "Características",
@@ -114400,6 +114978,7 @@
   ]
  },
  "p5438": {
+  "resumen": "Memoria RAM Patriot Viper Elite 5 RGB de 32 GB DDR5 a 6000 MHz en color blanco, formato U-DIMM para PC de escritorio, con iluminación RGB.",
   "secciones": [
    [
     "Características",
@@ -114449,6 +115028,7 @@
   ]
  },
  "p7011": {
+  "resumen": "Disco duro Western Digital Purple de 1 TB, 3,5\" SATA, hecho para grabación continua 24/7 en sistemas de videovigilancia de hasta 64 cámaras.",
   "secciones": [
    [
     "Características",
@@ -114490,6 +115070,7 @@
   ]
  },
  "p7077": {
+  "resumen": "Disco duro Western Digital Purple de 4 TB, SATA con tecnología CMR y 256 MB de caché, hecho para grabación continua 24/7 en videovigilancia.",
   "secciones": [
    [
     "Características",
@@ -114560,6 +115141,7 @@
   ]
  },
  "p16643": {
+  "resumen": "Caja ASUS A31 Plus con vidrio templado y 4 ventiladores ARGB, compatible con boards BTF, Mini-ITX, Micro-ATX y ATX, y puerto frontal USB-C.",
   "secciones": [
    [
     "Características",
@@ -114653,6 +115235,7 @@
   ]
  },
  "p11129": {
+  "resumen": "Refrigeración líquida Cougar Poseidon Elite ARGB 240 en negro, con placa fría de cobre y bomba a 2700 RPM.",
   "secciones": [
    [
     "Bloque de agua y bomba",
@@ -114748,6 +115331,7 @@
   ]
  },
  "p3763": {
+  "resumen": "Tarjeta gráfica MSI GeForce RTX 5060 Ti Shadow 2X OC Plus de 16 GB, con 4608 núcleos CUDA y boost de 2602 MHz.",
   "secciones": [
    [
     "Características",
@@ -114817,6 +115401,7 @@
   ]
  },
  "p18034": {
+  "resumen": "UPS interactiva Unitec UN-i 2500 de 2000 VA / 1200 W con pantalla LED, para proteger tus equipos de cortes y variaciones de voltaje.",
   "secciones": [
    [
     "Características",
@@ -114878,6 +115463,7 @@
   ]
  },
  "p18039": {
+  "resumen": "UPS ultra interactiva Wattana ST-U-1200 de 1200 VA / 600 W con 6 tomas NEMA 5-15R, para proteger tus equipos de cortes de luz.",
   "secciones": [
    [
     "Características",
@@ -114919,6 +115505,7 @@
   ]
  },
  "p18035": {
+  "resumen": "UPS ultra interactiva Wattana ST-U-2200 de 2200 VA / 1100 W con dos baterías de 12 V / 9 Ah y 5 a 7 minutos de autonomía.",
   "secciones": [
    [
     "Características",
@@ -114988,6 +115575,7 @@
   ]
  },
  "p46007": {
+  "resumen": "Pad mouse Logitech G440 de 340 × 280 mm y 3 mm de grosor.",
   "secciones": [
    [
     "Características",
@@ -115009,10 +115597,28 @@
       "229 g, aproximadamente"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Medidas",
+      "34 × 28 cm"
+     ],
+     [
+      "Grosor",
+      "3 mm"
+     ],
+     [
+      "Base",
+      "Antideslizante"
+     ]
+    ]
    ]
   ]
  },
  "p46105": {
+  "resumen": "Pad mouse Redragon Kunlun P006A extendido de 880 × 420 mm y 4 mm de grosor, superficie speed, base de caucho antideslizante y bordes cosidos.",
   "secciones": [
    [
     "Características",
@@ -115042,6 +115648,7 @@
   ]
  },
  "p45569": {
+  "resumen": "Control MSI Force GC300 inalámbrico negro, con conexión de 2,4 GHz, Bluetooth o cable USB-C y batería de hasta 20 horas.",
   "secciones": [
    [
     "Características",
@@ -115083,10 +115690,28 @@
       "Dongle USB inalámbrico de 2,4 GHz\nCable USB-C a USB-A de 2 metros"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Conexión",
+      "Inalámbrica, Bluetooth y cable USB-C de 2 m"
+     ],
+     [
+      "Vibración",
+      "Sí"
+     ],
+     [
+      "Compatible con",
+      "Windows 10 o superior y Android 8 o superior"
+     ]
+    ]
    ]
   ]
  },
  "p45515": {
+  "resumen": "Control Redragon Juno G818 para PC, PS3 y PS4, con conexión por cable o Bluetooth.",
   "secciones": [
    [
     "Características",
@@ -115144,6 +115769,7 @@
   ]
  },
  "p21088": {
+  "resumen": "Combo Logitech MK470 inalámbrico en rosa: teclado de perfil bajo con teclas tipo tijera y mouse.",
   "secciones": [
    [
     "Dimensiones del mouse",
@@ -115227,6 +115853,7 @@
   ]
  },
  "p31168": {
+  "resumen": "Diadema Astro A10 Gen 2 gris para PC, Mac, PS5, Xbox y celular, con transductores de 32 mm, micrófono unidireccional de 6 mm y conector de 3,5 mm.",
   "secciones": [
    [
     "Características",
@@ -115284,6 +115911,7 @@
   ]
  },
  "p20234": {
+  "resumen": "Teclado mecánico Logitech G915 X Lightspeed TKL inalámbrico con RGB, perfil bajo de 22 mm de alto y 810 g de peso.",
   "secciones": [
    [
     "Características",
@@ -115361,6 +115989,7 @@
   ]
  },
  "p20230": {
+  "resumen": "Teclado mecánico Redragon Ziggs K669 RGB con switches Red lineales de 45 g, formato compacto de 94 teclas y teclas multimedia con FN.",
   "secciones": [
    [
     "Características",
@@ -115422,6 +116051,7 @@
   ]
  },
  "p19083": {
+  "resumen": "Mouse gamer Redragon Griffin M607 RGB con 7 botones programables, switches Omron y hasta 7200 DPI.",
   "secciones": [
    [
     "Características",
@@ -115479,6 +116109,7 @@
   ]
  },
  "p19095": {
+  "resumen": "Mouse gamer Redragon Impact M908 con 18 botones programables, sensor Pixart 3327, switches Omron e iluminación RGB.",
   "secciones": [
    [
     "Características",
@@ -115544,6 +116175,7 @@
   ]
  },
  "p19304": {
+  "resumen": "Mouse gamer Redragon King Ultra M999 inalámbrico con sensor de hasta 45.000 DPI, triple conexión (2.4 GHz, Bluetooth 5.1 y USB-C) y base de carga.",
   "secciones": [
    [
     "Características",
@@ -115601,6 +116233,7 @@
   ]
  },
  "p19278": {
+  "resumen": "Mouse vertical ergonómico Logitech Lift en blanco, con 6 botones silenciosos, hasta 4000 DPI y conexión Bluetooth o receptor Logi Bolt.",
   "secciones": [
    [
     "Características clave",
@@ -115655,6 +116288,7 @@
   ]
  },
  "p19163": {
+  "resumen": "Mouse ergonómico inalámbrico Trust Verro de 115 g.",
   "secciones": [
    [
     "General",
@@ -115878,6 +116512,7 @@
   ]
  },
  "p19233": {
+  "resumen": "Mouse vertical inalámbrico Trust Verto en blanco, con diseño ergonómico y DPI ajustable.",
   "secciones": [
    [
     "General",
@@ -116093,6 +116728,7 @@
   ]
  },
  "p61124": {
+  "resumen": "Silla gamer Cougar Armor Elite negra, soporta hasta 120 kg.",
   "secciones": [
    [
     "Características",
@@ -116114,6 +116750,7 @@
   ]
  },
  "p61181": {
+  "resumen": "Silla gamer XPG Nexus con respaldo de 83 × 51 cm y altura del asiento ajustable entre 48,5 y 54,5 cm.",
   "secciones": [
    [
     "Características",
@@ -116191,6 +116828,7 @@
   ]
  },
  "p61205": {
+  "resumen": "Sofá gamer Cougar Ranger Elite en cuero PVC con bolsillo lateral, soporta hasta 135 kg.",
   "secciones": [
    [
     "Características",
@@ -116220,6 +116858,7 @@
   ]
  },
  "p1121": {
+  "resumen": "Procesador Intel Core i9 14900KF de 14.ª generación con 24 núcleos (8 de rendimiento), memoria hasta 192 GB y DMI 4.0. La versión KF no trae gráficos integrados.",
   "secciones": [
    [
     "Características",
@@ -116255,6 +116894,7 @@
   ]
  },
  "p34217": {
+  "resumen": "Board ASUS TUF Gaming B550M-Plus WiFi II para Ryzen serie 5000 en socket AM4, con Wi-Fi 6, red Realtek de 2,5 Gb, PCIe 4.0 M.2 y hasta 128 GB de RAM DDR4.",
   "secciones": [
    [
     "Características",
@@ -116500,6 +117140,7 @@
   ]
  },
  "p34327": {
+  "resumen": "Board ASUS Prime B850M-A WiFi para socket AM5 (Ryzen 9000, 8000 y 7000), con 4 ranuras DDR5 hasta 256 GB, PCIe 5.0 x16, dos DisplayPort 1.4 y HDMI 2.1.",
   "secciones": [
    [
     "Procesador y Chipset",
@@ -116741,6 +117382,7 @@
   ]
  },
  "p34328": {
+  "resumen": "Board ASUS TUF Gaming B850-E WiFi para socket AM5 (Ryzen 9000, 8000 y 7000), con 4 ranuras DDR5 hasta 256 GB, PCIe 5.0 x16, DisplayPort 1.4 y HDMI 2.1.",
   "secciones": [
    [
     "Procesador y Chipset",
@@ -116983,6 +117625,7 @@
   ]
  },
  "p34282": {
+  "resumen": "Board ASUS Prime X870-P WiFi para socket AM5 (Ryzen 9000), con PCIe 5.0 x16, dos puertos USB4 de 40 Gbps con salida de video y HDMI.",
   "secciones": [
    [
     "CPU",
@@ -117190,6 +117833,7 @@
   ]
  },
  "p34280": {
+  "resumen": "Board ASUS ROG Strix X870E-E Gaming WiFi para socket AM5 (Ryzen 9000), con PCIe 5.0 x16, dos puertos USB4 de 40 Gbps, red de 5 Gb y varias ranuras M.2.",
   "secciones": [
    [
     "CPU",
@@ -117350,6 +117994,7 @@
   ]
  },
  "p34340": {
+  "resumen": "Board Gigabyte X870 Aorus Elite WiFi 7 para socket AM5 (Ryzen 9000), con Wi-Fi 7 MediaTek, soporte de memoria DDR5 hasta 8200 MHz (OC), USB4 y audio Realtek ALC1220.",
   "secciones": [
    [
     "AMD Socket AM5, soporte para",
@@ -117487,6 +118132,7 @@
   ]
  },
  "p34325": {
+  "resumen": "Board MSI PRO X870-P WiFi para socket AM5 (Ryzen 9000, 8000 y 7000), con 4 ranuras DDR5 hasta 256 GB, PCIe 5.0 x16, HDMI 2.1 y USB4 Type-C con DisplayPort.",
   "secciones": [
    [
     "Chipset y Procesador",
@@ -117625,6 +118271,7 @@
   ]
  },
  "p33399": {
+  "resumen": "Board ASUS TUF B860-Plus WiFi para Intel Core Ultra (serie 2) en socket LGA1851, con 4 ranuras DDR5 hasta 256 GB, PCIe 5.0 x16 y tres ranuras M.2, la primera PCIe 5.0.",
   "secciones": [
    [
     "Procesador y Chipset",
@@ -117847,6 +118494,7 @@
   ]
  },
  "p13226": {
+  "resumen": "SSD Kingston NV3 de 4 TB en formato M.2 2280, interfaz NVMe PCIe 4.0 x4 y velocidades de hasta 6.000 MB/s de lectura y 5.000 MB/s de escritura.",
   "secciones": [
    [
     "Características",
@@ -117904,6 +118552,7 @@
   ]
  },
  "p13231": {
+  "resumen": "SSD Corsair MP700 Pro de 2 TB en formato M.2 2280, PCIe Gen 5.0 x4 con disipador negro y escritura secuencial de hasta 11.800 MB/s.",
   "secciones": [
    [
     "Características",
@@ -118017,6 +118666,7 @@
   ]
  },
  "p7039": {
+  "resumen": "Disco duro Western Digital Purple de 2 TB, 3,5\" SATA, hecho para grabación continua 24/7 en sistemas de videovigilancia de hasta 64 cámaras.",
   "secciones": [
    [
     "Características",
@@ -118058,6 +118708,7 @@
   ]
  },
  "p14267": {
+  "resumen": "Fuente de poder ASUS ROG Thor de 1200 W con certificación 80 Plus Platinum, estándar ATX 3.1, PFC activo y protecciones OPP, OVP, UVP, SCP, OCP y OTP.",
   "secciones": [
    [
     "Características",
@@ -118165,6 +118816,7 @@
   ]
  },
  "p14257": {
+  "resumen": "Fuente de poder ASUS ROG Thor de 1600 W con certificación 80 Plus Titanium, estándar ATX 3.1, PFC activo y protecciones completas contra sobrecargas.",
   "secciones": [
    [
     "Características",
@@ -118282,6 +118934,7 @@
   ]
  },
  "p14203": {
+  "resumen": "Fuente de poder Cougar Atlas de 750 W con certificación 80 Plus Bronze, con 8 conectores SATA y 4 PCI-E.",
   "secciones": [
    [
     "Conectores",
@@ -118311,6 +118964,7 @@
   ]
  },
  "p11192": {
+  "resumen": "Refrigeración líquida ASUS ROG Ryuo IV SLC 360 ARGB con radiador de 360 mm, placa de cobre y 3 ventiladores ROG de 120 mm.",
   "secciones": [
    [
     "Bloque de agua",
@@ -118431,6 +119085,7 @@
   ]
  },
  "p3759": {
+  "resumen": "Tarjeta gráfica ASUS Prime GeForce RTX 5060 OC de 8 GB GDDR7, con 3840 núcleos CUDA y PCI Express 5.0.",
   "secciones": [
    [
     "Procesamiento gráfico",
@@ -118553,6 +119208,7 @@
   ]
  },
  "p3746": {
+  "resumen": "Tarjeta gráfica ASUS Dual GeForce RTX 5060 Ti OC de 8 GB GDDR7, con 4608 núcleos CUDA, hasta 2632 MHz en modo OC y PCI Express 5.0.",
   "secciones": [
    [
     "Motor Gráfico",
@@ -118662,6 +119318,7 @@
   ]
  },
  "p3720": {
+  "resumen": "Tarjeta gráfica MSI GeForce RTX 5070 Ventus 2X OC de 12 GB, con boost de 2542 MHz, tres DisplayPort 2.1b y un HDMI 2.1b.",
   "secciones": [
    [
     "Relojes centrales",
@@ -118688,6 +119345,7 @@
   ]
  },
  "p3728": {
+  "resumen": "Tarjeta gráfica ASUS Dual GeForce RTX 5060 Ti OC de 16 GB GDDR7, con hasta 2632 MHz en modo OC y PCI Express 5.0.",
   "secciones": [
    [
     "Características",
@@ -118785,6 +119443,7 @@
   ]
  },
  "p15340": {
+  "resumen": "Monitor gamer ASUS ROG Strix de 26,5\" con panel WOLED QHD (2560 × 1440) a 240 Hz y brillo HDR de hasta 1.300 nits.",
   "secciones": [
    [
     "Pantalla",
@@ -118974,6 +119633,7 @@
   ]
  },
  "p46111": {
+  "resumen": "Pad mouse XPG Frontline XL III de 900 × 400 × 3 mm, en microfibra suave con base de goma antideslizante.",
   "secciones": [
    [
     "Características",
@@ -119023,6 +119683,7 @@
   ]
  },
  "p61196": {
+  "resumen": "Sofá gamer Cougar Ranger Elite Navy Blue en terciopelo transpirable, reclinable en tres posiciones (95°, 135° y 160°) y con reposapiés plegable.",
   "secciones": [
    [
     "Características",
@@ -119092,6 +119753,7 @@
   ]
  },
  "p9059": {
+  "resumen": "SSD externo Kingston XS1000 de 1 TB con USB 3.2 Gen 2×2 y hasta 1.000 MB/s de lectura y escritura, de solo 28,9 g.",
   "secciones": [
    [
     "Características",
@@ -119410,6 +120072,71 @@
       "Doble SIM"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Sistema operativo",
+      "ThreadX"
+     ],
+     [
+      "Procesador",
+      "Unisoc T127 de 1 GHz"
+     ],
+     [
+      "Pantalla",
+      "LCD de 2,4\" (240 × 320 px)"
+     ],
+     [
+      "Duración en espera",
+      "Hasta 280 h"
+     ],
+     [
+      "Tiempo de conversación",
+      "Hasta 40 h"
+     ],
+     [
+      "Batería removible",
+      "Sí"
+     ],
+     [
+      "Peso",
+      "180 g"
+     ],
+     [
+      "Medidas",
+      "14,1 × 6,39 × 2,8 cm"
+     ],
+     [
+      "Memoria interna",
+      "128 MB, ampliable con micro SD hasta 128 GB"
+     ],
+     [
+      "Red",
+      "4G/LTE"
+     ],
+     [
+      "Conector de carga",
+      "USB-C"
+     ],
+     [
+      "Jack de 3,5 mm",
+      "Sí"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Radio",
+      "Sí"
+     ],
+     [
+      "Cámara trasera",
+      "0,3 MP"
+     ]
+    ]
    ]
   ]
  },
@@ -119432,10 +120159,96 @@
   ]
  },
  "p19160": {
-  "resumen": "El sistema inalámbrico de 2,4 GHz del Storm Pro es de tan alta velocidad que virtualmente anula la latencia y proporciona una respuesta instantánea, absolutamente fiable. Además, incluye un cable extraíble de Paracord ultra liviano, el material óptimo para el juego cableado. En el juego competitivo, el sensor importa y mucho."
+  "resumen": "El sistema inalámbrico de 2,4 GHz del Storm Pro es de tan alta velocidad que virtualmente anula la latencia y proporciona una respuesta instantánea, absolutamente fiable. Además, incluye un cable extraíble de Paracord ultra liviano, el material óptimo para el juego cableado. En el juego competitivo, el sensor importa y mucho.",
+  "secciones": [
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "M808-KS"
+     ],
+     [
+      "Sensor",
+      "Óptico PixArt PAW3335"
+     ],
+     [
+      "Resolución",
+      "Hasta 16.000 DPI"
+     ],
+     [
+      "Medidas",
+      "12,7 × 6,6 × 4 cm"
+     ],
+     [
+      "Peso",
+      "96,5 g"
+     ],
+     [
+      "Botones",
+      "8"
+     ],
+     [
+      "Orientación",
+      "Diestro"
+     ],
+     [
+      "Conexión",
+      "Inalámbrica"
+     ],
+     [
+      "Iluminación",
+      "Sí"
+     ]
+    ]
+   ]
+  ]
  },
  "p31292": {
-  "resumen": "Obtenga la mejor experiencia auditiva en juegos y música con los HS65 SURROUND con SoundID de Sonarworks. Integrado en el software CORSAIR iCUE, SoundID personaliza fácilmente el perfil de audio de los auriculares para juegos con el fin de adaptarse a sus preferencias auditivas únicas."
+  "resumen": "Obtenga la mejor experiencia auditiva en juegos y música con los HS65 SURROUND con SoundID de Sonarworks. Integrado en el software CORSAIR iCUE, SoundID personaliza fácilmente el perfil de audio de los auriculares para juegos con el fin de adaptarse a sus preferencias auditivas únicas.",
+  "secciones": [
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "CA-9011270-NA"
+     ],
+     [
+      "Largo del cable",
+      "1,8 m"
+     ],
+     [
+      "Accesorios incluidos",
+      "Adaptador USB"
+     ],
+     [
+      "Controles",
+      "Volumen, llamadas y silenciar"
+     ],
+     [
+      "Conector",
+      "3,5 mm"
+     ],
+     [
+      "Micrófono",
+      "Sí, flexible"
+     ],
+     [
+      "Transductores",
+      "50 mm"
+     ],
+     [
+      "Respuesta de frecuencia",
+      "20 Hz – 20 kHz"
+     ],
+     [
+      "Sensibilidad",
+      "114 dB"
+     ]
+    ]
+   ]
+  ]
  },
  "p52410": {
   "resumen": "Portátil gamer MSI Thin A15 con Ryzen 7 7735HS, 16 GB de RAM DDR5, SSD de 512 GB y tarjeta de video RTX 3050 de 4 GB. Incluye morral.",
@@ -119795,6 +120608,23 @@
       "30,11 dB"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Velocidad",
+      "Hasta 2.070 RPM"
+     ],
+     [
+      "Flujo de aire",
+      "62,6 CFM"
+     ],
+     [
+      "Pasta térmica",
+      "Incluida"
+     ]
+    ]
    ]
   ]
  },
@@ -119985,6 +120815,51 @@
      [
       "Tiempo de respuesta",
       "0,5 ms"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "MAG 346CQDF E20"
+     ],
+     [
+      "Relación de aspecto",
+      "21:9"
+     ],
+     [
+      "Brillo",
+      "300 cd/m²"
+     ],
+     [
+      "Contraste",
+      "4000:1"
+     ],
+     [
+      "Ángulo de visión",
+      "178° / 178°"
+     ],
+     [
+      "Gama de color",
+      "120% sRGB"
+     ],
+     [
+      "Sincronización",
+      "AMD FreeSync Premium"
+     ],
+     [
+      "Conexiones",
+      "DisplayPort y HDMI"
+     ],
+     [
+      "Montaje VESA",
+      "Sí"
+     ],
+     [
+      "Medidas con base",
+      "80,8 × 45,8 × 26,6 cm"
      ]
     ]
    ]
@@ -120230,6 +121105,7 @@
   "resumen": "PC armado con AMD Ryzen 7 8700F, tarjeta de video RTX 3050 de 6 GB y monitor ASUS de 24\" a 146 Hz. Trae teclado y mouse."
  },
  "p5382": {
+  "resumen": "Memoria RAM Kingston Fury Beast de 16 GB DDR4 a 3200 MHz con latencia CL18 y 1,35 V, para PC de escritorio.",
   "secciones": [
    [
     "Características",
@@ -120263,6 +121139,7 @@
   ]
  },
  "p14247": {
+  "resumen": "Fuente de poder Corsair RM850e de 850 W, 80 Plus Gold y totalmente modular, con modo de cero revoluciones, 7 conectores SATA y 3 PCIe.",
   "secciones": [
    [
     "Características",
@@ -120332,6 +121209,7 @@
   ]
  },
  "p14246": {
+  "resumen": "Fuente de poder Corsair RM1000e de 1000 W, 80 Plus Gold y modular, compatible con PCIe 5.1, con 7 conectores SATA y 4 PCIe.",
   "secciones": [
    [
     "Conectores",
@@ -120393,6 +121271,7 @@
   ]
  },
  "p16493": {
+  "resumen": "Caja Antec Torque BE Explosive en aluminio con vidrio templado, torre media compatible con boards E-ATX, ATX, Micro-ATX e ITX, y puerto frontal USB-C.",
   "secciones": [
    [
     "Especificación de la caja",
@@ -120490,6 +121369,7 @@
   ]
  },
  "p16585": {
+  "resumen": "Caja Corsair 3500X Mid-Tower en acero con vidrio templado y 3 ventiladores RS120R ARGB.",
   "secciones": [
    [
     "Dimensiones y diseño",
@@ -120622,6 +121502,7 @@
   ]
  },
  "p16583": {
+  "resumen": "Caja Corsair 4500X RS-R Frame Mid-Tower con vidrio templado y 3 ventiladores RS120R ARGB, compatible con boards hasta E-ATX.",
   "secciones": [
    [
     "Características",
@@ -120735,6 +121616,7 @@
   ]
  },
  "p16594": {
+  "resumen": "Caja Corsair Frame 5000D RS Mid-Tower con vidrio templado y 4 ventiladores RS140 ARGB, compatible con boards hasta E-ATX y montaje vertical de tarjeta gráfica.",
   "secciones": [
    [
     "Formato y compatibilidad",
@@ -120923,6 +121805,7 @@
   ]
  },
  "p16605": {
+  "resumen": "Caja Corsair Air 5400 Mid-Tower con vidrio templado y 3 ventiladores RS120R ARGB, compatible con boards hasta E-ATX.",
   "secciones": [
    [
     "Formato y compatibilidad",
@@ -121116,6 +121999,7 @@
   ]
  },
  "p10113": {
+  "resumen": "Disipador Arctic Freezer 36-S A-RGB en blanco, compatible con Intel LGA1851 y LGA1700 y AMD AM5 y AM4, con 4 tubos de calor de cobre y ventilador P12 Pro A-RGB.",
   "secciones": [
    [
     "Compatibilidad",
@@ -121169,6 +122053,7 @@
   ]
  },
  "p10098": {
+  "resumen": "Disipador Arctic Freezer 36 ARGB en blanco, compatible con Intel LGA1851 y LGA1700 y AMD AM5 y AM4, con 4 tubos de calor de cobre y pasta MX-6 incluida.",
   "secciones": [
    [
     "Compatibilidad",
@@ -121269,6 +122154,7 @@
   ]
  },
  "p11193": {
+  "resumen": "Refrigeración líquida Antec Skeleton 360 ARGB en blanco, con ventiladores de 120 mm de hasta 2000 RPM y 72 CFM.",
   "secciones": [
    [
     "Ventiladores",
@@ -121377,6 +122263,7 @@
   ]
  },
  "p21094": {
+  "resumen": "Combo Logitech MK250 inalámbrico de teclado de membrana y mouse, con Bluetooth Low Energy y alcance de 10 m.",
   "secciones": [
    [
     "Teclado",
@@ -121503,6 +122390,7 @@
   ]
  },
  "p31324": {
+  "resumen": "Diadema Corsair Void V2 inalámbrica en blanco, con receptor USB, compatible con PC, Mac, PS4/PS5 y celular.",
   "secciones": [
    [
     "General",
@@ -121607,6 +122495,7 @@
   ]
  },
  "p31253": {
+  "resumen": "Diadema Logitech G PRO X 2 Lightspeed en blanco, con transductores de grafeno de 50 mm, conexión inalámbrica Lightspeed y Bluetooth.",
   "secciones": [
    [
     "Dimensiones",
@@ -121719,6 +122608,7 @@
   ]
  },
  "p19125": {
+  "resumen": "Mouse gamer inalámbrico Logitech G305 con sensor HERO de 200 a 12.000 DPI y 99 g de peso.",
   "secciones": [
    [
     "Características",
@@ -121776,6 +122666,7 @@
   ]
  },
  "p61158": {
+  "resumen": "Sofá gamer Cougar Ranger One gris en tela de imitación lino transpirable, con tres posiciones (95°, 135° y 160°) y bolsillo lateral.",
   "secciones": [
    [
     "Características",
@@ -121814,6 +122705,7 @@
   ]
  },
  "p9001": {
+  "resumen": "Disco duro externo Toshiba Canvio Basics de 1 TB, 2,5\" con USB 3.0, alimentado por el mismo cable USB.",
   "secciones": [
    [
     "Características",
@@ -121863,6 +122755,7 @@
   ]
  },
  "p9025": {
+  "resumen": "Disco duro externo Toshiba Canvio Basics de 4 TB, 2,5\" con USB 3.0, alimentado por el mismo cable USB.",
   "secciones": [
    [
     "Características",
@@ -121912,6 +122805,7 @@
   ]
  },
  "p16328": {
+  "resumen": "Caja Corsair 7000D Airflow negra con panel lateral de vidrio templado y 3 ventiladores incluidos.",
   "secciones": [
    [
     "Características",
@@ -123058,6 +123952,35 @@
       "RGB"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "920-014182"
+     ],
+     [
+      "Tamaño",
+      "75%"
+     ],
+     [
+      "Tecnología",
+      "Mecánico"
+     ],
+     [
+      "Cable",
+      "1,8 m, removible"
+     ],
+     [
+      "Medidas",
+      "33 × 14 × 4 cm"
+     ],
+     [
+      "Peso",
+      "740 g"
+     ]
+    ]
    ]
   ]
  },
@@ -123124,6 +124047,43 @@
      [
       "Peso máximo",
       "136 kg"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "SL201"
+     ],
+     [
+      "Tapizado",
+      "Cuero sintético"
+     ],
+     [
+      "Relleno",
+      "Espuma"
+     ],
+     [
+      "Respaldo",
+      "70 cm de alto, reclinable"
+     ],
+     [
+      "Altura máxima",
+      "134 cm"
+     ],
+     [
+      "Apoyacabezas",
+      "Sí"
+     ],
+     [
+      "Peso de la silla",
+      "22,4 kg"
+     ],
+     [
+      "Requiere armado",
+      "Sí"
      ]
     ]
    ]
@@ -125799,6 +126759,43 @@
       "Negro"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Idioma",
+      "Español"
+     ],
+     [
+      "Distribución",
+      "QWERTY"
+     ],
+     [
+      "Peso del teclado",
+      "320 g"
+     ],
+     [
+      "Alcance del mouse",
+      "10 m"
+     ],
+     [
+      "Peso del mouse",
+      "112 g"
+     ],
+     [
+      "Botones del mouse",
+      "3"
+     ],
+     [
+      "Sensor del mouse",
+      "Óptico"
+     ],
+     [
+      "Pilas",
+      "Incluidas"
+     ]
+    ]
    ]
   ]
  },
@@ -125995,6 +126992,31 @@
       "4X40T84059"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "B210"
+     ],
+     [
+      "Portátil",
+      "Hasta 15,6\""
+     ],
+     [
+      "Material",
+      "Poliéster"
+     ],
+     [
+      "Bolsillos",
+      "2"
+     ],
+     [
+      "Peso",
+      "548 g"
+     ]
+    ]
    ]
   ]
  },
@@ -126029,6 +127051,141 @@
      [
       "Color",
       "Negro"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p19248": {
+  "secciones": [
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "M916-PRO-4K"
+     ],
+     [
+      "Sensor",
+      "Óptico Pixart PAW3395"
+     ],
+     [
+      "Resolución",
+      "Hasta 26.000 DPI"
+     ],
+     [
+      "Peso",
+      "49 g"
+     ],
+     [
+      "Botones",
+      "7"
+     ],
+     [
+      "Orientación",
+      "Diestro"
+     ],
+     [
+      "Conexión",
+      "Inalámbrica 2.4 GHz, Bluetooth y cable"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p20285": {
+  "secciones": [
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "K686-RGB-PRO"
+     ],
+     [
+      "Color",
+      "Blanco y azul"
+     ],
+     [
+      "Idioma",
+      "Español latinoamericano"
+     ],
+     [
+      "Switches",
+      "Redragon Red (mecánicos)"
+     ],
+     [
+      "Hot-swap",
+      "Sí"
+     ],
+     [
+      "Tamaño",
+      "65%"
+     ],
+     [
+      "Conexión",
+      "USB-C, Bluetooth y receptor 2.4 GHz"
+     ],
+     [
+      "Frecuencia de sondeo",
+      "1.000 Hz"
+     ],
+     [
+      "Iluminación",
+      "RGB"
+     ],
+     [
+      "Largo del cable",
+      "1,5 m, removible"
+     ],
+     [
+      "Accesorios incluidos",
+      "Cable USB-C, receptor USB 2.4 GHz, extractor de switches y teclas, 4 switches de repuesto y manual"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p19250": {
+  "secciones": [
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "M916-PRO-1K"
+     ],
+     [
+      "Sensor",
+      "Óptico Pixart PAW3395"
+     ],
+     [
+      "Resolución",
+      "Hasta 26.000 DPI"
+     ],
+     [
+      "Medidas",
+      "12,08 × 6,43 × 3,79 cm"
+     ],
+     [
+      "Peso",
+      "50 g"
+     ],
+     [
+      "Botones",
+      "5"
+     ],
+     [
+      "Orientación",
+      "Ambidiestro"
+     ],
+     [
+      "Conexión",
+      "Inalámbrica 2.4 GHz, Bluetooth y cable"
+     ],
+     [
+      "Frecuencia de sondeo",
+      "1.000 Hz"
      ]
     ]
    ]
