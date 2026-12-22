@@ -4276,7 +4276,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2150000
+    "precio": 2550000
    }
   ]
  },
@@ -4319,7 +4319,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2000000
+    "precio": 2200000
    }
   ]
  },
@@ -4345,28 +4345,6 @@
   ]
  },
  {
-  "id": "acag1571p57kn",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "Acer",
-  "nombre": "Portátil Acer Aspire Go 15 AG15-71P-57KN",
-  "imagen": "fotos/acag1571p57kn.jpg",
-  "specs": [
-   "Core i5 13420H",
-   "8GB DDR5",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD",
-   "Color Mist Green"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2050000
-   }
-  ]
- },
- {
   "id": "acal1653p56s5",
   "tienda": "pc",
   "categoria": "portatiles",
@@ -4384,7 +4362,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2150000
+    "precio": 2500000
    }
   ]
  },
@@ -4406,7 +4384,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2150000
+    "precio": 2200000
    }
   ]
  },
@@ -4494,7 +4472,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3000000
+    "precio": 2800000
    }
   ]
  },
@@ -4516,95 +4494,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1500000
-   }
-  ]
- },
- {
-  "id": "asx1504vabq4375",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "ASUS",
-  "nombre": "Portátil ASUS X1504VA-BQ4375",
-  "imagen": "fotos/asx1504vabq4375.jpg",
-  "specs": [
-   "Core i3 1315U",
-   "8GB DDR4",
-   "SSD 1TB",
-   "Pantalla 15,6\" FHD",
-   "Color Cool Silver"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1800000
-   }
-  ]
- },
- {
-  "id": "ase1504fabq2334",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "ASUS",
-  "nombre": "Portátil ASUS E1504FA-BQ2334",
-  "imagen": "fotos/ase1504fabq2334.jpg",
-  "specs": [
-   "Ryzen 5 7520U",
-   "16GB LPDDR5",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD",
-   "Color Cool Silver"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2250000
-   }
-  ]
- },
- {
-  "id": "asx1504vabq3836",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "ASUS",
-  "nombre": "Portátil ASUS X1504VA-BQ3836",
-  "imagen": "fotos/asx1504vabq3836.jpg",
-  "specs": [
-   "Core i5 1334U",
-   "16GB DDR4",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD",
-   "Color Cool Silver"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2350000
-   }
-  ]
- },
- {
-  "id": "asm1605naqmb101",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "ASUS",
-  "nombre": "Portátil ASUS M1605NAQ-MB101",
-  "imagen": "fotos/asm1605naqmb101.jpg",
-  "specs": [
-   "Ryzen 7 170",
-   "16GB DDR5",
-   "SSD 512GB",
-   "Pantalla 16\" WUXGA",
-   "Color Indie Black"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2600000
+    "precio": 1700000
    }
   ]
  },
@@ -4643,29 +4533,6 @@
    "SSD 512GB",
    "Pantalla 14\" FHD",
    "Color Grey"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2750000
-   }
-  ]
- },
- {
-  "id": "asf1605vaab74",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "ASUS",
-  "nombre": "Portátil ASUS F1605VA-AB74",
-  "imagen": "fotos/asf1605vaab74.jpg",
-  "specs": [
-   "Core i7 1355U",
-   "16GB",
-   "SSD 1TB",
-   "Pantalla 16\"",
-   "Windows 11",
-   "Color Indie Black"
   ],
   "estado": "Nuevo",
   "opciones": [
@@ -4716,7 +4583,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2850000
+    "precio": 2700000
    }
   ]
  },
@@ -4739,28 +4606,6 @@
    {
     "nombre": "",
     "precio": 3100000
-   }
-  ]
- },
- {
-  "id": "asm1607kamb123",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "ASUS",
-  "nombre": "Portátil ASUS M1607KA-MB123",
-  "imagen": "fotos/asm1607kamb123.jpg",
-  "specs": [
-   "Ryzen AI 7 350",
-   "16GB DDR5",
-   "SSD 512GB",
-   "Pantalla 16\" WUXGA",
-   "Color Quiet Blue"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3200000
    }
   ]
  },
@@ -4805,52 +4650,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 5300000
-   }
-  ]
- },
- {
-  "id": "asum3406gaql121",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "ASUS",
-  "nombre": "Portátil ASUS Zenbook UM3406GA-QL121",
-  "imagen": "fotos/asum3406gaql121.jpg",
-  "specs": [
-   "Ryzen AI 7 445",
-   "16GB LPDDR5X",
-   "SSD 1TB",
-   "Pantalla 14\" OLED WUXGA",
-   "Color Jade Black"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 5300000
-   }
-  ]
- },
- {
-  "id": "asux3407qaqd288w",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "ASUS",
-  "nombre": "Portátil ASUS Zenbook UX3407QA-QD288W",
-  "imagen": "fotos/asux3407qaqd288w.jpg",
-  "specs": [
-   "Snapdragon X X1-26-100",
-   "32GB LPDDR5X",
-   "SSD 1TB",
-   "Pantalla 14\" OLED WUXGA",
-   "Windows 11",
-   "Color Beige"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 5950000
+    "precio": 5150000
    }
   ]
  },
@@ -4895,7 +4695,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1350000
+    "precio": 1500000
    }
   ]
  },
@@ -4917,29 +4717,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1400000
-   }
-  ]
- },
- {
-  "id": "hp245g10r3",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "HP",
-  "nombre": "Portátil HP 245 G10 Ryzen 3 7330U",
-  "imagen": "fotos/hp245g10r3.jpg",
-  "specs": [
-   "Ryzen 3 7330U",
-   "8GB DDR4",
-   "SSD 512GB",
-   "Pantalla 14\" HD",
-   "Color Negro"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1600000
+    "precio": 1450000
    }
   ]
  },
@@ -4961,73 +4739,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1600000
-   }
-  ]
- },
- {
-  "id": "hp15fc0232la",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "HP",
-  "nombre": "Portátil HP 15-FC0232LA",
-  "imagen": "fotos/hp15fc0232la.jpg",
-  "specs": [
-   "Ryzen 3 7320U",
-   "8GB LPDDR5",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD",
-   "Color Azul claro de luna"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
     "precio": 1650000
-   }
-  ]
- },
- {
-  "id": "hp255g10r3",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "HP",
-  "nombre": "Portátil HP 255 G10",
-  "imagen": "fotos/hp255g10r3.jpg",
-  "specs": [
-   "Ryzen 3 7320U",
-   "16GB DDR4",
-   "SSD 512GB",
-   "Pantalla 15,6\" HD",
-   "Color Negro"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1700000
-   }
-  ]
- },
- {
-  "id": "hp15fd0242la",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "HP",
-  "nombre": "Portátil HP 15-FD0242LA",
-  "imagen": "fotos/hp15fd0242la.jpg",
-  "specs": [
-   "Core 3 100U",
-   "16GB DDR5",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD",
-   "Color Dorado cálido"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1750000
    }
   ]
  },
@@ -5049,28 +4761,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1850000
-   }
-  ]
- },
- {
-  "id": "hp240g10i5",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "HP",
-  "nombre": "Portátil HP 240 G10",
-  "imagen": "fotos/hp240g10i5.jpg",
-  "specs": [
-   "Core i5 1334U",
-   "8GB DDR4",
-   "SSD 512GB",
-   "Pantalla 14\" HD"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1950000
+    "precio": 1900000
    }
   ]
  },
@@ -5097,28 +4788,6 @@
   ]
  },
  {
-  "id": "hp15fd1252la",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "HP",
-  "nombre": "Portátil HP 15-FD1252LA",
-  "imagen": "fotos/hp15fd1252la.jpg",
-  "specs": [
-   "Core Ultra 5 125H",
-   "8GB DDR5",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD",
-   "Color Silver"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2100000
-   }
-  ]
- },
- {
   "id": "hp15fc0256la",
   "tienda": "pc",
   "categoria": "portatiles",
@@ -5136,7 +4805,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2100000
+    "precio": 2200000
    }
   ]
  },
@@ -5158,29 +4827,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2150000
-   }
-  ]
- },
- {
-  "id": "hp15fd0260la",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "HP",
-  "nombre": "Portátil HP 15-FD0260LA",
-  "imagen": "fotos/hp15fd0260la.jpg",
-  "specs": [
-   "Core i5 1334U",
-   "16GB DDR4",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD",
-   "Color Dorado cálido"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2350000
+    "precio": 2200000
    }
   ]
  },
@@ -5202,7 +4849,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2500000
+    "precio": 2550000
    }
   ]
  },
@@ -5224,7 +4871,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2500000
+    "precio": 2600000
    }
   ]
  },
@@ -5246,7 +4893,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2550000
+    "precio": 2600000
    }
   ]
  },
@@ -5263,28 +4910,6 @@
    "SSD 512GB",
    "Pantalla 15,6\" FHD",
    "Color Plateado ceniza oscuro"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2650000
-   }
-  ]
- },
- {
-  "id": "hp15fd0276la",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "HP",
-  "nombre": "Portátil HP 15-FD0276LA",
-  "imagen": "fotos/hp15fd0276la.jpg",
-  "specs": [
-   "Core i7 1355U",
-   "16GB DDR4",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD",
-   "Color Natural Silver"
   ],
   "estado": "Nuevo",
   "opciones": [
@@ -5311,29 +4936,161 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3250000
+    "precio": 3500000
    }
   ]
  },
  {
-  "id": "lnslim315iru8",
+  "id": "lnv14g4abp",
   "tienda": "pc",
   "categoria": "portatiles",
   "marca": "Lenovo",
-  "nombre": "Portátil Lenovo IdeaPad Slim 3 15IRU8",
-  "imagen": "fotos/lnslim315iru8.jpg",
+  "nombre": "Portátil Lenovo V14 G4 ABP",
+  "imagen": "fotos/lnv14g4abp.jpg",
   "specs": [
-   "Core i3 1315U",
-   "8GB LPDDR5",
+   "Ryzen 7 7730U",
+   "16GB DDR4",
    "SSD 512GB",
-   "Pantalla 15,6\" FHD",
-   "Color Arctic Grey"
+   "Pantalla 14\" FHD",
+   "Color Iron Grey"
   ],
   "estado": "Nuevo",
   "opciones": [
    {
     "nombre": "",
-    "precio": 1650000
+    "precio": 2600000
+   }
+  ]
+ },
+ {
+  "id": "hp200g2ar7",
+  "tienda": "pc",
+  "categoria": "portatiles",
+  "marca": "HP",
+  "nombre": "Portátil HP 200 G2A Ryzen 7 217",
+  "imagen": "fotos/hp200g2ar7.jpg",
+  "specs": [
+   "Ryzen 7 217",
+   "16GB DDR5",
+   "SSD 512GB",
+   "Pantalla 16\" WUXGA",
+   "Color Iron Grey"
+  ],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2650000
+   }
+  ]
+ },
+ {
+  "id": "hp250rg10c5",
+  "tienda": "pc",
+  "categoria": "portatiles",
+  "marca": "HP",
+  "nombre": "Portátil HP 250R G10 Core 5 120U",
+  "imagen": "fotos/hp250rg10c5.jpg",
+  "specs": [
+   "Core 5 120U",
+   "16GB DDR4",
+   "SSD 512GB",
+   "Pantalla 15,6\" HD",
+   "Color Ceniza Oscuro"
+  ],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2300000
+   }
+  ]
+ },
+ {
+  "id": "acal1546pr7d4",
+  "tienda": "pc",
+  "categoria": "portatiles",
+  "marca": "Acer",
+  "nombre": "Portátil Acer Aspire Lite 15 AL15-46P-R7D4",
+  "imagen": "fotos/acal1546pr7d4.jpg",
+  "specs": [
+   "Ryzen 3 5400U",
+   "8GB DDR4",
+   "SSD 512GB",
+   "Pantalla 15,6\" FHD",
+   "Color Light Silver"
+  ],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1850000
+   }
+  ]
+ },
+ {
+  "id": "hp15fc0371la",
+  "tienda": "pc",
+  "categoria": "portatiles",
+  "marca": "HP",
+  "nombre": "Portátil HP 15-FC0371LA",
+  "imagen": "fotos/hp15fc0371la.jpg",
+  "specs": [
+   "Ryzen 7 7730U",
+   "16GB DDR4",
+   "SSD 512GB",
+   "Pantalla 15,6\" FHD",
+   "Color Natural Silver"
+  ],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2600000
+   }
+  ]
+ },
+ {
+  "id": "hp255rg10a7120",
+  "tienda": "pc",
+  "categoria": "portatiles",
+  "marca": "HP",
+  "nombre": "Portátil HP 255R G10 Athlon Silver 7120U",
+  "imagen": "fotos/hp255rg10a7120.jpg",
+  "specs": [
+   "Athlon Silver 7120U",
+   "8GB LPDDR5",
+   "SSD 512GB",
+   "Pantalla 15,6\" FHD",
+   "Color Plateado Ceniza"
+  ],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1450000
+   }
+  ]
+ },
+ {
+  "id": "lnv15g5i5",
+  "tienda": "pc",
+  "categoria": "portatiles",
+  "marca": "Lenovo",
+  "nombre": "Portátil Lenovo V15 G5 IRL Core i5 13420H",
+  "imagen": "fotos/lnv15g5i5.jpg",
+  "specs": [
+   "Core i5 13420H",
+   "16GB DDR5",
+   "SSD 512GB",
+   "Pantalla 15,6\" FHD",
+   "Color Luna Grey"
+  ],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2550000
    }
   ]
  },
@@ -5355,7 +5112,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2000000
+    "precio": 1950000
    }
   ]
  },
@@ -5442,7 +5199,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2150000
+    "precio": 2200000
    }
   ]
  },
@@ -5464,7 +5221,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2250000
+    "precio": 2150000
    }
   ]
  },
@@ -5487,28 +5244,6 @@
    {
     "nombre": "",
     "precio": 2350000
-   }
-  ]
- },
- {
-  "id": "lntb14g7arp",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "Lenovo",
-  "nombre": "Portátil Lenovo ThinkBook 14 G7 ARP",
-  "imagen": "fotos/lntb14g7arp.jpg",
-  "specs": [
-   "Ryzen 5 7535HS",
-   "16GB DDR5",
-   "SSD 512GB",
-   "Pantalla 14\" WUXGA",
-   "Color Arctic Grey"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2450000
    }
   ]
  },
@@ -5557,28 +5292,6 @@
   ]
  },
  {
-  "id": "lnv15g6arp",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "Lenovo",
-  "nombre": "Portátil Lenovo V15 G6 ARP",
-  "imagen": "fotos/lnv15g6arp.jpg",
-  "specs": [
-   "Ryzen 7 170",
-   "16GB DDR5",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD",
-   "Color Luna Grey"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2650000
-   }
-  ]
- },
- {
   "id": "lnv15g5i7",
   "tienda": "pc",
   "categoria": "portatiles",
@@ -5596,7 +5309,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2850000
+    "precio": 3150000
    }
   ]
  },
@@ -5640,119 +5353,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2950000
-   }
-  ]
- },
- {
-  "id": "lnslim315arp10",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "Lenovo",
-  "nombre": "Portátil Lenovo IdeaPad Slim 3 15ARP10",
-  "imagen": "fotos/lnslim315arp10.jpg",
-  "specs": [
-   "Ryzen 7 7735HS",
-   "24GB DDR5",
-   "SSD 512GB",
-   "Pantalla 15,3\" WUXGA",
-   "Color Cosmic Blue"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3000000
-   }
-  ]
- },
- {
-  "id": "lnslim315irh10b",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "Lenovo",
-  "nombre": "Portátil Lenovo IdeaPad Slim 3 15IRH10 Core i7 13620H",
-  "imagen": "fotos/lnslim315irh10b.jpg",
-  "specs": [
-   "Core i7 13620H",
-   "24GB DDR5",
-   "SSD 512GB",
-   "Pantalla 15,3\" WUXGA",
-   "Color Grey"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3050000
-   }
-  ]
- },
- {
-  "id": "lnslim514imh9",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "Lenovo",
-  "nombre": "Portátil Lenovo IdeaPad Slim 5 14IMH9",
-  "imagen": "fotos/lnslim514imh9.jpg",
-  "specs": [
-   "Core Ultra 7 155H",
-   "16GB LPDDR5",
-   "SSD 1TB",
-   "Pantalla 14\" WUXGA",
-   "Windows 11",
-   "Color Gray"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 4550000
-   }
-  ]
- },
- {
-  "id": "lnyogaslim714imh9",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "Lenovo",
-  "nombre": "Portátil Lenovo Yoga Slim 7 14IMH9",
-  "imagen": "fotos/lnyogaslim714imh9.jpg",
-  "specs": [
-   "Core Ultra 7 155H",
-   "16GB LPDDR5X",
-   "SSD 1TB",
-   "Pantalla 14\" WUXGA OLED",
-   "Windows 11",
-   "Color Grey"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 5000000
-   }
-  ]
- },
- {
-  "id": "lnyoga714akp10",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "Lenovo",
-  "nombre": "Portátil Lenovo Yoga 7 2 en 1 14AKP10",
-  "imagen": "fotos/lnyoga714akp10.jpg",
-  "specs": [
-   "Ryzen AI 5 340",
-   "16GB LPDDR5X",
-   "SSD 512GB",
-   "Pantalla 14\" WUXGA táctil",
-   "Windows 11"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 5300000
+    "precio": 3150000
    }
   ]
  },
@@ -5774,29 +5375,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1950000
-   }
-  ]
- },
- {
-  "id": "dell15dc15250",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "Dell",
-  "nombre": "Portátil Dell 15 DC15250",
-  "imagen": "fotos/dell15dc15250.jpg",
-  "specs": [
-   "Core i7 1355U",
-   "16GB DDR5",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD",
-   "Color Silver"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2750000
+    "precio": 2050000
    }
   ]
  },
@@ -5973,52 +5552,6 @@
   ]
  },
  {
-  "id": "acnl1671g5616",
-  "tienda": "pc",
-  "categoria": "portatiles-gamer",
-  "marca": "Acer",
-  "nombre": "Portátil Acer Nitro Lite NL16-71G-5616",
-  "imagen": "fotos/acnl1671g5616.jpg",
-  "specs": [
-   "Core 5 210H",
-   "16GB DDR5",
-   "SSD 512GB",
-   "Pantalla 16\" WUXGA",
-   "RTX 3050 6GB",
-   "Color Negro"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3500000
-   }
-  ]
- },
- {
-  "id": "acanv1542r976",
-  "tienda": "pc",
-  "categoria": "portatiles-gamer",
-  "marca": "Acer",
-  "nombre": "Portátil Acer Nitro V 15 ANV15-42-R976",
-  "imagen": "fotos/acanv1542r976.jpg",
-  "specs": [
-   "Ryzen 7 7445HS",
-   "16GB DDR5",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD",
-   "RTX 3050 6GB",
-   "Color Negro"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3600000
-   }
-  ]
- },
- {
   "id": "acanv155258ht",
   "tienda": "pc",
   "categoria": "portatiles-gamer",
@@ -6038,171 +5571,6 @@
    {
     "nombre": "",
     "precio": 5050000
-   }
-  ]
- },
- {
-  "id": "asfx607vjrl016",
-  "tienda": "pc",
-  "categoria": "portatiles-gamer",
-  "marca": "ASUS",
-  "nombre": "Portátil ASUS TUF Gaming F16 FX607VJ-RL016",
-  "imagen": "fotos/asfx607vjrl016.jpg",
-  "specs": [
-   "Core 5 210H",
-   "8GB DDR4",
-   "SSD 512GB",
-   "Pantalla 16\" WUXGA",
-   "RTX 3050 6GB",
-   "Color Gray"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3400000
-   }
-  ]
- },
- {
-  "id": "astuff16c5",
-  "tienda": "pc",
-  "categoria": "portatiles-gamer",
-  "marca": "ASUS",
-  "nombre": "Portátil ASUS TUF Gaming F16",
-  "imagen": "fotos/astuff16c5.jpg",
-  "specs": [
-   "Core 5 210H",
-   "16GB DDR5",
-   "SSD 512GB",
-   "Pantalla 16\" 1920x1200 144 Hz",
-   "RTX 4050 6GB",
-   "Windows 11",
-   "Color Mecha Gray"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 4000000
-   }
-  ]
- },
- {
-  "id": "astufa16r7",
-  "tienda": "pc",
-  "categoria": "portatiles-gamer",
-  "marca": "ASUS",
-  "nombre": "Portátil ASUS TUF Gaming A16",
-  "imagen": "fotos/astufa16r7.jpg",
-  "specs": [
-   "Ryzen 7 170",
-   "16GB DDR5",
-   "SSD 512GB",
-   "Pantalla 16\" WUXGA",
-   "RTX 4050 6GB",
-   "Windows 11",
-   "Color Gray"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 4350000
-   }
-  ]
- },
- {
-  "id": "asg835lxsa137w",
-  "tienda": "pc",
-  "categoria": "portatiles-gamer",
-  "marca": "ASUS",
-  "nombre": "Portátil ASUS ROG Strix Scar 18 G835LX-SA137W",
-  "imagen": "fotos/asg835lxsa137w.jpg",
-  "specs": [
-   "Core Ultra 9 275HX",
-   "32GB DDR5",
-   "SSD 2TB",
-   "Pantalla 18\" 2,5K",
-   "RTX 5090 24GB",
-   "Windows 11"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 26150000
-   }
-  ]
- },
- {
-  "id": "hpvic15fa2013dx",
-  "tienda": "pc",
-  "categoria": "portatiles-gamer",
-  "marca": "HP",
-  "nombre": "Portátil HP Victus 15-FA2013DX",
-  "imagen": "fotos/hpvic15fa2013dx.jpg",
-  "specs": [
-   "Core i5 13420H",
-   "16GB DDR4",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD 144 Hz",
-   "RTX 3050 6GB",
-   "Windows 11",
-   "Color Mica Silver"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3100000
-   }
-  ]
- },
- {
-  "id": "hpvic15fb3019la",
-  "tienda": "pc",
-  "categoria": "portatiles-gamer",
-  "marca": "HP",
-  "nombre": "Portátil HP Victus 15-FB3019LA",
-  "imagen": "fotos/hpvic15fb3019la.jpg",
-  "specs": [
-   "Ryzen 7 7445HS",
-   "8GB DDR4",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD",
-   "RTX 3050 6GB",
-   "Color Silver"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3200000
-   }
-  ]
- },
- {
-  "id": "hpvic15fa2700la",
-  "tienda": "pc",
-  "categoria": "portatiles-gamer",
-  "marca": "HP",
-  "nombre": "Portátil HP Victus 15-FA2700LA",
-  "imagen": "fotos/hpvic15fa2700la.jpg",
-  "specs": [
-   "Core i5 13420H",
-   "16GB DDR4",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD",
-   "RTX 3050 6GB",
-   "Windows 11",
-   "Color Silver"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3600000
    }
   ]
  },
@@ -6231,137 +5599,41 @@
   ]
  },
  {
-  "id": "hpvic15fb3093dx",
+  "id": "asfx608jmitu265",
   "tienda": "pc",
   "categoria": "portatiles-gamer",
-  "marca": "HP",
-  "nombre": "Portátil HP Victus 15-FB3093DX",
-  "imagen": "fotos/hpvic15fb3093dx.jpg",
+  "marca": "ASUS",
+  "nombre": "Portátil ASUS TUF Gaming FX608JMI-TU265",
+  "imagen": "fotos/asfx608jmitu265.jpg",
   "specs": [
-   "Ryzen 7 7445HS",
+   "Core i7 14650HX",
    "16GB DDR5",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD 144 Hz",
-   "RTX 4050 6GB",
-   "Windows 11",
-   "Color Silver"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 4150000
-   }
-  ]
- },
- {
-  "id": "hpvic15fa2104tx",
-  "tienda": "pc",
-  "categoria": "portatiles-gamer",
-  "marca": "HP",
-  "nombre": "Portátil HP Victus 15-FA2104TX",
-  "imagen": "fotos/hpvic15fa2104tx.jpg",
-  "specs": [
-   "Core i7 13620H",
-   "16GB DDR4",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD 144 Hz",
-   "RTX 4050 6GB",
-   "Windows 11",
-   "Color Blue"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 4350000
-   }
-  ]
- },
- {
-  "id": "lnloq15arp9",
-  "tienda": "pc",
-  "categoria": "portatiles-gamer",
-  "marca": "Lenovo",
-  "nombre": "Portátil Lenovo LOQ 15ARP9",
-  "imagen": "fotos/lnloq15arp9.jpg",
-  "specs": [
-   "Ryzen 5 7235HS",
-   "16GB DDR5",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD",
-   "RTX 4050 6GB",
-   "Windows 11",
-   "Color Luna Grey"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3750000
-   }
-  ]
- },
- {
-  "id": "lnloq15arp10e",
-  "tienda": "pc",
-  "categoria": "portatiles-gamer",
-  "marca": "Lenovo",
-  "nombre": "Portátil Lenovo LOQ 15ARP10E",
-  "imagen": "fotos/lnloq15arp10e.jpg",
-  "specs": [
-   "Ryzen 7 170",
-   "16GB DDR5",
-   "SSD 512GB",
-   "Pantalla 15,6\" FHD",
-   "RTX 4050 6GB",
-   "Windows 11",
-   "Color Luna Grey"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 4150000
-   }
-  ]
- },
- {
-  "id": "lnyogapro714ahp9",
-  "tienda": "pc",
-  "categoria": "portatiles-gamer",
-  "marca": "Lenovo",
-  "nombre": "Portátil Lenovo Yoga Pro 7 14AHP9",
-  "imagen": "fotos/lnyogapro714ahp9.jpg",
-  "specs": [
-   "Ryzen 7 8845HS",
-   "16GB LPDDR5X",
    "SSD 1TB",
-   "Pantalla 14,5\" 2,5K WQXGA",
-   "RTX 3050 6GB",
-   "Windows 11"
+   "Pantalla 16\" WUXGA",
+   "RTX 5060 8GB",
+   "Color Gray"
   ],
   "estado": "Nuevo",
   "opciones": [
    {
     "nombre": "",
-    "precio": 5650000
+    "precio": 8950000
    }
   ]
  },
  {
-  "id": "lnlegionpro716iax10h",
+  "id": "lnlegion515iax10",
   "tienda": "pc",
   "categoria": "portatiles-gamer",
   "marca": "Lenovo",
-  "nombre": "Portátil Lenovo Legion Pro 7 16IAX10H",
-  "imagen": "fotos/lnlegionpro716iax10h.jpg",
+  "nombre": "Portátil Lenovo Legion 5 15IAX10",
+  "imagen": "fotos/lnlegion515iax10.jpg",
   "specs": [
-   "Core Ultra 9 275HX",
+   "Core Ultra 7 255HX",
    "32GB DDR5",
-   "SSD 2TB",
-   "Pantalla 16\" WQXGA",
-   "RTX 5070 Ti 12GB",
+   "SSD 1TB",
+   "Pantalla 15,1\" WQXGA OLED",
+   "RTX 5060 8GB",
    "Windows 11",
    "Color Black"
   ],
@@ -6369,7 +5641,193 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 15700000
+    "precio": 10350000
+   }
+  ]
+ },
+ {
+  "id": "lnloq15ahp11",
+  "tienda": "pc",
+  "categoria": "portatiles-gamer",
+  "marca": "Lenovo",
+  "nombre": "Portátil Lenovo LOQ 15AHP11",
+  "imagen": "fotos/lnloq15ahp11.jpg",
+  "specs": [
+   "Ryzen 7 250",
+   "32GB DDR5",
+   "SSD 1TB",
+   "Pantalla 15,3\" WUXGA",
+   "RTX 5060 8GB",
+   "Windows 11",
+   "Color Grey"
+  ],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 9500000
+   }
+  ]
+ },
+ {
+  "id": "acanv155251mb",
+  "tienda": "pc",
+  "categoria": "portatiles-gamer",
+  "marca": "Acer",
+  "nombre": "Portátil Acer Nitro ANV15-52-51MB",
+  "imagen": "fotos/acanv155251mb.jpg",
+  "specs": [
+   "Core 5 210H",
+   "16GB DDR5",
+   "SSD 512GB",
+   "Pantalla 15,6\" FHD",
+   "RTX 4050 6GB",
+   "Color Black"
+  ],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 4850000
+   }
+  ]
+ },
+ {
+  "id": "msicyborgb2rwfkg",
+  "tienda": "pc",
+  "categoria": "portatiles-gamer",
+  "marca": "MSI",
+  "nombre": "Portátil MSI Cyborg 15 B2RWFKG-295US",
+  "imagen": "fotos/msicyborgb2rwfkg.jpg",
+  "specs": [
+   "Core 5 210H",
+   "16GB DDR5",
+   "SSD 512GB",
+   "Pantalla 15,6\" FHD",
+   "RTX 5060 8GB",
+   "Windows 11"
+  ],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 4800000
+   }
+  ]
+ },
+ {
+  "id": "msicyborgc13we093",
+  "tienda": "pc",
+  "categoria": "portatiles-gamer",
+  "marca": "MSI",
+  "nombre": "Portátil MSI Cyborg 15 C13WE-093US",
+  "imagen": "fotos/msicyborgc13we093.jpg",
+  "specs": [
+   "Core i5 13420H",
+   "16GB DDR5",
+   "SSD 512GB",
+   "Pantalla 15,6\" 144 Hz",
+   "RTX 5050 8GB",
+   "Windows 11"
+  ],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 4400000
+   }
+  ]
+ },
+ {
+  "id": "acanv15a31r5aq",
+  "tienda": "pc",
+  "categoria": "portatiles-gamer",
+  "marca": "Acer",
+  "nombre": "Portátil Acer Nitro ANV15-A31-R5AQ",
+  "imagen": "fotos/acanv15a31r5aq.jpg",
+  "specs": [
+   "Ryzen 7 170",
+   "16GB DDR5",
+   "SSD 1TB",
+   "Pantalla 15,6\" FHD",
+   "RTX 5050 8GB",
+   "Windows 11",
+   "Color Black"
+  ],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 6500000
+   }
+  ]
+ },
+ {
+  "id": "dellaw15r5",
+  "tienda": "pc",
+  "categoria": "portatiles-gamer",
+  "marca": "Dell",
+  "nombre": "Portátil Dell Alienware 15 Ryzen 5 220",
+  "imagen": "fotos/dellaw15r5.jpg",
+  "specs": [
+   "Ryzen 5 220",
+   "16GB DDR5",
+   "SSD 512GB",
+   "Pantalla 15,3\" WUXGA 165 Hz",
+   "RTX 4050 6GB",
+   "Color Black"
+  ],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 4100000
+   }
+  ]
+ },
+ {
+  "id": "asv3607vmrp011",
+  "tienda": "pc",
+  "categoria": "portatiles-gamer",
+  "marca": "ASUS",
+  "nombre": "Portátil ASUS V3607VM-RP011",
+  "imagen": "fotos/asv3607vmrp011.jpg",
+  "specs": [
+   "Core 7 240H",
+   "16GB DDR5",
+   "SSD 1TB",
+   "Pantalla 16\" WUXGA",
+   "RTX 5060 8GB",
+   "Color Gray"
+  ],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 7550000
+   }
+  ]
+ },
+ {
+  "id": "lnlegion515ahp10",
+  "tienda": "pc",
+  "categoria": "portatiles-gamer",
+  "marca": "Lenovo",
+  "nombre": "Portátil Lenovo Legion 5 15AHP10",
+  "imagen": "fotos/lnlegion515ahp10.jpg",
+  "specs": [
+   "Ryzen 7 260",
+   "16GB DDR5",
+   "SSD 1TB",
+   "Pantalla 15,1\" WQXGA OLED",
+   "RTX 5060 8GB",
+   "Color Black"
+  ],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 7550000
    }
   ]
  },
@@ -6392,7 +5850,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2850000
+    "precio": 3050000
    }
   ]
  },
@@ -6415,7 +5873,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3200000
+    "precio": 3500000
    }
   ]
  },
@@ -14708,6 +14166,23 @@
   "teclado": "Membrana"
  },
  {
+  "id": "lgmk220",
+  "tienda": "per",
+  "categoria": "combos",
+  "marca": "Logitech",
+  "nombre": "Combo Logitech Teclado + Mouse MK220 Inalámbrico",
+  "imagen": "fotos/lgmk220.jpg",
+  "specs": [],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 130000
+   }
+  ],
+  "teclado": "Membrana"
+ },
+ {
   "id": "p21082",
   "tienda": "per",
   "categoria": "combos",
@@ -17193,6 +16668,102 @@
    {
     "nombre": "",
     "precio": 270000
+   }
+  ]
+ },
+ {
+  "id": "tgsafireplus",
+  "tienda": "per",
+  "categoria": "portatil-acc",
+  "marca": "Targus",
+  "nombre": "Morral Targus Safire Plus 15,6\"",
+  "imagen": "fotos/tgsafireplus.jpg",
+  "specs": [],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 91000
+   }
+  ]
+ },
+ {
+  "id": "tgintellectadv",
+  "tienda": "per",
+  "categoria": "portatil-acc",
+  "marca": "Targus",
+  "nombre": "Morral Targus Intellect Advanced 15,6\"",
+  "imagen": "fotos/tgintellectadv.jpg",
+  "specs": [],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 91000
+   }
+  ]
+ },
+ {
+  "id": "tgintellect",
+  "tienda": "per",
+  "categoria": "portatil-acc",
+  "marca": "Targus",
+  "nombre": "Morral Targus Intellect 15,6\"",
+  "imagen": "fotos/tgintellect.jpg",
+  "specs": [],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 85000
+   }
+  ]
+ },
+ {
+  "id": "tgintellectess",
+  "tienda": "per",
+  "categoria": "portatil-acc",
+  "marca": "Targus",
+  "nombre": "Morral Targus Intellect Essentials 15,6\"",
+  "imagen": "fotos/tgintellectess.jpg",
+  "specs": [],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 85000
+   }
+  ]
+ },
+ {
+  "id": "lnb210",
+  "tienda": "per",
+  "categoria": "portatil-acc",
+  "marca": "Lenovo",
+  "nombre": "Morral Lenovo B210 15,6\"",
+  "imagen": "fotos/lnb210.jpg",
+  "specs": [],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 98000
+   }
+  ]
+ },
+ {
+  "id": "xkimcitylight",
+  "tienda": "per",
+  "categoria": "portatil-acc",
+  "marca": "XKIM",
+  "nombre": "Morral XKIM City Light 15,6\"",
+  "imagen": "fotos/xkimcitylight.jpg",
+  "specs": [],
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 91000
    }
   ]
  },
