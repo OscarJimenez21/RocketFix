@@ -236,26 +236,10 @@
    },
    {
     "nombre": "256 GB",
-    "precio": 1400000
+    "precio": 1450000
    }
   ],
   "linea": "50 MP · 5.000 mAh · 5G"
- },
- {
-  "id": "sa35",
-  "tienda": "cel",
-  "marca": "Samsung",
-  "nombre": "Samsung Galaxy A35 5G",
-  "imagen": "fotos/sa35.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "linea": "50 MP · 5.000 mAh · 5G",
-  "opciones": [
-   {
-    "nombre": "256 GB",
-    "precio": 1450000
-   }
-  ]
  },
  {
   "id": "sa57",
