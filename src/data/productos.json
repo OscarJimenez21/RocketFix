@@ -3972,29 +3972,6 @@
   ]
  },
  {
-  "id": "p51295",
-  "tienda": "pc",
-  "categoria": "escritorio",
-  "nombre": "PC Ryzen 5 8500G con monitor 27\"",
-  "specs": [
-   "16GB DDR5 RGB",
-   "SSD NVMe 512GB",
-   "Board B840M",
-   "WiFi USB ASUS AC53 Nano",
-   "Monitor Acer Nitro 27\" IPS FHD (1 ms-180 Hz)",
-   "Teclado y mouse Power 801 RGB",
-   "Caja Power CL-W28"
-  ],
-  "imagen": "fotos/p51295.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3100000
-   }
-  ]
- },
- {
   "id": "p51287",
   "tienda": "pc",
   "categoria": "escritorio",
@@ -8090,26 +8067,6 @@
   ]
  },
  {
-  "id": "p13208",
-  "tienda": "comp",
-  "categoria": "almacenamiento",
-  "marca": "Samsung",
-  "nombre": "SSD M.2 NVMe 2TB Samsung 990 Pro PS5",
-  "specs": [
-   "Lectura 7450 MB/s",
-   "M.2 NVMe"
-  ],
-  "ilustracion": "nvme",
-  "imagen": "fotos/p13208.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2250000
-   }
-  ]
- },
- {
   "id": "p13264",
   "tienda": "comp",
   "categoria": "almacenamiento",
@@ -8372,22 +8329,6 @@
   ]
  },
  {
-  "id": "p14279",
-  "tienda": "comp",
-  "categoria": "fuentes",
-  "marca": "Antec",
-  "nombre": "Fuente Antec Mega 850W PCIE 5.1 80 Plus Gold Full Modular",
-  "imagen": "fotos/p14279.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 550000
-   }
-  ]
- },
- {
   "id": "p14280",
   "tienda": "comp",
   "categoria": "fuentes",
@@ -8538,23 +8479,6 @@
     "precio": 330000
    }
   ]
- },
- {
-  "id": "p14266",
-  "tienda": "comp",
-  "categoria": "fuentes",
-  "marca": "Corsair",
-  "nombre": "Fuente Corsair HX1500I 80 Plus Platinum PCI 5.1 Modular",
-  "imagen": "fotos/p14266.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1600000
-   }
-  ],
-  "linea": "1500 W"
  },
  {
   "id": "p14239",
@@ -8910,22 +8834,6 @@
   "marca": "Antec",
   "nombre": "Caja Antec C8 Curvo Wood Vidrio Templado Negra",
   "imagen": "fotos/p16547.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 860000
-   }
-  ]
- },
- {
-  "id": "p16550",
-  "tienda": "comp",
-  "categoria": "cajas",
-  "marca": "Antec",
-  "nombre": "Caja Antec C8 Wood Madera Vidrio Templado Negra",
-  "imagen": "fotos/p16550.jpg",
   "estado": "Nuevo",
   "specs": [],
   "opciones": [
@@ -10353,24 +10261,6 @@
   ]
  },
  {
-  "id": "p4188",
-  "tienda": "comp",
-  "categoria": "video",
-  "marca": "ASUS",
-  "nombre": "ASUS AMD Radeon RX 9060 XT Dual 16GB",
-  "imagen": "fotos/p4188.jpg",
-  "specs": [
-   "16 GB de memoria"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3300000
-   }
-  ]
- },
- {
   "id": "p3775",
   "tienda": "comp",
   "categoria": "video",
@@ -11283,23 +11173,6 @@
     "precio": 1600000
    }
   ]
- },
- {
-  "id": "p15377",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "ASUS",
-  "nombre": "Monitor ASUS 27\" IPS 4K UHD ProArt PA279CV Profesional",
-  "imagen": "fotos/p15377.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2050000
-   }
-  ],
-  "linea": "27\" · 60 Hz"
  },
  {
   "id": "p15451",
@@ -15482,22 +15355,6 @@
   ]
  },
  {
-  "id": "p61184",
-  "tienda": "per",
-  "categoria": "sillas",
-  "marca": "Cougar",
-  "nombre": "Sofá Gamer Cougar Ranger Elite JET Gray",
-  "imagen": "fotos/p61184.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 820000
-   }
-  ]
- },
- {
   "id": "p45179",
   "tienda": "per",
   "categoria": "sillas",
@@ -15974,22 +15831,6 @@
    {
     "nombre": "",
     "precio": 230000
-   }
-  ]
- },
- {
-  "id": "p59018",
-  "tienda": "per",
-  "categoria": "streaming",
-  "marca": "Elgato",
-  "nombre": "Capturadora Elgato Game Capture 4K Pro",
-  "imagen": "fotos/p59018.jpg",
-  "specs": [],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1350000
    }
   ]
  },
