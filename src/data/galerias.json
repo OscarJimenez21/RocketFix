@@ -708,7 +708,10 @@
  "inote60p": [
   "fotos/galeria/inote60p-f1.jpg",
   "fotos/galeria/inote60p-f2.jpg",
-  "fotos/galeria/inote60p-k1.jpg"
+  "fotos/galeria/inote60p-k1.jpg",
+  "fotos/galeria/inote60p-k2.jpg",
+  "fotos/galeria/inote60p-k3.jpg",
+  "fotos/galeria/inote60p-k4.jpg"
  ],
  "inote60u": [
   "fotos/galeria/inote60u-2.jpg",
@@ -878,7 +881,10 @@
  "jblxtreme4": [
   "fotos/galeria/jblxtreme4-2.jpg",
   "fotos/galeria/jblxtreme4-3.jpg",
-  "fotos/galeria/jblxtreme4-4.jpg"
+  "fotos/galeria/jblxtreme4-4.jpg",
+  "fotos/galeria/jblxtreme4-k1.jpg",
+  "fotos/galeria/jblxtreme4-k2.jpg",
+  "fotos/galeria/jblxtreme4-k3.jpg"
  ],
  "kblack3": [
   "fotos/galeria/kblack3-ml1.jpg",
@@ -1062,7 +1068,11 @@
  ],
  "lnyoga714akp10": [
   "fotos/galeria/lnyoga714akp10-2.jpg",
-  "fotos/galeria/lnyoga714akp10-3.jpg"
+  "fotos/galeria/lnyoga714akp10-3.jpg",
+  "fotos/galeria/lnyoga714akp10-k1.jpg",
+  "fotos/galeria/lnyoga714akp10-k2.jpg",
+  "fotos/galeria/lnyoga714akp10-k3.jpg",
+  "fotos/galeria/lnyoga714akp10-k4.jpg"
  ],
  "lnyogapro714ahp9": [
   "fotos/galeria/lnyogapro714ahp9-2.jpg",
@@ -5469,7 +5479,9 @@
  "pencilpro": [
   "fotos/galeria/pencilpro-2.jpg",
   "fotos/galeria/pencilpro-ap1.jpg",
-  "fotos/galeria/pencilpro-ap2.jpg"
+  "fotos/galeria/pencilpro-ap2.jpg",
+  "fotos/galeria/pencilpro-k1.jpg",
+  "fotos/galeria/pencilpro-k2.jpg"
  ],
  "pococ71": [
   "fotos/galeria/pococ71-2.jpg",
@@ -5870,7 +5882,11 @@
   "fotos/galeria/tecipad11-m3.jpg"
  ],
  "tmegapad": [
-  "fotos/galeria/tmegapad-2.jpg"
+  "fotos/galeria/tmegapad-2.jpg",
+  "fotos/galeria/tmegapad-k1.jpg",
+  "fotos/galeria/tmegapad-k2.jpg",
+  "fotos/galeria/tmegapad-k3.jpg",
+  "fotos/galeria/tmegapad-k4.jpg"
  ],
  "tpova8p": [
   "fotos/galeria/tpova8p-2.jpg",
@@ -5883,7 +5899,10 @@
   "fotos/galeria/tpovac2-7.jpg"
  ],
  "tpovaslim": [
-  "fotos/galeria/tpovaslim-b1.jpg"
+  "fotos/galeria/tpovaslim-b1.jpg",
+  "fotos/galeria/tpovaslim-k1.jpg",
+  "fotos/galeria/tpovaslim-k2.jpg",
+  "fotos/galeria/tpovaslim-k3.jpg"
  ],
  "tspark50": [
   "fotos/galeria/tspark50-5.jpg",
@@ -6152,7 +6171,8 @@
  "xtag": [
   "fotos/galeria/xtag-d1.jpg",
   "fotos/galeria/xtag-d2.jpg",
-  "fotos/galeria/xtag-d3.jpg"
+  "fotos/galeria/xtag-d3.jpg",
+  "fotos/galeria/xtag-k1.jpg"
  ],
  "zta35e": [
   "fotos/galeria/zta35e-f2.jpg",
@@ -6179,7 +6199,10 @@
  "zta76": [
   "fotos/galeria/zta76-2.jpg",
   "fotos/galeria/zta76-3.jpg",
-  "fotos/galeria/zta76-4.jpg"
+  "fotos/galeria/zta76-4.jpg",
+  "fotos/galeria/zta76-k1.jpg",
+  "fotos/galeria/zta76-k2.jpg",
+  "fotos/galeria/zta76-k3.jpg"
  ],
  "ztev80max": [
   "fotos/galeria/ztev80max-f1.jpg",
@@ -6288,5 +6311,9 @@
   "fotos/galeria/p2110-k2.jpg",
   "fotos/galeria/p2110-k3.jpg",
   "fotos/galeria/p2110-k4.jpg"
+ ],
+ "hp15fd1378la": [
+  "fotos/galeria/hp15fd1378la-k1.jpg",
+  "fotos/galeria/hp15fd1378la-k2.jpg"
  ]
 }
