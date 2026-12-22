@@ -7451,7 +7451,12 @@
    0,
    1,
    2,
-   3
+   3,
+   5,
+   6,
+   7,
+   8,
+   9
   ],
   "destacados": [
    {
@@ -7499,7 +7504,10 @@
    0,
    1,
    2,
-   3
+   3,
+   4,
+   5,
+   6
   ],
   "destacados": [
    {
@@ -22102,7 +22110,9 @@
   ],
   "distintas": [
    0,
-   3
+   3,
+   5,
+   6
   ],
   "destacados": [
    {
@@ -24078,7 +24088,9 @@
   "distintas": [
    0,
    2,
-   3
+   3,
+   5,
+   6
   ],
   "destacados": [
    {
@@ -25091,7 +25103,10 @@
    ]
   ],
   "distintas": [
-   0
+   0,
+   4,
+   5,
+   6
   ],
   "cifras": [
    [
@@ -25652,7 +25667,12 @@
   ],
   "distintas": [
    0,
-   4
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
   ],
   "destacados": [
    {
@@ -27261,7 +27281,8 @@
    0,
    2,
    3,
-   4
+   4,
+   5
   ],
   "destacados": [
    {
@@ -29397,7 +29418,9 @@
    0,
    1,
    2,
-   3
+   3,
+   5,
+   6
   ],
   "destacados": [
    {
@@ -30124,7 +30147,9 @@
   ],
   "distintas": [
    0,
-   1
+   1,
+   5,
+   6
   ],
   "destacados": [
    {
@@ -30283,7 +30308,8 @@
    1,
    2,
    3,
-   4
+   4,
+   5
   ],
   "destacados": [
    {
@@ -31721,6 +31747,10 @@
      [
       "Más",
       "1.85”\n390 × 450 píxeles\n1200 nits\n322 PPI\n>50 Hz\n71.2 %"
+     ],
+     [
+      "Tipo de pantalla",
+      "AMOLED"
      ]
     ]
    ],
@@ -31774,6 +31804,36 @@
      [
       "Batería",
       "18 días (uso ligero)\n12 días\n6 días"
+     ]
+    ]
+   ],
+   [
+    "Otras características",
+    [
+     [
+      "Material de la Correa",
+      "Poliuretano"
+     ],
+     [
+      "Resistencia al agua y polvo",
+      "IP68 – Protección contra inmersión prolongada (más de 1 metro)"
+     ],
+     [
+      "Funcionalidad",
+      "Micrófono, Notificaciones, Pantalla touch"
+     ],
+     [
+      "Recepción de llamadas",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo compatible",
+      "Android e iOS"
      ]
     ]
    ]
@@ -32089,7 +32149,15 @@
    0,
    2,
    3,
-   4
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
   ],
   "destacados": [
    {
@@ -38018,7 +38086,8 @@
   "distintas": [
    0,
    1,
-   2
+   2,
+   5
   ],
   "cifras": [
    [
@@ -81268,6 +81337,50 @@
       "GNSS integrado: Compatible · Clasificación de resistencia al agua: 5ATM · Altavoz: Compatible · Llamadas por Bluetooth: Compatible · Conectividad inalámbrica: Bluetooth® 5.3 · Sistema operativo: Xiaomi HyperOS · Compatibilidad: Android 8.0 y superior, iOS 14.0 y superior"
      ]
     ]
+   ],
+   [
+    "Otras características",
+    [
+     [
+      "Material de la Correa",
+      "Poliuretano"
+     ],
+     [
+      "Funcionalidad",
+      "Micrófono, Notificaciones, Pantalla touch"
+     ],
+     [
+      "Recepción de llamadas",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo compatible",
+      "Android e iOS"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Tipo de pantalla",
+      "AMOLED"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "GPS Integrado",
+      "Sí"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -81275,7 +81388,12 @@
    1,
    2,
    3,
-   4
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
   ],
   "destacados": [
    {
@@ -125442,7 +125560,13 @@
    0,
    1,
    2,
-   3
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
   ]
  },
  "hplay20a": {
@@ -139723,6 +139847,63 @@
      [
       "Color",
       "negro"
+     ]
+    ]
+   ],
+   [
+    "Otras características",
+    [
+     [
+      "Material de la Correa",
+      "Poliuretano"
+     ],
+     [
+      "Resistencia al agua y polvo",
+      "5 ATM"
+     ],
+     [
+      "Funcionalidad",
+      "Notificaciones, Pantalla touch, Ubicacion"
+     ],
+     [
+      "Recepción de llamadas",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Batería",
+      "350mAh"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo compatible",
+      "Android e iOS"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Tipo de pantalla",
+      "AMOLED"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "GPS Integrado",
+      "Sí"
      ]
     ]
    ]
