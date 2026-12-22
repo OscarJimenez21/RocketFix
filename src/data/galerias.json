@@ -481,7 +481,8 @@
  "hp14em0217la": [
   "fotos/galeria/hp14em0217la-2.jpg",
   "fotos/galeria/hp14em0217la-a1.jpg",
-  "fotos/galeria/hp14em0217la-a2.jpg"
+  "fotos/galeria/hp14em0217la-a2.jpg",
+  "fotos/galeria/hp14em0217la-k1.jpg"
  ],
  "hp15df0354la": [
   "fotos/galeria/hp15df0354la-2.jpg",
@@ -607,7 +608,9 @@
   "fotos/galeria/hplay10a-4.jpg"
  ],
  "hplay20a": [
-  "fotos/galeria/hplay20a-3.jpg"
+  "fotos/galeria/hplay20a-3.jpg",
+  "fotos/galeria/hplay20a-k1.jpg",
+  "fotos/galeria/hplay20a-k2.jpg"
  ],
  "hpprobook440g10": [
   "fotos/galeria/hpprobook440g10-2.jpg",
@@ -677,7 +680,12 @@
  "igt50pro": [
   "fotos/galeria/igt50pro-f2.jpg",
   "fotos/galeria/igt50pro-f3.jpg",
-  "fotos/galeria/igt50pro-f4.jpg"
+  "fotos/galeria/igt50pro-f4.jpg",
+  "fotos/galeria/igt50pro-k1.jpg",
+  "fotos/galeria/igt50pro-k2.jpg",
+  "fotos/galeria/igt50pro-k3.jpg",
+  "fotos/galeria/igt50pro-k4.jpg",
+  "fotos/galeria/igt50pro-k5.jpg"
  ],
  "ihot70p": [
   "fotos/galeria/ihot70p-2.jpg",
@@ -689,7 +697,10 @@
  ],
  "inote60": [
   "fotos/galeria/inote60-2.jpg",
-  "fotos/galeria/inote60-f3.jpg"
+  "fotos/galeria/inote60-f3.jpg",
+  "fotos/galeria/inote60-k1.jpg",
+  "fotos/galeria/inote60-k2.jpg",
+  "fotos/galeria/inote60-k3.jpg"
  ],
  "inote60e": [
   "fotos/galeria/inote60e-b1.jpg"
@@ -837,7 +848,9 @@
  "jblgo5": [
   "fotos/galeria/jblgo5-2.jpg",
   "fotos/galeria/jblgo5-3.jpg",
-  "fotos/galeria/jblgo5-4.jpg"
+  "fotos/galeria/jblgo5-4.jpg",
+  "fotos/galeria/jblgo5-k1.jpg",
+  "fotos/galeria/jblgo5-k2.jpg"
  ],
  "jblpbee2": [
   "fotos/galeria/jblpbee2-2.jpg",
@@ -874,7 +887,10 @@
  ],
  "kblacke2": [
   "fotos/galeria/kblacke2-2.jpg",
-  "fotos/galeria/kblacke2-3.jpg"
+  "fotos/galeria/kblacke2-3.jpg",
+  "fotos/galeria/kblacke2-k1.jpg",
+  "fotos/galeria/kblacke2-k2.jpg",
+  "fotos/galeria/kblacke2-k3.jpg"
  ],
  "kblacks": [
   "fotos/galeria/kblacks-2.jpg"
@@ -1218,12 +1234,18 @@
   "fotos/galeria/nfocus2u-2.jpg",
   "fotos/galeria/nfocus2u-3.jpg",
   "fotos/galeria/nfocus2u-b1.jpg",
-  "fotos/galeria/nfocus2u-b2.jpg"
+  "fotos/galeria/nfocus2u-b2.jpg",
+  "fotos/galeria/nfocus2u-k1.jpg",
+  "fotos/galeria/nfocus2u-k2.jpg",
+  "fotos/galeria/nfocus2u-k3.jpg",
+  "fotos/galeria/nfocus2u-k4.jpg"
  ],
  "nfocuspro": [
   "fotos/galeria/nfocuspro-2.jpg",
   "fotos/galeria/nfocuspro-3.jpg",
-  "fotos/galeria/nfocuspro-4.jpg"
+  "fotos/galeria/nfocuspro-4.jpg",
+  "fotos/galeria/nfocuspro-k1.jpg",
+  "fotos/galeria/nfocuspro-k2.jpg"
  ],
  "nk105": [
   "fotos/galeria/nk105-2.jpg",
@@ -1235,13 +1257,19 @@
  "nk110": [
   "fotos/galeria/nk110-f1.jpg",
   "fotos/galeria/nk110-ml1.jpg",
-  "fotos/galeria/nk110-ml2.jpg"
+  "fotos/galeria/nk110-ml2.jpg",
+  "fotos/galeria/nk110-k1.jpg",
+  "fotos/galeria/nk110-k2.jpg"
  ],
  "nmusic2": [
   "fotos/galeria/nmusic2-2.jpg",
   "fotos/galeria/nmusic2-b1.jpg",
   "fotos/galeria/nmusic2-b2.jpg",
-  "fotos/galeria/nmusic2-b3.jpg"
+  "fotos/galeria/nmusic2-b3.jpg",
+  "fotos/galeria/nmusic2-k1.jpg",
+  "fotos/galeria/nmusic2-k2.jpg",
+  "fotos/galeria/nmusic2-k3.jpg",
+  "fotos/galeria/nmusic2-k4.jpg"
  ],
  "nneo5": [
   "fotos/galeria/nneo5-2.jpg",
@@ -5485,7 +5513,11 @@
  "rmnote70": [
   "fotos/galeria/rmnote70-2.jpg",
   "fotos/galeria/rmnote70-f1.jpg",
-  "fotos/galeria/rmnote70-f2.jpg"
+  "fotos/galeria/rmnote70-f2.jpg",
+  "fotos/galeria/rmnote70-k1.jpg",
+  "fotos/galeria/rmnote70-k2.jpg",
+  "fotos/galeria/rmnote70-k3.jpg",
+  "fotos/galeria/rmnote70-k4.jpg"
  ],
  "rmnote80": [
   "fotos/galeria/rmnote80-o1.jpg",
@@ -5510,7 +5542,11 @@
   "fotos/galeria/rw5active-t1.jpg",
   "fotos/galeria/rw5active-a1.jpg",
   "fotos/galeria/rw5active-a2.jpg",
-  "fotos/galeria/rw5active-a3.jpg"
+  "fotos/galeria/rw5active-a3.jpg",
+  "fotos/galeria/rw5active-k1.jpg",
+  "fotos/galeria/rw5active-k2.jpg",
+  "fotos/galeria/rw5active-k3.jpg",
+  "fotos/galeria/rw5active-k4.jpg"
  ],
  "rw5lite": [
   "fotos/galeria/rw5lite-5.jpg",
@@ -5828,7 +5864,9 @@
   "fotos/galeria/vv60lite-f1.jpg",
   "fotos/galeria/vv60lite-f2.jpg",
   "fotos/galeria/vv60lite-f3.jpg",
-  "fotos/galeria/vv60lite-f4.jpg"
+  "fotos/galeria/vv60lite-f4.jpg",
+  "fotos/galeria/vv60lite-k1.jpg",
+  "fotos/galeria/vv60lite-k2.jpg"
  ],
  "x17tpro": [
   "fotos/galeria/x17tpro-f2.jpg",
@@ -5916,11 +5954,20 @@
  "xr17": [
   "fotos/galeria/xr17-3.jpg",
   "fotos/galeria/xr17-4.jpg",
-  "fotos/galeria/xr17-f1.jpg"
+  "fotos/galeria/xr17-f1.jpg",
+  "fotos/galeria/xr17-k1.jpg",
+  "fotos/galeria/xr17-k2.jpg"
  ],
  "xra7": [
   "fotos/galeria/xra7-2.jpg",
-  "fotos/galeria/xra7-3.jpg"
+  "fotos/galeria/xra7-3.jpg",
+  "fotos/galeria/xra7-k1.jpg",
+  "fotos/galeria/xra7-k2.jpg",
+  "fotos/galeria/xra7-k3.jpg",
+  "fotos/galeria/xra7-k4.jpg",
+  "fotos/galeria/xra7-k5.jpg",
+  "fotos/galeria/xra7-k6.jpg",
+  "fotos/galeria/xra7-k7.jpg"
  ],
  "xra7pro": [
   "fotos/galeria/xra7pro-2.jpg",
@@ -6031,7 +6078,9 @@
  "zta35e": [
   "fotos/galeria/zta35e-f2.jpg",
   "fotos/galeria/zta35e-f3.jpg",
-  "fotos/galeria/zta35e-f4.jpg"
+  "fotos/galeria/zta35e-f4.jpg",
+  "fotos/galeria/zta35e-k1.jpg",
+  "fotos/galeria/zta35e-k2.jpg"
  ],
  "zta56": [
   "fotos/galeria/zta56-2.jpg",
@@ -6127,5 +6176,25 @@
   "fotos/galeria/p46107-w2.jpg",
   "fotos/galeria/p46107-w3.jpg",
   "fotos/galeria/p46107-w4.jpg"
+ ],
+ "ihot70": [
+  "fotos/galeria/ihot70-k1.jpg"
+ ],
+ "tvx32": [
+  "fotos/galeria/tvx32-k1.jpg",
+  "fotos/galeria/tvx32-k2.jpg",
+  "fotos/galeria/tvx32-k3.jpg",
+  "fotos/galeria/tvx32-k4.jpg",
+  "fotos/galeria/tvx32-k5.jpg",
+  "fotos/galeria/tvx32-k6.jpg"
+ ],
+ "xwatchs5": [
+  "fotos/galeria/xwatchs5-k1.jpg",
+  "fotos/galeria/xwatchs5-k2.jpg",
+  "fotos/galeria/xwatchs5-k3.jpg",
+  "fotos/galeria/xwatchs5-k4.jpg",
+  "fotos/galeria/xwatchs5-k5.jpg",
+  "fotos/galeria/xwatchs5-k6.jpg",
+  "fotos/galeria/xwatchs5-k7.jpg"
  ]
 }

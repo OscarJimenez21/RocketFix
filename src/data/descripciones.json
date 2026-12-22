@@ -63646,7 +63646,9 @@
    0,
    1,
    2,
-   3
+   3,
+   4,
+   5
   ]
  },
  "xrn17": {
@@ -68753,6 +68755,37 @@
       "IP65 al agua y al polvo"
      ]
     ]
+   ],
+   [
+    "Otras características",
+    [
+     [
+      "Memoria expandible",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Procesador",
+    [
+     [
+      "Velocidad del procesador",
+      "4 x2,5 GHz + 4 x2,0 GHz"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Batería",
+      "6500 mAh"
+     ],
+     [
+      "Carga Rápida",
+      "Sí"
+     ]
+    ]
    ]
   ],
   "cifras": [
@@ -68794,7 +68827,9 @@
    1,
    2,
    3,
-   4
+   4,
+   5,
+   6
   ]
  },
  "vy21d": {
@@ -69622,7 +69657,8 @@
    }
   ],
   "distintas": [
-   0
+   0,
+   1
   ]
  },
  "ismart20": {
@@ -69916,6 +69952,10 @@
      [
       "Cámara frontal",
       "5 MP"
+     ],
+     [
+      "Tipo de Cámara Principal",
+      "Sencilla"
      ]
     ]
    ],
@@ -69927,13 +69967,33 @@
       "4G"
      ]
     ]
+   ],
+   [
+    "Procesador",
+    [
+     [
+      "Velocidad del procesador",
+      "Octa-core"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo",
+      "Android"
+     ]
+    ]
    ]
   ],
   "distintas": [
    0,
    1,
    2,
-   3
+   3,
+   4,
+   5
   ],
   "cifras": [
    [
@@ -70479,6 +70539,14 @@
      [
       "GPU",
       "ARM Mali-G57"
+     ],
+     [
+      "Procesador",
+      "Unisoc T7200"
+     ],
+     [
+      "Velocidad del procesador",
+      "1,6 GHz"
      ]
     ]
    ],
@@ -70507,6 +70575,15 @@
       "Marzo de 2025"
      ]
     ]
+   ],
+   [
+    "Cámaras",
+    [
+     [
+      "Cámara frontal",
+      "Más de 15 MP"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -70514,7 +70591,11 @@
    1,
    2,
    3,
-   4
+   4,
+   5,
+   6,
+   7,
+   8
   ],
   "cifras": [
    [
@@ -70568,6 +70649,50 @@
      [
       "Red",
       "5G"
+     ]
+    ]
+   ],
+   [
+    "Procesador",
+    [
+     [
+      "Procesador",
+      "Unisoc T760"
+     ],
+     [
+      "Velocidad del procesador",
+      "2.2 GHz"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño de pantalla",
+      "6.7\""
+     ]
+    ]
+   ],
+   [
+    "Cámaras",
+    [
+     [
+      "Cámara frontal",
+      "16 MP"
+     ],
+     [
+      "Tipo de Cámara Principal",
+      "Triple"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo",
+      "Android"
      ]
     ]
    ]
@@ -70625,6 +70750,37 @@
      [
       "Sistema",
       "Android 15"
+     ]
+    ]
+   ],
+   [
+    "Procesador",
+    [
+     [
+      "Velocidad del procesador",
+      "Unisoc T8300 (tecnología de proceso de 6 nm), CPU de ocho núcleos (2x2.2 GHz Cortex-A78 + 6x2.0 GHz Cortex-A55) y GPU Mali-G57 MP2."
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño de pantalla",
+      "6.7\""
+     ]
+    ]
+   ],
+   [
+    "Cámaras",
+    [
+     [
+      "Cámara frontal",
+      "20 MP con grabación de video HD."
+     ],
+     [
+      "Tipo de Cámara Principal",
+      "Dual"
      ]
     ]
    ]
@@ -70688,6 +70844,37 @@
       "5G"
      ]
     ]
+   ],
+   [
+    "Procesador",
+    [
+     [
+      "Procesador",
+      "Unisoc T760"
+     ],
+     [
+      "Velocidad del procesador",
+      "2.0 GHz."
+     ]
+    ]
+   ],
+   [
+    "Cámaras",
+    [
+     [
+      "Cámara frontal",
+      "Más de 15 MP"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo",
+      "Android"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -70695,7 +70882,11 @@
    1,
    2,
    3,
-   4
+   4,
+   5,
+   6,
+   7,
+   8
   ],
   "destacados": [
    {
@@ -70849,7 +71040,9 @@
    0,
    1,
    2,
-   3
+   3,
+   4,
+   5
   ],
   "destacados": [
    {
@@ -71009,7 +71202,11 @@
   "distintas": [
    0,
    1,
-   3
+   3,
+   4,
+   5,
+   6,
+   7
   ]
  },
  "rmc100i": {
@@ -75573,6 +75770,58 @@
       "Llamada Bluetooth: compatible · Altavoz: compatible · Resistencia al agua de 5 ATM · Conectividad inalámbrica: Bluetooth® 5.3 · Sistema operativo: Xiaomi HyperOS · Compatibilidad: solo admite teléfonos inteligentes con Android 8.0 o iOS 12.0 y versiones posteriores"
      ]
     ]
+   ],
+   [
+    "Procesador",
+    [
+     [
+      "Procesador",
+      "No especificado"
+     ],
+     [
+      "Velocidad del procesador",
+      "No disponible"
+     ]
+    ]
+   ],
+   [
+    "Otras características",
+    [
+     [
+      "Material de la Correa",
+      "Silicona"
+     ],
+     [
+      "Resistencia al agua y polvo",
+      "5 ATM"
+     ],
+     [
+      "Recepción de llamadas",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño de pantalla",
+      "2 pulgadas"
+     ],
+     [
+      "Tipo de pantalla",
+      "LCD"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo compatible",
+      "Android 8.0+ / iOS 12+"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -75580,7 +75829,11 @@
    1,
    2,
    3,
-   4
+   4,
+   5,
+   6,
+   7,
+   8
   ],
   "destacados": [
    {
@@ -80476,10 +80729,63 @@
       "8 GB"
      ]
     ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Número De Puertos USB",
+      "2"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Puerto LAN",
+      "Sí"
+     ],
+     [
+      "Conexión Wi-fi",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Resolución Pixel",
+      "1366x768"
+     ],
+     [
+      "Tamaño de pantalla",
+      "32\""
+     ],
+     [
+      "Tipo de pantalla",
+      "LED"
+     ]
+    ]
+   ],
+   [
+    "Sonido",
+    [
+     [
+      "Potencia de Audio",
+      "10W"
+     ]
+    ]
    ]
   ],
   "distintas": [
-   0
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
   ],
   "destacados": [
    {
@@ -93264,7 +93570,8 @@
    0,
    1,
    2,
-   3
+   3,
+   4
   ],
   "cifras": [
    [
@@ -113605,7 +113912,14 @@
   "distintas": [
    0,
    1,
-   2
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9
   ]
  },
  "xrn15pp": {
@@ -114452,6 +114766,37 @@
       "IP64 al agua y al polvo"
      ]
     ]
+   ],
+   [
+    "Procesador",
+    [
+     [
+      "Velocidad del procesador",
+      "(1x 3.2GHz/3 x 3.0GHz/4 x 2.1GHz)"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Batería",
+      "Si (S)"
+     ],
+     [
+      "Carga Rápida",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo",
+      "Android"
+     ]
+    ]
    ]
   ],
   "cifras": [
@@ -114491,7 +114836,12 @@
   "distintas": [
    0,
    1,
-   2
+   2,
+   4,
+   5,
+   6,
+   7,
+   8
   ]
  },
  "inote60u": {
@@ -117206,6 +117556,14 @@
      [
       "Capacidad",
       "6.150 mAh"
+     ],
+     [
+      "Batería",
+      "Si (S)"
+     ],
+     [
+      "Carga Rápida",
+      "Sí"
      ]
     ]
    ],
@@ -117215,6 +117573,24 @@
      [
       "Red",
       "5G"
+     ]
+    ]
+   ],
+   [
+    "Procesador",
+    [
+     [
+      "Velocidad del procesador",
+      "(4 x 2,6 GHz Cortex-A76, 4 x 2,0 GHz Cortex-A55, )"
+     ]
+    ]
+   ],
+   [
+    "Otras características",
+    [
+     [
+      "Resistencia al agua y polvo",
+      "IP64 – Protección total contra el polvo y salpicaduras de agua"
      ]
     ]
    ]
@@ -117260,7 +117636,10 @@
   ],
   "distintas": [
    0,
-   2
+   2,
+   3,
+   4,
+   5
   ]
  },
  "tmegapad": {
@@ -125005,7 +125384,56 @@
   "distintas": [
    0,
    1,
-   2
+   2,
+   3,
+   4,
+   5
+  ],
+  "secciones": [
+   [
+    "Procesador",
+    [
+     [
+      "Procesador",
+      "UNISOC"
+     ],
+     [
+      "Velocidad del procesador",
+      "1.6 GHz"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño de pantalla",
+      "6.5\""
+     ]
+    ]
+   ],
+   [
+    "Cámaras",
+    [
+     [
+      "Cámara frontal",
+      "5MP"
+     ],
+     [
+      "Tipo de Cámara Principal",
+      "Dual"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo",
+      "Android"
+     ]
+    ]
+   ]
   ]
  },
  "p31346": {
@@ -125294,7 +125722,9 @@
   ],
   "distintas": [
    0,
-   1
+   1,
+   2,
+   3
   ]
  },
  "h600e": {
@@ -125598,7 +126028,20 @@
   "distintas": [
    0,
    2,
-   3
+   3,
+   4,
+   5
+  ],
+  "secciones": [
+   [
+    "Sonido",
+    [
+     [
+      "Potencia",
+      "4.8 W RMS"
+     ]
+    ]
+   ]
   ]
  },
  "jblxtreme4": {
@@ -125629,6 +126072,56 @@
    3,
    4,
    5
+  ],
+  "secciones": [
+   [
+    "Otras características",
+    [
+     [
+      "Material de la Correa",
+      "Poliuretano"
+     ],
+     [
+      "Resistencia al agua y polvo",
+      "IP68 – Protección contra inmersión prolongada (más de 1 metro)"
+     ],
+     [
+      "Funcionalidad",
+      "Micrófono, Notificaciones, Pantalla touch"
+     ],
+     [
+      "Recepción de llamadas",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Batería",
+      "470mAh"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo compatible",
+      "Android e iOS"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Tipo de pantalla",
+      "AMOLED"
+     ]
+    ]
+   ]
   ]
  },
  "rw6lite": {
@@ -125641,12 +126134,128 @@
    4,
    5,
    6
+  ],
+  "secciones": [
+   [
+    "Otras características",
+    [
+     [
+      "Material de la Correa",
+      "Poliuretano"
+     ],
+     [
+      "Resistencia al agua y polvo",
+      "5 ATM"
+     ],
+     [
+      "Funcionalidad",
+      "Micrófono, Notificaciones, Pantalla touch"
+     ],
+     [
+      "Recepción de llamadas",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Batería",
+      "470mAh"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo compatible",
+      "Android e iOS"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Tipo de pantalla",
+      "AMOLED"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "GPS Integrado",
+      "Sí"
+     ]
+    ]
+   ]
   ]
  },
  "xwatchs5": {
   "resumen": "Reloj inteligente Xiaomi Watch S5, de la serie S, la más elegante de los relojes de Xiaomi.",
   "distintas": [
-   0
+   0,
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "secciones": [
+   [
+    "Otras características",
+    [
+     [
+      "Material de la Correa",
+      "Fluoroelastómero"
+     ],
+     [
+      "Resistencia al agua y polvo",
+      "5 ATM"
+     ],
+     [
+      "Funcionalidad",
+      "Micrófono, Notificaciones, Pantalla touch, Ubicacion"
+     ],
+     [
+      "Recepción de llamadas",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Batería",
+      "815mAh"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo compatible",
+      "Android e iOS"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Tipo de pantalla",
+      "AMOLED"
+     ]
+    ]
+   ]
   ]
  },
  "xband11a": {
@@ -125658,6 +126267,56 @@
    3,
    4,
    5
+  ],
+  "secciones": [
+   [
+    "Otras características",
+    [
+     [
+      "Material de la Correa",
+      "Poliuretano"
+     ],
+     [
+      "Resistencia al agua y polvo",
+      "5 ATM"
+     ],
+     [
+      "Funcionalidad",
+      "Notificaciones, Pantalla touch"
+     ],
+     [
+      "Recepción de llamadas",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Batería",
+      "300mAh"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo compatible",
+      "Android e iOS"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Tipo de pantalla",
+      "LCD"
+     ]
+    ]
+   ]
   ]
  },
  "xtag": {
@@ -138477,6 +139136,10 @@
      [
       "Frontal",
       "32 MP"
+     ],
+     [
+      "Cámara frontal",
+      "Más de 15 MP"
      ]
     ]
    ],
@@ -138494,6 +139157,24 @@
      [
       "Bluetooth",
       "5.0"
+     ]
+    ]
+   ],
+   [
+    "Procesador",
+    [
+     [
+      "Velocidad del procesador",
+      "2,2 GHz"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo",
+      "Android"
      ]
     ]
    ]
