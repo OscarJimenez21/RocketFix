@@ -242,6 +242,22 @@
   "linea": "50 MP · 5.000 mAh · 5G"
  },
  {
+  "id": "sa35",
+  "tienda": "cel",
+  "marca": "Samsung",
+  "nombre": "Samsung Galaxy A35 5G",
+  "imagen": "fotos/sa35.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "linea": "50 MP · 5.000 mAh · 5G",
+  "opciones": [
+   {
+    "nombre": "256 GB",
+    "precio": 1450000
+   }
+  ]
+ },
+ {
   "id": "sa57",
   "tienda": "cel",
   "marca": "Samsung",
@@ -467,7 +483,7 @@
    },
    {
     "nombre": "256 GB · 4 + 4 GB RAM",
-    "precio": 760000
+    "precio": 770000
    },
    {
     "nombre": "256 GB · 6 + 6 GB RAM",
@@ -925,7 +941,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1250000
+    "precio": 1200000
    }
   ]
  },
@@ -961,7 +977,7 @@
    },
    {
     "nombre": "256 GB",
-    "precio": 590000
+    "precio": 660000
    }
   ],
   "linea": "13 MP · 5.260 mAh"
@@ -1121,7 +1137,7 @@
   "opciones": [
    {
     "nombre": "4G",
-    "precio": 750000
+    "precio": 840000
    }
   ]
  },
@@ -11971,7 +11987,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 520000
+    "precio": 570000
    }
   ]
  },
@@ -12232,7 +12248,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 930000
+    "precio": 920000
    }
   ]
  },
