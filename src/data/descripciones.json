@@ -1065,7 +1065,8 @@
    1,
    3,
    4,
-   5
+   5,
+   6
   ],
   "destacados": [
    {
@@ -4416,7 +4417,12 @@
   "distintas": [
    0,
    1,
-   2
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
   ],
   "destacados": [
    {
@@ -7094,7 +7100,8 @@
    2,
    3,
    5,
-   6
+   6,
+   9
   ],
   "cifras": [
    [
@@ -7384,7 +7391,10 @@
    0,
    2,
    3,
-   4
+   4,
+   5,
+   6,
+   7
   ],
   "cifras": [
    [
@@ -11822,7 +11832,9 @@
    1,
    2,
    3,
-   5
+   5,
+   6,
+   7
   ],
   "cifras": [
    [
@@ -13730,7 +13742,9 @@
   "distintas": [
    0,
    1,
-   4
+   4,
+   5,
+   6
   ],
   "destacados": [
    {
@@ -13753,19 +13767,39 @@
   "resumen": "La ARCTIC MX-7 es una pasta térmica de alto rendimiento que asegura una transferencia de calor eficiente y estable en CPUs, GPUs y otros procesadores.",
   "secciones": [
    [
-    "Especificaciones",
+    "Características",
     [
      [
-      "Cantidad",
-      "4 g en jeringa"
+      "Viscosidad",
+      "35,000 – 38,000 Poise"
      ],
      [
-      "Uso",
-      "Procesador (CPU) y tarjeta de video (GPU)"
+      "Densidad",
+      "2.9 g/cm³"
      ],
      [
-      "Temperatura de uso",
-      "-50 °C a 300 °C"
+      "Temperatura de uso continuo",
+      "-50 °C a 250 °C"
+     ],
+     [
+      "Resistividad de volumen",
+      "1.7 × 10¹² Ω·cm"
+     ],
+     [
+      "Voltaje de ruptura",
+      "4.2 kV/mm"
+     ],
+     [
+      "Color",
+      "Gris"
+     ],
+     [
+      "Compatibilidad",
+      "Cumple con requisitos RoHS"
+     ],
+     [
+      "Opciones OEM",
+      "Formatos personalizados para integradores"
      ]
     ]
    ]
@@ -13773,7 +13807,8 @@
   "distintas": [
    0,
    1,
-   4
+   4,
+   5
   ],
   "destacados": [
    {
@@ -15694,7 +15729,8 @@
    0,
    1,
    2,
-   3
+   3,
+   5
   ],
   "destacados": [
    {
@@ -17522,7 +17558,8 @@
   "distintas": [
    0,
    1,
-   3
+   3,
+   4
   ],
   "destacados": [
    {
@@ -19446,7 +19483,7 @@
     [
      [
       "Tamaño",
-      "34 pulgadas, curvo"
+      "34”"
      ],
      [
       "Resolución",
@@ -19457,24 +19494,58 @@
       "21:9"
      ],
      [
-      "Frecuencia de actualización",
-      "Hasta 180 Hz"
-     ],
-     [
-      "Tiempo de respuesta",
-      "1 ms GTG (típico)"
-     ],
-     [
       "Brillo",
-      "400 nits (típico)"
+      "400 nits (Típ.)"
      ],
      [
       "Contraste",
-      "3500:1 (típico)"
+      "3500:1 (Típ.)"
+     ],
+     [
+      "Colores",
+      "1.07 billones"
      ],
      [
       "Ángulo de visión",
-      "178° horizontal y vertical"
+      "178° (H) / 178° (V)"
+     ],
+     [
+      "Tasa de refresco",
+      "180Hz (Máx.)"
+     ],
+     [
+      "Tiempo de respuesta",
+      "1ms GTG (Típ.)"
+     ]
+    ]
+   ],
+   [
+    "Diseño y Dimensiones",
+    [
+     [
+      "Dimensiones con base",
+      "811.3 × 277.3 × 521.5 mm"
+     ],
+     [
+      "Peso neto con base",
+      "6.5 kg"
+     ],
+     [
+      "Montaje en pared",
+      "Compatible con VESA 100 × 100 mm"
+     ],
+     [
+      "Ajuste de inclinación",
+      "Adelante 5°±2 / Atrás 21°±2"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Puertos",
+      "2 × DisplayPort 1.4\n2 × HDMI 2.0\n1 × Audio\n1 × DC IN"
      ]
     ]
    ],
@@ -19483,28 +19554,11 @@
     [
      [
       "Entrada",
-      "24 V ⎓ 2,71 A"
+      "24V⎓2.71A"
      ],
      [
       "Potencia nominal",
-      "65 W"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Medidas con base",
-      "811,3 × 277,3 × 521,5 mm"
-     ],
-     [
-      "Peso con base",
-      "6,5 kg"
-     ],
-     [
-      "Montaje en pared",
-      "VESA 100 × 100 mm"
+      "65W"
      ]
     ]
    ]
@@ -19512,7 +19566,8 @@
   "distintas": [
    0,
    2,
-   3
+   3,
+   4
   ],
   "cifras": [
    [
@@ -19555,6 +19610,14 @@
     "titulo": "Diseño y medidas",
     "texto": "Medidas con base: 811,3 × 277,3 × 521,5 mm. Peso con base: 6,5 kg."
    }
+  ],
+  "caja": [
+   "Monitor ×1",
+   "Adaptador de corriente ×1",
+   "Base con soporte ×1",
+   "Kit de tornillos ×1",
+   "Cable DP 1.4 ×1",
+   "Manual de usuario ×1"
   ]
  },
  "p45623": {
@@ -19901,7 +19964,8 @@
   ],
   "distintas": [
    0,
-   2
+   2,
+   5
   ],
   "destacados": [
    {
@@ -20320,7 +20384,9 @@
    2,
    3,
    4,
-   5
+   5,
+   6,
+   7
   ],
   "cifras": [
    [
@@ -20493,7 +20559,10 @@
    0,
    1,
    3,
-   5
+   5,
+   6,
+   7,
+   8
   ],
   "destacados": [
    {
@@ -21086,7 +21155,8 @@
    1,
    2,
    3,
-   4
+   4,
+   6
   ],
   "destacados": [
    {
@@ -21607,7 +21677,8 @@
    2,
    3,
    4,
-   5
+   5,
+   6
   ],
   "cifras": [
    [
@@ -21893,7 +21964,8 @@
    1,
    2,
    3,
-   4
+   4,
+   5
   ],
   "destacados": [
    {
@@ -21960,7 +22032,8 @@
    1,
    2,
    3,
-   4
+   4,
+   5
   ],
   "destacados": [
    {
@@ -22692,7 +22765,10 @@
    1,
    3,
    4,
-   5
+   5,
+   6,
+   7,
+   8
   ],
   "destacados": [
    {
@@ -22785,7 +22861,9 @@
    0,
    1,
    2,
-   3
+   3,
+   5,
+   6
   ],
   "destacados": [
    {
@@ -22946,7 +23024,10 @@
    0,
    1,
    4,
-   5
+   5,
+   6,
+   7,
+   8
   ],
   "destacados": [
    {
@@ -22991,7 +23072,8 @@
    0,
    1,
    2,
-   3
+   3,
+   5
   ],
   "destacados": [
    {
@@ -23227,7 +23309,8 @@
   ],
   "distintas": [
    0,
-   1
+   1,
+   5
   ],
   "destacados": [
    {
@@ -23852,7 +23935,8 @@
    0,
    1,
    2,
-   4
+   4,
+   6
   ],
   "destacados": [
    {
@@ -24306,7 +24390,9 @@
   "distintas": [
    0,
    3,
-   4
+   4,
+   5,
+   6
   ],
   "destacados": [
    {
@@ -25356,7 +25442,8 @@
    0,
    1,
    2,
-   5
+   5,
+   6
   ],
   "destacados": [
    {
@@ -25380,27 +25467,31 @@
   "resumen": "Que comience la diversión. Con su diseño compacto y audio pleno y envolvente, Z207 encaja fácilmente en el espacio de tu escritorio y es ideal para ver videos, jugar o escuchar música. Conecta hasta dos dispositivos con Bluetooth y luego, reproduce, haz pausas y alterna entre ellos sencillamente con Logitech Easy-Switch™.",
   "secciones": [
    [
-    "Especificaciones",
+    "Características",
     [
      [
-      "Tipo",
-      "Parlantes 2.0 para computador"
+      "Total de vatios (pico)",
+      "10 W"
      ],
      [
-      "Cantidad",
-      "2"
+      "Total de vatios reales (RMS)",
+      "5 W"
      ],
      [
-      "Bluetooth",
-      "Sí"
+      "Versión de Bluetooth",
+      "4.2"
      ],
      [
-      "Parlantes activos",
-      "Sí"
+      "Entrada de 3,5 mm",
+      "1"
      ],
      [
-      "Resistente al agua",
-      "No"
+      "Toma de audífonos",
+      "1"
+     ],
+     [
+      "Más",
+      "Confiable radio de acción de 20 metros con línea de visión directa\nEmparejamiento Bluetooth y controles de volumen situados en la parte frontal de la bocina derecha"
      ]
     ]
    ]
@@ -25409,7 +25500,8 @@
    0,
    3,
    4,
-   5
+   5,
+   6
   ],
   "destacados": [
    {
@@ -27100,7 +27192,8 @@
    1,
    2,
    3,
-   4
+   4,
+   5
   ],
   "destacados": [
    {
@@ -27528,7 +27621,10 @@
   ],
   "distintas": [
    0,
-   4
+   4,
+   5,
+   6,
+   7
   ],
   "destacados": [
    {
@@ -27779,41 +27875,184 @@
   "resumen": "El Trust Bayo II es una excelente elección para quienes buscan comodidad, precisión y sostenibilidad en un mouse inalámbrico",
   "secciones": [
    [
-    "Especificaciones",
+    "Sostenibilidad",
     [
      [
-      "Tipo",
-      "Ergonómico vertical, para diestros"
+      "Material de plástico",
+      "rABS"
      ],
      [
-      "Conexión",
-      "Inalámbrico (receptor USB), recargable"
+      "Método de sostenibilidad",
+      "PCR"
      ],
      [
-      "Sensor",
-      "Óptico, hasta 2400 DPI"
+      "Contenido reciclado %",
+      "70 %"
+     ]
+    ]
+   ],
+   [
+    "Características",
+    [
+     [
+      "Ahorro de energía",
+      "Sí"
      ],
      [
-      "Botones",
+      "Clic silencioso",
+      "Sí"
+     ],
+     [
+      "Ángulo vertical",
+      "57 tu"
+     ],
+     [
+      "Almohadillas deslizantes",
+      "ESO"
+     ],
+     [
+      "DPI ajustable",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Tamaño y peso",
+    [
+     [
+      "Factor de forma",
+      "estándar"
+     ],
+     [
+      "Peso total",
+      "115 gramos"
+     ],
+     [
+      "Peso de la unidad principal",
+      "115 gramos"
+     ],
+     [
+      "Ancho del producto principal (en mm)",
+      "77 milímetros"
+     ],
+     [
+      "Altura del producto principal (en mm)",
+      "73 milímetros"
+     ],
+     [
+      "Más",
+      "Profundidad del producto principal (en mm): 120mm"
+     ]
+    ]
+   ],
+   [
+    "Sensor",
+    [
+     [
+      "DPI",
+      "800, 1200, 1600, 2400"
+     ],
+     [
+      "Rango de DPI",
+      "800 ppp – 2.400 ppp"
+     ],
+     [
+      "Máx. PPP",
+      "2400 ppp"
+     ],
+     [
+      "Tecnología de sensores",
+      "óptico"
+     ]
+    ]
+   ],
+   [
+    "Control",
+    [
+     [
+      "Tipo de agarre",
+      "palmera"
+     ],
+     [
+      "Uso para zurdos y diestros",
+      "diestro"
+     ],
+     [
+      "Rueda de desplazamiento",
+      "Sí"
+     ],
+     [
+      "Control S",
+      "encendido/apagado, ppp"
+     ],
+     [
+      "Número de botones",
       "6"
      ],
      [
-      "Medidas",
-      "8,3 × 7 × 10,9 cm"
+      "Botón ppp",
+      "Sí"
      ],
      [
-      "Peso",
-      "97 g"
+      "Botón de encendido / apagado",
+      "Sí"
      ],
      [
-      "Compatible con",
-      "Windows, macOS y Linux"
+      "Botones programables",
+      "No"
+     ],
+     [
+      "Pesos ajustables",
+      "No"
+     ],
+     [
+      "Superficie adecuada",
+      "superficie plana no reflectante"
+     ],
+     [
+      "Indicadores",
+      "Batería agotada, DPI, Cargando"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Tipo de conexión",
+      "inalámbrico"
+     ],
+     [
+      "Versión USB",
+      "1.1, 2.0, 3.0"
+     ],
+     [
+      "Tipo de conector",
+      "USB-C"
+     ],
+     [
+      "Protocolos inalámbricos",
+      "Radiofrecuencia de 2,4 GHz"
+     ],
+     [
+      "Alcance inalámbrico",
+      "10 metros"
+     ],
+     [
+      "Receptor USB incluido",
+      "Sí"
+     ],
+     [
+      "Receptor USB almacenable",
+      "Sí"
      ]
     ]
    ]
   ],
   "distintas": [
-   0
+   0,
+   5,
+   6
   ],
   "destacados": [
    {
@@ -28208,7 +28447,8 @@
   "distintas": [
    0,
    1,
-   3
+   3,
+   6
   ],
   "destacados": [
    {
@@ -29003,7 +29243,8 @@
   "distintas": [
    0,
    1,
-   3
+   3,
+   6
   ],
   "destacados": [
    {
@@ -29454,7 +29695,8 @@
   "distintas": [
    0,
    1,
-   2
+   2,
+   5
   ],
   "destacados": [
    {
@@ -29635,7 +29877,10 @@
    0,
    1,
    2,
-   3
+   3,
+   6,
+   7,
+   8
   ],
   "destacados": [
    {
@@ -29961,7 +30206,11 @@
   "distintas": [
    0,
    1,
-   2
+   2,
+   3,
+   4,
+   5,
+   6
   ],
   "destacados": [
    {
@@ -30672,7 +30921,12 @@
    2,
    3,
    4,
-   5
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
   ],
   "destacados": [
    {
@@ -30840,7 +31094,8 @@
    0,
    1,
    2,
-   3
+   3,
+   6
   ],
   "destacados": [
    {
@@ -33376,7 +33631,15 @@
    0,
    1,
    2,
-   4
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12
   ],
   "destacados": [
    {
@@ -36690,7 +36953,10 @@
    2,
    3,
    4,
-   5
+   5,
+   6,
+   7,
+   8
   ],
   "cifras": [
    [
@@ -40287,7 +40553,8 @@
    1,
    2,
    3,
-   5
+   5,
+   8
   ],
   "cifras": [
    [
@@ -42049,7 +42316,9 @@
    1,
    3,
    4,
-   5
+   5,
+   6,
+   7
   ],
   "destacados": [
    {
@@ -43534,7 +43803,16 @@
   "distintas": [
    0,
    2,
-   3
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13
   ],
   "destacados": [
    {
@@ -43739,7 +44017,8 @@
   "distintas": [
    0,
    1,
-   2
+   2,
+   4
   ],
   "destacados": [
    {
@@ -44771,39 +45050,71 @@
   "resumen": "Kit de 3 ventiladores Cougar Unity 360 ARGB negros, para la caja o el radiador de una refrigeración líquida de 360 mm.",
   "secciones": [
    [
-    "Especificaciones técnicas",
+    "Características",
     [
      [
-      "Velocidad del ventilador",
+      "Marca",
+      "COUGAR"
+     ],
+     [
+      "Modelo",
+      "UNITY ARGB"
+     ],
+     [
+      "Versiones disponibles",
+      "240 mm y 360 mm"
+     ],
+     [
+      "Tipo",
+      "Ventiladores PWM con iluminación ARGB"
+     ],
+     [
+      "Velocidad",
       "700-2500 RPM ±10%"
      ],
      [
       "Flujo de aire",
-      "78.2 CFM"
+      "78,2 CFM"
      ],
      [
       "Presión de aire",
-      "5.4 mmH2O"
+      "5,4 mmH₂O"
      ],
      [
-      "Ruido",
-      "38.0 dB(A)"
-     ],
-     [
-      "Voltaje nominal",
-      "12 VDC (ventilador) / 5 VDC (LED)"
+      "Nivel de ruido",
+      "38 dB(A)"
      ],
      [
       "Tipo de rodamiento",
       "FDB"
      ],
      [
-      "Longitud del cable",
+      "Control de velocidad",
+      "PWM"
+     ],
+     [
+      "Iluminación",
+      "ARGB con franjas laterales"
+     ],
+     [
+      "Sincronización",
+      "Compatible con software de tarjetas madre"
+     ],
+     [
+      "Conectores",
+      "4 pines PWM / 3 pines ARGB"
+     ],
+     [
+      "Longitud de cables",
       "520 mm (ventilador) / 600 mm (ARGB)"
      ],
      [
-      "Conector y control",
-      "4 Pin PWM / 3 Pin ARGB"
+      "Voltaje nominal",
+      "12 VDC (ventilador) / 5 VDC (LED)"
+     ],
+     [
+      "Amortiguación",
+      "Esquinas de goma antivibración"
      ]
     ]
    ]
@@ -44813,7 +45124,8 @@
    1,
    3,
    4,
-   5
+   5,
+   6
   ],
   "cifras": [
    [
@@ -48666,7 +48978,10 @@
    1,
    2,
    3,
-   4
+   4,
+   5,
+   6,
+   7
   ],
   "destacados": [
    {
@@ -48701,23 +49016,83 @@
   "resumen": "Soporte North Bayou (NB) A5C doble para dos monitores de 17\" a 32\", ideal para un puesto de trabajo con dos pantallas.",
   "secciones": [
    [
-    "Especificaciones",
+    "Compatibilidad",
     [
      [
-      "Tipo",
-      "Brazo doble para dos monitores, de escritorio"
+      "Monitores compatibles",
+      "de 17″ a 32″"
      ],
      [
-      "Pantallas",
-      "De 17\" a 32\""
+      "Estándares VESA",
+      "75 × 75 mm y 100 × 100 mm"
      ],
      [
-      "VESA",
-      "75 × 75 y 100 × 100"
+      "Dispositivos",
+      "pantallas planas y curvas, LCD y LED"
+     ]
+    ]
+   ],
+   [
+    "Capacidad y construcción",
+    [
+     [
+      "Peso máximo soportado",
+      "hasta 9 kg por monitor (18 kg en total)"
      ],
      [
-      "Movimientos",
-      "Inclinable, articulado y giratorio"
+      "Material",
+      "aleación de acero y aluminio de alta resistencia"
+     ],
+     [
+      "Color",
+      "negro"
+     ]
+    ]
+   ],
+   [
+    "Movimiento y ajustes",
+    [
+     [
+      "Rotación",
+      "360°"
+     ],
+     [
+      "Inclinación",
+      "-25° a +90°"
+     ],
+     [
+      "Giro lateral",
+      "±28°"
+     ],
+     [
+      "Ajuste de altura",
+      "recorrido de hasta 230 mm"
+     ],
+     [
+      "Más",
+      "Sistema de resorte mecánico de nueva generación para mayor precisión y durabilidad"
+     ]
+    ]
+   ],
+   [
+    "Instalación",
+    [
+     [
+      "C-clamp",
+      "o grommet"
+     ],
+     [
+      "Más",
+      "Instalación rápida en 3 pasos, sin necesidad de herramientas complejas\nIncluye kit de instalación y organizador de cables"
+     ]
+    ]
+   ],
+   [
+    "Dimensiones y ergonomía",
+    [
+     [
+      "Dimensiones y ergonomía",
+      "Diseño articulado para máxima flexibilidad\nPermite colocar los monitores a nivel de los ojos, reduciendo fatiga cervical\nOptimiza el espacio de trabajo al mantener el escritorio despejado"
      ]
     ]
    ]
@@ -48726,7 +49101,11 @@
    0,
    1,
    2,
-   3
+   3,
+   6,
+   7,
+   8,
+   9
   ],
   "destacados": [
    {
@@ -49442,7 +49821,9 @@
    1,
    2,
    3,
-   4
+   4,
+   5,
+   6
   ],
   "destacados": [
    {
@@ -49499,7 +49880,9 @@
    0,
    2,
    3,
-   4
+   4,
+   5,
+   6
   ],
   "destacados": [
    {
@@ -50372,7 +50755,8 @@
    2,
    3,
    4,
-   5
+   5,
+   6
   ],
   "destacados": [
    {
@@ -51041,7 +51425,8 @@
    0,
    1,
    2,
-   4
+   4,
+   5
   ],
   "destacados": [
    {
@@ -51101,7 +51486,9 @@
    1,
    2,
    3,
-   4
+   4,
+   5,
+   6
   ],
   "destacados": [
    {
@@ -51222,7 +51609,9 @@
   "distintas": [
    0,
    1,
-   2
+   2,
+   3,
+   4
   ],
   "destacados": [
    {
@@ -52075,7 +52464,10 @@
    1,
    2,
    3,
-   5
+   5,
+   6,
+   7,
+   8
   ],
   "destacados": [
    {
@@ -52137,7 +52529,9 @@
    0,
    1,
    2,
-   4
+   4,
+   5,
+   6
   ],
   "cifras": [
    [
@@ -52316,29 +52710,45 @@
   "resumen": "Pad de mouse gamer XPG Frontline XL Xtreme Saga 03 blanco, de gran tamaño.",
   "secciones": [
    [
-    "Especificaciones",
+    "Características",
     [
      [
-      "Tamaño",
-      "900 × 400 mm (extendido)"
-     ],
-     [
-      "Grosor",
-      "3 mm"
-     ],
-     [
-      "Superficie",
+      "Material",
       "Microfibra"
      ],
      [
-      "Color",
-      "Blanco (Saga 03)"
+      "Dimensiones (Ancho x Largo)",
+      "900 x 400 mm"
+     ],
+     [
+      "Fondo (Grosor)",
+      "3 mm"
+     ],
+     [
+      "Efecto de iluminación",
+      "No aplica"
+     ],
+     [
+      "Tipo de conector",
+      "No aplica"
+     ],
+     [
+      "Longitud del cable",
+      "No aplica"
+     ],
+     [
+      "Voltaje",
+      "No aplica"
      ]
     ]
    ]
   ],
   "distintas": [
-   0
+   0,
+   1,
+   2,
+   3,
+   4
   ],
   "destacados": [
    {
@@ -53473,7 +53883,8 @@
   "distintas": [
    0,
    1,
-   3
+   3,
+   5
   ],
   "destacados": [
    {
@@ -53535,7 +53946,11 @@
    2,
    3,
    4,
-   5
+   5,
+   6,
+   7,
+   8,
+   9
   ],
   "destacados": [
    {
@@ -53652,7 +54067,8 @@
    1,
    2,
    3,
-   5
+   5,
+   6
   ],
   "destacados": [
    {
@@ -54577,39 +54993,74 @@
   "resumen": "Mouse inalámbrico Logitech Signature M650 L negro, de tamaño grande, con clic silencioso y rueda SmartWheel.",
   "secciones": [
    [
-    "Medidas y peso",
+    "Tecnología Del Sensor",
     [
      [
-      "Altura (Signature M650)",
-      "108.2 mm"
+      "Tecnología de sensor",
+      "Seguimiento óptico avanzado de Logitech"
      ],
      [
-      "Anchura (Signature M650)",
-      "61 mm"
+      "Valor nominal",
+      "400 dpi"
      ],
      [
-      "Profundidad (Signature M650)",
-      "38.8 mm"
+      "Valor máximo",
+      "Up to 4000"
+     ]
+    ]
+   ],
+   [
+    "Botones",
+    [
+     [
+      "Número de botones",
+      "5 (click izquierdo/derecho, retroceso/avance, botón rueda con click de botón central)"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Tipo de baterías",
+      "1 batería AA (incluida)"
      ],
      [
-      "Peso (Signature M650)",
-      "101.4 g"
+      "Duración de la batería con Bluetooth",
+      "hasta 20 meses 2Depende del uso y del equipo."
      ],
      [
-      "Altura (Signature M650 L)",
-      "118.7 mm"
+      "Tipo de conexión",
+      "Receptor USB Logi Bolt"
      ],
      [
-      "Anchura (Signature M650 L)",
-      "66.2 mm"
+      "Radio de acción inalámbrico",
+      "Radio de acción inalámbrico de 10 m 3El radio de acción inalámbrico depende del entorno operativo y de la configuración de dispositivos"
      ],
      [
-      "Profundidad (Signature M650 L)",
-      "42 mm"
+      "Software opcional",
+      "Compatible con Logitech Options en macOS 10.14 o posteriores y Windows® 10, 11, Windows 10 o posteriores"
      ],
      [
-      "Peso (Signature M650 L)",
-      "115.4 g"
+      "Más",
+      "Duración de la batería con receptor USB Logi Bolt: Hasta 24 meses 1Depende del uso y del equipo.\nTipo de conexión\nTecnología Bluetooth de bajo consumo"
+     ]
+    ]
+   ],
+   [
+    "Sostenibilidad",
+    [
+     [
+      "Plástico en blanco crudo",
+      "26% de material reciclado posconsumo"
+     ],
+     [
+      "Plástico en rosado",
+      "26% de material reciclado posconsumo"
+     ],
+     [
+      "Plástico en grafito",
+      "64% de material reciclado posconsumo"
      ]
     ]
    ]
@@ -54624,7 +55075,13 @@
    0,
    1,
    2,
-   3
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
   ],
   "destacados": [
    {
@@ -56080,7 +56537,11 @@
   "distintas": [
    0,
    1,
-   5
+   5,
+   7,
+   8,
+   9,
+   10
   ],
   "destacados": [
    {
@@ -57718,38 +58179,91 @@
   "resumen": "Tarjeta PCIe TP-Link Archer TX20E con WiFi 6 y Bluetooth 5.2, para agregar WiFi rápido y Bluetooth a un PC de escritorio.",
   "secciones": [
    [
-    "Especificaciones",
+    "Características",
     [
      [
-      "Tipo",
-      "Tarjeta PCI Express Wi-Fi 6 + Bluetooth 5.2"
+      "Velocidad Wi-Fi 6 inigualable",
+      "rompe la barrera de los gigabits con una velocidad de hasta 1201 Mbps (5 GHz) + 574 Mbps (2,4 GHz)"
      ],
      [
-      "Bandas",
-      "2,4 GHz y 5 GHz"
+      "Bluetooth 5.2",
+      "la última tecnología Bluetooth logra una velocidad 2 veces más rápida y una cobertura 4 veces más amplia que BT 4.2"
      ],
      [
-      "Seguridad",
-      "WPA3, WPA2 y WEP"
+      "Seguridad mejorada",
+      "las últimas mejoras de seguridad WPA3 proporciona protección mejorada en seguridad de contraseñas personales"
      ],
      [
-      "Antenas",
-      "Externas"
+      "Compatibilidad con versiones anteriores",
+      "compatibilidad total con los estándares 802.11ax/ac/a/b/g/n"
+     ]
+    ]
+   ],
+   [
+    "CARACTERÍSTICAS DE HARDWARE",
+    [
+     [
+      "Dimensiones",
+      "(120.8 × 78.5 × 20.9 mm)"
      ],
      [
-      "Compatible con",
-      "Windows 11 y Windows 10"
+      "Tipo de Antena",
+      "Dos antenas de doble banda de alta ganancia"
      ],
      [
-      "Referencia",
-      "Archer TX20E"
+      "Chipset Realtek",
+      "Wi-Fi 6 Chipset"
+     ]
+    ]
+   ],
+   [
+    "CARACTERÍSTICAS INALÁMBRICAS",
+    [
+     [
+      "Estándares Inalámbricos",
+      "IEEE 802.11ax/ac/n/a 5 GHz IEEE 802.11ax/n/g/b 2.4 GHz Bluetooth 5.2"
+     ],
+     [
+      "Tasa de señal WLAN 5 GHz",
+      "11ax: hasta 1201 Mbps (dinámico) 11ac: hasta 867 Mbps (dinámico) 11n: hasta 300 Mbps (dinámico) 11a: hasta 54 Mbps (dinámico) 2,4 GHz: 11ax: hasta 574 Mbps (dinámico) 11n: hasta 300 Mbps (dinámico) 11g: hasta 54 Mbps (dinámico) 11b: hasta 11 Mbps (dinámico)"
+     ],
+     [
+      "Sensibilidad de recepción WLAN 5 GHz",
+      "11ax HE80: -57.0dBm 11ax HE40: -60.0dBm 11ax HE20: -63.0dBm 11ac VHT80: -59.5dBm 11ac VHT40: -62.5dBm 11ac VHT20: -67.5dBm 11n HT40: -69.5dBm 11n HT20: -72.5dBm 11a 54Mbps: -74.0dBm 11a 6Mbps: -94.5dBm 4GHz: 11ax HE40: -60.0dBm 11ax HE20: -63.0dBm 11n HT40: -69.5dBm 11n HT20: -72.5dBm 11g 54Mbps: -74.0dBm 11b 11Mbps: -88.0dBm"
+     ],
+     [
+      "Potencia de transmisión WLAN",
+      "5 GHz : 27dBm(FCC) / 23dBm(CE) (EIRP) 4 GHz : 25dBm(FCC) / 20dBm(CE) (EIRP)"
+     ],
+     [
+      "Modos WLAN",
+      "Modo infraestructura"
+     ],
+     [
+      "Seguridad Inalámbrica",
+      "Support 64/128 bit WEP, WPA/WAP2/WPA3, WPA-PSK/WPA2-PSK, 802.1x"
+     ],
+     [
+      "Tecnología de Modulación",
+      "DBPSK, DQPSK, CCK, OFDM, 16-QAM, 64-QAM, 256-QAM, 1024QAM"
+     ]
+    ]
+   ],
+   [
+    "OTROS",
+    [
+     [
+      "OTROS",
+      "Certificaciones CE, FCC, RoHS\nRequisitos del sistema Sólo Windows 11/10(64-bit)"
      ]
     ]
    ]
   ],
   "distintas": [
    0,
-   1
+   1,
+   2,
+   3
   ],
   "destacados": [
    {
@@ -82744,7 +83258,11 @@
    2,
    3,
    4,
-   5
+   5,
+   6,
+   7,
+   8,
+   9
   ],
   "destacados": [
    {
@@ -118940,7 +119458,9 @@
    0,
    1,
    2,
-   4
+   4,
+   5,
+   6
   ],
   "cifras": [
    [
@@ -119061,35 +119581,49 @@
  },
  "p12142": {
   "resumen": "Disco de estado sólido Lexar NQ100 de 256 GB SATA de 2,5\": hace que un computador viejo arranque y abra programas mucho más rápido.",
-  "ficha": [
-   [
-    "Capacidad",
-    "256 GB"
-   ],
-   [
-    "Formato",
-    "2,5\" SATA III"
-   ]
-  ],
   "secciones": [
    [
-    "Especificaciones",
+    "Características",
     [
      [
-      "Tipo",
-      "Disco de estado sólido (SSD) interno"
+      "Marca",
+      "Lexar"
+     ],
+     [
+      "Modelo",
+      "NQ100"
      ],
      [
       "Capacidad",
       "256 GB"
      ],
      [
-      "Interfaz",
-      "SATA III (6 Gb/s)"
+      "Factor de forma",
+      "2.5 pulgadas"
      ],
      [
-      "Formato",
-      "2,5 pulgadas"
+      "Interfaz",
+      "SATA III 6 Gb/s"
+     ],
+     [
+      "Velocidad máxima de lectura",
+      "Hasta 550 MB/s"
+     ],
+     [
+      "Resistencia",
+      "Resistente a golpes y vibraciones"
+     ],
+     [
+      "Diseño",
+      "Sin partes móviles"
+     ],
+     [
+      "Consumo energético",
+      "Bajo consumo"
+     ],
+     [
+      "Compatibilidad",
+      "Computadores portátiles y de escritorio"
      ]
     ]
    ]
@@ -119120,47 +119654,69 @@
  },
  "p12144": {
   "resumen": "Disco de estado sólido Lenovo LS800 de 480 GB SATA de 2,5\" para darle velocidad a un portátil o PC.",
-  "ficha": [
-   [
-    "Capacidad",
-    "480 GB"
-   ],
-   [
-    "Formato",
-    "2,5\" SATA"
-   ]
-  ],
   "secciones": [
    [
-    "Especificaciones",
+    "Características",
     [
      [
-      "Tipo",
-      "Disco de estado sólido (SSD) interno"
+      "Marca",
+      "Lenovo"
+     ],
+     [
+      "Modelo",
+      "LS800"
      ],
      [
       "Capacidad",
       "480 GB"
      ],
      [
+      "Tipo de almacenamiento",
+      "SSD"
+     ],
+     [
+      "Factor de forma",
+      "2.5 pulgadas"
+     ],
+     [
       "Interfaz",
-      "SATA III (6 Gb/s)"
+      "SATA III 6 Gb/s"
      ],
      [
-      "Formato",
-      "2,5 pulgadas"
+      "Tipo de memoria",
+      "3D NAND FLASH"
      ],
      [
-      "Referencia",
-      "5SD1N53074"
+      "Velocidad máxima de lectura",
+      "520 MB/s"
      ],
      [
-      "Lectura",
-      "Hasta 520 MB/s"
+      "Velocidad máxima de escritura",
+      "490 MB/s"
      ],
      [
-      "Escritura",
-      "Hasta 490 MB/s"
+      "Tecnologías compatibles",
+      "S.M.A.R.T., TRIM, NCQ y Dynamic SLC Buffer Management"
+     ],
+     [
+      "Tecnologías de protección",
+      "Agile ECC 2 y Virtual Parity Recovery"
+     ],
+     [
+      "Dimensiones",
+      "100 × 70 × 6.7 mm"
+     ],
+     [
+      "Temperatura de funcionamiento",
+      "0 °C a 70 °C"
+     ],
+     [
+      "Temperatura de almacenamiento",
+      "-40 °C a 85 °C"
+     ],
+     [
+      "Compatibilidad",
+      "Computadores portátiles y de escritorio"
      ]
     ]
    ]
@@ -120659,7 +121215,8 @@
   "distintas": [
    0,
    3,
-   4
+   4,
+   5
   ],
   "destacados": [
    {
@@ -121286,7 +121843,16 @@
    1,
    3,
    4,
-   6
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
   ],
   "destacados": [
    {
@@ -121587,7 +122153,10 @@
    1,
    2,
    3,
-   4
+   4,
+   5,
+   6,
+   7
   ],
   "destacados": [
    {
@@ -125388,37 +125957,64 @@
   "resumen": "El AMD Ryzen 9 9900X tiene 12 núcleos y 24 hilos con arquitectura Zen 5, y llega hasta 5,6 GHz. Es para quien juega, edita video o trabaja con programas pesados en una plataforma AM5 con memoria DDR5 y PCIe 5.0.",
   "secciones": [
    [
-    "Núcleos y velocidad",
+    "Características",
     [
      [
-      "Núcleos",
-      "12"
+      "Nombre",
+      "AMD Ryzen™ 9 9900X"
      ],
      [
-      "Hilos",
-      "24"
+      "Familia",
+      "Ryzen"
+     ],
+     [
+      "Serie",
+      "Ryzen 9000 Series"
+     ],
+     [
+      "Formato",
+      "Computadoras de escritorio, Procesador en caja"
+     ],
+     [
+      "Market Segment",
+      "Enthusiast Desktop"
+     ],
+     [
+      "Uso para consumidor",
+      "Sí"
+     ],
+     [
+      "Disponibilidad regional",
+      "Global"
+     ],
+     [
+      "Nombre de código anterior",
+      "Granite Ridge AM5"
      ],
      [
       "Arquitectura",
       "Zen 5"
      ],
      [
-      "Frecuencia base",
-      "4,4 GHz"
+      "º de núcleos de CPU",
+      "12"
      ],
      [
-      "Frecuencia máxima (boost)",
-      "Hasta 5,6 GHz"
-     ],
-     [
-      "Desbloqueado para overclock",
+      "Múltiples subprocesos (SMT)",
       "Sí"
-     ]
-    ]
-   ],
-   [
-    "Memoria caché",
-    [
+     ],
+     [
+      "º de subprocesos",
+      "24"
+     ],
+     [
+      "Reloj turbo máximo",
+      "Hasta 5.6 GHz"
+     ],
+     [
+      "Reloj base",
+      "4 GHz"
+     ],
      [
       "Caché L1",
       "960 KB"
@@ -125430,78 +126026,132 @@
      [
       "Caché L3",
       "64 MB"
-     ]
-    ]
-   ],
-   [
-    "Plataforma",
-    [
+     ],
      [
-      "Socket",
+      "TDP predeterminada",
+      "120W"
+     ],
+     [
+      "Tecnología de procesador para núcleos de CPU",
+      "TSMC 4nm FinFET"
+     ],
+     [
+      "Tecnología de procesador para chip de E/S",
+      "TSMC 6nm FinFET"
+     ],
+     [
+      "Recuento del chip del paquete",
+      "3"
+     ],
+     [
+      "Desbloqueado para overclocking",
+      "Sí"
+     ],
+     [
+      "AMD EXPO™ Memory Overclocking Technology",
+      "Sí"
+     ],
+     [
+      "Precision Boost Overdrive",
+      "Sí"
+     ],
+     [
+      "Compensaciones de voltaje del optimizador de curva",
+      "Sí"
+     ],
+     [
+      "AMD Ryzen™ Master Support",
+      "Sí"
+     ],
+     [
+      "Socket de CPU",
       "AM5"
      ],
      [
-      "Nombre clave",
-      "Granite Ridge"
+      "Supporting Chipsets",
+      "A620 , X670E , X670 , B650E , B650 , X870E , X870"
      ],
      [
-      "Proceso de fabricación",
-      "TSMC 4 nm FinFET"
+      "CPU Boost Technology",
+      "Precision Boost 2"
      ],
      [
-      "PCI Express",
-      "PCIe 5.0"
+      "Conjunto de instrucciones",
+      "x86-64"
      ],
      [
-      "Lanzamiento",
-      "Agosto de 2024"
+      "Extensiones compatibles",
+      "AES , AMD-V , AVX , AVX2 , AVX512 , FMA3 , MMX-plus , SHA , SSE , SSE2 , SSE3 , SSE4.1 , SSE4.2 , SSE4A , SSSE3 , x86-64"
+     ],
+     [
+      "Temperatura de funcionamiento máxima (Tjmax)",
+      "95°C"
+     ],
+     [
+      "Compatibilidad con SO",
+      "Windows 11 – 64-Bit Edition , Windows 10 – 64-Bit Edition , RHEL x86 64-Bit , Ubuntu x86 64-Bit"
      ]
     ]
    ],
    [
-    "Memoria RAM",
+    "Conectividad",
     [
      [
-      "Tipo de memoria",
+      "Puertos USB 3.2 de 2.ª generación nativos (10 Gbps)",
+      "4"
+     ],
+     [
+      "Puertos USB 2.0 (480 Mbps) nativos",
+      "1"
+     ],
+     [
+      "PCI Express® Version",
+      "PCIe® 5.0"
+     ],
+     [
+      "Native PCIe® Lanes (Total/Usable)",
+      "28, 24"
+     ],
+     [
+      "Compatibilidad con NVMe",
+      "Boot , RAID0 , RAID1 , RAID5 , RAID10"
+     ],
+     [
+      "Tipo de memoria del sistema",
       "DDR5"
      ],
      [
-      "Canales",
-      "2"
+      "Memoria máxima",
+      "192 GB"
+     ],
+     [
+      "System Memory Subtype",
+      "UDIMM"
+     ],
+     [
+      "Más",
+      "Additional Usable PCIe Lanes from Motherboard\nX870E 8x Gen4\nX870 4x Gen4\nX670E 12x Gen4\nX670 12x Gen4\nB650E 8x Gen4\nB650 8x Gen4\nVelocidad máxima de memoria\n2x1R DDR5-5600\n2x2R DDR5-5600\n4x1R DDR5-3600\n4x2R DDR5-3600\nCompatibilidad con ECC (error correcting code, código de corrección de errores): Yes (Requires mobo support)"
      ]
     ]
    ],
    [
-    "Energía y temperatura",
+    "Compatibilidad de la tarjeta gráfica",
     [
      [
-      "TDP",
-      "120 W"
+      "Modelo de tarjeta gráfica",
+      "AMD Radeon™ Graphics"
      ],
      [
-      "Temperatura máxima (Tjmax)",
-      "95 °C"
-     ],
-     [
-      "Disipador incluido",
-      "No"
-     ]
-    ]
-   ],
-   [
-    "Gráficos integrados",
-    [
-     [
-      "Modelo",
-      "AMD Radeon Graphics"
-     ],
-     [
-      "Núcleos gráficos",
+      "Recuento de núcleos de tarjeta gráfica",
       "2"
      ],
      [
-      "Frecuencia",
+      "Frecuencia de tarjeta gráfica",
       "2200 MHz"
+     ],
+     [
+      "USB Type-C® DisplayPort™ Alternate Mode",
+      "Sí"
      ]
     ]
    ]
@@ -126304,60 +126954,93 @@
   "resumen": "El LG UltraGear 45GX950A-B es un monitor curvo OLED de 45 pulgadas con resolución 5K2K (5120 × 2160), 165 Hz y 0,03 ms de respuesta. Su modo dual baja a WFHD para jugar a 330 Hz.",
   "secciones": [
    [
-    "Pantalla",
+    "Dimensión / Peso",
     [
      [
-      "Tamaño",
-      "44,5\" (113 cm)"
+      "Dimensiones con peana (Ancho x Alto x Profundo)",
+      "991,6 × 460,7 × 225,5 mm"
      ],
      [
-      "Panel",
-      "OLED curvo 800R"
-     ],
-     [
-      "Resolución",
-      "5120 × 2160 (5K2K)"
-     ],
-     [
-      "Frecuencia",
-      "165 Hz en 5K2K · 330 Hz en modo dual (WFHD)"
-     ],
-     [
-      "Tiempo de respuesta",
-      "0,03 ms (GtG)"
-     ],
-     [
-      "Ángulo de visión",
-      "178°"
+      "Dimensiones sin peana (Ancho x Alto x Profundo)",
+      "991,6 × 665,6 × 342 mm (arriba)\n991,6 × 545,6 × 342 mm (abajo)"
      ]
     ]
    ],
    [
-    "Imagen y color",
+    "Pantalla",
     [
+     [
+      "Tamaño",
+      "44,5″ (113 cm)"
+     ],
+     [
+      "Resolución",
+      "5120 × 2160"
+     ],
+     [
+      "Panel",
+      "OLED"
+     ],
+     [
+      "Tamaño de píxel",
+      "0,2035 × 0,2035 mm"
+     ],
+     [
+      "Brillo mínimo",
+      "250 cd/m²"
+     ],
      [
       "Brillo típico",
       "275 cd/m²"
+     ],
+     [
+      "Cobertura de color mínima",
+      "DCI-P3 94% (CIE1976)"
+     ],
+     [
+      "Cobertura de color típica",
+      "DCI-P3 98,5% (CIE1976)"
+     ],
+     [
+      "Profundidad de color",
+      "1,07B"
+     ],
+     [
+      "Contraste mínimo",
+      "1.200.000:1"
      ],
      [
       "Contraste típico",
       "1.500.000:1"
      ],
      [
-      "Cobertura de color",
-      "DCI-P3 98,5 % (típica)"
+      "Tiempo de respuesta",
+      "0,03 ms (GTG)"
      ],
      [
-      "Profundidad de color",
-      "1.070 millones de colores"
+      "Tasa de refresco máxima",
+      "165 Hz"
      ],
      [
-      "HDR",
-      "HDR10"
+      "Ángulo de visión",
+      "178° (R/L, U/D)"
      ],
      [
-      "Sincronización",
-      "NVIDIA G-SYNC compatible · AMD FreeSync Premium Pro"
+      "Curvatura",
+      "800R"
+     ]
+    ]
+   ],
+   [
+    "Características",
+    [
+     [
+      "PBP",
+      "2PBP"
+     ],
+     [
+      "Más",
+      "HDR10 y efecto HDR\nCorrección de debilidad de color\nCompatible con NVIDIA G-SYNC™\nAMD FreeSync™ Premium Pro\nVRR\nContador de FPS\nTecla definida por el usuario\nIluminación LED RGB hexagonal Unity"
      ]
     ]
    ],
@@ -126370,61 +127053,50 @@
      ],
      [
       "DisplayPort",
-      "1 puerto (2.1 con DSC)"
+      "1 puerto (versión 2.1 DSC)"
      ],
      [
       "USB-C",
-      "1 puerto (con datos)"
+      "1 puerto (con transmisión de datos)"
      ],
      [
-      "Audífonos",
-      "Salida de 4 polos (audio + micrófono)"
+      "Salida para auriculares",
+      "4 polos (audio + micrófono)"
      ]
     ]
    ],
    [
-    "Funciones",
+    "Potencia",
     [
      [
-      "Pantalla dividida",
-      "2PBP"
+      "Tipo",
+      "Alimentación externa (adaptador)"
      ],
      [
-      "Para juego",
-      "Contador de FPS · tecla personalizable · VRR"
-     ],
-     [
-      "Iluminación",
-      "LED RGB hexagonal"
-     ],
-     [
-      "Calibración",
-      "LG Calibration Studio"
+      "Más",
+      "Consumo en DC apagado"
      ]
     ]
    ],
    [
-    "Diseño",
+    "Mecánico",
     [
      [
       "Ajustes",
-      "Inclinación, altura y giro"
+      "inclinación / altura / giro"
      ],
      [
       "Montaje en pared",
-      "VESA 100 × 100 mm"
-     ],
+      "100 × 100 mm"
+     ]
+    ]
+   ],
+   [
+    "Software",
+    [
      [
-      "Medidas con base",
-      "991,6 × 545,6–665,6 × 342 mm"
-     ],
-     [
-      "Medidas sin base",
-      "991,6 × 460,7 × 225,5 mm"
-     ],
-     [
-      "Alimentación",
-      "Adaptador externo"
+      "LG Calibration Studio (True Color Pro)",
+      "Sí"
      ]
     ]
    ]
@@ -127462,35 +128134,61 @@
   "resumen": "Memoria USB Kingston DataTraveler Exodia M de 128 GB, con tapa deslizable que protege el conector.",
   "secciones": [
    [
-    "Especificaciones",
+    "Características",
     [
      [
       "Capacidad",
       "128 GB"
      ],
      [
-      "Conexión",
-      "USB-A 3.2 Gen 1"
+      "Interfaz del dispositivo",
+      "USB tipo A"
      ],
      [
-      "Lectura",
-      "Hasta 100 MB/s"
+      "Versión USB",
+      "3.2 Gen 1 (3.1 Gen 1)"
      ],
      [
-      "Escritura",
-      "Hasta 15 MB/s"
+      "Sistemas operativos compatibles",
+      "Windows 11, 10, 8.1, macOS (v.10.14.x +), Linux (v. 2.6.x +), Chrome OS"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Factor de forma",
+      "Deslizar"
      ],
      [
-      "Medidas",
-      "63,3 × 21 × 10,1 mm"
+      "Color del producto",
+      "Negro"
      ],
      [
-      "Material",
-      "Plástico"
+      "Llavero",
+      "Si"
+     ]
+    ]
+   ],
+   [
+    "Peso y dimensiones",
+    [
+     [
+      "Ancho",
+      "67,4 mm"
      ],
      [
-      "Referencia",
-      "DTXM/128GB"
+      "Profundidad",
+      "21,8 mm"
+     ],
+     [
+      "Altura",
+      "11,6 mm"
+     ],
+     [
+      "Peso",
+      "10 g"
      ]
     ]
    ]
@@ -127500,7 +128198,11 @@
    1,
    2,
    4,
-   5
+   5,
+   6,
+   7,
+   8,
+   9
   ],
   "cifras": [
    [
@@ -138605,39 +139307,195 @@
   "resumen": "Tarjeta madre MSI B550M Gaming Plus con WiFi 6E para procesadores AMD AM4.",
   "secciones": [
    [
-    "Lo principal",
+    "Procesador (CPU)",
     [
      [
+      "Procesadores compatibles",
+      "AMD Ryzen™ serie 5000.\nAMD Ryzen™ serie 5000 G.\nAMD Ryzen™ serie 4000 G.\nAMD Ryzen™ serie 3000.\nAMD Ryzen™ serie 3000 G."
+     ],
+     [
       "Socket",
-      "AMD AM4"
+      "AM4."
+     ]
+    ]
+   ],
+   [
+    "Memoria RAM",
+    [
+     [
+      "Ranuras de memoria",
+      "4 × DDR4."
      ],
      [
-      "Chipset",
-      "B550"
+      "Capacidad máxima",
+      "128 GB."
      ],
      [
-      "Formato",
-      "Micro ATX"
+      "Velocidades compatibles",
+      "DDR4 2667, 2800, 2933, 3000, 3066, 3200, 3466, 3600, 3733, 3866, 4000, 4133, 4266 y 4400+ MHz mediante A-XMP OC MODE."
      ],
      [
-      "Memoria",
-      "4 ranuras DDR4, hasta 128 GB"
+      "Más",
+      "Frecuencias máximas de overclocking según configuración:\n1DPC 1R: hasta 4400+ MT/s.\n1DPC 2R: hasta 3733+ MT/s.\n2DPC 1R: hasta 3866+ MT/s.\n2DPC 2R: hasta 3466+ MT/s.\nCompatible con velocidades JEDEC.\nCompatible con modo de doble canal (Dual Channel).\nCompatible con memoria no ECC y sin búfer (unbuffered).\nCompatible con overclocking de memoria mediante A-XMP OC MODE.\nLas ranuras DIMM cuentan con pestillos en ambos lados.\nLa compatibilidad y las velocidades de memoria pueden variar según el procesador y la configuración utilizada."
+     ]
+    ]
+   ],
+   [
+    "Gráficos integrados y salidas de video",
+    [
+     [
+      "1 × HDMI™",
+      "Compatible con HDMI 2.1.\nResolución máxima de 4K a 60 Hz."
      ],
      [
-      "M.2",
-      "2 (PCIe 4.0 y PCIe 3.0)"
+      "1 × DisplayPort",
+      "Compatible con DP 1.4.\nResolución máxima de 4K a 60 Hz."
      ],
      [
-      "SATA",
-      "4"
+      "Más",
+      "Las salidas de video están disponibles únicamente con procesadores que incorporen gráficos integrados. Las características pueden variar según el procesador instalado."
+     ]
+    ]
+   ],
+   [
+    "Ranuras de expansión",
+    [
+     [
+      "1 × PCI-E x16",
+      "PCIe 4.0, hasta x16, conectado al procesador."
      ],
      [
-      "Red",
-      "WiFi 6E, Bluetooth y Ethernet 1 Gbps"
+      "2 × PCI-E x1",
+      "PCIe 3.0, hasta x1, conectadas al chipset."
      ],
      [
-      "Video",
-      "HDMI 2.1 y DisplayPort 1.4"
+      "Más",
+      "Las especificaciones compatibles dependen del procesador instalado."
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Códec de audio",
+      "Realtek® ALC897."
+     ],
+     [
+      "Audio de alta definición",
+      "7.1 canales."
+     ]
+    ]
+   ],
+   [
+    "Almacenamiento",
+    [
+     [
+      "2 × ranuras M.2",
+      "M.2_1: conectada al procesador, compatible con PCIe 4.0 x4 y modo SATA; admite dispositivos 2280, 2260 y 2242.\nM.2_2: conectada al chipset, compatible con PCIe 3.0 x4; admite dispositivos 2280, 2260 y 2242."
+     ],
+     [
+      "Más",
+      "4 × puertos SATA de 6 Gb/s.\nLas especificaciones compatibles pueden depender del procesador instalado."
+     ]
+    ]
+   ],
+   [
+    "Compatibilidad con RAID",
+    [
+     [
+      "Para almacenamiento SATA",
+      "RAID 0.\nRAID 1.\nRAID 10."
+     ],
+     [
+      "Para almacenamiento M.2 NVMe",
+      "RAID 0.\nRAID 1."
+     ]
+    ]
+   ],
+   [
+    "Puertos USB",
+    [
+     [
+      "Panel trasero",
+      "2 × USB 2.0.\n4 × USB Type-A de 5 Gbps."
+     ],
+     [
+      "Panel frontal",
+      "4 × USB 2.0.\n2 × USB Type-A de 5 Gbps.\n1 × USB Type-C de 5 Gbps."
+     ]
+    ]
+   ],
+   [
+    "Conectividad de red LAN",
+    [
+     [
+      "Controlador de red",
+      "Realtek® RTL8111H."
+     ],
+     [
+      "Velocidad",
+      "1 Gbps."
+     ]
+    ]
+   ],
+   [
+    "Conectividad inalámbrica y Bluetooth",
+    [
+     [
+      "Wi-Fi",
+      "Wi-Fi 6E."
+     ],
+     [
+      "Instalación del módulo inalámbrico",
+      "preinstalado en la ranura M.2 Key-E."
+     ],
+     [
+      "Modo",
+      "doble banda 1T1R."
+     ],
+     [
+      "Bandas de frecuencia",
+      "2.4 GHz, 5 GHz y 6 GHz."
+     ],
+     [
+      "Estándares compatibles",
+      "802.11 a/b/g/n/ac/ax."
+     ],
+     [
+      "Bluetooth",
+      "versión 5.3."
+     ],
+     [
+      "Más",
+      "Compatible con recepción MU-MIMO.\nEl uso de la banda Wi-Fi de 6 GHz depende de la compatibilidad con Windows 11 y de las regulaciones de cada país.\nLa versión de Bluetooth puede actualizarse; se recomienda consultar al proveedor del chipset Wi-Fi para conocer los detalles."
+     ]
+    ]
+   ],
+   [
+    "Conectores internos (Internal I/O)",
+    [
+     [
+      "Conectores internos (Internal I/O)",
+      "1 × conector de alimentación ATX_PWR.\n1 × conector de alimentación CPU_PWR.\n1 × conector para ventilador de CPU.\n1 × conector para bomba (Pump Fan).\n3 × conectores para ventiladores del sistema.\n2 × conectores para panel frontal (JFP).\n1 × conector de intrusión del chasis (JCI).\n1 × conector de audio frontal (JAUD).\n1 × conector de puerto COM (JCOM).\n2 × conectores LED RGB direccionables V2 (JARGB_V2).\n2 × conectores LED RGB (JRGB).\n1 × conector TPM compatible con TPM 2.0.\n4 × puertos USB 2.0 internos.\n2 × puertos USB Type-A de 5 Gbps internos.\n1 × puerto USB Type-C de 5 Gbps interno."
+     ]
+    ]
+   ],
+   [
+    "Puertos del panel trasero",
+    [
+     [
+      "Puertos del panel trasero",
+      "USB Type-A de 5 Gbps.\nConectores para teclado y ratón.\nPuerto LAN.\nConectividad Wi-Fi/Bluetooth.\nConectores de audio.\nPuerto Flash BIOS.\nDisplayPort.\nHDMI™.\nUSB 2.0.\nUSB Type-A de 5 Gbps."
+     ]
+    ]
+   ],
+   [
+    "Sistema operativo compatible",
+    [
+     [
+      "Sistema operativo compatible",
+      "Windows® 11 de 64 bits.\nWindows® 10 de 64 bits."
      ]
     ]
    ]
