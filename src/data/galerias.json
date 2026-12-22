@@ -815,7 +815,10 @@
  "ipduo": [
   "fotos/galeria/ipduo-2.jpg",
   "fotos/galeria/ipduo-o3.jpg",
-  "fotos/galeria/ipduo-ap1.jpg"
+  "fotos/galeria/ipduo-ap1.jpg",
+  "fotos/galeria/ipduo-f1.jpg",
+  "fotos/galeria/ipduo-f2.jpg",
+  "fotos/galeria/ipduo-f3.jpg"
  ],
  "ismart20": [
   "fotos/galeria/ismart20-4.jpg",
@@ -3122,7 +3125,11 @@
   "fotos/galeria/p2096-ml1.jpg"
  ],
  "p2097": [
-  "fotos/galeria/p2097-ml1.jpg"
+  "fotos/galeria/p2097-ml1.jpg",
+  "fotos/galeria/p2097-f1.jpg",
+  "fotos/galeria/p2097-f2.jpg",
+  "fotos/galeria/p2097-f3.jpg",
+  "fotos/galeria/p2097-f4.jpg"
  ],
  "p2100": [
   "fotos/galeria/p2100-3.jpg",
@@ -5896,7 +5903,11 @@
  "tpovac2": [
   "fotos/galeria/tpovac2-5.jpg",
   "fotos/galeria/tpovac2-6.jpg",
-  "fotos/galeria/tpovac2-7.jpg"
+  "fotos/galeria/tpovac2-7.jpg",
+  "fotos/galeria/tpovac2-f1.jpg",
+  "fotos/galeria/tpovac2-f2.jpg",
+  "fotos/galeria/tpovac2-f3.jpg",
+  "fotos/galeria/tpovac2-f4.jpg"
  ],
  "tpovaslim": [
   "fotos/galeria/tpovaslim-b1.jpg",
@@ -6281,7 +6292,9 @@
   "fotos/galeria/p46107-w4.jpg"
  ],
  "ihot70": [
-  "fotos/galeria/ihot70-k1.jpg"
+  "fotos/galeria/ihot70-k1.jpg",
+  "fotos/galeria/ihot70-f1.jpg",
+  "fotos/galeria/ihot70-f2.jpg"
  ],
  "tvx32": [
   "fotos/galeria/tvx32-k1.jpg",
@@ -6314,6 +6327,19 @@
  ],
  "hp15fd1378la": [
   "fotos/galeria/hp15fd1378la-k1.jpg",
-  "fotos/galeria/hp15fd1378la-k2.jpg"
+  "fotos/galeria/hp15fd1378la-k2.jpg",
+  "fotos/galeria/hp15fd1378la-f1.jpg",
+  "fotos/galeria/hp15fd1378la-f2.jpg"
+ ],
+ "p2098": [
+  "fotos/galeria/p2098-f1.jpg",
+  "fotos/galeria/p2098-f2.jpg",
+  "fotos/galeria/p2098-f3.jpg",
+  "fotos/galeria/p2098-f4.jpg"
+ ],
+ "sa07s": [
+  "fotos/galeria/sa07s-f1.jpg",
+  "fotos/galeria/sa07s-f2.jpg",
+  "fotos/galeria/sa07s-f3.jpg"
  ]
 }
