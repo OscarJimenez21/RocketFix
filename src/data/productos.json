@@ -4058,30 +4058,6 @@
   ]
  },
  {
-  "id": "p51288",
-  "tienda": "pc",
-  "categoria": "escritorio",
-  "nombre": "PC Core i5 14400",
-  "specs": [
-   "16GB DDR4",
-   "SSD NVMe 512GB",
-   "Board B760M WiFi",
-   "Fuente 600W 80 Plus Bronze",
-   "Monitor ASUS 27\" IPS FHD (1 ms-146 Hz)",
-   "Disipador A400C ARGB",
-   "Teclado y mouse 801 RGB",
-   "Caja Power CL-W78"
-  ],
-  "imagen": "fotos/p51288.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3350000
-   }
-  ]
- },
- {
   "id": "p51291",
   "tienda": "pc",
   "categoria": "escritorio",
@@ -4317,48 +4293,6 @@
    {
     "nombre": "",
     "precio": 2150000
-   }
-  ]
- },
- {
-  "id": "p52401",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "ASUS",
-  "nombre": "Portátil ASUS Vivobook X1504VA-BQ5561",
-  "specs": [
-   "Core 5 120U",
-   "16GB",
-   "SSD NVMe 512GB",
-   "Pantalla 15,6\" FHD Huella Azul"
-  ],
-  "imagen": "fotos/p52401.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2300000
-   }
-  ]
- },
- {
-  "id": "p52351",
-  "tienda": "pc",
-  "categoria": "portatiles",
-  "marca": "ASUS",
-  "nombre": "Portátil ASUS Vivobook M3607HA-RP111",
-  "specs": [
-   "Ryzen 9 270",
-   "16GB DDR5",
-   "SSD NVMe 512GB",
-   "Pantalla 16\" WAXGA"
-  ],
-  "imagen": "fotos/p52351.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3150000
    }
   ]
  },
@@ -8556,24 +8490,6 @@
   ]
  },
  {
-  "id": "p12140",
-  "tienda": "comp",
-  "categoria": "almacenamiento",
-  "marca": "SanDisk",
-  "nombre": "SSD SATA 1TB SanDisk Ultra 3D",
-  "specs": [
-   "SATA 2,5\""
-  ],
-  "imagen": "fotos/p12140.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 630000
-   }
-  ]
- },
- {
   "id": "p12138",
   "tienda": "comp",
   "categoria": "almacenamiento",
@@ -8647,26 +8563,6 @@
    {
     "nombre": "",
     "precio": 760000
-   }
-  ]
- },
- {
-  "id": "p13236",
-  "tienda": "comp",
-  "categoria": "almacenamiento",
-  "marca": "Samsung",
-  "nombre": "SSD M.2 NVMe 1TB Samsung 990 EVO Plus",
-  "specs": [
-   "Lectura 7150 MB/s",
-   "M.2 NVMe"
-  ],
-  "ilustracion": "nvme",
-  "imagen": "fotos/p13236.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1300000
    }
   ]
  },
@@ -8846,24 +8742,6 @@
    {
     "nombre": "",
     "precio": 330000
-   }
-  ]
- },
- {
-  "id": "p12143",
-  "tienda": "comp",
-  "categoria": "almacenamiento",
-  "marca": "Lexar",
-  "nombre": "SSD SATA 512GB Lexar NQ100",
-  "imagen": "fotos/p12143.jpg",
-  "specs": [
-   "SATA 2,5\""
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 390000
    }
   ]
  },
@@ -9216,22 +9094,6 @@
    {
     "nombre": "",
     "precio": 330000
-   }
-  ]
- },
- {
-  "id": "p14278",
-  "tienda": "comp",
-  "categoria": "fuentes",
-  "marca": "Corsair",
-  "nombre": "Fuente Corsair RM1200E 80 Plus Gold Full Modular",
-  "imagen": "fotos/p14278.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1000000
    }
   ]
  },
@@ -10484,22 +10346,6 @@
   ]
  },
  {
-  "id": "p10081",
-  "tienda": "comp",
-  "categoria": "refrigeracion",
-  "marca": "Antec",
-  "nombre": "Disipador Antec A30 Neo ARGB",
-  "imagen": "fotos/p10081.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 150000
-   }
-  ]
- },
- {
   "id": "p10079",
   "tienda": "comp",
   "categoria": "refrigeracion",
@@ -11065,24 +10911,6 @@
   ]
  },
  {
-  "id": "p3745",
-  "tienda": "comp",
-  "categoria": "video",
-  "marca": "ASUS",
-  "nombre": "ASUS Dual GeForce RTX 5060 OC 8GB",
-  "specs": [
-   "8 GB de memoria"
-  ],
-  "imagen": "fotos/p3745.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2850000
-   }
-  ]
- },
- {
   "id": "p4188",
   "tienda": "comp",
   "categoria": "video",
@@ -11133,24 +10961,6 @@
    {
     "nombre": "",
     "precio": 3300000
-   }
-  ]
- },
- {
-  "id": "p3731",
-  "tienda": "comp",
-  "categoria": "video",
-  "marca": "MSI",
-  "nombre": "MSI GeForce RTX 5060 Ventus 2X OC 8GB",
-  "imagen": "fotos/p3731.jpg",
-  "estado": "Nuevo",
-  "specs": [
-   "8 GB de memoria"
-  ],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2800000
    }
   ]
  },
@@ -11393,22 +11203,6 @@
    {
     "nombre": "Con lector de discos · 1 TB",
     "precio": 4000000
-   }
-  ]
- },
- {
-  "id": "p60001",
-  "tienda": "con",
-  "categoria": "consolas",
-  "marca": "Sony",
-  "nombre": "PlayStation 5 1 TB con 2 juegos",
-  "imagen": "fotos/p60001.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 4500000
    }
   ]
  },
@@ -12011,25 +11805,6 @@
   ]
  },
  {
-  "id": "p15408",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "AOC",
-  "nombre": "Monitor AOC 27\" Fast IPS FHD Pivot 27G4H",
-  "specs": [
-   "200 Hz",
-   "0,3 ms"
-  ],
-  "imagen": "fotos/p15408.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 640000
-   }
-  ]
- },
- {
   "id": "p15432",
   "tienda": "per",
   "categoria": "monitores",
@@ -12382,26 +12157,6 @@
   ]
  },
  {
-  "id": "p15409",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "LG",
-  "nombre": "Monitor LG 34\" 2K WQHD Curvo Ajustable 34GX900A-B UltraGear",
-  "specs": [
-   "OLED",
-   "240 Hz",
-   "0,03 ms"
-  ],
-  "imagen": "fotos/p15409.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 4350000
-   }
-  ]
- },
- {
   "id": "p15455",
   "tienda": "per",
   "categoria": "monitores",
@@ -12417,26 +12172,6 @@
    {
     "nombre": "",
     "precio": 650000
-   }
-  ]
- },
- {
-  "id": "p15441",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "MSI",
-  "nombre": "Monitor MSI 49\" DQHD Curvo USB-C 491CQPX",
-  "specs": [
-   "QD-OLED",
-   "240 Hz",
-   "0,03 ms"
-  ],
-  "imagen": "fotos/p15441.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 5500000
    }
   ]
  },
@@ -12536,24 +12271,6 @@
   ]
  },
  {
-  "id": "p15416",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "Xiaomi",
-  "nombre": "Monitor Xiaomi 27″ IPS FHD A27i",
-  "imagen": "fotos/p15416.jpg",
-  "specs": [
-   "144 Hz"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 490000
-   }
-  ]
- },
- {
   "id": "p15410",
   "tienda": "per",
   "categoria": "monitores",
@@ -12570,22 +12287,6 @@
    {
     "nombre": "",
     "precio": 7250000
-   }
-  ]
- },
- {
-  "id": "p15429",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "ASUS",
-  "nombre": "Monitor ASUS TUF 27\" Fast IPS FHD 240Hz VG279QML5A",
-  "imagen": "fotos/p15429.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1150000
    }
   ]
  },
@@ -12717,22 +12418,6 @@
    {
     "nombre": "",
     "precio": 1250000
-   }
-  ]
- },
- {
-  "id": "p15467",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "Gigabyte",
-  "nombre": "Monitor Gigabyte 24\" IPS FHD 144 Hz GS24F14",
-  "imagen": "fotos/p15467.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 400000
    }
   ]
  },
@@ -13278,23 +12963,6 @@
     "precio": 400000
    }
   ]
- },
- {
-  "id": "p20113",
-  "tienda": "per",
-  "categoria": "teclados",
-  "marca": "Corsair",
-  "nombre": "Teclado Corsair K55 RGB Pro",
-  "imagen": "fotos/p20113.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 190000
-   }
-  ],
-  "teclado": "Membrana"
  },
  {
   "id": "p20266",
@@ -14010,23 +13678,6 @@
   "teclado": "Mecánico"
  },
  {
-  "id": "p20249",
-  "tienda": "per",
-  "categoria": "teclados",
-  "marca": "XPG",
-  "nombre": "Teclado XPG Sorcerer Negro RGB Mecánico",
-  "imagen": "fotos/p20249.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 260000
-   }
-  ],
-  "teclado": "Mecánico"
- },
- {
   "id": "p19290",
   "tienda": "per",
   "categoria": "mouse",
@@ -14071,35 +13722,6 @@
    {
     "nombre": "",
     "precio": 130000
-   }
-  ]
- },
- {
-  "id": "p19133",
-  "tienda": "per",
-  "categoria": "mouse",
-  "marca": "Logitech",
-  "nombre": "Mouse Logitech G203 Lightsync RGB",
-  "etiqueta": "Color",
-  "imagen": "fotos/p19133.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "Lila",
-    "precio": 100000
-   },
-   {
-    "nombre": "Blanco",
-    "precio": 100000
-   },
-   {
-    "nombre": "Negro",
-    "precio": 100000
-   },
-   {
-    "nombre": "Azul",
-    "precio": 100000
    }
   ]
  },
@@ -14210,27 +13832,6 @@
    {
     "nombre": "Negro",
     "precio": 490000
-   }
-  ]
- },
- {
-  "id": "p19238",
-  "tienda": "per",
-  "categoria": "mouse",
-  "marca": "Logitech",
-  "nombre": "Mouse Logitech G502 X Lightspeed Inalámbrico",
-  "etiqueta": "Color",
-  "imagen": "fotos/p19238.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "Blanco",
-    "precio": 580000
-   },
-   {
-    "nombre": "Negro",
-    "precio": 580000
    }
   ]
  },
@@ -16007,22 +15608,6 @@
   ]
  },
  {
-  "id": "p19303",
-  "tienda": "per",
-  "categoria": "mouse",
-  "marca": "Logitech",
-  "nombre": "Mouse Logitech G Pro X2 Superstrike Inalámbrico Blanco",
-  "imagen": "fotos/p19303.jpg",
-  "specs": [],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 690000
-   }
-  ]
- },
- {
   "id": "p19262",
   "tienda": "per",
   "categoria": "mouse",
@@ -16037,28 +15622,6 @@
     "precio": 310000
    }
   ]
- },
- {
-  "id": "p19298",
-  "tienda": "per",
-  "categoria": "mouse",
-  "marca": "Logitech",
-  "nombre": "Mouse Logitech MX Master 4 Bluetooth Recargable",
-  "etiqueta": "Color",
-  "imagen": "fotos/p19298.jpg",
-  "specs": [],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "Negro",
-    "precio": 550000
-   },
-   {
-    "nombre": "Blanco",
-    "precio": 550000
-   }
-  ],
-  "linea": "650 mAh"
  },
  {
   "id": "p19083",
@@ -17324,21 +16887,6 @@
   ]
  },
  {
-  "id": "p24128",
-  "tienda": "per",
-  "categoria": "cables",
-  "nombre": "Adaptador Display Port a HDMI 4K",
-  "imagen": "fotos/p24128.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 21000
-   }
-  ]
- },
- {
   "id": "p24141",
   "tienda": "per",
   "categoria": "cables",
@@ -17755,21 +17303,6 @@
    {
     "nombre": "",
     "precio": 23000
-   }
-  ]
- },
- {
-  "id": "p24098",
-  "tienda": "per",
-  "categoria": "cables",
-  "nombre": "Cable HDMI 3 m Encauchetado 4K",
-  "imagen": "fotos/p24098.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 30000
    }
   ]
  },
