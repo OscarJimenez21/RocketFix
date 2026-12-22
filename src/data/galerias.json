@@ -1054,7 +1054,9 @@
  "lnv14g6arp": [
   "fotos/galeria/lnv14g6arp-2.jpg",
   "fotos/galeria/lnv14g6arp-3.jpg",
-  "fotos/galeria/lnv14g6arp-b1.jpg"
+  "fotos/galeria/lnv14g6arp-b1.jpg",
+  "fotos/galeria/lnv14g6arp-f1.jpg",
+  "fotos/galeria/lnv14g6arp-f2.jpg"
  ],
  "lnv15g5i7": [
   "fotos/galeria/lnv15g5i7-2.jpg",
@@ -3262,7 +3264,10 @@
  "p22036": [
   "fotos/galeria/p22036-2.jpg",
   "fotos/galeria/p22036-w1.jpg",
-  "fotos/galeria/p22036-w2.jpg"
+  "fotos/galeria/p22036-w2.jpg",
+  "fotos/galeria/p22036-f1.jpg",
+  "fotos/galeria/p22036-f2.jpg",
+  "fotos/galeria/p22036-f3.jpg"
  ],
  "p22038": [
   "fotos/galeria/p22038-b1.jpg",
@@ -6283,7 +6288,12 @@
  "p33399": [
   "fotos/galeria/p33399-w1.jpg",
   "fotos/galeria/p33399-w2.jpg",
-  "fotos/galeria/p33399-w3.jpg"
+  "fotos/galeria/p33399-w3.jpg",
+  "fotos/galeria/p33399-f1.jpg",
+  "fotos/galeria/p33399-f2.jpg",
+  "fotos/galeria/p33399-f3.jpg",
+  "fotos/galeria/p33399-f4.jpg",
+  "fotos/galeria/p33399-f5.jpg"
  ],
  "p46107": [
   "fotos/galeria/p46107-w1.jpg",
@@ -6341,5 +6351,17 @@
   "fotos/galeria/sa07s-f1.jpg",
   "fotos/galeria/sa07s-f2.jpg",
   "fotos/galeria/sa07s-f3.jpg"
+ ],
+ "p19304": [
+  "fotos/galeria/p19304-f1.jpg",
+  "fotos/galeria/p19304-f2.jpg",
+  "fotos/galeria/p19304-f3.jpg",
+  "fotos/galeria/p19304-f4.jpg"
+ ],
+ "p20269": [
+  "fotos/galeria/p20269-f1.jpg",
+  "fotos/galeria/p20269-f2.jpg",
+  "fotos/galeria/p20269-f3.jpg",
+  "fotos/galeria/p20269-f4.jpg"
  ]
 }
