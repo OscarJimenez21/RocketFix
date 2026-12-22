@@ -125834,23 +125834,113 @@
   ],
   "secciones": [
    [
-    "Características",
+    "Procesador y memoria",
     [
      [
       "Procesador",
-      "AMD Ryzen 7 7730U"
+      "AMD Ryzen 7 7730U (8 núcleos / 16 hilos, 2,0 / 4,5 GHz, 4 MB L2 / 16 MB L3)"
+     ],
+     [
+      "Tarjeta gráfica",
+      "AMD Radeon integrada"
      ],
      [
       "Memoria RAM",
-      "16GB DDR4"
+      "16 GB DDR4-3200 (8 GB soldados + 8 GB SODIMM)"
      ],
      [
-      "Unidad de estado sólido",
-      "512GB"
+      "Memoria máxima",
+      "Hasta 16 GB"
      ],
+     [
+      "Almacenamiento",
+      "SSD de 512 GB M.2 2242 PCIe 4.0 x4 NVMe"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
      [
       "Pantalla",
-      "14\" FHD"
+      "14\" FHD (1920 × 1080) TN, 250 nits, antirreflejo"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "Sin retroiluminación, en español (Latinoamérica)"
+     ],
+     [
+      "Cámara",
+      "HD 720p con tapa de privacidad"
+     ],
+     [
+      "Parlantes",
+      "Estéreo, 1,5 W × 2, Dolby Audio"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Batería",
+      "45 Wh"
+     ],
+     [
+      "Cargador",
+      "65 W"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo",
+      "Sin sistema operativo"
+     ],
+     [
+      "Seguridad",
+      "TPM 2.0 por firmware, ranura de seguridad Kensington Nano"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Wi-Fi y Bluetooth",
+      "Wi-Fi 6 (802.11ax 2x2) y Bluetooth 5.2"
+     ],
+     [
+      "Ethernet",
+      "100/1000 Mbps (RJ-45)"
+     ],
+     [
+      "Puertos",
+      "1 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga 45-65 W y DisplayPort 1.2), 1 × USB 2.0, 1 × HDMI 1.4b, 1 × jack de 3,5 mm, 1 × RJ-45"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "324,2 × 215,2 × 19,9 mm"
+     ],
+     [
+      "Peso",
+      "Desde 1,43 kg"
      ],
      [
       "Color",
@@ -126113,7 +126203,7 @@
   ]
  },
  "lnloq15ahp11": {
-  "resumen": "Portátil Lenovo LOQ 15AHP11 con procesador AMD Ryzen 7 250, 32 GB DDR5 de RAM, SSD de 1 TB y pantalla de 15,3\" WUXGA, con gráfica NVIDIA GeForce RTX 5060 8GB. Color Grey.",
+  "resumen": "Portátil Lenovo LOQ 15AHP11 con procesador AMD Ryzen 7 250, 32 GB DDR5 de RAM, SSD de 1 TB y pantalla de 15,3\" WUXGA, con gráfica NVIDIA GeForce RTX 5060 8GB. Color Luna Grey.",
   "ficha": [
    [
     "Procesador",
@@ -126141,7 +126231,7 @@
    ],
    [
     "Color",
-    "Grey"
+    "Luna Grey"
    ],
    [
     "Número de parte",
@@ -126150,35 +126240,133 @@
   ],
   "secciones": [
    [
-    "Características",
+    "Procesador y memoria",
     [
      [
       "Procesador",
-      "AMD Ryzen 7 250"
+      "AMD Ryzen 7 250 (8 núcleos / 16 hilos, 3,3 / 5,1 GHz, 8 MB L2 / 16 MB L3)"
      ],
      [
-      "Memoria RAM",
-      "32GB DDR5"
-     ],
-     [
-      "Unidad de estado sólido",
-      "1TB"
-     ],
-     [
-      "Pantalla",
-      "15,3\" WUXGA"
+      "NPU",
+      "AMD Ryzen AI integrada, hasta 16 TOPS"
      ],
      [
       "Tarjeta gráfica",
-      "NVIDIA GeForce RTX 5060 8GB"
+      "NVIDIA GeForce RTX 5060 de 8 GB GDDR7, Boost 2497 MHz, TGP 115 W"
      ],
      [
+      "Memoria RAM",
+      "32 GB (2 × 16 GB SODIMM DDR5-5600)"
+     ],
+     [
+      "Ranuras de memoria",
+      "Dos ranuras DDR5 SODIMM, doble canal"
+     ],
+     [
+      "Almacenamiento",
+      "SSD de 1 TB M.2 2242 PCIe 4.0 x4 NVMe"
+     ],
+     [
+      "Ranuras de almacenamiento",
+      "Dos ranuras M.2 (una PCIe 4.0 x4 y una PCIe 4.0 x2)"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Pantalla",
+      "15,3\" WUXGA (1920 × 1200) IPS, 300 nits, antirreflejo, 100% sRGB, 165 Hz, FreeSync y G-SYNC"
+     ],
+     [
+      "Calibración de color",
+      "X-Rite de fábrica"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "Retroiluminado RGB de 24 zonas, en español (Latinoamérica)"
+     ],
+     [
+      "Cámara",
+      "5 MP con obturador electrónico"
+     ],
+     [
+      "Parlantes",
+      "Estéreo, 2 W × 2, con Nahimic Audio"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Batería",
+      "60 Wh"
+     ],
+     [
+      "Cargador",
+      "245 W"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
       "Sistema operativo",
-      "Windows 11"
+      "Windows 11 Home Single Language (español)"
+     ],
+     [
+      "Seguridad",
+      "TPM 2.0 por firmware"
+     ],
+     [
+      "Resistencia",
+      "Prueba militar MIL-STD-810H"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Wi-Fi y Bluetooth",
+      "Wi-Fi 6 (802.11ax 2x2) y Bluetooth 5.3"
+     ],
+     [
+      "Ethernet",
+      "100/1000 Mbps (RJ-45)"
+     ],
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-A 10 Gbps, 1 × USB-C (USB4 40 Gbps, carga 65-100 W y DisplayPort 1.4), 1 × HDMI 2.1, 1 × jack de 3,5 mm, 1 × RJ-45"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "344,9 × 254,83 × 20,9-23,25 mm"
+     ],
+     [
+      "Peso",
+      "Desde 2,1 kg"
      ],
      [
       "Color",
-      "Grey"
+      "Luna Grey"
      ],
      [
       "Número de parte",
@@ -126706,23 +126894,113 @@
   ],
   "secciones": [
    [
-    "Características",
+    "Procesador y memoria",
     [
      [
       "Procesador",
-      "Intel Core i5 13420H"
+      "Intel Core i5-13420H (8 núcleos: 4P + 4E / 12 hilos, hasta 4,6 GHz, 12 MB de caché)"
+     ],
+     [
+      "Tarjeta gráfica",
+      "Intel UHD integrada"
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB (1 × 16 GB SODIMM DDR5-5200)"
      ],
      [
-      "Unidad de estado sólido",
-      "512GB"
+      "Ranuras de memoria",
+      "Dos ranuras DDR5 SODIMM, doble canal; hasta 32 GB"
      ],
+     [
+      "Almacenamiento",
+      "SSD de 512 GB M.2 2242 PCIe 4.0 x4 NVMe"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
      [
       "Pantalla",
-      "15,6\" FHD"
+      "15,6\" FHD (1920 × 1080) TN, 250 nits, antirreflejo, 60 Hz"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "Sin retroiluminación, en español (Latinoamérica)"
+     ],
+     [
+      "Cámara",
+      "HD 720p con tapa de privacidad"
+     ],
+     [
+      "Parlantes",
+      "Estéreo, 1,5 W × 2"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Batería",
+      "47 Wh"
+     ],
+     [
+      "Cargador",
+      "65 W"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo",
+      "Sin sistema operativo"
+     ],
+     [
+      "Seguridad",
+      "TPM 2.0, ranura de seguridad Kensington Nano"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Wi-Fi y Bluetooth",
+      "Wi-Fi 6 (802.11ax 2x2) y Bluetooth 5.2"
+     ],
+     [
+      "Ethernet",
+      "100/1000 Mbps (RJ-45)"
+     ],
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm, 1 × RJ-45"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "359,2 × 235,8 × 18,3 mm"
+     ],
+     [
+      "Peso",
+      "Desde 1,61 kg"
      ],
      [
       "Color",
