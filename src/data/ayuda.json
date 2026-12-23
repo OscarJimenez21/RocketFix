@@ -93,7 +93,20 @@
        "En 2030 queremos ser la tienda de tecnología en línea más recomendada de Bogotá y una marca reconocida en toda Colombia por su rapidez, su honestidad y su trato cercano."
      ] }
     ] },
-  { "id": "empresas", "menu": "Empresas", "titulo": "Compras para empresas", "lead": "¿Necesitas varios equipos para tu empresa, colegio u oficina? Cuéntanos qué buscas y te enviamos la cotización por WhatsApp." }
+  { "id": "empresas", "menu": "Empresas", "titulo": "Compras para empresas", "lead": "¿Necesitas varios equipos para tu empresa, colegio u oficina? Cuéntanos qué buscas y te enviamos la cotización por WhatsApp." },
+  { "id": "asi-entregamos", "menu": "Así entregamos", "titulo": "Así llega tu pedido", "lead": "Estas son entregas reales que ya hicimos. Productos nuevos y sellados, directo a tu puerta.",
+    "secciones": [
+     { "titulo": "Bogotá y alrededores", "parrafos": [
+       "{domicilio} El domicilio vale {envioBogota} y es gratis desde {gratisBogota}.",
+       "Pagas cuando lo recibes, en pedidos de hasta {contraEntregaHasta}. Formas de pago: {pagosBogota}."
+     ] },
+     { "titulo": "Resto de Colombia", "parrafos": [
+       "Enviamos por Interrapidísimo con pago anticipado. El envío vale {envioNacional} y es gratis desde {gratisNacional}. Formas de pago: {pagosNacional}."
+     ] },
+     { "titulo": "Sabes en qué va tu pedido", "parrafos": [
+       "Cada vez que tu pedido avanza te llega un correo: confirmado, pagado, enviado y entregado. Con tu número de pedido (empieza por RF) y tu celular puedes verlo en [Sigue tu pedido](sigue-tu-pedido)."
+     ] }
+    ] }
  ],
  "faq": [
   { "tema": "Compras", "p": "¿Cómo compro?", "r": "Agrega los productos al carrito, escribe tu nombre, tu celular, tu correo y la dirección, y toca «Enviar pedido». Tu pedido nos llega de una vez y te contactamos para confirmar el total y la entrega antes de cualquier pago. Mira [cómo comprar en 3 pasos](como-comprar)." },

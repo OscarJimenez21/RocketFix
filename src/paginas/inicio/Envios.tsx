@@ -5,7 +5,8 @@ import { useRef } from "react";
 import { CONFIG } from "../../data/catalogo";
 import { IconoCamion, IconoMoto } from "../../components/Iconos";
 import { useVisto } from "../../lib/enPantalla";
-import { dinero } from "../../lib/formato";
+import { dinero, recurso } from "../../lib/formato";
+import { hrefDe } from "../../lib/rutas";
 
 const CONTORNO = "M58.2 123.6L93.0 102.0L111.0 87.0L112.5 72.0L133.5 54.0L153.0 51.0L162.0 45.0L190.5 37.5L210.0 24.0L228.0 10.5L240.0 27.0L213.0 51.0L192.0 72.0L186.0 108.0L205.5 132.0L205.5 147.0L213.0 162.0L249.0 172.5L276.0 174.0L297.0 187.5L354.0 199.5L343.5 222.0L345.0 252.0L358.5 294.0L367.5 321.0L372.0 348.0L351.0 333.0L315.0 327.0L285.0 348.0L277.5 364.5L291.0 390.0L297.0 420.0L282.0 462.0L280.5 510.0L261.0 459.0L231.0 450.0L201.0 426.0L174.0 412.5L141.0 394.5L111.0 378.0L81.0 372.0L49.5 358.5L13.5 342.0L19.5 327.0L30.0 306.0L51.0 285.0L60.0 267.0L57.0 246.0L55.5 216.0L57.0 195.0L42.0 168.0L48.0 156.0L60.0 141.0Z";
 const BOGOTA = { x: 156.9, y: 242.7 };
@@ -72,6 +73,16 @@ export function Envios() {
               </div>
             </li>
           </ul>
+          {/* 23/12/2026: enlace a «Así entregamos», con una foto de una entrega real */}
+          <a href={hrefDe("asi-entregamos")} className="group mt-4 flex items-center gap-4 rounded-md bg-marca-oscuro p-3 pr-5 text-white transition-transform duration-150 ease-salida active:scale-[0.98]">
+            <img src={recurso("fotos/entregas/entrega-moto-640.webp")} alt="" width={640} height={800} loading="lazy" decoding="async"
+              className="h-[88px] w-[70px] shrink-0 rounded object-cover" />
+            <span className="min-w-0 flex-1">
+              <span className="block font-display text-[17px] font-bold">Así llega tu pedido</span>
+              <span className="mt-0.5 block text-sm text-white/80">Mira fotos y videos de entregas reales que ya hicimos.</span>
+            </span>
+            <span aria-hidden="true" className="text-2xl text-marca-menta transition-transform duration-150 ease-salida group-hover:translate-x-1">→</span>
+          </a>
         </div>
       </div>
     </section>
