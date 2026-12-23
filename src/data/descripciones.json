@@ -45007,7 +45007,7 @@
      ],
      [
       "Potencia continua (W)",
-      "750 Watts"
+      "750 W"
      ],
      [
       "Conector ATX",
@@ -54951,8 +54951,8 @@
       "Ambidiestra"
      ],
      [
-      "Distancia Max de Operacion",
-      "1000 Centímetros"
+      "Alcance máximo",
+      "10 m"
      ],
      [
       "Sistema Operativo Compatible",
@@ -55037,8 +55037,8 @@
       "Ambidiestra"
      ],
      [
-      "Distancia Max de Operacion",
-      "1000 Centímetros"
+      "Alcance máximo",
+      "10 m"
      ],
      [
       "Sistema Operativo Compatible",
@@ -75899,11 +75899,11 @@
       "No Soporta eSIM"
      ],
      [
-      "Fuentes de Alimentacion de Energia",
+      "Alimentación",
       "Batería Recargable Interna"
      ],
      [
-      "Tipos de Puertos Entradas y Salidas",
+      "Puertos",
       "Entrada Tarjeta Micro SD · Puerto USB Tipo C · Salida de Audífonos"
      ],
      [
@@ -77935,8 +77935,8 @@
       "8 Megapixeles"
      ],
      [
-      "Duracion de la Bateria",
-      "16 Horas Aproximadas"
+      "Batería",
+      "Unas 16 horas"
      ]
     ]
    ],
@@ -77948,11 +77948,11 @@
       "WiFi"
      ],
      [
-      "Fuentes de Alimentacion de Energia",
+      "Alimentación",
       "Batería Recargable Interna"
      ],
      [
-      "Tipos de Puertos Entradas y Salidas",
+      "Puertos",
       "Puerto USB Tipo C"
      ],
      [
@@ -79120,8 +79120,8 @@
       "8 Megapixeles"
      ],
      [
-      "Duracion de la Bateria",
-      "12 Horas Aproximadas"
+      "Batería",
+      "Unas 12 horas"
      ]
     ]
    ],
@@ -79133,11 +79133,11 @@
       "WiFi"
      ],
      [
-      "Fuentes de Alimentacion de Energia",
+      "Alimentación",
       "Batería Recargable Interna"
      ],
      [
-      "Tipos de Puertos Entradas y Salidas",
+      "Puertos",
       "Entrada Tarjeta Micro SD · Puerto USB Tipo C · Salida de Audífonos"
      ],
      [
@@ -79145,7 +79145,7 @@
       "Bluetooth · WiFi"
      ],
      [
-      "Otras Tecnologias de Conectividad",
+      "Otras conexiones",
       "GPS + GLONASS + Galileo"
      ]
     ]
@@ -82559,10 +82559,10 @@
     [
      [
       "Potencia RMS",
-      "35 Watts"
+      "35 W"
      ],
      [
-      "Forma de Conectividad",
+      "Conectividad",
       "Bluetooth"
      ],
      [
@@ -82570,12 +82570,12 @@
       "Activo (lleva amplificador incorporado)"
      ],
      [
-      "Duracion de la Bateria",
-      "16 Horas Aproximadas"
+      "Batería",
+      "Unas 16 horas"
      ],
      [
-      "Rango de Bluetooth",
-      "10 Metro(s)"
+      "Alcance del Bluetooth",
+      "10 m"
      ]
     ]
    ],
@@ -82583,16 +82583,16 @@
     "Dimensiones",
     [
      [
-      "Ancho/Frente de la Unidad Principal",
-      "18.25 Centímetros"
+      "Ancho",
+      "18,25 cm"
      ],
      [
-      "Alto de la Ud Principal",
-      "7.15 Centímetros"
+      "Alto",
+      "7,15 cm"
      ],
      [
-      "Fondo de la Unidad Principal",
-      "6.95 Centímetros"
+      "Fondo",
+      "6,95 cm"
      ]
     ]
    ],
@@ -82604,15 +82604,11 @@
       "Inalámbrica"
      ],
      [
-      "Fuentes de Alimentacion de Energia",
+      "Alimentación",
       "Batería Recargable Interna · Energía Eléctrica"
      ],
      [
-      "Tipos de Puertos Entradas y Salidas",
-      "No Tiene"
-     ],
-     [
-      "Otras Tecnologias de Conectividad",
+      "Otras conexiones",
       "Aplicación JBL Portable"
      ]
     ]
@@ -82990,19 +82986,19 @@
     [
      [
       "Potencia RMS",
-      "30 Watts"
+      "30 W"
      ],
      [
-      "Forma de Conectividad",
+      "Conectividad",
       "Bluetooth"
      ],
      [
-      "Duracion de la Bateria",
-      "12 Horas Aproximadas"
+      "Batería",
+      "Unas 12 horas"
      ],
      [
-      "Rango de Bluetooth",
-      "25 Metro(s)"
+      "Alcance del Bluetooth",
+      "25 m"
      ]
     ]
    ],
@@ -83010,16 +83006,16 @@
     "Dimensiones",
     [
      [
-      "Ancho/Frente de la Unidad Principal",
-      "6.8 Centímetros"
+      "Ancho",
+      "6,8 cm"
      ],
      [
-      "Alto de la Ud Principal",
-      "19.66 Centímetros"
+      "Alto",
+      "19,66 cm"
      ],
      [
-      "Fondo de la Unidad Principal",
-      "6.6 Centímetros"
+      "Fondo",
+      "6,6 cm"
      ]
     ]
    ],
@@ -83031,11 +83027,11 @@
       "Inalámbrica"
      ],
      [
-      "Fuentes de Alimentacion de Energia",
+      "Alimentación",
       "Batería Recargable Interna"
      ],
      [
-      "Tipos de Puertos Entradas y Salidas",
+      "Puertos",
       "Puerto USB Tipo C"
      ]
     ]
@@ -105135,11 +105131,11 @@
       "No Soporta eSIM"
      ],
      [
-      "Fuentes de Alimentacion de Energia",
+      "Alimentación",
       "Batería Recargable Interna"
      ],
      [
-      "Tipos de Puertos Entradas y Salidas",
+      "Puertos",
       "Entrada Tarjeta Micro SD · Puerto USB Tipo C"
      ],
      [
@@ -105327,11 +105323,11 @@
       "No Soporta eSIM"
      ],
      [
-      "Fuentes de Alimentacion de Energia",
+      "Alimentación",
       "Batería Recargable Interna"
      ],
      [
-      "Tipos de Puertos Entradas y Salidas",
+      "Puertos",
       "Entrada de Micrófono · Entrada Tarjeta Micro SD · Entrada Tarjeta Nano SD · Puerto USB Tipo C · Salida de Audífonos"
      ],
      [
@@ -107810,7 +107806,7 @@
     "Características Técnicas",
     [
      [
-      "Forma de Conectividad",
+      "Conectividad",
       "Bluetooth"
      ],
      [
@@ -107818,12 +107814,12 @@
       "Activo (lleva amplificador incorporado)"
      ],
      [
-      "Duracion de la Bateria",
-      "11 Horas Aproximadas"
+      "Batería",
+      "Unas 11 horas"
      ],
      [
-      "Rango de Bluetooth",
-      "9 Metro(s)"
+      "Alcance del Bluetooth",
+      "9 m"
      ]
     ]
    ],
@@ -107831,16 +107827,16 @@
     "Dimensiones",
     [
      [
-      "Ancho/Frente de la Unidad Principal",
-      "23.8 Centímetros"
+      "Ancho",
+      "23,8 cm"
      ],
      [
-      "Alto de la Ud Principal",
-      "33.2 Centímetros"
+      "Alto",
+      "33,2 cm"
      ],
      [
-      "Fondo de la Unidad Principal",
-      "27.9 Centímetros"
+      "Fondo",
+      "27,9 cm"
      ]
     ]
    ],
@@ -107852,15 +107848,15 @@
       "Inalámbrica"
      ],
      [
-      "Fuentes de Alimentacion de Energia",
+      "Alimentación",
       "Batería Recargable Interna · Energía Eléctrica"
      ],
      [
-      "Tipos de Puertos Entradas y Salidas",
+      "Puertos",
       "Puerto Auxiliar de Audio"
      ],
      [
-      "Otras Tecnologias de Conectividad",
+      "Otras conexiones",
       "Salida de línea TRS, XLR"
      ]
     ]
@@ -108830,11 +108826,11 @@
       "No Soporta eSIM"
      ],
      [
-      "Fuentes de Alimentacion de Energia",
+      "Alimentación",
       "Batería Recargable Interna"
      ],
      [
-      "Tipos de Puertos Entradas y Salidas",
+      "Puertos",
       "Entrada Tarjeta Micro SD · Puerto USB Tipo C · Salida de Audífonos"
      ],
      [
@@ -112673,8 +112669,8 @@
       "Alámbrica"
      ],
      [
-      "Largo del Cable",
-      "200 Centímetros"
+      "Largo del cable",
+      "2 m"
      ]
     ]
    ],
@@ -112686,8 +112682,8 @@
       "20 Megahercio"
      ],
      [
-      "Rango Maximo de Alcance",
-      "3 Metro(s)"
+      "Alcance máximo",
+      "3 m"
      ],
      [
       "Minima Frecuencia de Respuesta",
@@ -114650,10 +114646,10 @@
     [
      [
       "Potencia RMS",
-      "45 Watts"
+      "45 W"
      ],
      [
-      "Forma de Conectividad",
+      "Conectividad",
       "Bluetooth"
      ],
      [
@@ -114661,12 +114657,12 @@
       "Activo (lleva amplificador incorporado)"
      ],
      [
-      "Duracion de la Bateria",
-      "28 Horas Aproximadas"
+      "Batería",
+      "Unas 28 horas"
      ],
      [
-      "Rango de Bluetooth",
-      "10 Metro(s)"
+      "Alcance del Bluetooth",
+      "10 m"
      ]
     ]
    ],
@@ -114674,16 +114670,16 @@
     "Dimensiones",
     [
      [
-      "Ancho/Frente de la Unidad Principal",
-      "22.88 Centímetros"
+      "Ancho",
+      "22,88 cm"
      ],
      [
-      "Alto de la Ud Principal",
-      "9.85 Centímetros"
+      "Alto",
+      "9,85 cm"
      ],
      [
-      "Fondo de la Unidad Principal",
-      "9.4 Centímetros"
+      "Fondo",
+      "9,4 cm"
      ]
     ]
    ],
@@ -114695,11 +114691,11 @@
       "Inalámbrica"
      ],
      [
-      "Fuentes de Alimentacion de Energia",
+      "Alimentación",
       "Batería Recargable Interna · Energía Eléctrica"
      ],
      [
-      "Otras Tecnologias de Conectividad",
+      "Otras conexiones",
       "Aplicación JBL Portable"
      ]
     ]
@@ -114737,10 +114733,10 @@
     [
      [
       "Potencia RMS",
-      "7 Watts"
+      "7 W"
      ],
      [
-      "Forma de Conectividad",
+      "Conectividad",
       "Bluetooth"
      ],
      [
@@ -114748,12 +114744,12 @@
       "Activo (lleva amplificador incorporado)"
      ],
      [
-      "Duracion de la Bateria",
-      "12 Horas Aproximadas"
+      "Batería",
+      "Unas 12 horas"
      ],
      [
-      "Rango de Bluetooth",
-      "10 Metro(s)"
+      "Alcance del Bluetooth",
+      "10 m"
      ]
     ]
    ],
@@ -114761,16 +114757,16 @@
     "Dimensiones",
     [
      [
-      "Ancho/Frente de la Unidad Principal",
-      "8.63 Centímetros"
+      "Ancho",
+      "8,63 cm"
      ],
      [
-      "Alto de la Ud Principal",
-      "13.45 Centímetros"
+      "Alto",
+      "13,45 cm"
      ],
      [
-      "Fondo de la Unidad Principal",
-      "4.6 Centímetros"
+      "Fondo",
+      "4,6 cm"
      ]
     ]
    ],
@@ -114782,12 +114778,8 @@
       "Inalámbrica"
      ],
      [
-      "Fuentes de Alimentacion de Energia",
+      "Alimentación",
       "Batería Recargable Interna · Energía Eléctrica"
-     ],
-     [
-      "Tipos de Puertos Entradas y Salidas",
-      "No Tiene"
      ]
     ]
    ],
