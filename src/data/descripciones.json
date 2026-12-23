@@ -28467,19 +28467,6 @@
   "resumen": "El Mouse Logitech M110 Silent es una excelente opción si buscas un ratón con cable que ofrezca un funcionamiento silencioso.",
   "secciones": [
    [
-    "Tecnología de sensor",
-    [
-     [
-      "DPI (mín./máx.)",
-      "1000±"
-     ],
-     [
-      "Más",
-      "Seguimiento óptico"
-     ]
-    ]
-   ],
-   [
     "Botones",
     [
      [
@@ -28494,10 +28481,43 @@
      [
       "Rueda de desplazamiento",
       "Sí, óptico"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Sensor",
+      "Óptico de alta precisión, cerca de 1000 DPI"
      ],
      [
-      "Más",
-      "Desplazamiento línea a línea"
+      "Desplazamiento",
+      "Rueda con pasos, línea a línea"
+     ],
+     [
+      "Clics silenciosos",
+      "SilentTouch: más de 90 % menos ruido que el Logitech M170"
+     ],
+     [
+      "Forma",
+      "Tamaño completo, ambidiestro"
+     ],
+     [
+      "Conexión",
+      "Cable USB-A de 1,8 m, plug and play"
+     ],
+     [
+      "Medidas",
+      "113 × 61,7 × 38,4 mm"
+     ],
+     [
+      "Peso",
+      "85 g"
+     ],
+     [
+      "Compatible con",
+      "Windows 10/11, macOS 10.5 o posterior y Linux"
      ]
     ]
    ]
@@ -134208,6 +134228,51 @@
       "1 conector de 16 pines"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Arquitectura",
+      "NVIDIA Blackwell, RT de 4.ª y Tensor de 5.ª generación, DLSS 4"
+     ],
+     [
+      "Frecuencia boost",
+      "2512 MHz"
+     ],
+     [
+      "Velocidad de memoria",
+      "28 Gbps"
+     ],
+     [
+      "Ancho de banda",
+      "672 GB/s"
+     ],
+     [
+      "Interfaz",
+      "PCI Express 5.0"
+     ],
+     [
+      "Salidas exactas",
+      "3 DisplayPort 2.1b y 1 HDMI 2.1b"
+     ],
+     [
+      "Resolución máxima",
+      "4K a 480 Hz u 8K a 120 Hz con DSC"
+     ],
+     [
+      "Consumo",
+      "250 W"
+     ],
+     [
+      "Fuente recomendada",
+      "650 W"
+     ],
+     [
+      "Medidas",
+      "291,9 × 116,6 × 41,3 mm (2 ranuras)"
+     ]
+    ]
    ]
   ],
   "cifras": [
@@ -135178,6 +135243,55 @@
      [
       "Color",
       "blanco"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Arquitectura",
+      "NVIDIA Blackwell"
+     ],
+     [
+      "Frecuencia",
+      "2482 MHz"
+     ],
+     [
+      "Velocidad de memoria",
+      "28 Gbps"
+     ],
+     [
+      "Interfaz",
+      "PCI Express 5.0 x16"
+     ],
+     [
+      "Consumo máximo",
+      "300 W"
+     ],
+     [
+      "Pantallas a la vez",
+      "4"
+     ],
+     [
+      "Tamaño",
+      "2,5 ranuras, 303,5 mm de largo"
+     ],
+     [
+      "Refrigeración",
+      "IceStorm 3.0 con cámara de vapor y ventiladores BladeLink"
+     ],
+     [
+      "Iluminación",
+      "SPECTRA RGB"
+     ],
+     [
+      "Placa trasera",
+      "Metálica"
+     ],
+     [
+      "Referencia",
+      "ZT-B50710Q2-10P"
      ]
     ]
    ]
