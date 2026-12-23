@@ -83269,7 +83269,7 @@
      ],
      [
       "Corriente de salida (máx., carga rápida)",
-      "PDO: 3 A(9 V, 15 V, 20 V) / PPS: 3 A(5-20 V)"
+      "PDO: 3 A (9 V, 15 V, 20 V) / PPS: 3 A (5-20 V)"
      ]
     ]
    ]
@@ -83296,6 +83296,9 @@
     "titulo": "Conectividad",
     "texto": "Interfaz: USB-C."
    }
+  ],
+  "caja": [
+   "Cargador Samsung de 60 W (sin cable)"
   ]
  },
  "scar45": {
@@ -83306,7 +83309,7 @@
     [
      [
       "Características",
-      "Super Fast Charging 2.0 max. 45W, PD 3.0 PDO/PPS max. 45W, Low Standby Power Consumption( <5mW )"
+      "Carga súper rápida 2.0 de hasta 45 W, PD 3.0 PDO/PPS de hasta 45 W y bajo consumo en espera (menos de 5 mW)"
      ],
      [
       "Interfaz",
@@ -83314,7 +83317,7 @@
      ],
      [
       "Contenido de la caja",
-      "Power Adapter, USB-C to USB-C 5A Cable"
+      "Adaptador de corriente y cable USB-C a USB-C de 5 A"
      ]
     ]
    ],
@@ -83348,7 +83351,7 @@
      ],
      [
       "Voltaje de salida (máx., carga rápida)",
-      "PDO: 9 V, 15 V, 20 V / PPS: 5.0-20,0 V"
+      "PDO: 9 V, 15 V, 20 V / PPS: 5,0-20,0 V"
      ],
      [
       "Corriente de salida (máx., carga normal)",
@@ -83356,7 +83359,7 @@
      ],
      [
       "Corriente de salida (máx., carga rápida)",
-      "PDO: 3 A(9 V, 15 V), 2,25 A(20 V) / PPS: 2,25 A(5.0-20,0 V)"
+      "PDO: 3 A (9 V, 15 V), 2,25 A (20 V) / PPS: 2,25 A (5,0-20,0 V)"
      ]
     ]
    ]
@@ -83399,6 +83402,10 @@
     "titulo": "Conectividad",
     "texto": "Interfaz: USB-C."
    }
+  ],
+  "caja": [
+   "Cargador Samsung de 45 W",
+   "Cable USB-C a USB-C de 5 A (1,8 m)"
   ]
  },
  "scar25": {
@@ -83409,7 +83416,7 @@
     [
      [
       "Características",
-      "Carga súper rápida Máx. 25W, PD 3.0 PPS Máx. 25W, cero consumo de energía en espera (<5MW)"
+      "Carga súper rápida de hasta 25 W, PD 3.0 PPS de hasta 25 W y casi cero consumo en espera (menos de 5 mW)"
      ],
      [
       "Interfaz",
@@ -83447,7 +83454,7 @@
      ],
      [
       "Voltaje de salida (máx., carga rápida)",
-      "PDO: 9 V / PPS: 3.3-5,9 V or 3.3-11,0 V"
+      "PDO: 9 V / PPS: 3,3-5,9 V o 3,3-11,0 V"
      ],
      [
       "Corriente de salida (máx., carga normal)",
@@ -83455,7 +83462,7 @@
      ],
      [
       "Corriente de salida (máx., carga rápida)",
-      "PDO: 2,77 A(9 V) / PPS: 3,0 A(3.3-5,9 V) or 2,25 A(3.3-11,0 V)"
+      "PDO: 2,77 A (9 V) / PPS: 3,0 A (3,3-5,9 V) o 2,25 A (3,3-11,0 V)"
      ]
     ]
    ]
@@ -83488,6 +83495,9 @@
     "texto": "Interfaz: USB Tipo C.",
     "foto": 4
    }
+  ],
+  "caja": [
+   "Cargador Samsung de 25 W (sin cable)"
   ]
  },
  "scarbec": {
