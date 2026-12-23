@@ -127612,6 +127612,27 @@
       "9,6 × 35,8 × 21,6 cm"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Versión",
+      "Slim con lector de discos"
+     ],
+     [
+      "Almacenamiento",
+      "SSD de 1 TB"
+     ],
+     [
+      "Peso",
+      "3,2 kg"
+     ],
+     [
+      "Ampliación",
+      "Ranura M.2 para SSD NVMe PCIe Gen4 de 250 GB a 4 TB"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -128573,6 +128594,59 @@
      [
       "Tiempo de respuesta",
       "0,5 ms"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Resolución exacta",
+      "1920 × 1080"
+     ],
+     [
+      "Contraste estático",
+      "4000:1"
+     ],
+     [
+      "Brillo",
+      "300 cd/m²"
+     ],
+     [
+      "Colores",
+      "16,7 millones (6 bits + FRC)"
+     ],
+     [
+      "Gama de color",
+      "93 % DCI-P3"
+     ],
+     [
+      "HDR",
+      "HDR Ready"
+     ],
+     [
+      "Conexiones",
+      "1 HDMI 2.1, 1 DisplayPort 1.4 y salida de audio"
+     ],
+     [
+      "Sincronización",
+      "Adaptive-Sync"
+     ],
+     [
+      "Cuidado visual",
+      "Sin parpadeo"
+     ],
+     [
+      "Superficie",
+      "Plana, antirreflejo"
+     ],
+     [
+      "Base",
+      "Removible, solo inclinación"
+     ],
+     [
+      "Peso sin base",
+      "3,0 kg"
      ]
     ]
    ]
@@ -129561,6 +129635,55 @@
      [
       "Accesorios incluidos",
       "Cargador y controles"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Frecuencia de la pantalla",
+      "72, 90 o 120 Hz"
+     ],
+     [
+      "Campo de visión",
+      "96° horizontal y 90° vertical"
+     ],
+     [
+      "Lentes",
+      "Fresnel"
+     ],
+     [
+      "Procesador",
+      "Snapdragon XR2 Gen 2"
+     ],
+     [
+      "Memoria RAM",
+      "8 GB"
+     ],
+     [
+      "Passthrough",
+      "2 cámaras RGB a todo color"
+     ],
+     [
+      "Seguimiento de manos",
+      "4 cámaras infrarrojas, 2 RGB y 2 LED"
+     ],
+     [
+      "Batería",
+      "Hasta 2,5 horas de uso promedio"
+     ],
+     [
+      "Carga",
+      "Cerca de 1,9 horas con el adaptador de 18 W incluido"
+     ],
+     [
+      "Wi-Fi",
+      "Wi-Fi 6E"
+     ],
+     [
+      "Puerto",
+      "USB-C para carga y conexión"
      ]
     ]
    ]
@@ -132974,6 +133097,39 @@
      [
       "Extras",
       "HDR10, AMD FreeSync Premium, base ajustable en altura"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Brillo",
+      "300 cd/m²"
+     ],
+     [
+      "MPRT",
+      "0,3 ms"
+     ],
+     [
+      "Conexiones",
+      "2 HDMI 2.0, 1 DisplayPort 1.4 y salida de audífonos"
+     ],
+     [
+      "Base",
+      "Altura ajustable 130 mm, inclinación y giro"
+     ],
+     [
+      "Montaje VESA",
+      "100 × 100 mm"
+     ],
+     [
+      "Retroiluminación",
+      "WLED, superficie antirreflejo"
+     ],
+     [
+      "Consumo típico",
+      "39 W"
      ]
     ]
    ]
