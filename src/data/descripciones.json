@@ -539,148 +539,6 @@
   ],
   "secciones": [
    [
-    "Procesador y memoria",
-    [
-     [
-      "Ranuras de memoria",
-      "Soldada a la tarjeta, sin ranuras (no se puede ampliar)"
-     ],
-     [
-      "Ranuras de almacenamiento",
-      "Una ranura M.2 2242 PCIe 3.0 x2"
-     ]
-    ]
-   ],
-   [
-    "Pantalla",
-    [
-     [
-      "Pantalla",
-      "14\" FHD Gris"
-     ],
-     [
-      "Diagonal de la pantalla",
-      "14\" (35,6 cm)"
-     ],
-     [
-      "Tipo de pantalla",
-      "TN"
-     ],
-     [
-      "Retroiluminación LED",
-      "Sí"
-     ],
-     [
-      "Relación de aspecto nativa",
-      "16:9"
-     ],
-     [
-      "Pantalla antirreflectante",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Teclado, audio y cámara",
-    [
-     [
-      "Teclado",
-      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm"
-     ],
-     [
-      "Touchpad",
-      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
-     ],
-     [
-      "Parlantes",
-      "Estéreo, 1,5 W × 2, Dolby Audio"
-     ],
-     [
-      "Micrófono",
-      "Doble micrófono"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de batería",
-      "38 Wh"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Ethernet LAN, velocidad de transferencia de datos",
-      "100,1000 Mbit/s"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.3"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ],
-     [
-      "Puertos",
-      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
-     ],
-     [
-      "Lector de tarjetas",
-      "No tiene"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "324,2 mm"
-     ],
-     [
-      "Profundidad",
-      "215,2 mm"
-     ],
-     [
-      "Altura",
-      "19,9 mm"
-     ],
-     [
-      "Peso",
-      "1,37 kg"
-     ],
-     [
-      "Medidas",
-      "324,2 × 215,2 × 19,9 mm"
-     ]
-    ]
-   ],
-   [
     "Procesador",
     [
      [
@@ -731,6 +589,10 @@
      [
       "Memoria interna máxima",
       "16 GB"
+     ],
+     [
+      "Ranuras de memoria",
+      "Soldada a la tarjeta, sin ranuras (no se puede ampliar)"
      ]
     ]
    ],
@@ -752,35 +614,85 @@
      [
       "Factor de forma de disco SSD",
       "M.2"
+     ],
+     [
+      "Ranuras de almacenamiento",
+      "Una ranura M.2 2242 PCIe 3.0 x2"
      ]
     ]
    ],
    [
-    "Puertos",
+    "Pantalla",
     [
      [
-      "Cantidad de puertos tipo A USB 3.2 Gen 1",
+      "Pantalla",
+      "14\" FHD Gris"
+     ],
+     [
+      "Diagonal de la pantalla",
+      "14\" (35,6 cm)"
+     ],
+     [
+      "Tipo de pantalla",
+      "TN"
+     ],
+     [
+      "Retroiluminación LED",
+      "Sí"
+     ],
+     [
+      "Relación de aspecto nativa",
+      "16:9"
+     ],
+     [
+      "Pantalla antirreflectante",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Teclado",
+    [
+     [
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm"
+     ],
+     [
+      "Dispositivo apuntador",
+      "Touchpad"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Parlantes",
+      "Estéreo, 1,5 W × 2, Dolby Audio"
+     ],
+     [
+      "Chip de sonido",
+      "Realtek ALC3287"
+     ],
+     [
+      "Número de altavoces incorporados",
       "2"
      ],
      [
-      "Cantidad de puertos tipo C USB 3.2 Gen 1",
-      "1"
+      "Potencia de altavoz",
+      "1,5 W"
      ],
      [
-      "Ethernet LAN (RJ-45) cantidad de puertos",
-      "1"
-     ],
-     [
-      "Número de puertos HDMI",
-      "1"
-     ],
-     [
-      "Versión HDMI",
-      "1.4b"
-     ],
-     [
-      "Entrada de audífonos y micrófono",
+      "Micrófono incorporado",
       "Sí"
+     ],
+     [
+      "número de micrófonos",
+      "2"
      ]
     ]
    ],
@@ -810,36 +722,106 @@
     ]
    ],
    [
-    "Audio",
+    "Batería",
     [
      [
-      "Chip de sonido",
-      "Realtek ALC3287"
-     ],
-     [
-      "Número de altavoces incorporados",
-      "2"
-     ],
-     [
-      "Potencia de altavoz",
-      "1,5 W"
-     ],
-     [
-      "Micrófono incorporado",
-      "Sí"
-     ],
-     [
-      "número de micrófonos",
-      "2"
+      "Capacidad de batería",
+      "38 Wh"
      ]
     ]
    ],
    [
-    "Teclado",
+    "Conectividad",
     [
      [
-      "Dispositivo apuntador",
-      "Touchpad"
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Ethernet LAN, velocidad de transferencia de datos",
+      "100,1000 Mbit/s"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.3"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
+     ]
+    ]
+   ],
+   [
+    "Puertos",
+    [
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
+     ],
+     [
+      "Cantidad de puertos tipo A USB 3.2 Gen 1",
+      "2"
+     ],
+     [
+      "Cantidad de puertos tipo C USB 3.2 Gen 1",
+      "1"
+     ],
+     [
+      "Ethernet LAN (RJ-45) cantidad de puertos",
+      "1"
+     ],
+     [
+      "Número de puertos HDMI",
+      "1"
+     ],
+     [
+      "Versión HDMI",
+      "1.4b"
+     ],
+     [
+      "Entrada de audífonos y micrófono",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "324,2 mm"
+     ],
+     [
+      "Profundidad",
+      "215,2 mm"
+     ],
+     [
+      "Altura",
+      "19,9 mm"
+     ],
+     [
+      "Peso",
+      "1,37 kg"
      ]
     ]
    ],
@@ -95481,144 +95463,6 @@
   ],
   "secciones": [
    [
-    "Procesador y memoria",
-    [
-     [
-      "Ranuras de almacenamiento",
-      "Dos ranuras M.2 2242 PCIe 4.0 x4"
-     ]
-    ]
-   ],
-   [
-    "Pantalla",
-    [
-     [
-      "Pantalla",
-      "15,3\" WUXGA"
-     ],
-     [
-      "Diagonal de la pantalla",
-      "15,3\" (38,9 cm)"
-     ],
-     [
-      "Tipo de pantalla",
-      "IPS"
-     ],
-     [
-      "Retroiluminación LED",
-      "Sí"
-     ],
-     [
-      "Relación de aspecto nativa",
-      "16:10"
-     ],
-     [
-      "Pantalla antirreflectante",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Teclado, audio y cámara",
-    [
-     [
-      "Teclado",
-      "6 filas, teclas Fn multimedia, recorrido de 1,3 mm, teclado numérico, tecla Copilot"
-     ],
-     [
-      "Touchpad",
-      "Multitáctil sin botones, Precision TouchPad, 75 × 120 mm"
-     ],
-     [
-      "Parlantes",
-      "Estéreo, 2 W × 2, con Dolby Audio"
-     ],
-     [
-      "Micrófono",
-      "Doble micrófono"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de batería",
-      "50 Wh"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.2"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ],
-     [
-      "Puertos",
-      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4, 1 × jack de 3,5 mm para audífonos y micrófono, lector de tarjetas SD"
-     ],
-     [
-      "Ethernet",
-      "No tiene puerto de red"
-     ],
-     [
-      "Lector de tarjetas",
-      "Lector de tarjetas SD"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "343,4 mm"
-     ],
-     [
-      "Profundidad",
-      "239,5 mm"
-     ],
-     [
-      "Altura (frente)",
-      "1,69 cm"
-     ],
-     [
-      "Altura (posterior)",
-      "1,79 cm"
-     ],
-     [
-      "Peso",
-      "1,59 kg"
-     ],
-     [
-      "Medidas",
-      "343,4 × 239,5 × 16,9-17,9 mm"
-     ]
-    ]
-   ],
-   [
     "Procesador",
     [
      [
@@ -95706,35 +95550,89 @@
      [
       "Tarjetas de memoria compatibles",
       "SD"
+     ],
+     [
+      "Ranuras de almacenamiento",
+      "Dos ranuras M.2 2242 PCIe 4.0 x4"
      ]
     ]
    ],
    [
-    "Puertos",
+    "Pantalla",
     [
      [
-      "Cantidad de puertos tipo A USB 3.2 Gen 1",
+      "Pantalla",
+      "15,3\" WUXGA"
+     ],
+     [
+      "Diagonal de la pantalla",
+      "15,3\" (38,9 cm)"
+     ],
+     [
+      "Tipo de pantalla",
+      "IPS"
+     ],
+     [
+      "Retroiluminación LED",
+      "Sí"
+     ],
+     [
+      "Relación de aspecto nativa",
+      "16:10"
+     ],
+     [
+      "Pantalla antirreflectante",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Teclado",
+    [
+     [
+      "Teclado",
+      "6 filas, teclas Fn multimedia, recorrido de 1,3 mm, teclado numérico, tecla Copilot"
+     ],
+     [
+      "Dispositivo apuntador",
+      "Touchpad"
+     ],
+     [
+      "Teclado numérico",
+      "Sí"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 75 × 120 mm"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Parlantes",
+      "Estéreo, 2 W × 2, con Dolby Audio"
+     ],
+     [
+      "Sistema de audio",
+      "Dolby Audio"
+     ],
+     [
+      "Número de altavoces incorporados",
       "2"
      ],
      [
-      "Cantidad de puertos tipo C USB 3.2 Gen 1",
-      "1"
+      "Potencia de altavoz",
+      "2 W"
      ],
      [
-      "Número de puertos HDMI",
-      "1"
-     ],
-     [
-      "Versión HDMI",
-      "1.4"
-     ],
-     [
-      "Entrada de audífonos y micrófono",
+      "Micrófono incorporado",
       "Sí"
      ],
      [
-      "USB Type-C DisplayPort Alternate Mode",
-      "Sí"
+      "número de micrófonos",
+      "2"
      ]
     ]
    ],
@@ -95764,40 +95662,106 @@
     ]
    ],
    [
-    "Audio",
+    "Batería",
     [
      [
-      "Sistema de audio",
-      "Dolby Audio"
-     ],
-     [
-      "Número de altavoces incorporados",
-      "2"
-     ],
-     [
-      "Potencia de altavoz",
-      "2 W"
-     ],
-     [
-      "Micrófono incorporado",
-      "Sí"
-     ],
-     [
-      "número de micrófonos",
-      "2"
+      "Capacidad de batería",
+      "50 Wh"
      ]
     ]
    ],
    [
-    "Teclado",
+    "Conectividad",
     [
      [
-      "Dispositivo apuntador",
-      "Touchpad"
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
      ],
      [
-      "Teclado numérico",
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Bluetooth",
       "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.2"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Ethernet",
+      "No tiene puerto de red"
+     ],
+     [
+      "Lector de tarjetas",
+      "Lector de tarjetas SD"
+     ]
+    ]
+   ],
+   [
+    "Puertos",
+    [
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4, 1 × jack de 3,5 mm para audífonos y micrófono, lector de tarjetas SD"
+     ],
+     [
+      "Cantidad de puertos tipo A USB 3.2 Gen 1",
+      "2"
+     ],
+     [
+      "Cantidad de puertos tipo C USB 3.2 Gen 1",
+      "1"
+     ],
+     [
+      "Número de puertos HDMI",
+      "1"
+     ],
+     [
+      "Versión HDMI",
+      "1.4"
+     ],
+     [
+      "Entrada de audífonos y micrófono",
+      "Sí"
+     ],
+     [
+      "USB Type-C DisplayPort Alternate Mode",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "343,4 mm"
+     ],
+     [
+      "Profundidad",
+      "239,5 mm"
+     ],
+     [
+      "Altura (frente)",
+      "1,69 cm"
+     ],
+     [
+      "Altura (posterior)",
+      "1,79 cm"
+     ],
+     [
+      "Peso",
+      "1,59 kg"
      ]
     ]
    ],
@@ -95943,144 +95907,6 @@
   ],
   "secciones": [
    [
-    "Procesador y memoria",
-    [
-     [
-      "Ranuras de almacenamiento",
-      "Una ranura M.2 2242 PCIe 4.0 x4"
-     ]
-    ]
-   ],
-   [
-    "Pantalla",
-    [
-     [
-      "Pantalla",
-      "14\" FHD"
-     ],
-     [
-      "Diagonal de la pantalla",
-      "14\" (35,6 cm)"
-     ],
-     [
-      "Tipo de pantalla",
-      "TN"
-     ],
-     [
-      "Retroiluminación LED",
-      "Sí"
-     ],
-     [
-      "Relación de aspecto nativa",
-      "16:9"
-     ],
-     [
-      "Pantalla antirreflectante",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Teclado, audio y cámara",
-    [
-     [
-      "Teclado",
-      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm, tecla Copilot"
-     ],
-     [
-      "Touchpad",
-      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
-     ],
-     [
-      "Parlantes",
-      "Estéreo, 1,5 W × 2"
-     ],
-     [
-      "Micrófono",
-      "Doble micrófono"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de batería",
-      "47 Wh"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Ethernet LAN, velocidad de transferencia de datos",
-      "100,1000 Mbit/s"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.2"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ],
-     [
-      "Puertos",
-      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
-     ],
-     [
-      "Lector de tarjetas",
-      "No tiene"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "324,2 mm"
-     ],
-     [
-      "Profundidad",
-      "215,2 mm"
-     ],
-     [
-      "Altura",
-      "17,9 mm"
-     ],
-     [
-      "Peso",
-      "1,37 kg"
-     ],
-     [
-      "Medidas",
-      "324,2 × 215,2 × 17,9 mm"
-     ]
-    ]
-   ],
-   [
     "Procesador",
     [
      [
@@ -96152,60 +95978,56 @@
      [
       "Factor de forma de disco SSD",
       "M.2"
+     ],
+     [
+      "Ranuras de almacenamiento",
+      "Una ranura M.2 2242 PCIe 4.0 x4"
      ]
     ]
    ],
    [
-    "Puertos",
+    "Pantalla",
     [
      [
-      "Cantidad de puertos tipo A USB 3.2 Gen 1",
-      "2"
+      "Pantalla",
+      "14\" FHD"
      ],
      [
-      "Cantidad de puertos tipo C USB 3.2 Gen 1",
-      "1"
+      "Diagonal de la pantalla",
+      "14\" (35,6 cm)"
      ],
      [
-      "Ethernet LAN (RJ-45) cantidad de puertos",
-      "1"
+      "Tipo de pantalla",
+      "TN"
      ],
      [
-      "Número de puertos HDMI",
-      "1"
+      "Retroiluminación LED",
+      "Sí"
      ],
      [
-      "Versión HDMI",
-      "1.4b"
+      "Relación de aspecto nativa",
+      "16:9"
      ],
      [
-      "Entrada de audífonos y micrófono",
+      "Pantalla antirreflectante",
       "Sí"
      ]
     ]
    ],
    [
-    "Cámara",
+    "Teclado",
     [
      [
-      "Cámara frontal",
-      "Sí"
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm, tecla Copilot"
      ],
      [
-      "Resolución de la cámara delantera",
-      "1280 x 720 píxeles"
+      "Dispositivo apuntador",
+      "Touchpad"
      ],
      [
-      "Calidad de la cámara",
-      "HD"
-     ],
-     [
-      "Cámara con configuración de privacidad",
-      "Sí"
-     ],
-     [
-      "Tipo de privacidad",
-      "Tapa de obturador"
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
      ]
     ]
    ],
@@ -96235,11 +96057,131 @@
     ]
    ],
    [
-    "Teclado",
+    "Cámara",
     [
      [
-      "Dispositivo apuntador",
-      "Touchpad"
+      "Cámara frontal",
+      "Sí"
+     ],
+     [
+      "Resolución de la cámara delantera",
+      "1280 x 720 píxeles"
+     ],
+     [
+      "Calidad de la cámara",
+      "HD"
+     ],
+     [
+      "Cámara con configuración de privacidad",
+      "Sí"
+     ],
+     [
+      "Tipo de privacidad",
+      "Tapa de obturador"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad de batería",
+      "47 Wh"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Ethernet LAN, velocidad de transferencia de datos",
+      "100,1000 Mbit/s"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.2"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
+     ]
+    ]
+   ],
+   [
+    "Puertos",
+    [
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
+     ],
+     [
+      "Cantidad de puertos tipo A USB 3.2 Gen 1",
+      "2"
+     ],
+     [
+      "Cantidad de puertos tipo C USB 3.2 Gen 1",
+      "1"
+     ],
+     [
+      "Ethernet LAN (RJ-45) cantidad de puertos",
+      "1"
+     ],
+     [
+      "Número de puertos HDMI",
+      "1"
+     ],
+     [
+      "Versión HDMI",
+      "1.4b"
+     ],
+     [
+      "Entrada de audífonos y micrófono",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "324,2 mm"
+     ],
+     [
+      "Profundidad",
+      "215,2 mm"
+     ],
+     [
+      "Altura",
+      "17,9 mm"
+     ],
+     [
+      "Peso",
+      "1,37 kg"
      ]
     ]
    ],
@@ -96377,144 +96319,6 @@
   ],
   "secciones": [
    [
-    "Procesador y memoria",
-    [
-     [
-      "Ranuras de almacenamiento",
-      "Dos ranuras M.2 2242 PCIe 4.0 x4"
-     ]
-    ]
-   ],
-   [
-    "Pantalla",
-    [
-     [
-      "Pantalla",
-      "15,3\" WUXGA"
-     ],
-     [
-      "Diagonal de la pantalla",
-      "15,3\" (38,9 cm)"
-     ],
-     [
-      "Tipo de pantalla",
-      "IPS"
-     ],
-     [
-      "Retroiluminación LED",
-      "Sí"
-     ],
-     [
-      "Relación de aspecto nativa",
-      "16:10"
-     ],
-     [
-      "Pantalla antirreflectante",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Teclado, audio y cámara",
-    [
-     [
-      "Teclado",
-      "6 filas, teclas Fn multimedia, recorrido de 1,3 mm, teclado numérico, tecla Copilot"
-     ],
-     [
-      "Touchpad",
-      "Multitáctil sin botones, Precision TouchPad, 75 × 120 mm"
-     ],
-     [
-      "Parlantes",
-      "Estéreo, 2 W × 2, con Dolby Audio"
-     ],
-     [
-      "Micrófono",
-      "Doble micrófono"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de batería",
-      "50 Wh"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.3"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ],
-     [
-      "Puertos",
-      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4, 1 × jack de 3,5 mm para audífonos y micrófono, lector de tarjetas SD"
-     ],
-     [
-      "Ethernet",
-      "No tiene puerto de red"
-     ],
-     [
-      "Lector de tarjetas",
-      "Lector de tarjetas SD"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "343,4 mm"
-     ],
-     [
-      "Profundidad",
-      "239,5 mm"
-     ],
-     [
-      "Altura (frente)",
-      "1,69 cm"
-     ],
-     [
-      "Altura (posterior)",
-      "1,79 cm"
-     ],
-     [
-      "Peso",
-      "1,59 kg"
-     ],
-     [
-      "Medidas",
-      "343,4 × 239,5 × 16,9-17,9 mm"
-     ]
-    ]
-   ],
-   [
     "Procesador",
     [
      [
@@ -96598,31 +96402,85 @@
      [
       "Tarjetas de memoria compatibles",
       "SD"
+     ],
+     [
+      "Ranuras de almacenamiento",
+      "Dos ranuras M.2 2242 PCIe 4.0 x4"
      ]
     ]
    ],
    [
-    "Puertos",
+    "Pantalla",
     [
      [
-      "Cantidad de puertos tipo A USB 3.2 Gen 1",
+      "Pantalla",
+      "15,3\" WUXGA"
+     ],
+     [
+      "Diagonal de la pantalla",
+      "15,3\" (38,9 cm)"
+     ],
+     [
+      "Tipo de pantalla",
+      "IPS"
+     ],
+     [
+      "Retroiluminación LED",
+      "Sí"
+     ],
+     [
+      "Relación de aspecto nativa",
+      "16:10"
+     ],
+     [
+      "Pantalla antirreflectante",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Teclado",
+    [
+     [
+      "Teclado",
+      "6 filas, teclas Fn multimedia, recorrido de 1,3 mm, teclado numérico, tecla Copilot"
+     ],
+     [
+      "Dispositivo apuntador",
+      "Touchpad"
+     ],
+     [
+      "Teclado numérico",
+      "Sí"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 75 × 120 mm"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Parlantes",
+      "Estéreo, 2 W × 2, con Dolby Audio"
+     ],
+     [
+      "Número de altavoces incorporados",
       "2"
      ],
      [
-      "Cantidad de puertos tipo C USB 3.2 Gen 1",
-      "1"
+      "Potencia de altavoz",
+      "2 W"
      ],
      [
-      "Número de puertos HDMI",
-      "1"
-     ],
-     [
-      "Versión HDMI",
-      "1.4"
-     ],
-     [
-      "Entrada de audífonos y micrófono",
+      "Micrófono incorporado",
       "Sí"
+     ],
+     [
+      "número de micrófonos",
+      "2"
      ]
     ]
    ],
@@ -96652,36 +96510,102 @@
     ]
    ],
    [
-    "Audio",
+    "Batería",
     [
      [
-      "Número de altavoces incorporados",
-      "2"
-     ],
-     [
-      "Potencia de altavoz",
-      "2 W"
-     ],
-     [
-      "Micrófono incorporado",
-      "Sí"
-     ],
-     [
-      "número de micrófonos",
-      "2"
+      "Capacidad de batería",
+      "50 Wh"
      ]
     ]
    ],
    [
-    "Teclado",
+    "Conectividad",
     [
      [
-      "Dispositivo apuntador",
-      "Touchpad"
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
      ],
      [
-      "Teclado numérico",
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Bluetooth",
       "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.3"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Ethernet",
+      "No tiene puerto de red"
+     ],
+     [
+      "Lector de tarjetas",
+      "Lector de tarjetas SD"
+     ]
+    ]
+   ],
+   [
+    "Puertos",
+    [
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4, 1 × jack de 3,5 mm para audífonos y micrófono, lector de tarjetas SD"
+     ],
+     [
+      "Cantidad de puertos tipo A USB 3.2 Gen 1",
+      "2"
+     ],
+     [
+      "Cantidad de puertos tipo C USB 3.2 Gen 1",
+      "1"
+     ],
+     [
+      "Número de puertos HDMI",
+      "1"
+     ],
+     [
+      "Versión HDMI",
+      "1.4"
+     ],
+     [
+      "Entrada de audífonos y micrófono",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "343,4 mm"
+     ],
+     [
+      "Profundidad",
+      "239,5 mm"
+     ],
+     [
+      "Altura (frente)",
+      "1,69 cm"
+     ],
+     [
+      "Altura (posterior)",
+      "1,79 cm"
+     ],
+     [
+      "Peso",
+      "1,59 kg"
      ]
     ]
    ],
@@ -97011,156 +96935,6 @@
   ],
   "secciones": [
    [
-    "Procesador y memoria",
-    [
-     [
-      "Ranuras de almacenamiento",
-      "Una ranura M.2 2242 PCIe 4.0 x4"
-     ]
-    ]
-   ],
-   [
-    "Pantalla",
-    [
-     [
-      "Pantalla",
-      "14\" FHD"
-     ],
-     [
-      "Diagonal de la pantalla",
-      "14\" (35,6 cm)"
-     ],
-     [
-      "Tipo de pantalla",
-      "TN"
-     ],
-     [
-      "Retroiluminación LED",
-      "Sí"
-     ],
-     [
-      "Relación de aspecto nativa",
-      "16:9"
-     ],
-     [
-      "Pantalla antirreflectante",
-      "Sí"
-     ],
-     [
-      "Razón de contraste (típica)",
-      "500:1"
-     ]
-    ]
-   ],
-   [
-    "Teclado, audio y cámara",
-    [
-     [
-      "Teclado",
-      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm, tecla Copilot"
-     ],
-     [
-      "Touchpad",
-      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
-     ],
-     [
-      "Parlantes",
-      "Estéreo, 1,5 W × 2"
-     ],
-     [
-      "Micrófono",
-      "Doble micrófono"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Tecnología de batería",
-      "Ión de litio"
-     ],
-     [
-      "Capacidad de batería",
-      "47 Wh"
-     ],
-     [
-      "Carga rápida",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Ethernet LAN, velocidad de transferencia de datos",
-      "1000,100 Mbit/s"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.2"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ],
-     [
-      "Puertos",
-      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
-     ],
-     [
-      "Lector de tarjetas",
-      "No tiene"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "324,2 mm"
-     ],
-     [
-      "Profundidad",
-      "215,2 mm"
-     ],
-     [
-      "Altura",
-      "17,9 mm"
-     ],
-     [
-      "Peso",
-      "1,37 kg"
-     ],
-     [
-      "Medidas",
-      "324,2 × 215,2 × 17,9 mm"
-     ]
-    ]
-   ],
-   [
     "Procesador",
     [
      [
@@ -97272,64 +97046,68 @@
      [
       "Tamaño de la unidad SSD M.2",
       "2242 (22 x 42 mm)"
+     ],
+     [
+      "Ranuras de almacenamiento",
+      "Una ranura M.2 2242 PCIe 4.0 x4"
      ]
     ]
    ],
    [
-    "Puertos",
+    "Pantalla",
     [
      [
-      "Cantidad de puertos tipo A USB 3.2 Gen 1",
-      "2"
+      "Pantalla",
+      "14\" FHD"
      ],
      [
-      "Cantidad de puertos tipo C USB 3.2 Gen 1",
-      "1"
+      "Diagonal de la pantalla",
+      "14\" (35,6 cm)"
      ],
      [
-      "Ethernet LAN (RJ-45) cantidad de puertos",
-      "1"
+      "Tipo de pantalla",
+      "TN"
      ],
      [
-      "Número de puertos HDMI",
-      "1"
-     ],
-     [
-      "Versión HDMI",
-      "1.4b"
-     ],
-     [
-      "Entrada de audífonos y micrófono",
+      "Retroiluminación LED",
       "Sí"
      ],
      [
-      "USB Type-C DisplayPort Alternate Mode",
+      "Relación de aspecto nativa",
+      "16:9"
+     ],
+     [
+      "Pantalla antirreflectante",
       "Sí"
+     ],
+     [
+      "Razón de contraste (típica)",
+      "500:1"
      ]
     ]
    ],
    [
-    "Cámara",
+    "Teclado",
     [
      [
-      "Cámara frontal",
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm, tecla Copilot"
+     ],
+     [
+      "Dispositivo apuntador",
+      "Touchpad"
+     ],
+     [
+      "Teclado resistente a líquidos",
       "Sí"
      ],
      [
-      "Resolución de la cámara delantera",
-      "1280 x 720 píxeles"
-     ],
-     [
-      "Calidad de la cámara",
-      "HD"
-     ],
-     [
-      "Cámara con configuración de privacidad",
+      "Tecla Copilot",
       "Sí"
      ],
      [
-      "Tipo de privacidad",
-      "Tapa de obturador"
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
      ]
     ]
    ],
@@ -97363,19 +97141,143 @@
     ]
    ],
    [
-    "Teclado",
+    "Cámara",
     [
      [
-      "Dispositivo apuntador",
-      "Touchpad"
-     ],
-     [
-      "Teclado resistente a líquidos",
+      "Cámara frontal",
       "Sí"
      ],
      [
-      "Tecla Copilot",
+      "Resolución de la cámara delantera",
+      "1280 x 720 píxeles"
+     ],
+     [
+      "Calidad de la cámara",
+      "HD"
+     ],
+     [
+      "Cámara con configuración de privacidad",
       "Sí"
+     ],
+     [
+      "Tipo de privacidad",
+      "Tapa de obturador"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Tecnología de batería",
+      "Ión de litio"
+     ],
+     [
+      "Capacidad de batería",
+      "47 Wh"
+     ],
+     [
+      "Carga rápida",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Ethernet LAN, velocidad de transferencia de datos",
+      "1000,100 Mbit/s"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.2"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
+     ]
+    ]
+   ],
+   [
+    "Puertos",
+    [
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
+     ],
+     [
+      "Cantidad de puertos tipo A USB 3.2 Gen 1",
+      "2"
+     ],
+     [
+      "Cantidad de puertos tipo C USB 3.2 Gen 1",
+      "1"
+     ],
+     [
+      "Ethernet LAN (RJ-45) cantidad de puertos",
+      "1"
+     ],
+     [
+      "Número de puertos HDMI",
+      "1"
+     ],
+     [
+      "Versión HDMI",
+      "1.4b"
+     ],
+     [
+      "Entrada de audífonos y micrófono",
+      "Sí"
+     ],
+     [
+      "USB Type-C DisplayPort Alternate Mode",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "324,2 mm"
+     ],
+     [
+      "Profundidad",
+      "215,2 mm"
+     ],
+     [
+      "Altura",
+      "17,9 mm"
+     ],
+     [
+      "Peso",
+      "1,37 kg"
      ]
     ]
    ],
@@ -97534,144 +97436,6 @@
   ],
   "secciones": [
    [
-    "Procesador y memoria",
-    [
-     [
-      "Ranuras de almacenamiento",
-      "Una ranura M.2 2242 PCIe 4.0 x4"
-     ]
-    ]
-   ],
-   [
-    "Pantalla",
-    [
-     [
-      "Pantalla",
-      "14\" FHD"
-     ],
-     [
-      "Diagonal de la pantalla",
-      "14\" (35,6 cm)"
-     ],
-     [
-      "Tipo de pantalla",
-      "TN"
-     ],
-     [
-      "Retroiluminación LED",
-      "Sí"
-     ],
-     [
-      "Relación de aspecto nativa",
-      "16:9"
-     ],
-     [
-      "Pantalla antirreflectante",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Teclado, audio y cámara",
-    [
-     [
-      "Teclado",
-      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm, tecla Copilot"
-     ],
-     [
-      "Touchpad",
-      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
-     ],
-     [
-      "Parlantes",
-      "Estéreo, 1,5 W × 2"
-     ],
-     [
-      "Micrófono",
-      "Doble micrófono"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de batería",
-      "47 Wh"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Ethernet LAN, velocidad de transferencia de datos",
-      "100,1000 Mbit/s"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.2"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ],
-     [
-      "Puertos",
-      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
-     ],
-     [
-      "Lector de tarjetas",
-      "No tiene"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "324,2 mm"
-     ],
-     [
-      "Profundidad",
-      "215,2 mm"
-     ],
-     [
-      "Altura",
-      "17,9 mm"
-     ],
-     [
-      "Peso",
-      "1,37 kg"
-     ],
-     [
-      "Medidas",
-      "324,2 × 215,2 × 17,9 mm"
-     ]
-    ]
-   ],
-   [
     "Procesador",
     [
      [
@@ -97743,60 +97507,56 @@
      [
       "Factor de forma de disco SSD",
       "M.2"
+     ],
+     [
+      "Ranuras de almacenamiento",
+      "Una ranura M.2 2242 PCIe 4.0 x4"
      ]
     ]
    ],
    [
-    "Puertos",
+    "Pantalla",
     [
      [
-      "Cantidad de puertos tipo A USB 3.2 Gen 1",
-      "2"
+      "Pantalla",
+      "14\" FHD"
      ],
      [
-      "Cantidad de puertos tipo C USB 3.2 Gen 1",
-      "1"
+      "Diagonal de la pantalla",
+      "14\" (35,6 cm)"
      ],
      [
-      "Ethernet LAN (RJ-45) cantidad de puertos",
-      "1"
+      "Tipo de pantalla",
+      "TN"
      ],
      [
-      "Número de puertos HDMI",
-      "1"
+      "Retroiluminación LED",
+      "Sí"
      ],
      [
-      "Versión HDMI",
-      "1.4b"
+      "Relación de aspecto nativa",
+      "16:9"
      ],
      [
-      "Entrada de audífonos y micrófono",
+      "Pantalla antirreflectante",
       "Sí"
      ]
     ]
    ],
    [
-    "Cámara",
+    "Teclado",
     [
      [
-      "Cámara frontal",
-      "Sí"
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm, tecla Copilot"
      ],
      [
-      "Resolución de la cámara delantera",
-      "1280 x 720 píxeles"
+      "Dispositivo apuntador",
+      "Touchpad"
      ],
      [
-      "Calidad de la cámara",
-      "HD"
-     ],
-     [
-      "Cámara con configuración de privacidad",
-      "Sí"
-     ],
-     [
-      "Tipo de privacidad",
-      "Tapa de obturador"
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
      ]
     ]
    ],
@@ -97826,11 +97586,131 @@
     ]
    ],
    [
-    "Teclado",
+    "Cámara",
     [
      [
-      "Dispositivo apuntador",
-      "Touchpad"
+      "Cámara frontal",
+      "Sí"
+     ],
+     [
+      "Resolución de la cámara delantera",
+      "1280 x 720 píxeles"
+     ],
+     [
+      "Calidad de la cámara",
+      "HD"
+     ],
+     [
+      "Cámara con configuración de privacidad",
+      "Sí"
+     ],
+     [
+      "Tipo de privacidad",
+      "Tapa de obturador"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad de batería",
+      "47 Wh"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Ethernet LAN, velocidad de transferencia de datos",
+      "100,1000 Mbit/s"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.2"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
+     ]
+    ]
+   ],
+   [
+    "Puertos",
+    [
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
+     ],
+     [
+      "Cantidad de puertos tipo A USB 3.2 Gen 1",
+      "2"
+     ],
+     [
+      "Cantidad de puertos tipo C USB 3.2 Gen 1",
+      "1"
+     ],
+     [
+      "Ethernet LAN (RJ-45) cantidad de puertos",
+      "1"
+     ],
+     [
+      "Número de puertos HDMI",
+      "1"
+     ],
+     [
+      "Versión HDMI",
+      "1.4b"
+     ],
+     [
+      "Entrada de audífonos y micrófono",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "324,2 mm"
+     ],
+     [
+      "Profundidad",
+      "215,2 mm"
+     ],
+     [
+      "Altura",
+      "17,9 mm"
+     ],
+     [
+      "Peso",
+      "1,37 kg"
      ]
     ]
    ],
@@ -98187,144 +98067,6 @@
   ],
   "secciones": [
    [
-    "Procesador y memoria",
-    [
-     [
-      "Ranuras de almacenamiento",
-      "Una ranura M.2 2280 PCIe 4.0 x4"
-     ]
-    ]
-   ],
-   [
-    "Pantalla",
-    [
-     [
-      "Pantalla",
-      "14\" FHD"
-     ],
-     [
-      "Diagonal de la pantalla",
-      "14\" (35,6 cm)"
-     ],
-     [
-      "Tipo de pantalla",
-      "TN"
-     ],
-     [
-      "Retroiluminación LED",
-      "Sí"
-     ],
-     [
-      "Relación de aspecto nativa",
-      "16:9"
-     ],
-     [
-      "Pantalla antirreflectante",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Teclado, audio y cámara",
-    [
-     [
-      "Teclado",
-      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm, tecla Copilot"
-     ],
-     [
-      "Touchpad",
-      "Multitáctil sin botones, Precision TouchPad, 70 × 105 mm"
-     ],
-     [
-      "Parlantes",
-      "Estéreo, 2 W × 2"
-     ],
-     [
-      "Micrófono",
-      "Doble micrófono"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de batería",
-      "47 Wh"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Ethernet LAN, velocidad de transferencia de datos",
-      "100,1000 Mbit/s"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.2"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ],
-     [
-      "Puertos",
-      "2 × USB-A 5 Gbps, 1 × USB-C 10 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
-     ],
-     [
-      "Lector de tarjetas",
-      "No tiene"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "324,2 mm"
-     ],
-     [
-      "Profundidad",
-      "215,2 mm"
-     ],
-     [
-      "Altura",
-      "19,9 mm"
-     ],
-     [
-      "Peso",
-      "1,37 kg"
-     ],
-     [
-      "Medidas",
-      "324,2 × 215,2 × 19,9 mm"
-     ]
-    ]
-   ],
-   [
     "Procesador",
     [
      [
@@ -98436,12 +98178,170 @@
      [
       "Tamaño de la unidad SSD M.2",
       "2242 (22 x 42 mm)"
+     ],
+     [
+      "Ranuras de almacenamiento",
+      "Una ranura M.2 2280 PCIe 4.0 x4"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Pantalla",
+      "14\" FHD"
+     ],
+     [
+      "Diagonal de la pantalla",
+      "14\" (35,6 cm)"
+     ],
+     [
+      "Tipo de pantalla",
+      "TN"
+     ],
+     [
+      "Retroiluminación LED",
+      "Sí"
+     ],
+     [
+      "Relación de aspecto nativa",
+      "16:9"
+     ],
+     [
+      "Pantalla antirreflectante",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Teclado",
+    [
+     [
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm, tecla Copilot"
+     ],
+     [
+      "Dispositivo apuntador",
+      "Touchpad"
+     ],
+     [
+      "Superficie táctil incorporada",
+      "Sí"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 70 × 105 mm"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Chip de sonido",
+      "Realtek ALC3287"
+     ],
+     [
+      "Número de altavoces incorporados",
+      "2"
+     ],
+     [
+      "Potencia de altavoz",
+      "2 W"
+     ],
+     [
+      "Micrófono incorporado",
+      "Sí"
+     ],
+     [
+      "número de micrófonos",
+      "2"
+     ]
+    ]
+   ],
+   [
+    "Cámara",
+    [
+     [
+      "Cámara frontal",
+      "Sí"
+     ],
+     [
+      "Resolución de la cámara delantera",
+      "1280 x 720 píxeles"
+     ],
+     [
+      "Calidad de la cámara",
+      "HD"
+     ],
+     [
+      "Cámara con configuración de privacidad",
+      "Sí"
+     ],
+     [
+      "Tipo de privacidad",
+      "Tapa de obturador"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad de batería",
+      "47 Wh"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Ethernet LAN, velocidad de transferencia de datos",
+      "100,1000 Mbit/s"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.2"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
      ]
     ]
    ],
    [
     "Puertos",
     [
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 10 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
+     ],
      [
       "Cantidad de puertos tipo A USB 3.2 Gen 1",
       "2"
@@ -98473,65 +98373,23 @@
     ]
    ],
    [
-    "Cámara",
+    "Medidas y peso",
     [
      [
-      "Cámara frontal",
-      "Sí"
+      "Ancho",
+      "324,2 mm"
      ],
      [
-      "Resolución de la cámara delantera",
-      "1280 x 720 píxeles"
+      "Profundidad",
+      "215,2 mm"
      ],
      [
-      "Calidad de la cámara",
-      "HD"
+      "Altura",
+      "19,9 mm"
      ],
      [
-      "Cámara con configuración de privacidad",
-      "Sí"
-     ],
-     [
-      "Tipo de privacidad",
-      "Tapa de obturador"
-     ]
-    ]
-   ],
-   [
-    "Audio",
-    [
-     [
-      "Chip de sonido",
-      "Realtek ALC3287"
-     ],
-     [
-      "Número de altavoces incorporados",
-      "2"
-     ],
-     [
-      "Potencia de altavoz",
-      "2 W"
-     ],
-     [
-      "Micrófono incorporado",
-      "Sí"
-     ],
-     [
-      "número de micrófonos",
-      "2"
-     ]
-    ]
-   ],
-   [
-    "Teclado",
-    [
-     [
-      "Dispositivo apuntador",
-      "Touchpad"
-     ],
-     [
-      "Superficie táctil incorporada",
-      "Sí"
+      "Peso",
+      "1,37 kg"
      ]
     ]
    ],
@@ -98685,144 +98543,6 @@
   ],
   "secciones": [
    [
-    "Procesador y memoria",
-    [
-     [
-      "Ranuras de almacenamiento",
-      "Una ranura M.2 2242 PCIe 4.0 x4"
-     ]
-    ]
-   ],
-   [
-    "Pantalla",
-    [
-     [
-      "Pantalla",
-      "15,6\" FHD"
-     ],
-     [
-      "Diagonal de la pantalla",
-      "15,6\" (39,6 cm)"
-     ],
-     [
-      "Tipo de pantalla",
-      "TN"
-     ],
-     [
-      "Retroiluminación LED",
-      "Sí"
-     ],
-     [
-      "Relación de aspecto nativa",
-      "16:9"
-     ],
-     [
-      "Pantalla antirreflectante",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Teclado, audio y cámara",
-    [
-     [
-      "Teclado",
-      "6 filas, resistente a derrames, teclas Fn multimedia, teclado numérico, recorrido de 1,3 mm, tecla Copilot"
-     ],
-     [
-      "Touchpad",
-      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
-     ],
-     [
-      "Parlantes",
-      "Estéreo, 1,5 W × 2"
-     ],
-     [
-      "Micrófono",
-      "Doble micrófono"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de batería",
-      "47 Wh"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Ethernet LAN, velocidad de transferencia de datos",
-      "100,1000 Mbit/s"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.2"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ],
-     [
-      "Puertos",
-      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
-     ],
-     [
-      "Lector de tarjetas",
-      "No tiene"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "359,2 mm"
-     ],
-     [
-      "Profundidad",
-      "235,8 mm"
-     ],
-     [
-      "Altura",
-      "18,3 mm"
-     ],
-     [
-      "Peso",
-      "1,61 kg"
-     ],
-     [
-      "Medidas",
-      "359,2 × 235,8 × 18,3 mm"
-     ]
-    ]
-   ],
-   [
     "Procesador",
     [
      [
@@ -98926,60 +98646,60 @@
      [
       "Factor de forma de disco SSD",
       "M.2"
+     ],
+     [
+      "Ranuras de almacenamiento",
+      "Una ranura M.2 2242 PCIe 4.0 x4"
      ]
     ]
    ],
    [
-    "Puertos",
+    "Pantalla",
     [
      [
-      "Cantidad de puertos tipo A USB 3.2 Gen 1",
-      "2"
+      "Pantalla",
+      "15,6\" FHD"
      ],
      [
-      "Cantidad de puertos tipo C USB 3.2 Gen 1",
-      "1"
+      "Diagonal de la pantalla",
+      "15,6\" (39,6 cm)"
      ],
      [
-      "Ethernet LAN (RJ-45) cantidad de puertos",
-      "1"
+      "Tipo de pantalla",
+      "TN"
      ],
      [
-      "Número de puertos HDMI",
-      "1"
+      "Retroiluminación LED",
+      "Sí"
      ],
      [
-      "Versión HDMI",
-      "1.4b"
+      "Relación de aspecto nativa",
+      "16:9"
      ],
      [
-      "Entrada de audífonos y micrófono",
+      "Pantalla antirreflectante",
       "Sí"
      ]
     ]
    ],
    [
-    "Cámara",
+    "Teclado",
     [
      [
-      "Cámara frontal",
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, teclado numérico, recorrido de 1,3 mm, tecla Copilot"
+     ],
+     [
+      "Dispositivo apuntador",
+      "Touchpad"
+     ],
+     [
+      "Teclado numérico",
       "Sí"
      ],
      [
-      "Resolución de la cámara delantera",
-      "1280 x 720 píxeles"
-     ],
-     [
-      "Calidad de la cámara",
-      "HD"
-     ],
-     [
-      "Cámara con configuración de privacidad",
-      "Sí"
-     ],
-     [
-      "Tipo de privacidad",
-      "Tapa de obturador"
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
      ]
     ]
    ],
@@ -99009,15 +98729,131 @@
     ]
    ],
    [
-    "Teclado",
+    "Cámara",
     [
      [
-      "Dispositivo apuntador",
-      "Touchpad"
+      "Cámara frontal",
+      "Sí"
      ],
      [
-      "Teclado numérico",
+      "Resolución de la cámara delantera",
+      "1280 x 720 píxeles"
+     ],
+     [
+      "Calidad de la cámara",
+      "HD"
+     ],
+     [
+      "Cámara con configuración de privacidad",
       "Sí"
+     ],
+     [
+      "Tipo de privacidad",
+      "Tapa de obturador"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad de batería",
+      "47 Wh"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Ethernet LAN, velocidad de transferencia de datos",
+      "100,1000 Mbit/s"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.2"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
+     ]
+    ]
+   ],
+   [
+    "Puertos",
+    [
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
+     ],
+     [
+      "Cantidad de puertos tipo A USB 3.2 Gen 1",
+      "2"
+     ],
+     [
+      "Cantidad de puertos tipo C USB 3.2 Gen 1",
+      "1"
+     ],
+     [
+      "Ethernet LAN (RJ-45) cantidad de puertos",
+      "1"
+     ],
+     [
+      "Número de puertos HDMI",
+      "1"
+     ],
+     [
+      "Versión HDMI",
+      "1.4b"
+     ],
+     [
+      "Entrada de audífonos y micrófono",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "359,2 mm"
+     ],
+     [
+      "Profundidad",
+      "235,8 mm"
+     ],
+     [
+      "Altura",
+      "18,3 mm"
+     ],
+     [
+      "Peso",
+      "1,61 kg"
      ]
     ]
    ],
@@ -99167,156 +99003,6 @@
   ],
   "secciones": [
    [
-    "Procesador y memoria",
-    [
-     [
-      "Ranuras de almacenamiento",
-      "Una ranura M.2 2242 PCIe 4.0 x4"
-     ]
-    ]
-   ],
-   [
-    "Pantalla",
-    [
-     [
-      "Pantalla",
-      "14\" FHD"
-     ],
-     [
-      "Diagonal de la pantalla",
-      "14\" (35,6 cm)"
-     ],
-     [
-      "Retroiluminación LED",
-      "Sí"
-     ],
-     [
-      "Relación de aspecto nativa",
-      "16:9"
-     ],
-     [
-      "Pantalla antirreflectante",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Teclado, audio y cámara",
-    [
-     [
-      "Teclado",
-      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm, tecla Copilot"
-     ],
-     [
-      "Touchpad",
-      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
-     ],
-     [
-      "Parlantes",
-      "Estéreo, 1,5 W × 2"
-     ],
-     [
-      "Micrófono",
-      "Doble micrófono"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Tecnología de batería",
-      "Ión de litio"
-     ],
-     [
-      "Capacidad de batería",
-      "47 Wh"
-     ],
-     [
-      "Autonomía",
-      "9,3 h"
-     ],
-     [
-      "Tiempo continuo de reproducción de video (max)",
-      "11,4 h"
-     ],
-     [
-      "Carga rápida",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Ethernet LAN, velocidad de transferencia de datos",
-      "100,1000 Mbit/s"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.2"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ],
-     [
-      "Puertos",
-      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
-     ],
-     [
-      "Lector de tarjetas",
-      "No tiene"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "324,2 mm"
-     ],
-     [
-      "Profundidad",
-      "215,2 mm"
-     ],
-     [
-      "Altura",
-      "17,9 mm"
-     ],
-     [
-      "Peso",
-      "1,37 kg"
-     ],
-     [
-      "Medidas",
-      "324,2 × 215,2 × 17,9 mm"
-     ]
-    ]
-   ],
-   [
     "Procesador",
     [
      [
@@ -99428,12 +99114,186 @@
      [
       "Tamaño de la unidad SSD M.2",
       "2242 (22 x 42 mm)"
+     ],
+     [
+      "Ranuras de almacenamiento",
+      "Una ranura M.2 2242 PCIe 4.0 x4"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Pantalla",
+      "14\" FHD"
+     ],
+     [
+      "Diagonal de la pantalla",
+      "14\" (35,6 cm)"
+     ],
+     [
+      "Retroiluminación LED",
+      "Sí"
+     ],
+     [
+      "Relación de aspecto nativa",
+      "16:9"
+     ],
+     [
+      "Pantalla antirreflectante",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Teclado",
+    [
+     [
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm, tecla Copilot"
+     ],
+     [
+      "Dispositivo apuntador",
+      "Touchpad"
+     ],
+     [
+      "Teclado resistente a líquidos",
+      "Sí"
+     ],
+     [
+      "Tecla Copilot",
+      "Sí"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Chip de sonido",
+      "Senary SN6147"
+     ],
+     [
+      "Número de altavoces incorporados",
+      "2"
+     ],
+     [
+      "Potencia de altavoz",
+      "1,5 W"
+     ],
+     [
+      "Micrófono incorporado",
+      "Sí"
+     ],
+     [
+      "número de micrófonos",
+      "2"
+     ]
+    ]
+   ],
+   [
+    "Cámara",
+    [
+     [
+      "Cámara frontal",
+      "Sí"
+     ],
+     [
+      "Resolución de la cámara delantera",
+      "1280 x 720 píxeles"
+     ],
+     [
+      "Calidad de la cámara",
+      "HD"
+     ],
+     [
+      "Cámara con configuración de privacidad",
+      "Sí"
+     ],
+     [
+      "Tipo de privacidad",
+      "Tapa de obturador"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Tecnología de batería",
+      "Ión de litio"
+     ],
+     [
+      "Capacidad de batería",
+      "47 Wh"
+     ],
+     [
+      "Autonomía",
+      "9,3 h"
+     ],
+     [
+      "Tiempo continuo de reproducción de video (max)",
+      "11,4 h"
+     ],
+     [
+      "Carga rápida",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Ethernet LAN, velocidad de transferencia de datos",
+      "100,1000 Mbit/s"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.2"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
      ]
     ]
    ],
    [
     "Puertos",
     [
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
+     ],
      [
       "Cantidad de puertos tipo A USB 3.2 Gen 1",
       "2"
@@ -99465,69 +99325,23 @@
     ]
    ],
    [
-    "Cámara",
+    "Medidas y peso",
     [
      [
-      "Cámara frontal",
-      "Sí"
+      "Ancho",
+      "324,2 mm"
      ],
      [
-      "Resolución de la cámara delantera",
-      "1280 x 720 píxeles"
+      "Profundidad",
+      "215,2 mm"
      ],
      [
-      "Calidad de la cámara",
-      "HD"
+      "Altura",
+      "17,9 mm"
      ],
      [
-      "Cámara con configuración de privacidad",
-      "Sí"
-     ],
-     [
-      "Tipo de privacidad",
-      "Tapa de obturador"
-     ]
-    ]
-   ],
-   [
-    "Audio",
-    [
-     [
-      "Chip de sonido",
-      "Senary SN6147"
-     ],
-     [
-      "Número de altavoces incorporados",
-      "2"
-     ],
-     [
-      "Potencia de altavoz",
-      "1,5 W"
-     ],
-     [
-      "Micrófono incorporado",
-      "Sí"
-     ],
-     [
-      "número de micrófonos",
-      "2"
-     ]
-    ]
-   ],
-   [
-    "Teclado",
-    [
-     [
-      "Dispositivo apuntador",
-      "Touchpad"
-     ],
-     [
-      "Teclado resistente a líquidos",
-      "Sí"
-     ],
-     [
-      "Tecla Copilot",
-      "Sí"
+      "Peso",
+      "1,37 kg"
      ]
     ]
    ],
@@ -99676,140 +99490,6 @@
   ],
   "secciones": [
    [
-    "Procesador y memoria",
-    [
-     [
-      "Ranuras de almacenamiento",
-      "Dos ranuras M.2 2280 PCIe 4.0 x4"
-     ]
-    ]
-   ],
-   [
-    "Pantalla",
-    [
-     [
-      "Pantalla",
-      "14\" WUXGA"
-     ],
-     [
-      "Diagonal de la pantalla",
-      "14\" (35,6 cm)"
-     ],
-     [
-      "Tipo de pantalla",
-      "IPS"
-     ],
-     [
-      "Retroiluminación LED",
-      "Sí"
-     ],
-     [
-      "Relación de aspecto nativa",
-      "16:10"
-     ],
-     [
-      "Pantalla antirreflectante",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Teclado, audio y cámara",
-    [
-     [
-      "Teclado",
-      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,5 mm, tecla Copilot"
-     ],
-     [
-      "Touchpad",
-      "Multitáctil sin botones, Precision TouchPad, 75 × 120 mm"
-     ],
-     [
-      "Parlantes",
-      "Estéreo, 2 W × 2, Dolby Audio"
-     ],
-     [
-      "Micrófono",
-      "Doble micrófono"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de batería",
-      "45 Wh"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6E (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6E (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Ethernet LAN, velocidad de transferencia de datos",
-      "100,1000 Mbit/s"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.3"
-     ],
-     [
-      "Puertos",
-      "1 × USB-A 5 Gbps, 1 × USB-A 5 Gbps (siempre encendido), 1 × USB-C 10 Gbps (carga USB PD 45-65 W y DisplayPort 1.4), 1 × USB-C Thunderbolt 4 (carga USB PD 45-65 W y DisplayPort 2.1), 1 × HDMI 2.1 (hasta 4K a 60 Hz), 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45, lector de tarjetas SD"
-     ],
-     [
-      "Lector de tarjetas",
-      "Lector de tarjetas SD"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "313,5 mm"
-     ],
-     [
-      "Profundidad",
-      "224 mm"
-     ],
-     [
-      "Altura",
-      "17,5 mm"
-     ],
-     [
-      "Peso",
-      "1,36 kg"
-     ],
-     [
-      "Medidas",
-      "313,5 × 224 × 17,5 mm"
-     ]
-    ]
-   ],
-   [
     "Procesador",
     [
      [
@@ -99893,12 +99573,170 @@
      [
       "Tarjetas de memoria compatibles",
       "SD"
+     ],
+     [
+      "Ranuras de almacenamiento",
+      "Dos ranuras M.2 2280 PCIe 4.0 x4"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Pantalla",
+      "14\" WUXGA"
+     ],
+     [
+      "Diagonal de la pantalla",
+      "14\" (35,6 cm)"
+     ],
+     [
+      "Tipo de pantalla",
+      "IPS"
+     ],
+     [
+      "Retroiluminación LED",
+      "Sí"
+     ],
+     [
+      "Relación de aspecto nativa",
+      "16:10"
+     ],
+     [
+      "Pantalla antirreflectante",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Teclado",
+    [
+     [
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,5 mm, tecla Copilot"
+     ],
+     [
+      "Dispositivo apuntador",
+      "Touchpad"
+     ],
+     [
+      "Retroiluminación de teclado",
+      "Sí"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 75 × 120 mm"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Parlantes",
+      "Estéreo, 2 W × 2, Dolby Audio"
+     ],
+     [
+      "Chip de sonido",
+      "Realtek ALC3287"
+     ],
+     [
+      "Número de altavoces incorporados",
+      "2"
+     ],
+     [
+      "Potencia de altavoz",
+      "2 W"
+     ],
+     [
+      "Micrófono incorporado",
+      "Sí"
+     ],
+     [
+      "número de micrófonos",
+      "2"
+     ]
+    ]
+   ],
+   [
+    "Cámara",
+    [
+     [
+      "Cámara frontal",
+      "Sí"
+     ],
+     [
+      "Resolución de la cámara delantera",
+      "1920 x 1080 píxeles"
+     ],
+     [
+      "Calidad de la cámara",
+      "Full HD"
+     ],
+     [
+      "Cámara con configuración de privacidad",
+      "Sí"
+     ],
+     [
+      "Tipo de privacidad",
+      "Tapa de obturador"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad de batería",
+      "45 Wh"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 6E (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6E (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Ethernet LAN, velocidad de transferencia de datos",
+      "100,1000 Mbit/s"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.3"
+     ],
+     [
+      "Lector de tarjetas",
+      "Lector de tarjetas SD"
      ]
     ]
    ],
    [
     "Puertos",
     [
+     [
+      "Puertos",
+      "1 × USB-A 5 Gbps, 1 × USB-A 5 Gbps (siempre encendido), 1 × USB-C 10 Gbps (carga USB PD 45-65 W y DisplayPort 1.4), 1 × USB-C Thunderbolt 4 (carga USB PD 45-65 W y DisplayPort 2.1), 1 × HDMI 2.1 (hasta 4K a 60 Hz), 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45, lector de tarjetas SD"
+     ],
      [
       "Cantidad de puertos tipo A USB 3.2 Gen 1",
       "2"
@@ -99938,65 +99776,23 @@
     ]
    ],
    [
-    "Cámara",
+    "Medidas y peso",
     [
      [
-      "Cámara frontal",
-      "Sí"
+      "Ancho",
+      "313,5 mm"
      ],
      [
-      "Resolución de la cámara delantera",
-      "1920 x 1080 píxeles"
+      "Profundidad",
+      "224 mm"
      ],
      [
-      "Calidad de la cámara",
-      "Full HD"
+      "Altura",
+      "17,5 mm"
      ],
      [
-      "Cámara con configuración de privacidad",
-      "Sí"
-     ],
-     [
-      "Tipo de privacidad",
-      "Tapa de obturador"
-     ]
-    ]
-   ],
-   [
-    "Audio",
-    [
-     [
-      "Chip de sonido",
-      "Realtek ALC3287"
-     ],
-     [
-      "Número de altavoces incorporados",
-      "2"
-     ],
-     [
-      "Potencia de altavoz",
-      "2 W"
-     ],
-     [
-      "Micrófono incorporado",
-      "Sí"
-     ],
-     [
-      "número de micrófonos",
-      "2"
-     ]
-    ]
-   ],
-   [
-    "Teclado",
-    [
-     [
-      "Dispositivo apuntador",
-      "Touchpad"
-     ],
-     [
-      "Retroiluminación de teclado",
-      "Sí"
+      "Peso",
+      "1,36 kg"
      ]
     ]
    ],
@@ -118277,6 +118073,27 @@
   "resumen": "Portátil Lenovo V14 G5 de 14 pulgadas con 8 GB de RAM y SSD de 256 GB. El procesador depende del lote: pregúntanos por WhatsApp cuál está disponible.",
   "secciones": [
    [
+    "Configuración",
+    [
+     [
+      "Memoria RAM",
+      "8 GB"
+     ],
+     [
+      "Almacenamiento",
+      "SSD 256 GB"
+     ],
+     [
+      "Pantalla",
+      "14\""
+     ],
+     [
+      "Procesador",
+      "Pregúntanos cuál está disponible"
+     ]
+    ]
+   ],
+   [
     "Procesador y memoria",
     [
      [
@@ -118333,27 +118150,6 @@
      [
       "Peso",
       "Desde 1,37 kg"
-     ]
-    ]
-   ],
-   [
-    "Configuración",
-    [
-     [
-      "Memoria RAM",
-      "8 GB"
-     ],
-     [
-      "Almacenamiento",
-      "SSD 256 GB"
-     ],
-     [
-      "Pantalla",
-      "14\""
-     ],
-     [
-      "Procesador",
-      "Pregúntanos cuál está disponible"
      ]
     ]
    ]
