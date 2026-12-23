@@ -81,11 +81,11 @@
    },
    {
     "nombre": "256 GB · SIM física",
-    "precio": 6400000
+    "precio": 6300000
    },
    {
     "nombre": "512 GB · eSIM",
-    "precio": 6750000
+    "precio": 6700000
    },
    {
     "nombre": "1 TB · eSIM",
@@ -128,7 +128,7 @@
   "opciones": [
    {
     "nombre": "128 GB · 6 GB RAM",
-    "precio": 580000
+    "precio": 640000
    },
    {
     "nombre": "128 GB · 4 GB RAM",
@@ -150,7 +150,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 520000
+    "precio": 560000
    }
   ]
  },
@@ -173,10 +173,26 @@
    },
    {
     "nombre": "256 GB · 5G · 1 SIM",
-    "precio": 1050000
+    "precio": 1100000
    }
   ],
   "linea": "50 MP · 5.000 mAh"
+ },
+ {
+  "id": "sa16",
+  "tienda": "cel",
+  "marca": "Samsung",
+  "nombre": "Samsung Galaxy A16 5G",
+  "specs": [],
+  "imagen": "fotos/sa16.jpg",
+  "estado": "Nuevo",
+  "linea": "50 MP · 5.000 mAh · 5G",
+  "opciones": [
+   {
+    "nombre": "128 GB",
+    "precio": 630000
+   }
+  ]
  },
  {
   "id": "sa18",
@@ -193,11 +209,11 @@
   "opciones": [
    {
     "nombre": "128 GB · 1 SIM",
-    "precio": 910000
+    "precio": 930000
    },
    {
     "nombre": "128 GB · Duos",
-    "precio": 920000
+    "precio": 930000
    }
   ]
  },
@@ -232,11 +248,11 @@
   "opciones": [
    {
     "nombre": "128 GB",
-    "precio": 1050000
+    "precio": 1100000
    },
    {
     "nombre": "256 GB",
-    "precio": 1450000
+    "precio": 1500000
    }
   ],
   "linea": "50 MP · 5.000 mAh · 5G"
@@ -471,7 +487,7 @@
    },
    {
     "nombre": "256 GB · 6 + 6 GB RAM",
-    "precio": 800000
+    "precio": 840000
    }
   ],
   "linea": "50 MP · 7.500 mAh"
@@ -524,7 +540,7 @@
    },
    {
     "nombre": "256 GB · 4 + 4 GB RAM",
-    "precio": 890000
+    "precio": 930000
    },
    {
     "nombre": "256 GB · 6 + 6 GB RAM · 5G",
@@ -588,7 +604,11 @@
   "opciones": [
    {
     "nombre": "256 GB",
-    "precio": 1700000
+    "precio": 1850000
+   },
+   {
+    "nombre": "512 GB",
+    "precio": 2100000
    }
   ]
  },
@@ -813,7 +833,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 890000
+    "precio": 940000
    }
   ]
  },
@@ -1136,11 +1156,11 @@
   "opciones": [
    {
     "nombre": "64 GB",
-    "precio": 510000
+    "precio": 500000
    },
    {
     "nombre": "128 GB",
-    "precio": 580000
+    "precio": 550000
    }
   ],
   "linea": "6,6\" · 13 MP · 5.000 mAh"
@@ -1229,6 +1249,24 @@
    {
     "nombre": "",
     "precio": 1050000
+   }
+  ]
+ },
+ {
+  "id": "vy05",
+  "tienda": "cel",
+  "marca": "Vivo",
+  "nombre": "Vivo Y05",
+  "specs": [
+   "64 GB"
+  ],
+  "imagen": "fotos/vy05.jpg",
+  "estado": "Nuevo",
+  "linea": "6.500 mAh · IP65",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 560000
    }
   ]
  },
@@ -1606,7 +1644,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1150000
+    "precio": 1200000
    }
   ]
  },
@@ -1625,7 +1663,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1200000
+    "precio": 1400000
    }
   ]
  },
@@ -1863,6 +1901,21 @@
   ]
  },
  {
+  "id": "ip15",
+  "tienda": "cel",
+  "marca": "Apple",
+  "nombre": "iPhone 15",
+  "specs": [],
+  "imagen": "fotos/ip15.jpg",
+  "estado": "Nuevo",
+  "opciones": [
+   {
+    "nombre": "128 GB · SIM física",
+    "precio": 2900000
+   }
+  ]
+ },
+ {
   "id": "ipair",
   "tienda": "cel",
   "marca": "Apple",
@@ -1931,6 +1984,10 @@
    {
     "nombre": "256 GB",
     "precio": 1500000
+   },
+   {
+    "nombre": "512 GB",
+    "precio": 1850000
    }
   ],
   "linea": "12 GB · 120 Hz · 6.500 mAh"
@@ -2059,7 +2116,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2250000
+    "precio": 2300000
    }
   ]
  },
@@ -3140,6 +3197,22 @@
   ]
  },
  {
+  "id": "jblbombox4",
+  "tienda": "par",
+  "categoria": "parlantes",
+  "marca": "JBL",
+  "nombre": "JBL Boombox 4",
+  "imagen": "fotos/jblbombox4.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1800000
+   }
+  ]
+ },
+ {
   "id": "jblpbee2",
   "tienda": "par",
   "categoria": "parlantes",
@@ -3778,7 +3851,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1350000
+    "precio": 1400000
    }
   ],
   "linea": "300 W"
@@ -3799,6 +3872,40 @@
    }
   ],
   "linea": "400 W"
+ },
+ {
+  "id": "xsc6pro",
+  "tienda": "mov",
+  "categoria": "movilidad",
+  "marca": "Xiaomi",
+  "nombre": "Patineta eléctrica Xiaomi 6 Pro",
+  "imagen": "fotos/xsc6pro.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "linea": "400 W",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2450000
+   }
+  ]
+ },
+ {
+  "id": "xsc6max",
+  "tienda": "mov",
+  "categoria": "movilidad",
+  "marca": "Xiaomi",
+  "nombre": "Patineta eléctrica Xiaomi 6 Max",
+  "imagen": "fotos/xsc6max.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "linea": "450 W",
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 2800000
+   }
+  ]
  },
  {
   "id": "tvs32",
@@ -4014,7 +4121,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3050000
+    "precio": 3000000
    }
   ]
  },
@@ -4179,7 +4286,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3550000
+    "precio": 3600000
    }
   ]
  },
@@ -4471,7 +4578,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1700000
+    "precio": 1500000
    }
   ]
  },
@@ -8260,7 +8367,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 530000
+    "precio": 640000
    }
   ]
  },
@@ -8460,7 +8567,23 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 280000
+    "precio": 270000
+   }
+  ]
+ },
+ {
+  "id": "p14278",
+  "tienda": "comp",
+  "categoria": "fuentes",
+  "marca": "Corsair",
+  "nombre": "Fuente Corsair RM1200e 1200W 80 Plus Gold Full Modular",
+  "imagen": "fotos/p14278.jpg",
+  "estado": "Nuevo",
+  "specs": [],
+  "opciones": [
+   {
+    "nombre": "",
+    "precio": 1150000
    }
   ]
  },
@@ -8605,7 +8728,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 290000
+    "precio": 280000
    }
   ]
  },
@@ -9793,22 +9916,6 @@
   "linea": "2,1\""
  },
  {
-  "id": "p11131",
-  "tienda": "comp",
-  "categoria": "refrigeracion",
-  "marca": "Cougar",
-  "nombre": "Refrigeración Cougar Poseidon Elite ARGB 360 Blanca",
-  "imagen": "fotos/p11131.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 430000
-   }
-  ]
- },
- {
   "id": "p11187",
   "tienda": "comp",
   "categoria": "refrigeracion",
@@ -10504,15 +10611,15 @@
   "opciones": [
    {
     "nombre": "Digital · 825 GB",
-    "precio": 3450000
+    "precio": 3700000
    },
    {
     "nombre": "Con lector de discos · 1 TB",
-    "precio": 3900000
+    "precio": 3800000
    },
    {
     "nombre": "Con lector de discos · 1 TB + Fortnite",
-    "precio": 4250000
+    "precio": 4100000
    }
   ]
  },
@@ -11525,26 +11632,6 @@
    {
     "nombre": "",
     "precio": 1250000
-   }
-  ]
- },
- {
-  "id": "p15424",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "LG",
-  "nombre": "Monitor LG 27\" OLED QHD 2K Pivot 27GX704A-B UltraGear",
-  "imagen": "fotos/p15424.jpg",
-  "specs": [
-   "OLED",
-   "240 Hz",
-   "0,03 ms"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2100000
    }
   ]
  },
@@ -16139,23 +16226,6 @@
   ]
  },
  {
-  "id": "p45652",
-  "tienda": "con",
-  "categoria": "vr",
-  "marca": "Meta",
-  "nombre": "VR Meta Quest 3S 256GB",
-  "imagen": "fotos/p45652.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2800000
-   }
-  ],
-  "linea": "256 GB"
- },
- {
   "id": "p24139",
   "tienda": "per",
   "categoria": "cables",
@@ -17042,22 +17112,6 @@
   "linea": "300 mAh"
  },
  {
-  "id": "p45626",
-  "tienda": "rel",
-  "categoria": "manillas",
-  "marca": "Xiaomi",
-  "nombre": "Xiaomi Smart Band 11 Active Negro",
-  "imagen": "fotos/p45626.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 140000
-   }
-  ]
- },
- {
   "id": "p45628",
   "tienda": "rel",
   "categoria": "relojes",
@@ -17535,22 +17589,6 @@
    {
     "nombre": "",
     "precio": 85000
-   }
-  ]
- },
- {
-  "id": "p45648",
-  "tienda": "acc",
-  "categoria": "powerbank",
-  "marca": "Hora",
-  "nombre": "Power Bank Hora 20000 mAh con 4 Cables y Pantalla Digital",
-  "imagen": "fotos/p45648.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 120000
    }
   ]
  }

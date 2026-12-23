@@ -45,7 +45,7 @@ const MOSAICO: { tienda: TiendaId; frase: string; tema: keyof typeof TEMAS; foto
   { tienda: "aud", frase: "Sonido sin cables", tema: "menta", foto: "gbuds3fe", forma: "normal" },
   { tienda: "par", frase: "Lleva la música", tema: "marca", foto: "jblflip7", forma: "normal" },
   { tienda: "tv", frase: "Para tu sala", tema: "oscuro", foto: "tvs43u", forma: "normal" },
-  { tienda: "acc", frase: "Carga y conecta", tema: "suave", foto: "p45648", forma: "normal" },
+  { tienda: "acc", frase: "Carga y conecta", tema: "suave", foto: "p45647", forma: "normal" },
   { tienda: "mov", frase: "Muévete por la ciudad", tema: "noche", foto: "xpatineta", forma: "normal" }
 ];
 
