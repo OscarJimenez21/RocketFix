@@ -19097,11 +19097,11 @@
       "613.5 × 363.5 × 45.4"
      ],
      [
-      "Peso con Peana",
+      "Peso con base",
       "6.1"
      ],
      [
-      "Peso sin Peana",
+      "Peso sin base",
       "5"
      ]
     ]
@@ -30017,7 +30017,7 @@
      ],
      [
       "Densidad de la espuma del asiento",
-      "55 kg/m³ | 3,43 libras/pie³"
+      "55 kg/m³"
      ],
      [
       "Color del marco del asiento",
@@ -30113,7 +30113,7 @@
      ],
      [
       "Capacidad de peso",
-      "120,0 kg | 264,5 libras"
+      "120,0 kg"
      ],
      [
       "Almohada de cuello ajustable",
@@ -30367,11 +30367,11 @@
     [
      [
       "Carga máxima",
-      "120 kg (264.6 lb)"
+      "120 kg"
      ],
      [
       "Peso",
-      "19,9 kg (43.87 lb)"
+      "19,9 kg"
      ]
     ]
    ],
@@ -30484,11 +30484,11 @@
     [
      [
       "Soporte máximo de peso",
-      "120 kg (264.6 lb)"
+      "120 kg"
      ],
      [
       "Peso del producto",
-      "22 kg (48.5 lb)"
+      "22 kg"
      ]
     ]
    ],
@@ -30868,11 +30868,11 @@
      ],
      [
       "Carga máxima",
-      "135 kg (297.6 lb)"
+      "135 kg"
      ],
      [
       "Peso",
-      "24,6 kg (54.2 lb)"
+      "24,6 kg"
      ]
     ]
    ],
@@ -50492,7 +50492,7 @@
      ],
      [
       "Peso (aproximado)",
-      "1,65 libras"
+      "0,75 kg"
      ]
     ]
    ]
@@ -51068,15 +51068,15 @@
     [
      [
       "Peso neto",
-      "5,78 kg (12.74 lbs)"
+      "5,78 kg"
      ],
      [
-      "Net Weight without Stand",
-      "4,07 kg (8.97 lbs)"
+      "Peso neto sin base",
+      "4,07 kg"
      ],
      [
       "Peso bruto",
-      "8,69 kg (19.16 lbs)"
+      "8,69 kg"
      ]
     ]
    ],
@@ -51494,12 +51494,12 @@
       "27.6“ x 16.6” x 4.4” x 4.4”"
      ],
      [
-      "Peso con Peana",
-      "13 libras"
+      "Peso con base",
+      "5,90 kg"
      ],
      [
-      "Peso sin Peana",
-      "10,1 libras"
+      "Peso sin base",
+      "4,58 kg"
      ],
      [
       "HDR 10",
@@ -51746,15 +51746,15 @@
      ],
      [
       "Peso",
-      "4,2 kg (9.26 lbs) / 6,25 kg (13.78 lbs)"
+      "4,2 kg / 6,25 kg"
      ],
      [
       "Medidas con base (An × Pr × Al)",
-      "613.5 x 249.7 x 438,5 mm · (24.15 x 9.83 x 17.26 inch)"
+      "613.5 x 249.7 x 438,5 mm"
      ],
      [
       "Medidas sin base (An × Pr × Al)",
-      "613.5 x 62.1 x 362,5 mm · (24.15 x 2.44 x 14.27 inch)"
+      "613.5 x 62.1 x 362,5 mm"
      ],
      [
       "Accesorios",
@@ -57185,7 +57185,7 @@
     [
      [
       "Tipo",
-      "Inalámbrico, hasta 9 m (30 pies)"
+      "Inalámbrico, hasta 9 m"
      ],
      [
       "Carga",
@@ -58755,7 +58755,7 @@
      ],
      [
       "Alcance inalámbrico",
-      "Radio de acción inalámbrico de 10 m (32.8 ft) (El radio de acción inalámbrico depende del entorno operativo y de la configuración de los dispositivos)"
+      "Radio de acción inalámbrico de 10 m (El radio de acción inalámbrico depende del entorno operativo y de la configuración de los dispositivos)"
      ],
      [
       "Bluetooth Low Energy (BLE)",
@@ -59007,11 +59007,11 @@
     [
      [
       "Carga máxima",
-      "136 kg ( 299.8 lb)"
+      "136 kg"
      ],
      [
       "Peso",
-      "27,1 kg ( 59.8 lb)"
+      "27,1 kg"
      ],
      [
       "Peso neto",
@@ -112396,7 +112396,7 @@
      ],
      [
       "Alcance inalámbrico",
-      "Alcance inalámbrico de 10 m (33 ft). El radio de acción inalámbrico depende del entorno operativo y de la configuración de dispositivos."
+      "Alcance inalámbrico de 10 m. El radio de acción inalámbrico depende del entorno operativo y de la configuración de dispositivos."
      ]
     ]
    ],
@@ -120700,15 +120700,15 @@
      ],
      [
       "Peso",
-      "4,7 kg (10.4 lbs) / 6,55 kg (14.4 lbs)"
+      "4,7 kg / 6,55 kg"
      ],
      [
       "Medidas con base (An × Pr × Al)",
-      "613.5 x 249.7 x 438,5 mm · (24.15 x 9.83 x 17.26 inch)"
+      "613.5 x 249.7 x 438,5 mm"
      ],
      [
       "Medidas sin base (An × Pr × Al)",
-      "613.5 x 62.1 x 362,5 mm · (24.15 x 2.44 x 14.27 inch)"
+      "613.5 x 62.1 x 362,5 mm"
      ],
      [
       "Accesorios",
@@ -122432,7 +122432,7 @@
      ],
      [
       "Formato",
-      "3.5-Inch"
+      "3,5 pulgadas"
      ],
      [
       "Conector",
@@ -122474,7 +122474,7 @@
      ],
      [
       "Formato",
-      "5-Inch"
+      "3,5 pulgadas"
      ],
      [
       "Conector",
@@ -122706,7 +122706,7 @@
      ],
      [
       "Flujo de aire",
-      "62,53 pies cúbicos por minuto"
+      "62,53 CFM"
      ],
      [
       "Presión del aire",
@@ -124246,11 +124246,11 @@
      ],
      [
       "Soporte de peso",
-      "120 kg (264,55 libras)"
+      "120 kg"
      ],
      [
       "Peso del Producto",
-      "20 kg (44,09 libras)"
+      "20 kg"
      ]
     ]
    ],
@@ -124405,11 +124405,11 @@
      ],
      [
       "Capacidad de soporte de peso",
-      "135 kg (297.6 lb)"
+      "135 kg"
      ],
      [
       "Peso del producto",
-      "24,6 kg (54.2 lb)"
+      "24,6 kg"
      ]
     ]
    ],
@@ -126438,7 +126438,7 @@
      ],
      [
       "Formato",
-      "3.5-Inch"
+      "3,5 pulgadas"
      ],
      [
       "Conector",
@@ -131904,7 +131904,7 @@
      ],
      [
       "Alcance inalámbrico",
-      "Hasta 50 pies"
+      "Hasta 15 m"
      ],
      [
       "Alimentación",
@@ -132206,11 +132206,11 @@
      ],
      [
       "Soporte de peso",
-      "150 kilogramos (330,69 libras)"
+      "150 kilogramos"
      ],
      [
       "Peso del producto",
-      "29 kg (63,93 libras)"
+      "29 kg"
      ]
     ]
    ],
