@@ -3077,6 +3077,28 @@
     "texto": "Soporta M.2 y SATA III, con 4 conectores SATA III.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "64",
+    "GB",
+    "De RAM máxima"
+   ],
+   [
+    "2",
+    "ranuras",
+    "De memoria"
+   ],
+   [
+    "4",
+    "SATA",
+    "Conectores para discos"
+   ],
+   [
+    "1",
+    "M.2",
+    "Ranuras para SSD"
+   ]
   ]
  },
  "p34232": {
@@ -3425,6 +3447,28 @@
     "texto": "Soporta M.2 y SATA III, con 4 conectores SATA III.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "128",
+    "GB",
+    "De RAM máxima"
+   ],
+   [
+    "4",
+    "ranuras",
+    "De memoria"
+   ],
+   [
+    "4",
+    "SATA",
+    "Conectores para discos"
+   ],
+   [
+    "3",
+    "M.2",
+    "Ranuras para SSD"
+   ]
   ]
  },
  "p34309": {
@@ -3955,6 +3999,28 @@
     "texto": "Soporta M.2 y SATA III, con 4 conectores SATA III.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "256",
+    "GB",
+    "De RAM máxima"
+   ],
+   [
+    "4",
+    "ranuras",
+    "De memoria"
+   ],
+   [
+    "4",
+    "SATA",
+    "Conectores para discos"
+   ],
+   [
+    "3",
+    "M.2",
+    "Ranuras para SSD"
+   ]
   ]
  },
  "p34319": {
@@ -4267,6 +4333,28 @@
     "texto": "Soporta M.2 y SATA III, con 4 conectores SATA III.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "128",
+    "GB",
+    "De RAM máxima"
+   ],
+   [
+    "2",
+    "ranuras",
+    "De memoria"
+   ],
+   [
+    "4",
+    "SATA",
+    "Conectores para discos"
+   ],
+   [
+    "2",
+    "M.2",
+    "Ranuras para SSD"
+   ]
   ]
  },
  "p34318": {
@@ -5177,6 +5265,28 @@
     "texto": "Soporta M.2 y PCI Express, con 4 conectores SATA III.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "128",
+    "GB",
+    "De RAM máxima"
+   ],
+   [
+    "2",
+    "ranuras",
+    "De memoria"
+   ],
+   [
+    "4",
+    "SATA",
+    "Conectores para discos"
+   ],
+   [
+    "2",
+    "M.2",
+    "Ranuras para SSD"
+   ]
   ]
  },
  "p1106": {
@@ -6532,6 +6642,28 @@
     "texto": "Soporta M.2 y SATA, con 4 conectores SATA III.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "64",
+    "GB",
+    "De RAM máxima"
+   ],
+   [
+    "2",
+    "ranuras",
+    "De memoria"
+   ],
+   [
+    "4",
+    "SATA",
+    "Conectores para discos"
+   ],
+   [
+    "1",
+    "M.2",
+    "Ranuras para SSD"
+   ]
   ]
  },
  "p33397": {
@@ -7081,6 +7213,28 @@
     "texto": "Soporta M.2 y SATA III, con 4 conectores SATA III.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "192",
+    "GB",
+    "De RAM máxima"
+   ],
+   [
+    "4",
+    "ranuras",
+    "De memoria"
+   ],
+   [
+    "4",
+    "SATA",
+    "Conectores para discos"
+   ],
+   [
+    "3",
+    "M.2",
+    "Ranuras para SSD"
+   ]
   ]
  },
  "p5356": {
@@ -7358,6 +7512,18 @@
     "titulo": "Iluminación RGB",
     "texto": "Iluminación: RGB."
    }
+  ],
+  "cifras": [
+   [
+    "32",
+    "GB",
+    "De capacidad"
+   ],
+   [
+    "3200",
+    "MHz",
+    "De velocidad"
+   ]
   ]
  },
  "p5440": {
@@ -7483,6 +7649,18 @@
     "texto": "Velocidad de memoria del reloj: 3200 MHz.",
     "foto": 2
    }
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De capacidad"
+   ],
+   [
+    "3200",
+    "MHz",
+    "De velocidad"
+   ]
   ]
  },
  "p6103": {
@@ -7828,6 +8006,23 @@
     "titulo": "Sonido",
     "texto": "Controlador SATA 3 más reciente."
    }
+  ],
+  "cifras": [
+   [
+    "550",
+    "MB/s",
+    "De lectura"
+   ],
+   [
+    "500",
+    "MB/s",
+    "De escritura"
+   ],
+   [
+    "240",
+    "TBW",
+    "De resistencia"
+   ]
   ]
  },
  "p13223": {
@@ -8072,6 +8267,18 @@
     "titulo": "Teclado y switches",
     "texto": "Formato: M.2 2280."
    }
+  ],
+  "cifras": [
+   [
+    "14.800",
+    "MB/s",
+    "De lectura"
+   ],
+   [
+    "13.400",
+    "MB/s",
+    "De escritura"
+   ]
   ]
  },
  "p13225": {
@@ -8745,6 +8952,28 @@
     "texto": "Conector ATX: 1. Tipo de cable: Tipo 4. Conector EPS: 1. Conector SATA: 3.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "650",
+    "W",
+    "De potencia"
+   ],
+   [
+    "3",
+    "SATA",
+    "Conectores"
+   ],
+   [
+    "2",
+    "PCIe",
+    "Conectores"
+   ],
+   [
+    "100.000",
+    "horas",
+    "De vida útil (MTBF)"
+   ]
   ]
  },
  "p14239": {
@@ -9076,6 +9305,18 @@
     "titulo": "Materiales y resistencia",
     "texto": "Materiales: Acero y plástico."
    }
+  ],
+  "cifras": [
+   [
+    "5",
+    "ventiladores",
+    "Incluidos"
+   ],
+   [
+    "4",
+    "ranuras",
+    "De expansión"
+   ]
   ]
  },
  "p16513": {
@@ -11384,6 +11625,18 @@
     "texto": "Conectores: FAN 4‑pin (PWM) | LED 3‑pin.",
     "foto": 5
    }
+  ],
+  "cifras": [
+   [
+    "46,43",
+    "CFM",
+    "De flujo de aire"
+   ],
+   [
+    "32",
+    "dB",
+    "De ruido"
+   ]
   ]
  },
  "p26060": {
@@ -11670,6 +11923,18 @@
     "texto": "Conectores: FAN 4‑pin (PWM) | LED 3‑pin.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "134,43",
+    "CFM",
+    "De flujo de aire"
+   ],
+   [
+    "32,8",
+    "dB",
+    "De ruido"
+   ]
   ]
  },
  "p26137": {
@@ -11753,6 +12018,18 @@
     "texto": "Conector: Ventilador: 4-pin PWM | ARGB : 3-pin.",
     "foto": 3
    }
+  ],
+  "cifras": [
+   [
+    "44,5",
+    "CFM",
+    "De flujo de aire"
+   ],
+   [
+    "29",
+    "dB",
+    "De ruido"
+   ]
   ]
  },
  "p26136": {
@@ -11931,6 +12208,18 @@
     "titulo": "Conectividad",
     "texto": "Conector: 4-Pin PWM & 5V 3-pin ARGB."
    }
+  ],
+  "cifras": [
+   [
+    "2000",
+    "RPM",
+    "De velocidad máxima"
+   ],
+   [
+    "23,36",
+    "dB",
+    "De ruido"
+   ]
   ]
  },
  "p10109": {
@@ -12527,6 +12816,18 @@
     "titulo": "Conectividad",
     "texto": "Conector: BOMBA: 3 pines LED: 3 pines. Conector: PH 2.0 de 7 pines (PWM+ARGB)."
    }
+  ],
+  "cifras": [
+   [
+    "71,5",
+    "CFM",
+    "De flujo de aire"
+   ],
+   [
+    "28",
+    "dB",
+    "De ruido"
+   ]
   ]
  },
  "p11157": {
@@ -12690,6 +12991,23 @@
     "titulo": "Iluminación RGB",
     "texto": "Tipo de LED: RGB direccionable."
    }
+  ],
+  "cifras": [
+   [
+    "2800",
+    "RPM",
+    "De velocidad máxima"
+   ],
+   [
+    "57,93",
+    "CFM",
+    "De flujo de aire"
+   ],
+   [
+    "28",
+    "dB",
+    "De ruido"
+   ]
   ]
  },
  "p11201": {
@@ -15030,6 +15348,18 @@
     "titulo": "Diseño y medidas",
     "texto": "Tarjeta microSDXC: 11 × 15 × 1 mm. Adaptador SD (opcional): 24 × 32 × 2.1 mm."
    }
+  ],
+  "cifras": [
+   [
+    "200",
+    "MB/s",
+    "De lectura"
+   ],
+   [
+    "100",
+    "MB/s",
+    "De escritura"
+   ]
   ]
  },
  "p25044": {
@@ -19539,6 +19869,18 @@
     "titulo": "Diseño y medidas",
     "texto": "Longitud: 189 mm. Anchura: 180 mm. Profundidad: 79 mm. Peso: 240 g (con cable incluido)."
    }
+  ],
+  "cifras": [
+   [
+    "240",
+    "g",
+    "De peso"
+   ],
+   [
+    "36",
+    "Ω",
+    "De impedancia"
+   ]
   ]
  },
  "p31335": {
@@ -19765,6 +20107,18 @@
     "texto": "3 puertos HDMI 2.1 Ancho de banda de 40 Gbps. Tecnología inalámbrica LIGHTSPEED a 24 bits/48 kHz. Radio de acción de hasta 12 metros con LIGHTSPEED.",
     "foto": 3
    }
+  ],
+  "cifras": [
+   [
+    "40",
+    "mm",
+    "De transductores"
+   ],
+   [
+    "24",
+    "h",
+    "De batería"
+   ]
   ]
  },
  "p31317": {
@@ -20821,6 +21175,18 @@
     "texto": "Impedancia: 64 Ω ± 15 % (1 kHz). Sensibilidad: 110 ± 3 dB. Respuesta de frecuencia: 50 Hz – 20 kHz. Patrón: Omnidireccional.",
     "foto": 2
    }
+  ],
+  "cifras": [
+   [
+    "53",
+    "mm",
+    "De transductores"
+   ],
+   [
+    "64",
+    "Ω",
+    "De impedancia"
+   ]
   ]
  },
  "p45030": {
@@ -21262,6 +21628,18 @@
     "texto": "Tipo de conexión: USB 2.0. Protocolo USB: USB 2.0.",
     "foto": 5
    }
+  ],
+  "cifras": [
+   [
+    "650",
+    "g",
+    "De peso"
+   ],
+   [
+    "1,8",
+    "m",
+    "De cable"
+   ]
   ]
  },
  "p20152": {
@@ -21358,6 +21736,18 @@
     "texto": "Tipo de conexión: USB 2.0. Protocolo USB: USB 2.0.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "1,1",
+    "kg",
+    "De peso"
+   ],
+   [
+    "1,8",
+    "m",
+    "De cable"
+   ]
   ]
  },
  "p20237": {
@@ -21540,6 +21930,18 @@
     "texto": "Conexión: Inalámbrico LIGHTSPEED y Bluetooth, cable desmontable de 1,8 m.",
     "foto": 3
    }
+  ],
+  "cifras": [
+   [
+    "60",
+    "%",
+    "De tamaño"
+   ],
+   [
+    "1,8",
+    "m",
+    "De cable"
+   ]
   ]
  },
  "p20256": {
@@ -21924,6 +22326,18 @@
     "titulo": "Diseño y medidas",
     "texto": "Medidas: 46,4 × 21,4 × 4 cm. Peso: 932 g ± 20 g."
    }
+  ],
+  "cifras": [
+   [
+    "932",
+    "g",
+    "De peso"
+   ],
+   [
+    "1,8",
+    "m",
+    "De cable"
+   ]
   ]
  },
  "p20276": {
@@ -22463,6 +22877,18 @@
     "titulo": "Compatibilidad",
     "texto": "Compatibilidad: Windows XP, Vista, 7, 8 y 10."
    }
+  ],
+  "cifras": [
+   [
+    "0,87",
+    "kg",
+    "De peso"
+   ],
+   [
+    "1,8",
+    "m",
+    "De cable"
+   ]
   ]
  },
  "p20141": {
@@ -22576,6 +23002,23 @@
     "titulo": "Diseño y medidas",
     "texto": "Largo: 296 mm. Ancho: 106 mm. Alto: 34 mm. Peso: 459 g ± 20 g."
    }
+  ],
+  "cifras": [
+   [
+    "60",
+    "%",
+    "De tamaño"
+   ],
+   [
+    "1.000",
+    "Hz",
+    "De frecuencia de sondeo"
+   ],
+   [
+    "459",
+    "g",
+    "De peso"
+   ]
   ]
  },
  "p20140": {
@@ -22694,6 +23137,23 @@
     "texto": "Largo: 296 mm. Ancho: 106 mm. Alto: 34 mm. Peso: 459 g ± 20 g.",
     "foto": 5
    }
+  ],
+  "cifras": [
+   [
+    "60",
+    "%",
+    "De tamaño"
+   ],
+   [
+    "1.000",
+    "Hz",
+    "De frecuencia de sondeo"
+   ],
+   [
+    "459",
+    "g",
+    "De peso"
+   ]
   ]
  },
  "p20143": {
@@ -23048,6 +23508,18 @@
     "texto": "Retroiluminación RGB.",
     "foto": 2
    }
+  ],
+  "cifras": [
+   [
+    "419",
+    "g",
+    "De peso"
+   ],
+   [
+    "1,5",
+    "m",
+    "De cable"
+   ]
   ]
  },
  "p20248": {
@@ -23313,6 +23785,18 @@
     "titulo": "Diseño y medidas",
     "texto": "Medidas: 35,7 × 14,8 × 2,2 cm. Peso: 594 g."
    }
+  ],
+  "cifras": [
+   [
+    "594",
+    "g",
+    "De peso"
+   ],
+   [
+    "1,5",
+    "m",
+    "De cable"
+   ]
   ]
  },
  "p19302": {
@@ -23578,6 +24062,23 @@
     "texto": "Peso: 89 g. Altura: 131,4 mm. Ancho: 41,1 mm. Profundidad: 79,2 mm.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "25.600",
+    "DPI",
+    "De resolución máxima"
+   ],
+   [
+    "89",
+    "g",
+    "De peso"
+   ],
+   [
+    "11",
+    "botones",
+    "En total"
+   ]
   ]
  },
  "p19075": {
@@ -23913,6 +24414,28 @@
    "Receptor Lightspeed USB-A",
    "Adaptador a USB-C",
    "Cable de carga"
+  ],
+  "cifras": [
+   [
+    "25.600",
+    "DPI",
+    "De resolución máxima"
+   ],
+   [
+    "106",
+    "g",
+    "De peso"
+   ],
+   [
+    "13",
+    "botones",
+    "En total"
+   ],
+   [
+    "1.000",
+    "Hz",
+    "De frecuencia de sondeo"
+   ]
   ]
  },
  "p19053": {
@@ -23997,6 +24520,23 @@
     "texto": "Longitud del cable: 2,1 m / 6,89 pies. Longitud: 127,0 mm/5,00 pulgadas. Ancho: 61,7 mm/2,43 pulgadas. Altura: 42,7 mm / 1,68 pulgadas.",
     "foto": 2
    }
+  ],
+  "cifras": [
+   [
+    "6.400",
+    "DPI",
+    "De resolución máxima"
+   ],
+   [
+    "96",
+    "g",
+    "De peso"
+   ],
+   [
+    "5",
+    "botones",
+    "En total"
+   ]
   ]
  },
  "p19271": {
@@ -27311,6 +27851,18 @@
     "titulo": "Compatibilidad",
     "texto": "Compatibilidad: Plug & Play con PC y Mac, sin necesidad de software adicional."
    }
+  ],
+  "cifras": [
+   [
+    "197",
+    "g",
+    "De peso"
+   ],
+   [
+    "32",
+    "Ω",
+    "De impedancia"
+   ]
   ]
  },
  "p20046": {
@@ -27593,6 +28145,23 @@
     "titulo": "Diseño y medidas",
     "texto": "Ancho: 61,5 mm. Profundidad: 97,7 mm. Altura: 35,2 mm. Peso: 70,5 g."
    }
+  ],
+  "cifras": [
+   [
+    "1000",
+    "DPI",
+    "De resolución máxima"
+   ],
+   [
+    "70,5",
+    "g",
+    "De peso"
+   ],
+   [
+    "2",
+    "botones",
+    "En total"
+   ]
   ]
  },
  "p19270": {
@@ -27842,6 +28411,23 @@
     "titulo": "Funciones",
     "texto": "Número de botones: 3 (click izquierdo/derecho, click de botón central). Más: Desplazamiento línea a línea."
    }
+  ],
+  "cifras": [
+   [
+    "1.000",
+    "DPI",
+    "De resolución máxima"
+   ],
+   [
+    "75,2",
+    "g",
+    "De peso"
+   ],
+   [
+    "3",
+    "botones",
+    "En total"
+   ]
   ]
  },
  "p19211": {
@@ -28564,6 +29150,23 @@
     "texto": "Ancho del respaldo: 33 cm / 13 in. Altura del respaldo: 81 cm / 31,9 in. Ancho del asiento: 54 cm / 21,2 in. Profundidad del asiento: 50 cm / 19,7 in.",
     "foto": 3
    }
+  ],
+  "cifras": [
+   [
+    "120",
+    "kg",
+    "De peso máximo"
+   ],
+   [
+    "160°",
+    "",
+    "De reclinación máxima"
+   ],
+   [
+    "23",
+    "kg",
+    "Pesa la silla"
+   ]
   ]
  },
  "p61111": {
@@ -28691,6 +29294,23 @@
     "texto": "Ancho del respaldo: 33 cm / 13 in. Altura del respaldo: 81 cm / 31,9 in. Ancho del asiento: 54 cm / 21,2 in. Profundidad del asiento: 50 cm / 19,7 in.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "120",
+    "kg",
+    "De peso máximo"
+   ],
+   [
+    "160°",
+    "",
+    "De reclinación máxima"
+   ],
+   [
+    "23",
+    "kg",
+    "Pesa la silla"
+   ]
   ]
  },
  "p61112": {
@@ -28801,6 +29421,23 @@
     "titulo": "Diseño y medidas",
     "texto": "Ancho del respaldo: 33 cm / 13 in. Altura del respaldo: 81 cm / 31,9 in. Ancho del asiento: 54 cm / 21,2 in. Profundidad del asiento: 50 cm / 19,7 in."
    }
+  ],
+  "cifras": [
+   [
+    "120",
+    "kg",
+    "De peso máximo"
+   ],
+   [
+    "160°",
+    "",
+    "De reclinación máxima"
+   ],
+   [
+    "20",
+    "kg",
+    "Pesa la silla"
+   ]
   ]
  },
  "p61156": {
@@ -28974,6 +29611,18 @@
     "titulo": "Funciones",
     "texto": "Tipo de apoyabrazos: 4D (arriba/abajo, izquierda/derecha, adelante/atrás, giratorio). Reclinar."
    }
+  ],
+  "cifras": [
+   [
+    "120",
+    "kg",
+    "De peso máximo"
+   ],
+   [
+    "170°",
+    "",
+    "De reclinación máxima"
+   ]
   ]
  },
  "p61211": {
@@ -29131,6 +29780,18 @@
     "titulo": "Diseño y medidas",
     "texto": "Ancho del reposacabezas: 440 mm. Ancho del respaldo (parte media): 675 mm. Altura del respaldo: 700 mm. Ancho entre reposabrazos: 515 mm."
    }
+  ],
+  "cifras": [
+   [
+    "122°",
+    "",
+    "De reclinación máxima"
+   ],
+   [
+    "15",
+    "kg",
+    "Pesa la silla"
+   ]
   ]
  },
  "p61174": {
@@ -29210,6 +29871,18 @@
     "titulo": "Diseño y medidas",
     "texto": "Peso: 19.9 kg (43.87 lb). Peso neto: 19.9 (kg). Medidas sin empaque (largo × ancho × alto): 680 x 675 x 1145 (mm)."
    }
+  ],
+  "cifras": [
+   [
+    "120",
+    "kg",
+    "De peso máximo"
+   ],
+   [
+    "135°",
+    "",
+    "De reclinación máxima"
+   ]
   ]
  },
  "p61197": {
@@ -39367,6 +40040,28 @@
     "texto": "Soporta M.2, PCI Express 3.0 y SATA III, con 4 conectores SATA III.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "128",
+    "GB",
+    "De RAM máxima"
+   ],
+   [
+    "4",
+    "ranuras",
+    "De memoria"
+   ],
+   [
+    "4",
+    "SATA",
+    "Conectores para discos"
+   ],
+   [
+    "1",
+    "M.2",
+    "Ranuras para SSD"
+   ]
   ]
  },
  "p34206": {
@@ -40285,6 +40980,28 @@
     "texto": "Soporta M.2 y SATA III, con 4 conectores SATA III.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "192",
+    "GB",
+    "De RAM máxima"
+   ],
+   [
+    "4",
+    "ranuras",
+    "De memoria"
+   ],
+   [
+    "4",
+    "SATA",
+    "Conectores para discos"
+   ],
+   [
+    "3",
+    "M.2",
+    "Ranuras para SSD"
+   ]
   ]
  },
  "p34291": {
@@ -40622,6 +41339,28 @@
     "texto": "Soporta M.2 y SATA III, con 4 conectores SATA III.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "192",
+    "GB",
+    "De RAM máxima"
+   ],
+   [
+    "4",
+    "ranuras",
+    "De memoria"
+   ],
+   [
+    "4",
+    "SATA",
+    "Conectores para discos"
+   ],
+   [
+    "3",
+    "M.2",
+    "Ranuras para SSD"
+   ]
   ]
  },
  "p34307": {
@@ -41000,6 +41739,28 @@
     "texto": "Soporta M.2 y SATA III, con 2 conectores SATA III.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "192",
+    "GB",
+    "De RAM máxima"
+   ],
+   [
+    "4",
+    "ranuras",
+    "De memoria"
+   ],
+   [
+    "2",
+    "SATA",
+    "Conectores para discos"
+   ],
+   [
+    "4",
+    "M.2",
+    "Ranuras para SSD"
+   ]
   ]
  },
  "p34322": {
@@ -41283,6 +42044,28 @@
     "texto": "Red 5 Gigabit Ethernet y Wi-Fi 7 (802.11be).",
     "foto": 3
    }
+  ],
+  "cifras": [
+   [
+    "256",
+    "GB",
+    "De RAM máxima"
+   ],
+   [
+    "4",
+    "ranuras",
+    "De memoria"
+   ],
+   [
+    "4",
+    "SATA",
+    "Conectores para discos"
+   ],
+   [
+    "3",
+    "M.2",
+    "Ranuras para SSD"
+   ]
   ]
  },
  "p33353": {
@@ -41488,6 +42271,18 @@
     "texto": "Soporta M.2 y SATA.",
     "foto": 3
    }
+  ],
+  "cifras": [
+   [
+    "128",
+    "GB",
+    "De RAM máxima"
+   ],
+   [
+    "4",
+    "ranuras",
+    "De memoria"
+   ]
   ]
  },
  "p5360": {
@@ -42557,6 +43352,23 @@
     "titulo": "Compatibilidad",
     "texto": "Compatibilidad: Computadores de escritorio y portátiles."
    }
+  ],
+  "cifras": [
+   [
+    "10.300",
+    "MB/s",
+    "De lectura"
+   ],
+   [
+    "8.700",
+    "MB/s",
+    "De escritura"
+   ],
+   [
+    "1.200",
+    "TBW",
+    "De resistencia"
+   ]
   ]
  },
  "p13254": {
@@ -43259,6 +44071,18 @@
     "texto": "Medidas: 125x150x86. Peso: 2kg.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "3",
+    "SATA",
+    "Conectores"
+   ],
+   [
+    "100.000",
+    "horas",
+    "De vida útil (MTBF)"
+   ]
   ]
  },
  "p14240": {
@@ -44459,6 +45283,18 @@
     "texto": "Largo máximo de la tarjeta de video: ≤ 440mm. Altura máxima del disipador de CPU: ≤ 175mm. Largo máximo de la fuente: (Not include cable)≤ 210mm. Peso neto: 10.78 Kg.",
     "foto": 3
    }
+  ],
+  "cifras": [
+   [
+    "8",
+    "ranuras",
+    "De expansión"
+   ],
+   [
+    "175",
+    "mm",
+    "Para disipador"
+   ]
   ]
  },
  "p16505": {
@@ -50971,6 +51807,18 @@
     "texto": "Impedancia: 64 Ω ± 15 % (1 kHz). Sensibilidad: 110 ± 3 dB. Respuesta de frecuencia: 50 Hz – 20 kHz. Patrón: Omnidireccional.",
     "foto": 2
    }
+  ],
+  "cifras": [
+   [
+    "53",
+    "mm",
+    "De transductores"
+   ],
+   [
+    "64",
+    "Ω",
+    "De impedancia"
+   ]
   ]
  },
  "p31206": {
@@ -51560,6 +52408,18 @@
     "texto": "Altura: 46.6 mm. Anchura: 155.2 mm. Longitud: 330.2 mm. Peso: 850 g.",
     "foto": 2
    }
+  ],
+  "cifras": [
+   [
+    "850",
+    "g",
+    "De peso"
+   ],
+   [
+    "1,8",
+    "m",
+    "De cable"
+   ]
   ]
  },
  "p20267": {
@@ -52006,6 +52866,28 @@
     "texto": "Software: Compatible con el software de Redragon.",
     "foto": 5
    }
+  ],
+  "cifras": [
+   [
+    "60",
+    "%",
+    "De tamaño"
+   ],
+   [
+    "1.000",
+    "Hz",
+    "De frecuencia de sondeo"
+   ],
+   [
+    "570",
+    "g",
+    "De peso"
+   ],
+   [
+    "1,8",
+    "m",
+    "De cable"
+   ]
   ]
  },
  "p20138": {
@@ -52793,6 +53675,18 @@
     "texto": "Medidas: 43,8 × 14,8 × 2,2 cm. Peso: 724 g.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "724",
+    "g",
+    "De peso"
+   ],
+   [
+    "1,8",
+    "m",
+    "De cable"
+   ]
   ]
  },
  "p20250": {
@@ -53642,6 +54536,23 @@
     "texto": "Longitud: 127,0 mm/5,00 pulgadas. Ancho: 70,1 mm/2,76 pulgadas. Altura: 42,7 mm / 1,68 pulgadas.",
     "foto": 5
    }
+  ],
+  "cifras": [
+   [
+    "14.000",
+    "DPI",
+    "De resolución máxima"
+   ],
+   [
+    "82",
+    "g",
+    "De peso"
+   ],
+   [
+    "7",
+    "botones",
+    "En total"
+   ]
   ]
  },
  "p19263": {
@@ -56659,6 +57570,18 @@
     "texto": "Requisitos: Se requiere acceso a Internet para descargar la aplicación de personalización opcional Logi Options+. Disponible en Windows y macOS en logitech.com/optionsplus. Aplicación de personalización: Compatible con Logi Options+ en Windows y macOS (Disponible en Windows y macOS en logitech.com/optionsplus).",
     "foto": 7
    }
+  ],
+  "cifras": [
+   [
+    "4000",
+    "DPI",
+    "De resolución máxima"
+   ],
+   [
+    "125",
+    "g",
+    "De peso"
+   ]
   ]
  },
  "p19258": {
@@ -106666,6 +107589,18 @@
     "texto": "Interfaz: SATA III (6 Gb/s).",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "256",
+    "GB",
+    "De capacidad"
+   ],
+   [
+    "550",
+    "MB/s",
+    "De lectura"
+   ]
   ]
  },
  "p12144": {
@@ -109033,6 +109968,23 @@
     "texto": "Receptor USB Logi Bolt (incluido). Tecnología Bluetooth® de bajo consumo. Radio de acción inalámbrico: Radio de acción inalámbrico de 10 m.",
     "foto": 3
    }
+  ],
+  "cifras": [
+   [
+    "4000",
+    "DPI",
+    "De resolución máxima"
+   ],
+   [
+    "125",
+    "g",
+    "De peso"
+   ],
+   [
+    "6",
+    "botones",
+    "En total"
+   ]
   ]
  },
  "p45651": {
@@ -116182,6 +117134,18 @@
     "texto": "≤ 345 mm (con ventilador frontal). ≤ 320 mm (con ventilador trasero). ≤ 290 mm (con radiador de 360 mm en el frontal). Frontal: 120 / 240 / 360 mm.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "3",
+    "ventiladores",
+    "Incluidos"
+   ],
+   [
+    "160",
+    "mm",
+    "Para disipador"
+   ]
   ]
  },
  "p16629": {
@@ -117986,6 +118950,18 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "32",
+    "GB",
+    "De capacidad"
+   ],
+   [
+    "5600",
+    "MHz",
+    "De velocidad"
+   ]
   ]
  },
  "p5438": {
@@ -118243,6 +119219,23 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "380",
+    "mm",
+    "Para tarjeta gráfica"
+   ],
+   [
+    "7",
+    "ranuras",
+    "De expansión"
+   ],
+   [
+    "165",
+    "mm",
+    "Para disipador"
+   ]
   ]
  },
  "p11129": {
@@ -118339,6 +119332,18 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "2700",
+    "RPM",
+    "De velocidad máxima"
+   ],
+   [
+    "33,5",
+    "dB",
+    "De ruido"
+   ]
   ]
  },
  "p3763": {
@@ -118408,6 +119413,23 @@
       "DirectX: versión 12 Ultimate\nOpenGL: versión 4.6\nMáximo de pantallas: 4\nTecnología G-SYNC®: Sí\nResolución máxima digital: 7680 × 4320"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De memoria de video"
+   ],
+   [
+    "4608",
+    "núcleos",
+    "CUDA"
+   ],
+   [
+    "600",
+    "W",
+    "Fuente recomendada"
    ]
   ]
  },
@@ -119251,6 +120273,18 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "54",
+    "g",
+    "De peso"
+   ],
+   [
+    "6",
+    "botones",
+    "En total"
+   ]
   ]
  },
  "p19278": {
@@ -119305,6 +120339,18 @@
       "Fabricado con plásticos reciclados certificados postconsumo."
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "125",
+    "g",
+    "De peso"
+   ],
+   [
+    "6",
+    "botones",
+    "En total"
    ]
   ]
  },
@@ -119802,6 +120848,23 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "120",
+    "kg",
+    "De peso máximo"
+   ],
+   [
+    "160°",
+    "",
+    "De reclinación máxima"
+   ],
+   [
+    "20",
+    "kg",
+    "Pesa la silla"
+   ]
   ]
  },
  "p61181": {
@@ -119909,6 +120972,18 @@
       "24.6 kg (54.2 lb)"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "135",
+    "kg",
+    "De peso máximo"
+   ],
+   [
+    "24,6",
+    "kg",
+    "Pesa la silla"
    ]
   ]
  },
@@ -121751,6 +122826,23 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "4",
+    "TB",
+    "De capacidad"
+   ],
+   [
+    "5.000",
+    "MB/s",
+    "De lectura"
+   ],
+   [
+    "5.000",
+    "MB/s",
+    "De escritura"
+   ]
   ]
  },
  "p13231": {
@@ -121864,6 +122956,18 @@
       "Medidor de IOMeter QD32 de lectura aleatoria máxima: Hasta 1,5 millones"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "12.400",
+    "MB/s",
+    "De lectura"
+   ],
+   [
+    "11.800",
+    "MB/s",
+    "De escritura"
    ]
   ]
  },
@@ -122041,6 +123145,18 @@
    "Tornillos para chasis × 1",
    "Sujetacables × 12",
    "Manual de usuario × 1"
+  ],
+  "cifras": [
+   [
+    "1200",
+    "W",
+    "De potencia"
+   ],
+   [
+    "120.000",
+    "horas",
+    "De vida útil (MTBF)"
+   ]
   ]
  },
  "p14257": {
@@ -122310,6 +123426,23 @@
    "1 x Paquete de accesorios de tornillos y soportes",
    "1 x Guía de inicio rápido",
    "1 x Tube fastener"
+  ],
+  "cifras": [
+   [
+    "3200",
+    "RPM",
+    "De velocidad máxima"
+   ],
+   [
+    "71,44",
+    "CFM",
+    "De flujo de aire"
+   ],
+   [
+    "39,6",
+    "dB",
+    "De ruido"
+   ]
   ]
  },
  "p3759": {
@@ -122433,6 +123566,18 @@
   ],
   "caja": [
    "Manual de configuración rápida"
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "De memoria de video"
+   ],
+   [
+    "3840",
+    "núcleos",
+    "CUDA"
+   ]
   ]
  },
  "p3746": {
@@ -122539,6 +123684,28 @@
   ],
   "caja": [
    "1 x Manual de configuración rápida"
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "De memoria de video"
+   ],
+   [
+    "4608",
+    "núcleos",
+    "CUDA"
+   ],
+   [
+    "2632",
+    "MHz",
+    "De reloj"
+   ],
+   [
+    "550",
+    "W",
+    "Fuente recomendada"
+   ]
   ]
  },
  "p3720": {
@@ -122625,6 +123792,28 @@
       "Sí"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "12",
+    "GB",
+    "De memoria de video"
+   ],
+   [
+    "6144",
+    "núcleos",
+    "CUDA"
+   ],
+   [
+    "2542",
+    "MHz",
+    "De reloj"
+   ],
+   [
+    "650",
+    "W",
+    "Fuente recomendada"
    ]
   ]
  },
@@ -122728,6 +123917,18 @@
   "caja": [
    "1 x Manual de configuración rápida",
    "1 x Tarjeta de agradecimiento"
+  ],
+  "cifras": [
+   [
+    "4608",
+    "núcleos",
+    "CUDA"
+   ],
+   [
+    "2632",
+    "MHz",
+    "De reloj"
+   ]
   ]
  },
  "p15340": {
@@ -123038,6 +124239,18 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "160°",
+    "",
+    "De reclinación máxima"
+   ],
+   [
+    "24,6",
+    "kg",
+    "Pesa la silla"
+   ]
   ]
  },
  "p9059": {
@@ -123129,6 +124342,23 @@
   ],
   "caja": [
    "Cable USB-C a USB-A"
+  ],
+  "cifras": [
+   [
+    "1",
+    "TB",
+    "De capacidad"
+   ],
+   [
+    "1.050",
+    "MB/s",
+    "De lectura"
+   ],
+   [
+    "1.000",
+    "MB/s",
+    "De escritura"
+   ]
   ]
  },
  "ipadair13": {
@@ -123624,6 +124854,23 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "16.000",
+    "DPI",
+    "De resolución máxima"
+   ],
+   [
+    "96,5",
+    "g",
+    "De peso"
+   ],
+   [
+    "8",
+    "botones",
+    "En total"
+   ]
   ]
  },
  "p31292": {
@@ -123944,6 +125191,18 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "64",
+    "GB",
+    "De capacidad"
+   ],
+   [
+    "6000",
+    "MHz",
+    "De velocidad"
+   ]
   ]
  },
  "p13265": {
@@ -123982,6 +125241,28 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "2",
+    "TB",
+    "De capacidad"
+   ],
+   [
+    "10.000",
+    "MB/s",
+    "De lectura"
+   ],
+   [
+    "8.700",
+    "MB/s",
+    "De escritura"
+   ],
+   [
+    "1.200",
+    "TBW",
+    "De resistencia"
+   ]
   ]
  },
  "p13268": {
@@ -124011,6 +125292,23 @@
       "hasta 11.800 MB/s"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "4",
+    "TB",
+    "De capacidad"
+   ],
+   [
+    "12.400",
+    "MB/s",
+    "De lectura"
+   ],
+   [
+    "11.800",
+    "MB/s",
+    "De escritura"
    ]
   ]
  },
@@ -124054,6 +125352,23 @@
       "Incluida"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "2.070",
+    "RPM",
+    "De velocidad máxima"
+   ],
+   [
+    "62,6",
+    "CFM",
+    "De flujo de aire"
+   ],
+   [
+    "30,11",
+    "dB",
+    "De ruido"
    ]
   ]
  },
@@ -125023,6 +126338,23 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De capacidad"
+   ],
+   [
+    "3200",
+    "MHz",
+    "De velocidad"
+   ],
+   [
+    "18",
+    "CL",
+    "De latencia"
+   ]
   ]
  },
  "p14247": {
@@ -125093,6 +126425,28 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "850",
+    "W",
+    "De potencia"
+   ],
+   [
+    "7",
+    "SATA",
+    "Conectores"
+   ],
+   [
+    "3",
+    "PCIe",
+    "Conectores"
+   ],
+   [
+    "100.000",
+    "horas",
+    "De vida útil (MTBF)"
+   ]
   ]
  },
  "p14246": {
@@ -125154,6 +126508,28 @@
       "100,000 horas"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "1000",
+    "W",
+    "De potencia"
+   ],
+   [
+    "7",
+    "SATA",
+    "Conectores"
+   ],
+   [
+    "4",
+    "PCIe",
+    "Conectores"
+   ],
+   [
+    "100.000",
+    "horas",
+    "De vida útil (MTBF)"
    ]
   ]
  },
@@ -125689,6 +127065,18 @@
   ],
   "caja": [
    "Serie RS ARGB"
+  ],
+  "cifras": [
+   [
+    "8",
+    "ranuras",
+    "De expansión"
+   ],
+   [
+    "175",
+    "mm",
+    "Para disipador"
+   ]
   ]
  },
  "p16605": {
@@ -125882,6 +127270,18 @@
       "Sí"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "7",
+    "ranuras",
+    "De expansión"
+   ],
+   [
+    "180",
+    "mm",
+    "Para disipador"
    ]
   ]
  },
@@ -126146,6 +127546,23 @@
       "0-761345-40066-4"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "2000",
+    "RPM",
+    "De velocidad máxima"
+   ],
+   [
+    "72,29",
+    "CFM",
+    "De flujo de aire"
+   ],
+   [
+    "32",
+    "dB",
+    "De ruido"
    ]
   ]
  },
@@ -126492,6 +127909,23 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "50",
+    "h",
+    "De batería"
+   ],
+   [
+    "345",
+    "g",
+    "De peso"
+   ],
+   [
+    "38",
+    "Ω",
+    "De impedancia"
+   ]
   ]
  },
  "p19125": {
@@ -126549,6 +127983,18 @@
       "32 bits ARM"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "12.000",
+    "DPI",
+    "De resolución máxima"
+   ],
+   [
+    "99",
+    "g",
+    "De peso"
    ]
   ]
  },
@@ -126626,6 +128072,18 @@
       "Sí"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "160°",
+    "",
+    "De reclinación máxima"
+   ],
+   [
+    "29",
+    "kg",
+    "Pesa la silla"
    ]
   ]
  },
@@ -126859,6 +128317,23 @@
       "Diestro"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "12.400",
+    "DPI",
+    "De resolución máxima"
+   ],
+   [
+    "69",
+    "g",
+    "De peso"
+   ],
+   [
+    "6",
+    "botones",
+    "En total"
    ]
   ]
  },
@@ -128203,6 +129678,18 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "30",
+    "h",
+    "De batería"
+   ],
+   [
+    "250",
+    "g",
+    "De peso"
+   ]
   ]
  },
  "p20290": {
@@ -128297,6 +129784,23 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "75",
+    "%",
+    "De tamaño"
+   ],
+   [
+    "740",
+    "g",
+    "De peso"
+   ],
+   [
+    "1,8",
+    "m",
+    "De cable"
+   ]
   ]
  },
  "p20261": {
@@ -128358,6 +129862,18 @@
    "Extractor de teclas y de switches",
    "5 switches de repuesto",
    "Cable"
+  ],
+  "cifras": [
+   [
+    "340",
+    "g",
+    "De peso"
+   ],
+   [
+    "1,6",
+    "m",
+    "De cable"
+   ]
   ]
  },
  "p61215": {
@@ -128438,6 +129954,18 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "136",
+    "kg",
+    "De peso máximo"
+   ],
+   [
+    "22,4",
+    "kg",
+    "Pesa la silla"
+   ]
   ]
  },
  "p61213": {
@@ -128513,6 +130041,18 @@
       "136 kg"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "136",
+    "kg",
+    "De peso máximo"
+   ],
+   [
+    "155°",
+    "",
+    "De reclinación máxima"
    ]
   ]
  },
@@ -128656,6 +130196,18 @@
       "1 conector de 16 pines"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "12",
+    "GB",
+    "De memoria de video"
+   ],
+   [
+    "6144",
+    "núcleos",
+    "CUDA"
    ]
   ]
  },
@@ -129199,6 +130751,18 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "128",
+    "GB",
+    "De RAM máxima"
+   ],
+   [
+    "4",
+    "ranuras",
+    "De memoria"
+   ]
   ]
  },
  "p5542": {
@@ -129229,6 +130793,18 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "64",
+    "GB",
+    "De capacidad"
+   ],
+   [
+    "6000",
+    "MHz",
+    "De velocidad"
+   ]
   ]
  },
  "p6143": {
@@ -129250,6 +130826,18 @@
       "4800 MHz"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De capacidad"
+   ],
+   [
+    "4800",
+    "MHz",
+    "De velocidad"
    ]
   ]
  },
@@ -129273,6 +130861,18 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De capacidad"
+   ],
+   [
+    "5600",
+    "MHz",
+    "De velocidad"
+   ]
   ]
  },
  "p6141": {
@@ -129294,6 +130894,18 @@
       "5600 MHz"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "32",
+    "GB",
+    "De capacidad"
+   ],
+   [
+    "5600",
+    "MHz",
+    "De velocidad"
    ]
   ]
  },
@@ -129328,6 +130940,18 @@
       "blanco"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De memoria de video"
+   ],
+   [
+    "8960",
+    "núcleos",
+    "CUDA"
    ]
   ]
  },
@@ -131762,6 +133386,23 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "26.000",
+    "DPI",
+    "De resolución máxima"
+   ],
+   [
+    "49",
+    "g",
+    "De peso"
+   ],
+   [
+    "7",
+    "botones",
+    "En total"
+   ]
   ]
  },
  "p20285": {
@@ -131823,6 +133464,23 @@
    "Extractor de switches y teclas",
    "4 switches de repuesto",
    "Manual"
+  ],
+  "cifras": [
+   [
+    "65",
+    "%",
+    "De tamaño"
+   ],
+   [
+    "1.000",
+    "Hz",
+    "De frecuencia de sondeo"
+   ],
+   [
+    "1,5",
+    "m",
+    "De cable"
+   ]
   ]
  },
  "p19250": {
@@ -131873,6 +133531,28 @@
       "1.000 Hz"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "26.000",
+    "DPI",
+    "De resolución máxima"
+   ],
+   [
+    "50",
+    "g",
+    "De peso"
+   ],
+   [
+    "5",
+    "botones",
+    "En total"
+   ],
+   [
+    "1.000",
+    "Hz",
+    "De frecuencia de sondeo"
    ]
   ]
  },
