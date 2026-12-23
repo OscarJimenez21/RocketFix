@@ -131268,23 +131268,90 @@
   "resumen": "Caja Corsair 7000D Airflow negra con panel lateral de vidrio templado y 3 ventiladores incluidos.",
   "secciones": [
    [
-    "Características",
+    "General",
+    [
+     [
+      "Formato",
+      "Torre completa (full tower)"
+     ],
+     [
+      "Placas compatibles",
+      "Mini-ITX, Micro-ATX, ATX y E-ATX (305 × 277 mm)"
+     ],
+     [
+      "Panel lateral",
+      "Vidrio templado"
+     ],
+     [
+      "Panel frontal",
+      "Acero con flujo de aire optimizado"
+     ],
+     [
+      "Medidas",
+      "Alto 600 mm · largo 550 mm · ancho 248 mm"
+     ],
+     [
+      "Peso",
+      "20 kg"
+     ],
+     [
+      "Color",
+      "Negro"
+     ]
+    ]
+   ],
+   [
+    "Compatibilidad",
+    [
+     [
+      "Tarjeta de video",
+      "Hasta 450 mm de largo"
+     ],
+     [
+      "Disipador de CPU",
+      "Hasta 190 mm de alto"
+     ],
+     [
+      "Fuente de poder",
+      "ATX, hasta 225 mm"
+     ],
+     [
+      "Radiadores",
+      "120, 140, 240, 280, 360, 420 y 480 mm"
+     ],
+     [
+      "Ranuras de expansión",
+      "8 horizontales + 3 verticales"
+     ],
+     [
+      "Bahías",
+      "6 de 3,5\" y 4 de 2,5\""
+     ],
+     [
+      "Espacio para cables",
+      "36 mm"
+     ]
+    ]
+   ],
+   [
+    "Conexiones frontales",
+    [
+     [
+      "Puertos",
+      "4 USB 3.0, 1 USB 3.1 tipo C y audio"
+     ]
+    ]
+   ],
+   [
+    "Otros datos",
     [
      [
       "Modelo",
       "Corsair 7000D Airflow"
      ],
      [
-      "Panel lateral",
-      "vidrio templado"
-     ],
-     [
       "Ventiladores incluidos",
       "3"
-     ],
-     [
-      "Color",
-      "negro"
      ]
     ]
    ]
@@ -132342,6 +132409,31 @@
       "aplicador, plantillas y paños de limpieza"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Tipo",
+      "Pasta térmica de rendimiento extremo"
+     ],
+     [
+      "Uso",
+      "CPU, GPU y consolas de alto consumo; ideal para overclock"
+     ],
+     [
+      "Fórmula",
+      "Propia de Corsair"
+     ],
+     [
+      "Color",
+      "Gris"
+     ],
+     [
+      "Referencia",
+      "CT-9010010-WW"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -132684,6 +132776,48 @@
       "PC, consolas y celular"
      ]
     ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Controladores",
+      "50 mm de neodimio"
+     ],
+     [
+      "Sonido",
+      "Estéreo"
+     ],
+     [
+      "Micrófono",
+      "Omnidireccional, fijo"
+     ]
+    ]
+   ],
+   [
+    "Diseño y conexión",
+    [
+     [
+      "Peso",
+      "230 g"
+     ],
+     [
+      "Controles",
+      "Volumen y silencio del micrófono en el auricular"
+     ],
+     [
+      "Diadema",
+      "Flotante ajustable, con almohadillas de tela"
+     ],
+     [
+      "Largo del cable",
+      "1,8 m"
+     ],
+     [
+      "Iluminación",
+      "No"
+     ]
+    ]
    ]
   ]
  },
@@ -132712,6 +132846,44 @@
      [
       "Compatible con",
       "PC, PlayStation, Nintendo Switch, Mac y celular"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Controladores",
+      "50 mm de neodimio"
+     ],
+     [
+      "Respuesta de frecuencia",
+      "20 Hz – 20 kHz"
+     ],
+     [
+      "Sonido espacial",
+      "Dolby Atmos en PC (requiere la app Dolby Access)"
+     ]
+    ]
+   ],
+   [
+    "Diseño y conexión",
+    [
+     [
+      "Alcance inalámbrico",
+      "Hasta 18 m"
+     ],
+     [
+      "Controles",
+      "Volumen y silencio del micrófono en el auricular"
+     ],
+     [
+      "Diadema",
+      "Flotante ajustable, con almohadillas de tela"
+     ],
+     [
+      "Largo del cable",
+      "1,8 m"
      ]
     ]
    ]
@@ -133360,6 +133532,27 @@
      [
       "Conductividad eléctrica",
       "no conduce"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Tipo",
+      "Pasta térmica de rendimiento, a base de óxido de zinc"
+     ],
+     [
+      "Compatible con",
+      "Disipadores por aire y refrigeración líquida"
+     ],
+     [
+      "Color",
+      "Gris"
+     ],
+     [
+      "Referencia",
+      "CT-9010016-WW"
      ]
     ]
    ]
