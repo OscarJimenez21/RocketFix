@@ -5315,18 +5315,23 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "Cantidad de núcleos: 12. Frecuencia turbo máxima: 4.9 0 GHz. Frecuencia base de Performance-core: 2.10 GHz. Frecuencia base de Efficient-core: 1.60 GHz.",
+    "texto": "12 núcleos (8 de rendimiento y 4 de eficiencia) y 20 hilos, hasta 4,90 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria: Up to DDR5 4800 MT/s, Up to DDR4 3200 MT/s. Cantidad máxima de canales de memoria: 2. Máximo de ancho de banda de memoria: 76.8 GB/s.",
+    "titulo": "Memoria",
+    "texto": "Compatible con DDR5 4800 MT/s y DDR4 3200 MT/s.",
     "foto": 2
    },
    {
-    "titulo": "Funciones",
-    "texto": "Cantidad de Performance-cores: 8. Cantidad de Efficient-cores: 4. Cantidad de subprocesos: 20. Más: Tamaño de memoria máximo (depende del tipo de memoria): 128 GB.",
+    "titulo": "Sin gráficos integrados",
+    "texto": "Es serie F: necesita una tarjeta de video para dar imagen.",
     "foto": 3
+   },
+   {
+    "titulo": "Caché y consumo",
+    "texto": "25 MB de caché Intel Smart Cache y potencia base de 65 W.",
+    "foto": 4
    }
   ]
  },
@@ -5378,7 +5383,7 @@
      ],
      [
       "Potencia turbo máxima",
-      "159 pulgadas"
+      "159 W"
      ],
      [
       "Litografía de CPU",
@@ -5470,18 +5475,23 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "Cantidad de núcleos: 14. Frecuencia turbo máxima: 5,2 GHz. Frecuencia base de Performance-core: 4,2 GHz. Frecuencia base de Efficient-core: 3,6 GHz.",
+    "texto": "14 núcleos (6 de rendimiento y 8 de eficiencia) y 14 hilos, hasta 5,2 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria Hasta: DDR5 6400 MT/s. Velocidad máxima de memoria: 6400 MHz. Cantidad máxima de canales de memoria: 2.",
+    "titulo": "Memoria",
+    "texto": "Compatible con DDR5 6400 MT/s.",
     "foto": 2
    },
    {
-    "titulo": "Funciones",
-    "texto": "Cantidad de Performance-cores: 6. Cantidad de Efficient-cores: 8. Total, de subprocesos: 14. Oculto: 24 MB de caché inteligente Intel®.",
+    "titulo": "Sin gráficos integrados",
+    "texto": "Es serie F: necesita una tarjeta de video para dar imagen.",
     "foto": 3
+   },
+   {
+    "titulo": "Consumo",
+    "texto": "Potencia base de 125 W.",
+    "foto": 4
    }
   ]
  },
@@ -5770,23 +5780,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla 4K",
-    "texto": "Cantidad de pantallas admitidas ‡: 4. Resolución máxima (eDP – panel plano integrado)‡: 4K@60Hz.",
+    "titulo": "Rendimiento",
+    "texto": "14 núcleos (6 de rendimiento y 8 de eficiencia) y 14 hilos, hasta 5,2 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Rendimiento",
-    "texto": "Cantidad de núcleos: 14. Frecuencia turbo máxima: 5.2 GHz. Frecuencia base de Performance-core: 4.2 GHz. Frecuencia base de Efficient-core: 3.6 GHz.",
+    "titulo": "Memoria",
+    "texto": "Memoria de hasta 6400 MT/s.",
+    "foto": 2
+   },
+   {
+    "titulo": "Gráficos integrados",
+    "texto": "Gráficos Intel integrados: da imagen sin tarjeta de video.",
     "foto": 3
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria Hasta DDR5: 6400 MT/s. Máxima velocidad de memoria: 6400 MHz. Cantidad máxima de canales de memoria: 2. Compatible con memoria ECC ‡.",
+    "titulo": "Consumo",
+    "texto": "Potencia base de 125 W.",
     "foto": 4
-   },
-   {
-    "titulo": "Compatibilidad",
-    "texto": "Compatibilidad con DirectX*: 12. Compatibilidad con OpenGL*: 4.5. Compatibilidad con OpenCL*: 3. Compatibilidad con efectos de Windows Studio: Sí."
    }
   ]
  },
@@ -6217,23 +6228,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla 4K",
-    "texto": "Cantidad de pantallas admitidas: 4. Resolución máxima (eDP – panel plano integrado): 4K @ 60Hz.",
+    "titulo": "Rendimiento",
+    "texto": "24 núcleos (8 de rendimiento y 16 de eficiencia) y 24 hilos, hasta 5,6 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Rendimiento",
-    "texto": "Cantidad de núcleos: 24. Frecuencia turbo máxima: 5.6 GHz. Frecuencia base de Performance-core: 2.5 GHz. Frecuencia base de Efficient-core: 1.9 GHz.",
+    "titulo": "Memoria",
+    "texto": "Compatible con DDR5 6400 MT/s.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria: Up to DDR5 6400 MT/s. Cantidad máxima de canales de memoria: 2. Compatible con memoria ECC.",
-    "foto": 5
+    "titulo": "Gráficos integrados",
+    "texto": "Gráficos Intel integrados: da imagen sin tarjeta de video.",
+    "foto": 3
    },
    {
-    "titulo": "Compatibilidad",
-    "texto": "Compatibilidad con DirectX: 12. Compatibilidad con OpenGL: 5. Compatibilidad con OpenCL: 3. Compatibilidad con efectos de Windows Studio: Sí."
+    "titulo": "Caché y consumo",
+    "texto": "36 MB de caché Intel Smart Cache y potencia base de 65 W.",
+    "foto": 4
    }
   ]
  },
@@ -37495,23 +37507,23 @@
   ],
   "destacados": [
    {
-    "titulo": "i5-12400F",
-    "texto": "Número de procesador: i5-12400F. Cantidad de núcleos: 6. Cantidad de Performance-cores: 6. Total de subprocesos: 12.",
+    "titulo": "Rendimiento",
+    "texto": "6 núcleos y 12 hilos, hasta 4,40 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tamaño de memoria máximo (depende del tipo de memoria): 128 GB. Tipos de memoria: Up to DDR5 4800 MT/s, Up to DDR4 3200 MT/s. Cantidad máxima de canales de memoria: 2. Máximo de ancho de banda de memoria: 76.8 GB/s.",
+    "titulo": "Memoria",
+    "texto": "Compatible con DDR5 4800 MT/s y DDR4 3200 MT/s, hasta 128 GB.",
     "foto": 2
    },
    {
-    "titulo": "Conectividad",
-    "texto": "Revisión de la interfaz de medios directa (DMI): 4.0.",
+    "titulo": "Sin gráficos integrados",
+    "texto": "Es serie F: necesita una tarjeta de video para dar imagen.",
     "foto": 3
    },
    {
-    "titulo": "Compatibilidad",
-    "texto": "Zócalos compatibles: FCLGA1700.",
+    "titulo": "Caché y consumo",
+    "texto": "18 MB de caché Intel Smart Cache y potencia base de 65 W.",
     "foto": 4
    }
   ]
@@ -37996,23 +38008,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "Resolución máxima (eDP - panel plano integrado)‡: 5120 x 3200 @ 120Hz. Cantidad de pantallas admitidas ‡: 4.",
+    "titulo": "Rendimiento",
+    "texto": "14 núcleos (6 de rendimiento y 8 de eficiencia) y 20 hilos, hasta 5,3 GHz.",
     "foto": 1
    },
    {
-    "titulo": "i5-14600K",
-    "texto": "Número de procesador: i5-14600K. Cantidad de núcleos: 14. Cantidad de Performance-cores: 6. Cantidad de Efficient-cores: 8.",
+    "titulo": "Memoria",
+    "texto": "Compatible con DDR5 5600 MT/s y DDR4 3200 MT/s, hasta 192 GB.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tamaño de memoria máximo (depende del tipo de memoria): 192 GB. Tipos de memoria: Up to DDR5 5600 MT/s, Up to DDR4 3200 MT/s. Cantidad máxima de canales de memoria: 2. Máximo de ancho de banda de memoria: 89.6 GB/s.",
+    "titulo": "Gráficos integrados",
+    "texto": "Intel UHD Graphics 770: da imagen sin tarjeta de video.",
     "foto": 3
    },
    {
-    "titulo": "Conectividad",
-    "texto": "Resolución máxima (HDMI)‡: 4096 x 2160 @ 60Hz. Revisión de la interfaz de medios directa (DMI): 4.0.",
+    "titulo": "Caché y consumo",
+    "texto": "24 MB de caché Intel Smart Cache y potencia base de 125 W.",
     "foto": 4
    }
   ]
@@ -38419,61 +38431,176 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "Resolución máxima (eDP - panel plano integrado)‡: 5120 x 3200 @ 120Hz. Cantidad de pantallas admitidas ‡: 4.",
+    "titulo": "Rendimiento",
+    "texto": "20 núcleos (8 de rendimiento y 12 de eficiencia) y 28 hilos, hasta 5,6 GHz.",
     "foto": 1
    },
    {
-    "titulo": "i7-14700K",
-    "texto": "Número de procesador: i7-14700K. Cantidad de núcleos: 20. Cantidad de Performance-cores: 8. Cantidad de Efficient-cores: 12.",
+    "titulo": "Memoria",
+    "texto": "Compatible con DDR5 5600 MT/s y DDR4 3200 MT/s, hasta 192 GB.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tamaño de memoria máximo (depende del tipo de memoria): 192 GB. Tipos de memoria: Up to DDR5 5600 MT/s, Up to DDR4 3200 MT/s. Cantidad máxima de canales de memoria: 2. Máximo de ancho de banda de memoria: 89.6 GB/s.",
+    "titulo": "Gráficos integrados",
+    "texto": "Intel UHD Graphics 770: da imagen sin tarjeta de video.",
     "foto": 3
    },
    {
-    "titulo": "Conectividad",
-    "texto": "Resolución máxima (HDMI)‡: 4096 x 2160 @ 60Hz. Revisión de la interfaz de medios directa (DMI): 4.0."
+    "titulo": "Caché y consumo",
+    "texto": "33 MB de caché Intel Smart Cache y potencia base de 125 W.",
+    "foto": 4
    }
   ]
  },
  "p1127": {
-  "resumen": "Procesador Intel Core i7 14700 de 20 núcleos y 28 hilos para socket LGA1700, con gráficos integrados, para juegos, edición y trabajo pesado.",
+  "resumen": "Procesador Intel Core i7-14700 de 14.ª generación: 20 núcleos (8 de rendimiento y 12 de eficiencia), 28 hilos, hasta 5,4 GHz, 33 MB de caché y potencia base de 65 W. Trae gráficos Intel UHD 770 y usa socket LGA1700.",
   "secciones": [
    [
-    "Características",
+    "Procesador",
     [
      [
-      "Características",
-      "Cantidad de núcleos 20\nCantidad de Performance-cores8\nCantidad de Efficient-cores12\nCantidad de subprocesos 28\nFrecuencia turbo máxima 5.4 GHz\nFrecuencia de la Tecnología Intel® Turbo Boost Max 3.0 ‡ 5.4 GHz\nFrecuencia turbo máxima del Performance-core 5.3 GHz\nFrecuencia turbo máxima de Efficient-core 4.2 GHz\nFrecuencia base de Performance-core2.1 GHz\nFrecuencia base de Efficient-core1.5 GHz\nCaché 33 MB Intel® Smart Cache\nCaché L2 total28 MB\nPotencia base del procesador 65 W\nPotencia turbo máxima 219 W"
+      "Modelo",
+      "Core i7-14700"
+     ],
+     [
+      "Nombre en código",
+      "Raptor Lake (14.ª generación)"
+     ],
+     [
+      "Núcleos",
+      "20 (8 de rendimiento y 12 de eficiencia)"
+     ],
+     [
+      "Hilos",
+      "28"
+     ],
+     [
+      "Frecuencia turbo máxima",
+      "5,4 GHz"
+     ],
+     [
+      "Turbo de núcleos de rendimiento",
+      "5,3 GHz"
+     ],
+     [
+      "Turbo de núcleos de eficiencia",
+      "4,2 GHz"
+     ],
+     [
+      "Frecuencia base (rendimiento)",
+      "2,1 GHz"
+     ],
+     [
+      "Frecuencia base (eficiencia)",
+      "1,5 GHz"
+     ],
+     [
+      "Caché",
+      "33 MB Intel Smart Cache"
+     ],
+     [
+      "Caché L2 total",
+      "28 MB"
+     ],
+     [
+      "Potencia base",
+      "65 W"
+     ],
+     [
+      "Desbloqueado para overclock",
+      "No"
+     ],
+     [
+      "Lanzamiento",
+      "1.er trimestre de 2024"
      ]
     ]
    ],
    [
-    "Información complementaria",
+    "Memoria",
     [
      [
-      "Estado",
-      "Launched"
+      "Memoria compatible",
+      "DDR5 hasta 5600 MT/s y DDR4 hasta 3200 MT/s"
      ],
      [
-      "Más",
-      "Fecha de lanzamiento Q1'24\nOpciones integradas disponibles Yes"
+      "Memoria máxima",
+      "192 GB"
      ],
      [
-      "Información complementaria",
-      "Tamaño de memoria máximo (depende del tipo de memoria) 192 GB\nTipos de memoria Up to DDR5 5600 MT/s, Up to DDR4 3200 MT/s\nCantidad máxima de canales de memoria 2\nMáximo de ancho de banda de memoria 89.6 GB/s\nCompatible con memoria ECC ‡ Yes"
+      "Canales de memoria",
+      "2"
+     ],
+     [
+      "Ancho de banda máximo",
+      "89,6 GB/s"
+     ],
+     [
+      "Memoria ECC",
+      "Sí"
      ]
     ]
    ],
    [
-    "Opciones de expansión",
+    "Gráficos integrados",
     [
      [
-      "Opciones de expansión",
-      "Revisión de la interfaz de medios directa (DMI)4.0\nCantidad máxima de carriles DMI8\nEscalabilidad1S Only\nRevisión de PCI Express 5.0 and 4.0\nConfiguraciones de PCI Express ‡ Up to 1×16+4, 2×8+4\nCantidad máxima de líneas PCI Express 20"
+      "GPU",
+      "Intel UHD Graphics 770"
+     ],
+     [
+      "Frecuencia",
+      "Hasta 1,6 GHz"
+     ],
+     [
+      "Salidas",
+      "HDMI 2.1, DisplayPort 1.4a y eDP 1.4b"
+     ],
+     [
+      "Pantallas a la vez",
+      "4"
+     ],
+     [
+      "Resolución máxima",
+      "Hasta 7680 × 4320 a 60 Hz (DisplayPort)"
+     ],
+     [
+      "Quick Sync Video",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Conexiones",
+    [
+     [
+      "PCI Express",
+      "5.0 y 4.0, hasta 20 líneas (1×16+4 o 2×8+4)"
+     ],
+     [
+      "DMI",
+      "4.0, 8 líneas"
+     ]
+    ]
+   ],
+   [
+    "Encapsulado",
+    [
+     [
+      "Socket",
+      "LGA1700"
+     ],
+     [
+      "Temperatura máxima",
+      "100 °C"
+     ],
+     [
+      "Tamaño del encapsulado",
+      "45 × 37,5 mm"
+     ],
+     [
+      "Solución térmica",
+      "PCG 2020C"
      ]
     ]
    ]
@@ -38488,31 +38615,46 @@
   ],
   "cifras": [
    [
-    "5.4",
+    "20",
+    "núcleos",
+    "8 de rendimiento y 12 de eficiencia"
+   ],
+   [
+    "5,4",
     "GHz",
-    "De frecuencia máxima"
+    "De frecuencia turbo máxima"
+   ],
+   [
+    "33",
+    "MB",
+    "De caché Intel Smart Cache"
    ],
    [
     "65",
     "W",
-    "De potencia"
+    "De potencia base"
    ]
   ],
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "Cantidad de núcleos 20. Frecuencia turbo máxima 5.4 GHz. Frecuencia turbo máxima del Performance-core 5.3 GHz. Frecuencia turbo máxima de Efficient-core 4.2 GHz.",
+    "texto": "20 núcleos (8 de rendimiento y 12 de eficiencia) y 28 hilos, hasta 5,4 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria Up to DDR5 5600 MT/s, Up to DDR4 3200 MT/s. Cantidad máxima de canales de memoria 2. Máximo de ancho de banda de memoria 89.6 GB/s. Compatible con memoria ECC ‡ Yes.",
+    "titulo": "Memoria",
+    "texto": "Compatible con DDR5 hasta 5600 MT/s y DDR4 hasta 3200 MT/s, en dos canales y hasta 192 GB.",
     "foto": 2
    },
    {
-    "titulo": "Funciones",
-    "texto": "Cantidad de Performance-cores8. Cantidad de Efficient-cores12. Cantidad de subprocesos 28.",
+    "titulo": "Gráficos integrados",
+    "texto": "Intel UHD Graphics 770 con salidas HDMI 2.1 y DisplayPort 1.4a: funciona sin tarjeta de video.",
     "foto": 3
+   },
+   {
+    "titulo": "Eficiente",
+    "texto": "Potencia base de 65 W y 33 MB de caché Intel Smart Cache, en socket LGA1700.",
+    "foto": 4
    }
   ]
  },
