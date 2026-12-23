@@ -74109,15 +74109,6 @@
     ]
    ],
    [
-    "Pantalla",
-    [
-     [
-      "Tamaño",
-      "6,7 pulgadas"
-     ]
-    ]
-   ],
-   [
     "Procesador y memoria",
     [
      [
@@ -74145,6 +74136,23 @@
      [
       "Red",
       "4G"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Pantalla",
+      "6,75 pulgadas HD+, 90 Hz, 500 nits"
+     ],
+     [
+      "Batería",
+      "5000 mAh"
+     ],
+     [
+      "Cámara",
+      "Triple trasera con IA, principal de 13 MP"
      ]
     ]
    ]
@@ -83998,6 +84006,27 @@
       "USB-C"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Corriente",
+      "5 A"
+     ],
+     [
+      "Transferencia de datos",
+      "480 Mb/s (USB 2.0)"
+     ],
+     [
+      "Recubrimiento",
+      "Tejido de nailon"
+     ],
+     [
+      "Peso",
+      "60 g"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -85632,6 +85661,31 @@
      [
       "Control por voz",
       "Sí"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Succión",
+      "Hasta 7000 Pa"
+     ],
+     [
+      "Funciones",
+      "Aspira y trapea (tiene tanque de agua)"
+     ],
+     [
+      "Cobertura",
+      "Hasta 135 m² por carga"
+     ],
+     [
+      "Altura",
+      "9,7 cm, cabe debajo de muebles bajos"
+     ],
+     [
+      "Medidas",
+      "32 × 32 × 9,7 cm"
      ]
     ]
    ]
@@ -105465,11 +105519,35 @@
     ]
    ],
    [
-    "Procesador y memoria",
+    "Más datos",
     [
      [
       "Procesador",
-      "OCTA CORE"
+      "MediaTek Helio G36 (8 núcleos)"
+     ],
+     [
+      "Resolución",
+      "HD+ 720 × 1440"
+     ],
+     [
+      "Memoria",
+      "4 GB de RAM · 64 GB"
+     ],
+     [
+      "Batería",
+      "4860 mAh, carga de 10 W"
+     ],
+     [
+      "Resistencia",
+      "IP68, IP69K y MIL-STD-810H"
+     ],
+     [
+      "Medidas",
+      "157,2 × 76,8 × 14,3 mm"
+     ],
+     [
+      "Peso",
+      "257 g"
      ]
     ]
    ]
@@ -107815,6 +107893,31 @@
      [
       "Cancelación de ruido",
       "Sí"
+     ]
+    ]
+   ],
+   [
+    "Sonido y batería",
+    [
+     [
+      "Parlantes",
+      "Dinámicos de 40 mm, JBL Pure Bass, Hi-Res"
+     ],
+     [
+      "Batería",
+      "Hasta 76 h (sin cancelación de ruido) · hasta 50 h con cancelación"
+     ],
+     [
+      "Carga",
+      "Completa en unas 2 h · 5 min dan unas 5 h de música"
+     ],
+     [
+      "Bluetooth",
+      "6.0, conexión a dos equipos a la vez (multipunto)"
+     ],
+     [
+      "Peso",
+      "225 g"
      ]
     ]
    ]
