@@ -1344,11 +1344,31 @@
   ],
   "secciones": [
    [
-    "Características",
+    "Más detalles",
     [
      [
-      "Características",
-      "Procesador: CORE i7 13620H\nMemoria RAM: 16 GB DDR4\nUnidad de estado sólido: M.2 NVMe 512 GB\nPantalla: 15,6″ FHD 144Hz\nGráfica: 4 GB RTX-3050\nColor: Cosmos Gray\nMedidas: 359 x 254 x 21,7 mm\nPeso: 2"
+      "Wi-Fi",
+      "Intel Wi-Fi 6E AX211"
+     ],
+     [
+      "Teclado",
+      "Retroiluminado en azul"
+     ],
+     [
+      "Cámara",
+      "HD 720p a 30 fps"
+     ],
+     [
+      "Memoria máxima",
+      "2 ranuras, hasta 64 GB"
+     ],
+     [
+      "Batería",
+      "52,4 Wh, 3 celdas"
+     ],
+     [
+      "Cargador",
+      "120 W"
      ]
     ]
    ]
@@ -8287,14 +8307,6 @@
      [
       "Esperanza de vida útil (MTTF)",
       "1,5 millones de horas"
-     ],
-     [
-      "Unidad de 500 GB",
-      "120 TB"
-     ],
-     [
-      "Más",
-      "Total de bytes escritos (TBW), equivalente a 65 GB por día"
      ]
     ]
    ],
@@ -8329,6 +8341,22 @@
      [
       "Temperatura de funcionamiento",
       "0 °C – 70 °C"
+     ],
+     [
+      "Resistencia",
+      "120 TBW (unos 65 GB por día)"
+     ],
+     [
+      "Lectura",
+      "Hasta 540 MB/s"
+     ],
+     [
+      "Escritura",
+      "Hasta 500 MB/s"
+     ],
+     [
+      "Capacidad",
+      "500 GB"
      ]
     ]
    ]
@@ -33665,6 +33693,27 @@
       "Alto 134 mm · ancho 38 mm · fondo 28 mm"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Pantalla",
+      "LCD con tiempo restante, batería y señal"
+     ],
+     [
+      "Vibración",
+      "Avisa a los 5, 2 y 0 minutos"
+     ],
+     [
+      "Receptor",
+      "USB, sin software"
+     ],
+     [
+      "Referencia",
+      "910-001350"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -36066,11 +36115,15 @@
   "resumen": "PC de escritorio con AMD Ryzen 7 5700G, procesador de 8 núcleos con gráficos Radeon integrados, ideal para trabajo, multitarea y juegos livianos sin tarjeta de video. Trae 16 GB de RAM DDR4 RGB, SSD NVMe de 512 GB, WiFi en la board y monitor ASUS de 24\" a 146 Hz, con teclado y mouse.",
   "secciones": [
    [
-    "Componentes",
+    "Equipo",
     [
      [
       "Procesador",
       "AMD Ryzen 7 5700G"
+     ],
+     [
+      "Gráficos",
+      "AMD Radeon Vega 8 integrados"
      ],
      [
       "Memoria RAM",
@@ -36085,22 +36138,51 @@
       "A520M WiFi"
      ],
      [
+      "Wi-Fi",
+      "Integrado en la tarjeta madre"
+     ],
+     [
       "Fuente de poder",
       "600 W 80 Plus Bronze"
      ],
      [
       "Caja",
-      "Power CL-X18 con vidrio templado y 4 ventiladores ARGB"
+      "Power CL-X18 con vidrio templado"
+     ],
+     [
+      "Ventiladores",
+      "4 ARGB"
      ]
     ]
    ],
    [
-    "Incluido con el equipo",
+    "Monitor",
     [
      [
       "Monitor",
-      "ASUS 24\" IPS Full HD, 1 ms, 146 Hz"
+      "ASUS 24\""
      ],
+     [
+      "Panel",
+      "IPS"
+     ],
+     [
+      "Resolución",
+      "Full HD (1920 × 1080)"
+     ],
+     [
+      "Tiempo de respuesta",
+      "1 ms"
+     ],
+     [
+      "Frecuencia",
+      "146 Hz"
+     ]
+    ]
+   ],
+   [
+    "Accesorios",
+    [
      [
       "Teclado y mouse",
       "801 RGB"
@@ -36155,44 +36237,77 @@
   ]
  },
  "p51291": {
-  "resumen": "PC de escritorio con AMD Ryzen 5 8600G y gráficos Radeon integrados, listo para estudio, trabajo y juegos en Full HD sin tarjeta de video. Trae 16 GB de RAM DDR5, SSD NVMe de 512 GB, board B840M con WiFi, fuente de 750 W y monitor MSI de 24\" a 144 Hz, con teclado y mouse.",
+  "resumen": "PC armado con AMD Ryzen 7 5700G, 16 GB de RAM, SSD NVMe de 1 TB y Wi-Fi, en caja Cougar FV150 con 4 ventiladores ARGB, más monitor MSI de 24,5\" Full HD IPS a 120 Hz, teclado y mouse.",
   "secciones": [
    [
-    "Componentes",
+    "Equipo",
     [
      [
       "Procesador",
-      "AMD Ryzen 5 8600G"
+      "AMD Ryzen 7 5700G"
+     ],
+     [
+      "Gráficos",
+      "AMD Radeon Vega 8 integrados"
      ],
      [
       "Memoria RAM",
-      "16 GB DDR5"
+      "16 GB"
      ],
      [
       "Almacenamiento",
-      "SSD NVMe de 512 GB"
+      "SSD NVMe de 1 TB"
      ],
      [
       "Tarjeta madre",
-      "B840M WiFi"
+      "B550M WiFi"
+     ],
+     [
+      "Wi-Fi",
+      "Integrado en la tarjeta madre"
      ],
      [
       "Fuente de poder",
-      "750 W 80 Plus Bronze"
+      "650 W 80 Plus Bronze"
      ],
      [
       "Caja",
-      "Cougar FV150 con 4 ventiladores ARGB"
+      "Cougar FV150"
+     ],
+     [
+      "Ventiladores",
+      "4 ARGB"
      ]
     ]
    ],
    [
-    "Incluido con el equipo",
+    "Monitor",
     [
      [
       "Monitor",
-      "MSI 24\" IPS Full HD, 1 ms, 144 Hz"
+      "MSI 24,5\""
      ],
+     [
+      "Panel",
+      "IPS"
+     ],
+     [
+      "Resolución",
+      "Full HD (1920 × 1080)"
+     ],
+     [
+      "Tiempo de respuesta",
+      "1 ms"
+     ],
+     [
+      "Frecuencia",
+      "120 Hz"
+     ]
+    ]
+   ],
+   [
+    "Accesorios",
+    [
      [
       "Teclado y mouse",
       "EVC MK102R"
@@ -36216,18 +36331,18 @@
   ],
   "destacados": [
    {
-    "titulo": "AMD Ryzen 5 8600G",
-    "texto": "16 GB DDR5 de RAM y SSD NVMe de 512 GB. Se entrega armado y probado.",
+    "titulo": "AMD Ryzen 7 5700G",
+    "texto": "8 núcleos con gráficos Radeon Vega 8 integrados, 16 GB de RAM y SSD NVMe de 1 TB.",
     "foto": 1
    },
    {
     "titulo": "Monitor incluido",
-    "texto": "Monitor MSI 24\" IPS Full HD, 1 ms, 144 Hz.",
+    "texto": "Monitor MSI 24,5\" IPS Full HD, 1 ms, 120 Hz.",
     "foto": 2
    },
    {
     "titulo": "Base del equipo",
-    "texto": "Tarjeta madre B840M WiFi, fuente de 750 W 80 Plus Bronze y caja Cougar FV150 con 4 ventiladores ARGB.",
+    "texto": "Tarjeta madre B550M WiFi, fuente de 650 W 80 Plus Bronze y caja Cougar FV150 con 4 ventiladores ARGB.",
     "foto": 3
    },
    {
@@ -36243,17 +36358,17 @@
     "De RAM"
    ],
    [
-    "512",
-    "GB",
+    "1",
+    "TB",
     "De SSD"
    ],
    [
-    "24",
+    "24,5",
     "\"",
     "Monitor incluido"
    ],
    [
-    "750",
+    "650",
     "W",
     "De fuente de poder"
    ]
@@ -37053,6 +37168,27 @@
      [
       "Peso",
       "1,95 kg"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Wi-Fi",
+      "Wi-Fi 6 (802.11ax) doble banda, 2×2"
+     ],
+     [
+      "Cámara",
+      "1080p Full HD con tapa de privacidad"
+     ],
+     [
+      "Teclado",
+      "Retroiluminado, con teclado numérico (recorrido de 1,5 mm)"
+     ],
+     [
+      "Memoria máxima",
+      "2 ranuras DDR5 SO-DIMM, hasta 32 GB"
      ]
     ]
    ]
@@ -53618,6 +53754,19 @@
      [
       "DAC",
       "Tamaño: 50 mm x 27 mm x 13 mm · Chip DAC: Chip ESS · Formato de audio: Hasta 32bits/96kHz · Entrada: USB-Tipo-C · Salida: Puerto de audio de 4,4 mm · Puerto de micrófono de 3,5 mm"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Conexión del DAC",
+      "USB-C, con salida de audio de 4,4 mm"
+     ],
+     [
+      "Respuesta del micrófono",
+      "100 Hz – 8 kHz"
      ]
     ]
    ]
@@ -84251,6 +84400,27 @@
       "PDO: 3 A (9 V, 15 V, 20 V) / PPS: 3 A (5-20 V)"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Color",
+      "Negro"
+     ],
+     [
+      "Protecciones",
+      "Sobrecorriente, cortocircuito y altas temperaturas"
+     ],
+     [
+      "Consumo en espera",
+      "Menos de 5 mW"
+     ],
+     [
+      "Referencia",
+      "EP-T6010"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -85129,6 +85299,27 @@
      [
       "Largo",
       "11,35 cm"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Colores",
+      "Superficie Multi-Touch blanca o negra"
+     ],
+     [
+      "Batería",
+      "Un mes o más con una carga"
+     ],
+     [
+      "Carga",
+      "Cable trenzado USB-C incluido"
+     ],
+     [
+      "Gestos",
+      "Deslizar entre páginas y desplazarse por documentos"
      ]
     ]
    ]
@@ -120221,6 +120412,27 @@
       "36 Wh"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Salida con dos equipos",
+      "120 W por el cable + 45 W por el USB-C"
+     ],
+     [
+      "Carga propia",
+      "Hasta 90 W: 75 % en 15 min (con cargador de 90 W o más)"
+     ],
+     [
+      "Pantalla",
+      "A color, muestra el nivel de batería"
+     ],
+     [
+      "Cable",
+      "USB-C integrado, se usa también como cordón"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -121937,15 +122149,19 @@
   "resumen": "PC armado con AMD Ryzen 7 5700G, 16 GB DDR4, SSD NVMe de 500 GB, board B550M con Wi-Fi y fuente de 650 W en caja ASUS A32 Plus. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
   "secciones": [
    [
-    "Componentes",
+    "Equipo",
     [
      [
       "Procesador",
       "AMD Ryzen 7 5700G"
      ],
      [
+      "Gráficos",
+      "AMD Radeon Vega 8 integrados"
+     ],
+     [
       "Memoria RAM",
-      "16 GB DDR4"
+      "16 GB"
      ],
      [
       "Almacenamiento",
@@ -121956,22 +122172,51 @@
       "B550M WiFi"
      ],
      [
+      "Wi-Fi",
+      "Integrado en la tarjeta madre"
+     ],
+     [
       "Fuente de poder",
       "650 W"
      ],
      [
       "Caja",
-      "ASUS A32 Plus negra con vidrio templado y 4 ventiladores ARGB"
+      "ASUS A32 Plus negra con vidrio templado"
+     ],
+     [
+      "Ventiladores",
+      "4 ARGB"
      ]
     ]
    ],
    [
-    "Incluido con el equipo",
+    "Monitor",
     [
      [
       "Monitor",
-      "Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz"
+      "Gigabyte 24,5\""
      ],
+     [
+      "Panel",
+      "SS IPS"
+     ],
+     [
+      "Resolución",
+      "Full HD (1920 × 1080)"
+     ],
+     [
+      "Tiempo de respuesta",
+      "1 ms"
+     ],
+     [
+      "Frecuencia",
+      "144 Hz"
+     ]
+    ]
+   ],
+   [
+    "Accesorios",
+    [
      [
       "Teclado y mouse",
       "EVC GKM301"
@@ -122028,11 +122273,15 @@
   "resumen": "PC armado con AMD Ryzen 5 8500G, 16 GB DDR5, SSD NVMe de 500 GB, board B840M con Wi-Fi y fuente de 650 W en caja ASUS A32 Plus. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
   "secciones": [
    [
-    "Componentes",
+    "Equipo",
     [
      [
       "Procesador",
       "AMD Ryzen 5 8500G"
+     ],
+     [
+      "Gráficos",
+      "AMD Radeon 740M integrados"
      ],
      [
       "Memoria RAM",
@@ -122047,22 +122296,51 @@
       "B840M WiFi"
      ],
      [
+      "Wi-Fi",
+      "Integrado en la tarjeta madre"
+     ],
+     [
       "Fuente de poder",
       "650 W 80 Plus Bronze"
      ],
      [
       "Caja",
-      "ASUS A32 Plus negra con vidrio templado y 4 ventiladores ARGB"
+      "ASUS A32 Plus negra con vidrio templado"
+     ],
+     [
+      "Ventiladores",
+      "4 ARGB"
      ]
     ]
    ],
    [
-    "Incluido con el equipo",
+    "Monitor",
     [
      [
       "Monitor",
-      "Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz"
+      "Gigabyte 24,5\""
      ],
+     [
+      "Panel",
+      "SS IPS"
+     ],
+     [
+      "Resolución",
+      "Full HD (1920 × 1080)"
+     ],
+     [
+      "Tiempo de respuesta",
+      "1 ms"
+     ],
+     [
+      "Frecuencia",
+      "144 Hz"
+     ]
+    ]
+   ],
+   [
+    "Accesorios",
+    [
      [
       "Teclado y mouse",
       "EVC GKM301"
@@ -122119,11 +122397,15 @@
   "resumen": "PC armado con AMD Ryzen 5 8600G, 16 GB DDR5, SSD NVMe de 500 GB, board B650EM con Wi-Fi y fuente de 650 W en caja ASUS A32 Plus. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
   "secciones": [
    [
-    "Componentes",
+    "Equipo",
     [
      [
       "Procesador",
       "AMD Ryzen 5 8600G"
+     ],
+     [
+      "Gráficos",
+      "AMD Radeon 760M integrados"
      ],
      [
       "Memoria RAM",
@@ -122138,22 +122420,51 @@
       "B650EM WiFi"
      ],
      [
+      "Wi-Fi",
+      "Integrado en la tarjeta madre"
+     ],
+     [
       "Fuente de poder",
       "650 W 80 Plus Bronze"
      ],
      [
       "Caja",
-      "ASUS A32 Plus negra con vidrio templado y 4 ventiladores ARGB"
+      "ASUS A32 Plus negra con vidrio templado"
+     ],
+     [
+      "Ventiladores",
+      "4 ARGB"
      ]
     ]
    ],
    [
-    "Incluido con el equipo",
+    "Monitor",
     [
      [
       "Monitor",
-      "Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz"
+      "Gigabyte 24,5\""
      ],
+     [
+      "Panel",
+      "SS IPS"
+     ],
+     [
+      "Resolución",
+      "Full HD (1920 × 1080)"
+     ],
+     [
+      "Tiempo de respuesta",
+      "1 ms"
+     ],
+     [
+      "Frecuencia",
+      "144 Hz"
+     ]
+    ]
+   ],
+   [
+    "Accesorios",
+    [
      [
       "Teclado y mouse",
       "EVC GKM301"
@@ -122210,11 +122521,15 @@
   "resumen": "PC armado con AMD Ryzen 7 8700G, 16 GB DDR5, SSD NVMe de 500 GB, board B840M con Wi-Fi y fuente de 750 W en caja ASUS A32 Plus. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
   "secciones": [
    [
-    "Componentes",
+    "Equipo",
     [
      [
       "Procesador",
       "AMD Ryzen 7 8700G"
+     ],
+     [
+      "Gráficos",
+      "AMD Radeon 780M integrados"
      ],
      [
       "Memoria RAM",
@@ -122229,22 +122544,51 @@
       "B840M WiFi"
      ],
      [
+      "Wi-Fi",
+      "Integrado en la tarjeta madre"
+     ],
+     [
       "Fuente de poder",
       "750 W"
      ],
      [
       "Caja",
-      "ASUS A32 Plus negra con vidrio templado y 4 ventiladores ARGB"
+      "ASUS A32 Plus negra con vidrio templado"
+     ],
+     [
+      "Ventiladores",
+      "4 ARGB"
      ]
     ]
    ],
    [
-    "Incluido con el equipo",
+    "Monitor",
     [
      [
       "Monitor",
-      "Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz"
+      "Gigabyte 24,5\""
      ],
+     [
+      "Panel",
+      "SS IPS"
+     ],
+     [
+      "Resolución",
+      "Full HD (1920 × 1080)"
+     ],
+     [
+      "Tiempo de respuesta",
+      "1 ms"
+     ],
+     [
+      "Frecuencia",
+      "144 Hz"
+     ]
+    ]
+   ],
+   [
+    "Accesorios",
+    [
      [
       "Teclado y mouse",
       "EVC GKM301"
@@ -122301,11 +122645,15 @@
   "resumen": "PC armado con AMD Ryzen 5 9600X, 16 GB DDR5, SSD NVMe de 500 GB, board B840M con Wi-Fi y fuente de 650 W en caja ASUS A32 Plus. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
   "secciones": [
    [
-    "Componentes",
+    "Equipo",
     [
      [
       "Procesador",
       "AMD Ryzen 5 9600X"
+     ],
+     [
+      "Gráficos",
+      "AMD Radeon integrados (2 núcleos gráficos)"
      ],
      [
       "Memoria RAM",
@@ -122320,22 +122668,51 @@
       "B840M WiFi"
      ],
      [
+      "Wi-Fi",
+      "Integrado en la tarjeta madre"
+     ],
+     [
       "Fuente de poder",
       "650 W 80 Plus Bronze"
      ],
      [
       "Caja",
-      "ASUS A32 Plus negra con vidrio templado y 4 ventiladores ARGB"
+      "ASUS A32 Plus negra con vidrio templado"
+     ],
+     [
+      "Ventiladores",
+      "4 ARGB"
      ]
     ]
    ],
    [
-    "Incluido con el equipo",
+    "Monitor",
     [
      [
       "Monitor",
-      "Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz"
+      "Gigabyte 24,5\""
      ],
+     [
+      "Panel",
+      "SS IPS"
+     ],
+     [
+      "Resolución",
+      "Full HD (1920 × 1080)"
+     ],
+     [
+      "Tiempo de respuesta",
+      "1 ms"
+     ],
+     [
+      "Frecuencia",
+      "144 Hz"
+     ]
+    ]
+   ],
+   [
+    "Accesorios",
+    [
      [
       "Teclado y mouse",
       "EVC GKM301"
@@ -123884,10 +124261,6 @@
      [
       "Voltaje de salida",
       "100V/110V/120VAC±10%"
-     ],
-     [
-      "Frecuencia",
-      "50/60Hz±10% (Autoajustable)"
      ],
      [
       "Tiempo de transferencia",
@@ -129700,6 +130073,27 @@
       "1,86 kg"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Teclado",
+      "Retroiluminado en azul"
+     ],
+     [
+      "Cámara",
+      "HD 720p a 30 fps"
+     ],
+     [
+      "Wi-Fi",
+      "Wi-Fi 6E y Bluetooth 5.3"
+     ],
+     [
+      "Memoria máxima",
+      "2 ranuras, hasta 64 GB DDR5-4800"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -134699,6 +135093,23 @@
       "2,1 kg"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Memoria de video",
+      "8 GB GDDR7, hasta 75 W"
+     ],
+     [
+      "Puertos",
+      "3 USB 3.2 Gen 1 tipo A, USB-C, USB4 y RJ-45"
+     ],
+     [
+      "Bluetooth",
+      "5.4"
+     ]
+    ]
    ]
   ]
  },
@@ -136088,6 +136499,35 @@
      [
       "GPS Integrado",
       "Sí"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Pantalla",
+      "AMOLED de 1,74\", 480 × 336, hasta 2000 nits, 60 Hz"
+     ],
+     [
+      "Medidas",
+      "42,83 × 32,16 × 9,7 mm"
+     ],
+     [
+      "Peso",
+      "Unos 21,6 g (sin correa)"
+     ],
+     [
+      "Duración de la batería",
+      "Hasta 21 días (uso ligero), 15 días (normal)"
+     ],
+     [
+      "Tiempo de carga",
+      "Unas 1,5 h"
+     ],
+     [
+      "Sensores",
+      "Ritmo cardíaco, oxígeno en sangre, acelerómetro, giroscopio, brújula y luz"
      ]
     ]
    ]
@@ -139015,7 +139455,7 @@
     [
      [
       "Procesador",
-      "AMD Ryzen 3 5400U"
+      "AMD Ryzen 3 5400U (4 núcleos, 8 hilos)"
      ],
      [
       "Memoria RAM",
@@ -139023,15 +139463,43 @@
      ],
      [
       "Unidad de estado sólido",
-      "512 GB"
+      "512 GB NVMe PCIe 4.0"
      ],
      [
       "Pantalla",
-      "15,6\" FHD"
+      "15,6\" Full HD (1920 × 1080)"
      ],
      [
       "Color",
       "Light Silver"
+     ],
+     [
+      "Puertos",
+      "HDMI, RJ-45 (Gigabit), USB 2.0, USB 3.2 Gen 1 tipo A, 2 USB-C 3.2 Gen 2 y audio combinado"
+     ],
+     [
+      "Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Bluetooth",
+      "5.2"
+     ],
+     [
+      "Autonomía",
+      "Hasta 10 h"
+     ],
+     [
+      "Cargador",
+      "65 W"
+     ],
+     [
+      "Peso",
+      "Unos 1,45 kg"
+     ],
+     [
+      "Medidas",
+      "360,7 × 234,8 × 16,95 mm"
      ]
     ]
    ]
