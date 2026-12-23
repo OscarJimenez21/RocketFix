@@ -138918,10 +138918,6 @@
      [
       "Peso del teclado",
       "320 g"
-     ],
-     [
-      "Peso del mouse",
-      "112 g"
      ]
     ]
    ],
@@ -138958,7 +138954,34 @@
       "Incluidas"
      ]
     ]
+   ],
+   [
+    "M?s datos",
+    [
+     [
+      "Medidas del teclado",
+      "38,1 ? 11,2 ? 1,8 cm"
+     ],
+     [
+      "Teclado",
+      "Compacto, resistente a salpicaduras"
+     ],
+     [
+      "Mouse",
+      "M150, ambidiestro"
+     ],
+     [
+      "Instalaci?n",
+      "Sin software: se conecta el receptor USB de 2,4 GHz"
+     ]
+    ]
    ]
+  ],
+  "caja": [
+   "Teclado con 2 baterías AAA",
+   "Mouse con 2 baterías AA",
+   "Receptor USB",
+   "Documentación del usuario"
   ]
  },
  "tgsafireplus": {
