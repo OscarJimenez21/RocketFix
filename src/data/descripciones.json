@@ -16583,23 +16583,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 27\" Full HD",
-    "texto": "Diagonal de la pantalla: 27\" (68,6 cm). Resolución de la pantalla: 1920 x 1080 píxeles. Tipo HD: Full HD. Relación de aspecto nativa: 16:9.",
+    "titulo": "120 Hz y 1 ms",
+    "texto": "Frecuencia de actualización de 120 Hz y tiempo de respuesta de 1 ms.",
     "foto": 1
    },
    {
-    "titulo": "Iluminación",
-    "texto": "Retroiluminación LED. Tipo de retroiluminación: W-LED.",
+    "titulo": "Pantalla de 27\" IPS Full HD",
+    "texto": "Panel IPS de 1920 × 1080 píxeles.",
     "foto": 2
    },
    {
-    "titulo": "Conectividad",
-    "texto": "Cantidad de puertos VGA (D-Sub): 1. HDMI. Número de puertos HDMI: 1. Versión HDMI: 1.4.",
-    "foto": 5
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Ancho del dispositivo (con soporte): 616 mm. Profundidad dispositivo (con soporte): 191,9 mm. Altura del dispositivo (con soporte): 447,4 mm. Peso (con soporte): 3,04 kg."
+    "titulo": "Conexiones",
+    "texto": "Entradas: 1 HDMI.",
+    "foto": 3
    }
   ]
  },
@@ -16839,24 +16835,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 27\" QHD",
-    "texto": "Diagonal de la pantalla: 27\" (68,6 cm). Resolución de la pantalla: 2560 x 1440 píxeles. Tipo HD: Quad HD. Relación de aspecto nativa: 16:9.",
+    "titulo": "180 Hz y 1 ms",
+    "texto": "Frecuencia de actualización de 180 Hz y tiempo de respuesta de 1 ms.",
+    "foto": 1
+   },
+   {
+    "titulo": "Pantalla de 27\" VA 2K",
+    "texto": "Panel VA de 2560 × 1440 píxeles, 300 nits de brillo.",
     "foto": 2
    },
    {
-    "titulo": "Iluminación",
-    "texto": "Retroiluminación LED. Tipo de retroiluminación: W-LED.",
+    "titulo": "Conexiones",
+    "texto": "Entradas: 2 HDMI y 1 DisplayPort.",
     "foto": 3
    },
    {
-    "titulo": "Conectividad",
-    "texto": "HDMI. Número de puertos HDMI: 2. Versión HDMI: 2.0. Salida de auriculares.",
-    "foto": 5
-   },
-   {
-    "titulo": "Comodidad y ajustes",
-    "texto": "Ajustes de altura. Giratorio. Ajuste de la inclinación. Ángulo de inclinación: -3 - 21°.",
-    "foto": 6
+    "titulo": "Ajustes",
+    "texto": "Altura ajustable y giro vertical (pivote).",
+    "foto": 4
    }
   ]
  },
@@ -17098,22 +17094,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 27\" QHD",
-    "texto": "Diagonal de la pantalla: 27\" (68,6 cm). Resolución de la pantalla: 2560 x 1440 píxeles. Tipo HD: Quad HD. Relación de aspecto nativa: 16:9.",
+    "titulo": "320 Hz y 0,3 ms",
+    "texto": "Frecuencia de actualización de 320 Hz y tiempo de respuesta de 0,3 ms.",
     "foto": 1
    },
    {
-    "titulo": "Conectividad",
-    "texto": "Conector USB incorporado. Número de puertos ascendentes USB Tipo C: 1. HDMI. Número de puertos HDMI: 1.",
-    "foto": 5
+    "titulo": "Pantalla de 27\" Fast IPS 2K",
+    "texto": "Panel Fast IPS de 2560 × 1440 píxeles, 500 nits de brillo.",
+    "foto": 2
    },
    {
-    "titulo": "Compatibilidad",
-    "texto": "Montaje VESA. Montaje de pared."
+    "titulo": "Conexiones",
+    "texto": "Entradas: 1 HDMI, 1 DisplayPort y USB-C.",
+    "foto": 3
    },
    {
-    "titulo": "Comodidad y ajustes",
-    "texto": "Ajustes de altura. Giratorio. Ajuste de la inclinación."
+    "titulo": "Ajustes",
+    "texto": "Altura ajustable y giro vertical (pivote).",
+    "foto": 4
    }
   ]
  },
@@ -17306,18 +17304,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 27\" QHD",
-    "texto": "Diagonal de la pantalla: 27\" (68,6 cm). Resolución de la pantalla: 2560 x 1440 píxeles. Tipo HD: Quad HD. Relación de aspecto nativa: 16:9.",
+    "titulo": "180 Hz y 1 ms",
+    "texto": "Frecuencia de actualización de 180 Hz y tiempo de respuesta de 1 ms.",
+    "foto": 1
+   },
+   {
+    "titulo": "Pantalla de 27\" SS IPS 2K",
+    "texto": "Panel SS IPS de 2560 × 1440 píxeles, 300 nits de brillo.",
     "foto": 2
    },
    {
-    "titulo": "Conectividad",
-    "texto": "HDMI. Número de puertos HDMI: 2. Versión HDMI: 2.0. Salida de auriculares.",
-    "foto": 5
-   },
-   {
-    "titulo": "Iluminación",
-    "texto": "Tipo de retroiluminación: Edge LED."
+    "titulo": "Conexiones",
+    "texto": "Entradas: 2 HDMI y 1 DisplayPort.",
+    "foto": 3
    }
   ]
  },
@@ -17543,21 +17542,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 27\" QHD",
-    "texto": "Diagonal de la pantalla: 27\" (68,6 cm). Resolución de la pantalla: 2560 x 1440 píxeles. Tipo HD: Quad HD. Relación de aspecto nativa: 16:9.",
+    "titulo": "240 Hz y 0,3 ms",
+    "texto": "Frecuencia de actualización de 240 Hz y tiempo de respuesta de 0,3 ms.",
+    "foto": 1
+   },
+   {
+    "titulo": "Pantalla de 27\" OLED 2K",
+    "texto": "Panel OLED de 2560 × 1440 píxeles, 275 nits de brillo.",
     "foto": 2
    },
    {
-    "titulo": "Conectividad",
-    "texto": "HDMI. Número de puertos HDMI: 2. Versión HDMI: 2.1. Salida de auriculares."
+    "titulo": "Conexiones",
+    "texto": "Entradas: 2 HDMI, 1 DisplayPort y USB-C.",
+    "foto": 3
    },
    {
-    "titulo": "Comodidad y ajustes",
-    "texto": "Ajustes de altura. Giratorio. Ajuste de la inclinación. Ángulo de inclinación: -5 - 21°."
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Ancho del dispositivo (con soporte): 604,4 mm. Profundidad dispositivo (con soporte): 187,5 mm. Altura del dispositivo (con soporte): 526,5 mm. Peso (con soporte): 4,1 kg."
+    "titulo": "Ajustes",
+    "texto": "Altura ajustable y giro vertical (pivote).",
+    "foto": 4
    }
   ]
  },
@@ -17930,14 +17932,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 24,4\" Full HD",
-    "texto": "Diagonal de la pantalla: 24,4\" (62 cm). Resolución de la pantalla: 1920 x 1080 píxeles. Tipo HD: Full HD. Relación de aspecto nativa: 16:9.",
+    "titulo": "200 Hz y 1 ms",
+    "texto": "Frecuencia de actualización de 200 Hz y tiempo de respuesta de 1 ms.",
     "foto": 1
    },
    {
-    "titulo": "Conectividad",
-    "texto": "HDMI. Número de puertos HDMI: 2. Salida de auriculares. Salidas para auriculares: 1.",
+    "titulo": "Pantalla de 25\" IPS Full HD",
+    "texto": "Panel IPS de 1920 × 1080 píxeles, 300 nits de brillo.",
     "foto": 2
+   },
+   {
+    "titulo": "Conexiones",
+    "texto": "Entradas: 2 HDMI y 1 DisplayPort.",
+    "foto": 3
    },
    {
     "titulo": "Comodidad y ajustes",
@@ -18113,23 +18120,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 27\" Full HD",
-    "texto": "Diagonal de la pantalla: 27\" (68,6 cm). Resolución de la pantalla: 1920 x 1080 píxeles. Tipo HD: Full HD. Relación de aspecto nativa: 16:9.",
+    "titulo": "144 Hz y 1 ms",
+    "texto": "Frecuencia de actualización de 144 Hz y tiempo de respuesta de 1 ms.",
     "foto": 1
    },
    {
-    "titulo": "Conectividad",
-    "texto": "Cantidad de puertos VGA (D-Sub): 1. HDMI. Número de puertos HDMI: 1. Versión HDMI: 2.2.",
+    "titulo": "Pantalla de 27\" IPS Full HD",
+    "texto": "Panel IPS de 1920 × 1080 píxeles, 250 nits de brillo.",
     "foto": 2
+   },
+   {
+    "titulo": "Conexiones",
+    "texto": "Entradas: 1 HDMI.",
+    "foto": 3
    },
    {
     "titulo": "Comodidad y ajustes",
     "texto": "Ajuste de la inclinación.",
     "foto": 4
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Ancho del dispositivo (con soporte): 611,5 mm. Profundidad dispositivo (con soporte): 220 mm. Altura del dispositivo (con soporte): 452,4 mm. Peso (con soporte): 3,9 kg."
    }
   ]
  },
@@ -18320,24 +18328,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 27\" Full HD",
-    "texto": "Tamaño: 27 pulgadas (68.4 cm). Resolución: 1920 × 1080 (Full HD). Tipo de panel: IPS. Ratio de aspecto: 16:9.",
+    "titulo": "200 Hz y 1 ms",
+    "texto": "Frecuencia de actualización de 200 Hz y tiempo de respuesta de 1 ms, con AMD FreeSync.",
     "foto": 1
    },
    {
-    "titulo": "Conectividad",
-    "texto": "HDMI: 2 puertos. Salida de auriculares.",
+    "titulo": "Pantalla de 27\" IPS Full HD",
+    "texto": "Panel IPS de 1920 × 1080 píxeles, 240 nits de brillo, HDR10.",
     "foto": 2
    },
    {
-    "titulo": "Funciones",
-    "texto": "Tecnologías de juego: AMD FreeSync™ Premium, Estabilizador de negros, Dynamic Action Sync, contador de FPS. Funciones adicionales: protección anti‑parpadeo, modo lectura, ajuste para debilidad de color, cambio automático de entrada, ahorro inteligente de energía. Modo suspensión: por determinar.",
-    "foto": 4
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Tamaño de píxel: 0.3108 mm. Empaque: 700 × 141 × 430 mm. Peso empaquetado: 5.5 kg.",
-    "foto": 5
+    "titulo": "Conexiones",
+    "texto": "Entradas: 2 HDMI y 1 DisplayPort.",
+    "foto": 3
    }
   ]
  },
@@ -18527,23 +18530,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 27\" QHD",
-    "texto": "Diagonal de la pantalla: 27\" (68,6 cm). Resolución de la pantalla: 2560 x 1440 píxeles. Tipo HD: Full HD. Relación de aspecto nativa: 16:9.",
+    "titulo": "180 Hz y 1 ms",
+    "texto": "Frecuencia de actualización de 180 Hz y tiempo de respuesta de 1 ms.",
+    "foto": 1
+   },
+   {
+    "titulo": "Pantalla de 27\" VA 2K",
+    "texto": "Panel VA de 2560 × 1440 píxeles, 250 nits de brillo.",
+    "foto": 2
+   },
+   {
+    "titulo": "Conexiones",
+    "texto": "Entradas: 2 HDMI y 1 DisplayPort.",
     "foto": 3
-   },
-   {
-    "titulo": "Conectividad",
-    "texto": "HDMI. Número de puertos HDMI: 2. Versión HDMI: 2.0. Salida de auriculares.",
-    "foto": 5
-   },
-   {
-    "titulo": "Comodidad y ajustes",
-    "texto": "Ajuste de la inclinación. Ángulo de inclinación: -5 - 15°.",
-    "foto": 6
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Ancho del dispositivo (con soporte): 604,9 mm. Profundidad dispositivo (con soporte): 226,5 mm. Altura del dispositivo (con soporte): 450,7 mm. Peso (con soporte): 4,8 kg."
    }
   ]
  },
@@ -18754,24 +18753,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 27\" Full HD",
-    "texto": "Diagonal de la pantalla: 27\" (68,6 cm). Resolución de la pantalla: 1920 x 1080 píxeles. Tipo HD: Full HD. Relación de aspecto nativa: 16:9.",
+    "titulo": "240 Hz y 1 ms",
+    "texto": "Frecuencia de actualización de 240 Hz y tiempo de respuesta de 1 ms.",
     "foto": 1
    },
    {
-    "titulo": "Conectividad",
-    "texto": "HDMI. Número de puertos HDMI: 2. Versión HDMI: 2.0. Salida de auriculares.",
+    "titulo": "Pantalla de 27\" IPS Full HD",
+    "texto": "Panel IPS de 1920 × 1080 píxeles, 400 nits de brillo.",
     "foto": 2
    },
    {
-    "titulo": "Comodidad y ajustes",
-    "texto": "Ajustes de altura. Giratorio. Ajuste de la inclinación. Ángulo de inclinación: -5 - 21°.",
+    "titulo": "Conexiones",
+    "texto": "Entradas: 2 HDMI y 1 DisplayPort.",
     "foto": 3
    },
    {
-    "titulo": "Diseño y medidas",
-    "texto": "Ancho del dispositivo (con soporte): 614,2 mm. Profundidad dispositivo (con soporte): 220 mm. Altura del dispositivo (con soporte): 540,7 mm. Peso (con soporte): 6,5 kg.",
-    "foto": 5
+    "titulo": "Ajustes",
+    "texto": "Altura ajustable.",
+    "foto": 4
    }
   ]
  },
@@ -19200,19 +19199,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 29\" Full HD",
-    "texto": "Tamaño: 29″ (73 cm). Resolución: 2560 × 1080 (WFHD). Panel: IPS. Relación de aspecto: 21:9.",
+    "titulo": "100 Hz y 5 ms",
+    "texto": "Frecuencia de actualización de 100 Hz y tiempo de respuesta de 5 ms.",
+    "foto": 1
+   },
+   {
+    "titulo": "Pantalla de 29\" IPS",
+    "texto": "Panel IPS de 2560 × 1080 píxeles, 200 nits de brillo, HDR10.",
     "foto": 2
    },
    {
-    "titulo": "Potencia de 22 W",
-    "texto": "Fuente: Adaptador externo. Entrada: 100–240V (50/60Hz). Consumo típico: 22W. Consumo Energy Star: 25W.",
-    "foto": 4
-   },
-   {
-    "titulo": "Conectividad",
-    "texto": "HDMI: 1. Salida de auriculares: Sí (3 polos, solo audio).",
-    "foto": 5
+    "titulo": "Conexiones",
+    "texto": "Entradas: 1 HDMI y 1 DisplayPort.",
+    "foto": 3
    },
    {
     "titulo": "Funciones",
@@ -19424,24 +19423,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 34\" Full HD",
-    "texto": "Diagonal de la pantalla: 34\" (86,4 cm). Resolución de la pantalla: 2560 x 1080 píxeles. Tipo HD: WFHD. Relación de aspecto nativa: 21:9.",
+    "titulo": "100 Hz y 1 ms",
+    "texto": "Frecuencia de actualización de 100 Hz y tiempo de respuesta de 1 ms.",
     "foto": 1
    },
    {
-    "titulo": "Conectividad",
-    "texto": "Conector USB incorporado. Cantidad de puertos downstream USB tipo C: 1. Salida de auriculares.",
+    "titulo": "Pantalla de 34\" IPS",
+    "texto": "Panel IPS de 2560 × 1080 píxeles, 400 nits de brillo.",
     "foto": 2
    },
    {
-    "titulo": "Comodidad y ajustes",
-    "texto": "Ajustes de altura. Giratorio. Ajuste de la inclinación. Ángulo de inclinación: -5 - 21°.",
+    "titulo": "Ajustes",
+    "texto": "Altura ajustable.",
     "foto": 3
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Ancho del dispositivo (con soporte): 816,5 mm. Profundidad dispositivo (con soporte): 230 mm. Altura del dispositivo (con soporte): 534,2 mm. Peso (con soporte): 8,8 kg.",
-    "foto": 5
    }
   ]
  },
@@ -19633,19 +19627,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 34\" Full HD",
-    "texto": "Diagonal de la pantalla: 34\" (86,4 cm). Resolución de la pantalla: 2560 x 1080 píxeles. Tipo HD: WFHD. Relación de aspecto nativa: 21:9.",
+    "titulo": "100 Hz y 1 ms",
+    "texto": "Frecuencia de actualización de 100 Hz y tiempo de respuesta de 1 ms.",
     "foto": 1
    },
    {
-    "titulo": "Iluminación",
-    "texto": "Retroiluminación LED. Tipo de retroiluminación: Edge-Lit.",
-    "foto": 3
+    "titulo": "Pantalla de 34\" IPS",
+    "texto": "Panel IPS de 2560 × 1080 píxeles, 320 nits de brillo.",
+    "foto": 2
    },
    {
-    "titulo": "Conectividad",
-    "texto": "HDMI. Número de puertos HDMI: 1. Salida de auriculares. HDCP.",
-    "foto": 4
+    "titulo": "Conexiones",
+    "texto": "Entradas: 1 HDMI y 1 DisplayPort.",
+    "foto": 3
    },
    {
     "titulo": "Compatibilidad",
@@ -19772,22 +19766,14 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 34\" QHD",
-    "texto": "Tamaño: 34 pulgadas, curvo. Resolución: 3440 × 1440 (WQHD). Relación de aspecto: 21:9. Frecuencia de actualización: Hasta 180 Hz.",
+    "titulo": "180 Hz y 1 ms",
+    "texto": "Frecuencia de actualización de 180 Hz y tiempo de respuesta de 1 ms.",
+    "foto": 1
+   },
+   {
+    "titulo": "Pantalla de 34\" 2K",
+    "texto": "Resolución de 3440 × 1440 píxeles, 400 nits de brillo.",
     "foto": 2
-   },
-   {
-    "titulo": "Potencia de 65 W",
-    "texto": "Potencia nominal: 65 W.",
-    "foto": 3
-   },
-   {
-    "titulo": "Compatibilidad",
-    "texto": "Montaje en pared: VESA 100 × 100 mm."
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Medidas con base: 811,3 × 277,3 × 521,5 mm. Peso con base: 6,5 kg."
    }
   ],
   "caja": [
@@ -49925,24 +49911,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "Frecuencia de actualización estándar: 60 Hz. Relación de contraste: 1000:1. Brillo: 250 nits. Tipo de pantalla de visualización: Pantalla LCD.",
+    "titulo": "60 Hz",
+    "texto": "Frecuencia de actualización de 60 Hz.",
     "foto": 1
    },
    {
-    "titulo": "Sonido",
-    "texto": "Número de hablantes: 2. Modo de salida del altavoz: Estéreo.",
+    "titulo": "Pantalla de 15,6\" IPS",
+    "texto": "Panel IPS de 1920 × 1080 píxeles, 250 nits de brillo.",
     "foto": 2
    },
    {
-    "titulo": "Conectividad",
-    "texto": "Número de puertos USB 3.1 Gen 2 Tipo-C: 2. Número total de puertos USB: 2. Número de puertos HDMI®: 1 mini HDMI.",
-    "foto": 4
-   },
-   {
-    "titulo": "Funciones",
-    "texto": "Consumo de energía en funcionamiento: <25 vatios. Consumo de energía en modo apagado: <1 vatio.",
-    "foto": 5
+    "titulo": "Conexiones",
+    "texto": "Entradas: 1 HDMI y USB-C.",
+    "foto": 3
    }
   ]
  },
@@ -50175,24 +50156,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 23.8\" Full HD",
-    "texto": "DisplayPort: 1x DP 1.4 (HDCP 1.4/2.2). Tamaño: 23.8” plano. Resolución: Full HD (1920×1080). Relación de aspecto: 16:9.",
+    "titulo": "200 Hz y 0,5 ms",
+    "texto": "Frecuencia de actualización de 200 Hz y tiempo de respuesta de 0,5 ms.",
     "foto": 1
    },
    {
-    "titulo": "Conectividad",
-    "texto": "Conectores en gabinete trasero: I/O. HDMI: 1x HDMI 2.0 (HDCP 1.4/2.2). Otros puertos: No incluye VGA, DVI, RJ45, Thunderbolt ni micrófono in/out.",
+    "titulo": "Pantalla de 24\" Fast IPS Full HD",
+    "texto": "Panel Fast IPS de 1920 × 1080 píxeles, 300 nits de brillo.",
     "foto": 2
    },
    {
-    "titulo": "Compatibilidad",
-    "texto": "Tornillo VESA: M4 x 10. Montaje VESA: 100×100.",
+    "titulo": "Conexiones",
+    "texto": "Entradas: 1 HDMI y 1 DisplayPort.",
     "foto": 3
-   },
-   {
-    "titulo": "Funciones",
-    "texto": "Bloqueo Kensington. Inserción vertical. Función de liberación rápida. Tornillo del soporte: M6 x 23.",
-    "foto": 5
    }
   ]
  },
@@ -50537,24 +50513,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "Tamaño del panel (pulgadas): 27. Relación de aspecto: 16:09. Área de visualización de la pantalla (H x V): 596.73 x 335.66 mm. Tipo de panel: IPS.",
+    "titulo": "60 Hz y 5 ms",
+    "texto": "Frecuencia de actualización de 60 Hz y tiempo de respuesta de 5 ms.",
     "foto": 1
    },
    {
-    "titulo": "Teclado y switches",
-    "texto": "Pivante: Sí (+90° ~ -90°). Cerradura Kensington.",
+    "titulo": "Pantalla de 27\" IPS 4K",
+    "texto": "Panel IPS de 3840 × 2160 píxeles, HDR10.",
     "foto": 2
    },
    {
-    "titulo": "Iluminación",
-    "texto": "Color Space (sRGB): 100%. Espacio de color (Adobe RGB): 99 %.",
+    "titulo": "Montaje VESA",
+    "texto": "Montaje VESA de 100 × 100 mm y altura ajustable.",
     "foto": 3
-   },
-   {
-    "titulo": "Conectividad",
-    "texto": "USB Hub: 1x USB 3.2 Gen 1 Type-C. Enchufe de audífonos. Suministro de energía USB-C: 96W. Puertos I/O: USB-C x 2, DisplayPort 1.4 x 2 (Daisy Chain), HDMI(v2.0) x 2, 3x USB 3.2 Gen 1 Type-A.",
-    "foto": 4
    }
   ]
  },
@@ -50833,24 +50804,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 27\" Full HD",
-    "texto": "Diagonal de la pantalla: 27\" (68,6 cm). Resolución de la pantalla: 1920 x 1080 píxeles. Tipo HD: Full HD. Relación de aspecto nativa: 16:9.",
+    "titulo": "300 Hz y 1 ms",
+    "texto": "Frecuencia de actualización de 300 Hz y tiempo de respuesta de 1 ms.",
     "foto": 1
    },
    {
-    "titulo": "Conectividad",
-    "texto": "HDMI. Número de puertos HDMI: 2. Salida de auriculares.",
+    "titulo": "Pantalla de 27\" IPS Full HD",
+    "texto": "Panel IPS de 1920 × 1080 píxeles, 300 nits de brillo.",
     "foto": 2
+   },
+   {
+    "titulo": "Conexiones",
+    "texto": "Entradas: 2 HDMI y 1 DisplayPort.",
+    "foto": 3
    },
    {
     "titulo": "Comodidad y ajustes",
     "texto": "Ajustes de altura. Giratorio. Ajuste de la inclinación.",
     "foto": 3
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Ancho del dispositivo (con soporte): 614,1 mm. Profundidad dispositivo (con soporte): 220 mm. Altura del dispositivo (con soporte): 534,4 mm. Peso (con soporte): 5,5 g.",
-    "foto": 4
    }
   ]
  },
@@ -51039,19 +51010,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 31,5\" QHD",
-    "texto": "Tamaño: 31,5\". Resolución: 2560 x 1440. Tipo de Panel: VA. Ratio de Aspecto: 16:09.",
+    "titulo": "180 Hz y 1 ms",
+    "texto": "Frecuencia de actualización de 180 Hz y tiempo de respuesta de 1 ms, con AMD FreeSync.",
     "foto": 1
+   },
+   {
+    "titulo": "Pantalla de 32\" VA 2K",
+    "texto": "Panel VA de 2560 × 1440 píxeles, 300 nits de brillo.",
+    "foto": 2
    },
    {
     "titulo": "Capacidad y velocidad",
     "texto": "Modo de lectura.",
     "foto": 2
-   },
-   {
-    "titulo": "Potencia de 3 W",
-    "texto": "Consumo de potencia (Modo suspensión): Menos de 0,3 W.",
-    "foto": 5
    }
   ]
  },
@@ -51213,22 +51184,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 27\" Full HD",
-    "texto": "Tamaño del panel: 27”. Tipo de panel: Rapid IPS. Resolución de la pantalla: 1920 x 1080 (FHD). Relación de aspecto: 16:9.",
+    "titulo": "200 Hz y 0,5 ms",
+    "texto": "Frecuencia de actualización de 200 Hz y tiempo de respuesta de 0,5 ms.",
+    "foto": 1
+   },
+   {
+    "titulo": "Pantalla de 27\" Fast IPS Full HD",
+    "texto": "Panel Fast IPS de 1920 × 1080 píxeles, 300 nits de brillo.",
+    "foto": 2
+   },
+   {
+    "titulo": "Montaje VESA",
+    "texto": "Montaje VESA de 100 × 100 mm.",
     "foto": 3
-   },
-   {
-    "titulo": "Batería y carga",
-    "texto": "Tipo de alimentación: External Adaptor 12V 3A. Entrada de alimentación: 100~240V, 50/60Hz.",
-    "foto": 4
-   },
-   {
-    "titulo": "Compatibilidad",
-    "texto": "Tecnología compatible: Adaptive-Sync. Soporte VESA: 100 x 100 mm."
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Tamaño de píxel (H x V): 0.3114 (H) x 0.3114 (V). Peso: 4.2 kg (9.26 lbs) / 6.25 kg (13.78 lbs). Medidas con base (An × Pr × Al): 613.5 x 249.7 x 438.5 mm, (24.15 x 9.83 x 17.26 inch). Medidas sin base (An × Pr × Al): 613.5 x 62.1 x 362.5 mm, (24.15 x 2.44 x 14.27 inch)."
    }
   ]
  },
@@ -51336,22 +51304,14 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 27\" Full HD",
-    "texto": "Tamaño: 27 pulgadas, Fast IPS. Resolución: 1920 × 1080 (Full HD). Relación de aspecto: 16:9. Frecuencia de actualización: Hasta 200 Hz.",
+    "titulo": "200 Hz y 1 ms",
+    "texto": "Frecuencia de actualización de 200 Hz y tiempo de respuesta de 1 ms.",
     "foto": 1
    },
    {
-    "titulo": "Potencia de 36 W",
-    "texto": "Potencia nominal: 36 W.",
-    "foto": 6
-   },
-   {
-    "titulo": "Compatibilidad",
-    "texto": "Montaje en pared: VESA 75 × 75 mm."
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Medidas con base: 611,3 × 173 × 476 mm. Peso con base: 3,9 kg."
+    "titulo": "Pantalla de 27\" Fast IPS Full HD",
+    "texto": "Panel Fast IPS de 1920 × 1080 píxeles, 400 nits de brillo.",
+    "foto": 2
    }
   ]
  },
@@ -109440,23 +109400,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 27\" QHD",
-    "texto": "Diagonal de la pantalla: 27\" (68,6 cm). Resolución de la pantalla: 2560 x 1440 píxeles. Tipo HD: Quad HD. Relación de aspecto nativa: 16:9.",
+    "titulo": "240 Hz y 0,03 ms",
+    "texto": "Frecuencia de actualización de 240 Hz y tiempo de respuesta de 0,03 ms.",
     "foto": 1
    },
    {
-    "titulo": "Conectividad",
-    "texto": "HDMI. Número de puertos HDMI: 2. Versión HDMI: 2.1. Salida de auriculares.",
+    "titulo": "Pantalla de 27\" OLED QHD",
+    "texto": "Panel OLED de 2560 × 1440 píxeles, 275 nits de brillo.",
     "foto": 2
+   },
+   {
+    "titulo": "Conexiones",
+    "texto": "Entradas: 2 HDMI y 1 DisplayPort.",
+    "foto": 3
    },
    {
     "titulo": "Compatibilidad",
     "texto": "Montaje VESA. Montaje de pared.",
     "foto": 3
-   },
-   {
-    "titulo": "Comodidad y ajustes",
-    "texto": "Ajustes de altura. Giratorio. Ajuste de la inclinación."
    }
   ]
  },
@@ -109661,18 +109622,18 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 32\" Full HD",
-    "texto": "Diagonal de la pantalla: 32\" (81,3 cm). Resolución de la pantalla: 1920 x 1080 píxeles. Tipo HD: Full HD. Relación de aspecto nativa: 16:9.",
+    "titulo": "120 Hz y 5 ms",
+    "texto": "Frecuencia de actualización de 120 Hz y tiempo de respuesta de 5 ms.",
     "foto": 1
    },
    {
-    "titulo": "Conectividad",
-    "texto": "Conector USB incorporado. Cantidad de puertos USB descendentes de tipo A: 2. HDMI. Número de puertos HDMI: 2.",
+    "titulo": "Pantalla de 32\" VA Full HD",
+    "texto": "Panel VA de 1920 × 1080 píxeles, 250 nits de brillo.",
     "foto": 2
    },
    {
-    "titulo": "Potencia de 10 W",
-    "texto": "Potencia estimada RMS: 10 W.",
+    "titulo": "Conexiones",
+    "texto": "Entradas: 2 HDMI.",
     "foto": 3
    }
   ]
@@ -109911,23 +109872,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 34\" QHD",
-    "texto": "Diagonal de la pantalla: 34\" (86,4 cm). Resolución de la pantalla: 3440 x 1440 píxeles. Tipo HD: Wide Quad HD. Relación de aspecto nativa: 21:9.",
+    "titulo": "160 Hz y 1 ms",
+    "texto": "Frecuencia de actualización de 160 Hz y tiempo de respuesta de 1 ms.",
+    "foto": 1
+   },
+   {
+    "titulo": "Pantalla de 34\" VA 2K",
+    "texto": "Panel VA de 3440 × 1440 píxeles, 300 nits de brillo.",
     "foto": 2
    },
    {
-    "titulo": "Conectividad",
-    "texto": "HDMI. Número de puertos HDMI: 2. Salida de auriculares. Enchufe de entrada de CC.",
+    "titulo": "Conexiones",
+    "texto": "Entradas: 2 HDMI y 1 DisplayPort.",
+    "foto": 3
+   },
+   {
+    "titulo": "Ajustes",
+    "texto": "Altura ajustable.",
     "foto": 4
-   },
-   {
-    "titulo": "Comodidad y ajustes",
-    "texto": "Ajustes de altura. Giratorio. Ajuste de la inclinación. Ángulo de inclinación: -5 - 15°.",
-    "foto": 5
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Ancho del dispositivo (con soporte): 809 mm. Profundidad dispositivo (con soporte): 249,1 mm. Altura del dispositivo (con soporte): 470,3 mm. Peso (con soporte): 10 kg."
    }
   ]
  },
@@ -118856,24 +118818,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 27\" QHD",
-    "texto": "Tamaño del panel: 27”. Tipo de panel: Rapid IPS. Resolución de la pantalla: 2560 x 1440 (WQHD). Relación de aspecto: 16:9.",
+    "titulo": "240 Hz y 0,5 ms",
+    "texto": "Frecuencia de actualización de 240 Hz y tiempo de respuesta de 0,5 ms, con AMD FreeSync.",
     "foto": 1
    },
    {
-    "titulo": "Batería y carga",
-    "texto": "Tipo de alimentación: Internal Power Board. Entrada de alimentación: 100~240V, 50/60Hz.",
+    "titulo": "Pantalla de 27\" Fast IPS 2K",
+    "texto": "Panel Fast IPS de 2560 × 1440 píxeles, 250 nits de brillo.",
     "foto": 2
    },
    {
-    "titulo": "Compatibilidad",
-    "texto": "Tecnología compatible: AMD FreeSync™ Premium. Soporte VESA: 100 x 100 mm.",
+    "titulo": "Montaje VESA",
+    "texto": "Montaje VESA de 100 × 100 mm.",
     "foto": 3
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Tamaño de píxel (H x V): 0.2331(H) x 0.2331(V). Peso: 4.7 kg (10.4 lbs) / 6.55 kg (14.4 lbs). Medidas con base (An × Pr × Al): 613.5 x 249.7 x 438.5 mm, (24.15 x 9.83 x 17.26 inch). Medidas sin base (An × Pr × Al): 613.5 x 62.1 x 362.5 mm, (24.15 x 2.44 x 14.27 inch).",
-    "foto": 4
    }
   ]
  },
