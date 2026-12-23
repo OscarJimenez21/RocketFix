@@ -10661,14 +10661,6 @@
       "2 × 120 mm ARGB al frente"
      ],
      [
-      "Ventiladores soportados",
-      "Arriba 2 × 120/140 mm · al frente 3 × 120 mm o 2 × 140 mm"
-     ],
-     [
-      "Radiadores",
-      "Arriba 240 o 280 mm · atrás 120 mm"
-     ],
-     [
       "Panel lateral",
       "Vidrio templado"
      ],
@@ -10679,6 +10671,68 @@
      [
       "Peso",
       "5,47 kg"
+     ]
+    ]
+   ],
+   [
+    "Compatibilidad",
+    [
+     [
+      "Placas compatibles",
+      "Micro-ATX y Mini-ITX"
+     ],
+     [
+      "Ranuras de expansión",
+      "4"
+     ],
+     [
+      "Ventiladores soportados",
+      "Arriba 2 × 120/140 mm · al frente 3 × 120 mm o 2 × 140 mm · atrás 1 × 120 mm"
+     ],
+     [
+      "Radiadores",
+      "Arriba 120 o 240 mm · al frente 120, 140, 240 o 280 mm · atrás 120 mm"
+     ],
+     [
+      "Disipador de CPU",
+      "Hasta 166 mm de alto"
+     ],
+     [
+      "Tarjeta de video",
+      "Hasta 344 mm"
+     ],
+     [
+      "Fuente de poder",
+      "Hasta 325 mm (sin radiador frontal ni jaula de discos)"
+     ],
+     [
+      "Bahías",
+      "2 de 3,5\" y 2 de 2,5\""
+     ],
+     [
+      "Espacio para cables",
+      "18 – 22 mm"
+     ]
+    ]
+   ],
+   [
+    "Construcción",
+    [
+     [
+      "Materiales",
+      "Acero, malla, plástico y vidrio templado"
+     ],
+     [
+      "Filtros de polvo",
+      "Arriba, al frente y abajo"
+     ],
+     [
+      "Puertos frontales",
+      "2 USB 3.2 Gen 1, audífonos y micrófono"
+     ],
+     [
+      "Color",
+      "Negro"
      ]
     ]
    ]
@@ -13848,14 +13902,6 @@
       "8,5 W/mK"
      ],
      [
-      "Densidad",
-      "2,50 g/cm³"
-     ],
-     [
-      "Viscosidad",
-      "870 poise"
-     ],
-     [
       "Conductividad eléctrica",
       "No conduce electricidad y no contiene metal"
      ],
@@ -13866,28 +13912,40 @@
     ]
    ],
    [
-    "Características",
-    [
-     [
-      "Viscosidad",
-      "870 aplomo"
-     ],
-     [
-      "Densidad",
-      "2,50 g / cm³"
-     ],
-     [
-      "Resistividad de volumen",
-      "3,8 X 10 ^ 13 Ω-cm"
-     ]
-    ]
-   ],
-   [
     "Más detalles",
     [
      [
       "Presentación",
       "Jeringa"
+     ]
+    ]
+   ],
+   [
+    "Datos técnicos",
+    [
+     [
+      "Densidad",
+      "2,50 g/cm³"
+     ],
+     [
+      "Viscosidad",
+      "31.600 poise"
+     ],
+     [
+      "Resistividad de volumen",
+      "3,8 × 10¹³ Ω·cm"
+     ],
+     [
+      "Temperatura de uso continuo",
+      "-50 a 150 °C"
+     ],
+     [
+      "Color",
+      "Gris"
+     ],
+     [
+      "Empaque",
+      "Resellable, evita que la pasta se seque"
      ]
     ]
    ]
@@ -13938,24 +13996,8 @@
     "Características",
     [
      [
-      "Viscosidad",
-      "35,000 – 38,000 Poise"
-     ],
-     [
-      "Densidad",
-      "2.9 g/cm³"
-     ],
-     [
       "Temperatura de uso continuo",
       "-50 °C a 250 °C"
-     ],
-     [
-      "Resistividad de volumen",
-      "1.7 × 10¹² Ω·cm"
-     ],
-     [
-      "Voltaje de ruptura",
-      "4.2 kV/mm"
      ],
      [
       "Color",
@@ -13977,6 +14019,27 @@
      [
       "Presentación",
       "Jeringa de 2 g"
+     ]
+    ]
+   ],
+   [
+    "Datos técnicos",
+    [
+     [
+      "Viscosidad",
+      "35.000 – 38.000 poise"
+     ],
+     [
+      "Densidad",
+      "2,9 g/cm³"
+     ],
+     [
+      "Resistividad de volumen",
+      "1,7 × 10¹² Ω·cm"
+     ],
+     [
+      "Voltaje de ruptura",
+      "4,2 kV/mm"
      ]
     ]
    ]
@@ -14012,24 +14075,8 @@
     "Características",
     [
      [
-      "Viscosidad",
-      "35,000 – 38,000 Poise"
-     ],
-     [
-      "Densidad",
-      "2.9 g/cm³"
-     ],
-     [
       "Temperatura de uso continuo",
       "-50 °C a 250 °C"
-     ],
-     [
-      "Resistividad de volumen",
-      "1.7 × 10¹² Ω·cm"
-     ],
-     [
-      "Voltaje de ruptura",
-      "4.2 kV/mm"
      ],
      [
       "Color",
@@ -14051,10 +14098,27 @@
      [
       "Presentación",
       "Jeringa de 4 g"
+     ]
+    ]
+   ],
+   [
+    "Datos técnicos",
+    [
+     [
+      "Viscosidad",
+      "35.000 – 38.000 poise"
      ],
      [
-      "Temperatura de funcionamiento",
-      "-50 °C a 300 °C"
+      "Densidad",
+      "2,9 g/cm³"
+     ],
+     [
+      "Resistividad de volumen",
+      "1,7 × 10¹² Ω·cm"
+     ],
+     [
+      "Voltaje de ruptura",
+      "4,2 kV/mm"
      ]
     ]
    ]
@@ -14080,24 +14144,8 @@
     "Características",
     [
      [
-      "Viscosidad",
-      "35,000 – 38,000 Poise"
-     ],
-     [
-      "Densidad",
-      "2.9 g/cm³"
-     ],
-     [
       "Temperatura de uso continuo",
       "-50 °C a 250 °C"
-     ],
-     [
-      "Resistividad de volumen",
-      "1.7 × 10¹² Ω·cm"
-     ],
-     [
-      "Voltaje de ruptura",
-      "4.2 kV/mm"
      ],
      [
       "Color",
@@ -14119,6 +14167,27 @@
      [
       "Presentación",
       "Jeringa de 8 g"
+     ]
+    ]
+   ],
+   [
+    "Datos técnicos",
+    [
+     [
+      "Viscosidad",
+      "35.000 – 38.000 poise"
+     ],
+     [
+      "Densidad",
+      "2,9 g/cm³"
+     ],
+     [
+      "Resistividad de volumen",
+      "1,7 × 10¹² Ω·cm"
+     ],
+     [
+      "Voltaje de ruptura",
+      "4,2 kV/mm"
      ]
     ]
    ]
@@ -48567,37 +48636,12 @@
       "8,5 W/mK"
      ],
      [
-      "Densidad",
-      "2,50 g/cm³"
-     ],
-     [
-      "Viscosidad",
-      "870 poise"
-     ],
-     [
       "Conductividad eléctrica",
       "No conduce electricidad y no contiene metal"
      ],
      [
       "Cantidad",
       "45 g"
-     ]
-    ]
-   ],
-   [
-    "Características",
-    [
-     [
-      "Viscosidad",
-      "870 aplomo"
-     ],
-     [
-      "Densidad",
-      "2,50 g / cm³"
-     ],
-     [
-      "Resistividad de volumen",
-      "3,8 X 10 ^ 13 Ω-cm"
      ]
     ]
    ],
@@ -48611,6 +48655,35 @@
      [
       "Espátula",
       "Incluida"
+     ]
+    ]
+   ],
+   [
+    "Datos técnicos",
+    [
+     [
+      "Densidad",
+      "2,50 g/cm³"
+     ],
+     [
+      "Viscosidad",
+      "31.600 poise"
+     ],
+     [
+      "Resistividad de volumen",
+      "3,8 × 10¹³ Ω·cm"
+     ],
+     [
+      "Temperatura de uso continuo",
+      "-50 a 150 °C"
+     ],
+     [
+      "Color",
+      "Gris"
+     ],
+     [
+      "Empaque",
+      "Resellable, evita que la pasta se seque"
      ]
     ]
    ]
@@ -130511,51 +130584,90 @@
   "resumen": "Disipador Arctic Freezer 36-S A-RGB en blanco, compatible con Intel LGA1851 y LGA1700 y AMD AM5 y AM4, con 4 tubos de calor de cobre y ventilador P12 Pro A-RGB.",
   "secciones": [
    [
-    "Compatibilidad",
+    "General",
     [
      [
-      "Intel®",
-      "LGA1851, LGA1700"
+      "Tipo",
+      "Disipador por aire de una torre, con iluminación A-RGB"
      ],
      [
-      "AMD®",
-      "AM5, AM4"
+      "Color",
+      "Blanco"
+     ],
+     [
+      "Sockets compatibles",
+      "Intel LGA 1851 y 1700 · AMD AM5 y AM4"
+     ],
+     [
+      "Medidas",
+      "126 × 88 × 156 mm"
+     ],
+     [
+      "Peso",
+      "685 g"
+     ],
+     [
+      "Espacio para la RAM",
+      "Sin restricción (0 mm)"
+     ],
+     [
+      "Temperatura de uso",
+      "0 a 40 °C"
      ]
     ]
    ],
    [
-    "Dimensiones y peso",
+    "Disipación",
     [
      [
-      "Dimensiones y peso",
-      "126 × 88 × 156 mm\n685 g\n195 × 170 × 116 mm\n990 g"
+      "Tubos de calor",
+      "4 de cobre de 6 mm, con contacto directo"
+     ],
+     [
+      "Aletas",
+      "54 de aluminio de 0,4 mm"
      ]
     ]
    ],
    [
-    "Materiales y construcción",
+    "Ventilador P12 Pro A-RGB",
     [
      [
-      "Materiales y construcción",
-      "4 × Ø 6 mm de cobre con contacto directo\n54 × 0,4 mm de aluminio"
+      "Tamaño",
+      "120 × 120 × 25 mm"
+     ],
+     [
+      "Velocidad",
+      "600 a 3000 rpm (0 rpm por debajo del 5 % PWM)"
+     ],
+     [
+      "Flujo de aire",
+      "77 CFM (131 m³/h)"
+     ],
+     [
+      "Presión estática",
+      "6,9 mm H₂O"
+     ],
+     [
+      "Rodamiento",
+      "Dinámico de fluido"
+     ],
+     [
+      "Conector",
+      "PWM de 4 pines, cable de 200 mm"
      ]
     ]
    ],
    [
-    "Ventilador (P12 Pro A‑RGB)",
+    "Iluminación",
     [
      [
-      "Ventilador (P12 Pro A‑RGB)",
-      "120 × 120 × 25 mm\n600 – 3000 rpm (PWM, 0 rpm bajo 5 % PWM)\n77 CFM (131 m³/h)\n6,9 mm H₂O\nFluid Dynamic Bearing\n4‑Pin PWM\n200 mm\n0,33 A | 12 V DC"
-     ]
-    ]
-   ],
-   [
-    "Iluminación A‑RGB",
-    [
+      "LED",
+      "12 A-RGB"
+     ],
      [
-      "Iluminación A‑RGB",
-      "12 A‑RGB Gen 2\n0,4 A | 5 V DC\n200 mm + 80 mm (daisy‑chain)\n3‑Pin A‑RGB Plug + 3‑Pin Socket"
+      "Conector",
+      "A-RGB de 3 pines a 5 V, con conexión en cadena"
      ]
     ]
    ]
