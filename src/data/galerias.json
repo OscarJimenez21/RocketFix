@@ -107,7 +107,8 @@
  "airtag4": [
   "fotos/galeria/airtag4-b1.jpg",
   "fotos/galeria/airtag4-b2.jpg",
-  "fotos/galeria/airtag4-b3.jpg"
+  "fotos/galeria/airtag4-b3.jpg",
+  "fotos/galeria/airtag4-m4.jpg"
  ],
  "alc1041": [
   "fotos/galeria/alc1041-2.jpg",
@@ -513,7 +514,9 @@
   "fotos/galeria/inote60-k3.jpg"
  ],
  "inote60e": [
-  "fotos/galeria/inote60e-b1.jpg"
+  "fotos/galeria/inote60e-b1.jpg",
+  "fotos/galeria/inote60e-m2.jpg",
+  "fotos/galeria/inote60e-m3.jpg"
  ],
  "inote60p": [
   "fotos/galeria/inote60p-f1.jpg",
@@ -591,7 +594,11 @@
   "fotos/galeria/ipadair-ap5.jpg"
  ],
  "ipadair13": [
-  "fotos/galeria/ipadair13-2.jpg"
+  "fotos/galeria/ipadair13-2.jpg",
+  "fotos/galeria/ipadair13-m2.jpg",
+  "fotos/galeria/ipadair13-m3.jpg",
+  "fotos/galeria/ipadair13-m4.jpg",
+  "fotos/galeria/ipadair13-m5.jpg"
  ],
  "ipadpro": [
   "fotos/galeria/ipadpro-2.jpg",
@@ -716,7 +723,10 @@
   "fotos/galeria/kblacke2-k3.jpg"
  ],
  "kblacks": [
-  "fotos/galeria/kblacks-2.jpg"
+  "fotos/galeria/kblacks-2.jpg",
+  "fotos/galeria/kblacks-m2.jpg",
+  "fotos/galeria/kblacks-m3.jpg",
+  "fotos/galeria/kblacks-m4.jpg"
  ],
  "kblackz1": [
   "fotos/galeria/kblackz1-2.jpg",
@@ -3115,7 +3125,9 @@
  ],
  "p25071": [
   "fotos/galeria/p25071-of1.jpg",
-  "fotos/galeria/p25071-of2.jpg"
+  "fotos/galeria/p25071-of2.jpg",
+  "fotos/galeria/p25071-m3.jpg",
+  "fotos/galeria/p25071-m4.jpg"
  ],
  "p25073": [
   "fotos/galeria/p25073-b1.jpg",
@@ -6241,7 +6253,10 @@
  ],
  "tgintellectadv": [
   "fotos/galeria/tgintellectadv-z1.jpg",
-  "fotos/galeria/tgintellectadv-m2.jpg"
+  "fotos/galeria/tgintellectadv-m2.jpg",
+  "fotos/galeria/tgintellectadv-m3.jpg",
+  "fotos/galeria/tgintellectadv-m4.jpg",
+  "fotos/galeria/tgintellectadv-m5.jpg"
  ],
  "lnb210": [
   "fotos/galeria/lnb210-z1.jpg",
@@ -6271,7 +6286,9 @@
  ],
  "xpb165": [
   "fotos/galeria/xpb165-m1.jpg",
-  "fotos/galeria/xpb165-m2.jpg"
+  "fotos/galeria/xpb165-m2.jpg",
+  "fotos/galeria/xpb165-m3.jpg",
+  "fotos/galeria/xpb165-m4.jpg"
  ],
  "p47045": [
   "fotos/galeria/p47045-m1.jpg",
@@ -6333,5 +6350,14 @@
   "fotos/galeria/p45658-m3.jpg",
   "fotos/galeria/p45658-m4.jpg",
   "fotos/galeria/p45658-m5.jpg"
+ ],
+ "p45657": [
+  "fotos/galeria/p45657-m1.jpg",
+  "fotos/galeria/p45657-m2.jpg",
+  "fotos/galeria/p45657-m3.jpg",
+  "fotos/galeria/p45657-m4.jpg",
+  "fotos/galeria/p45657-m5.jpg",
+  "fotos/galeria/p45657-m6.jpg",
+  "fotos/galeria/p45657-m7.jpg"
  ]
 }
