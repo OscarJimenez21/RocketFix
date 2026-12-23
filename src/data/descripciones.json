@@ -7919,19 +7919,31 @@
   "resumen": "DDR4 ofrece múltiples ventajas sobre las generaciones de DRAM anteriores, y ADATA proporciona la más alta calidad y el rendimiento más rápido.",
   "secciones": [
    [
-    "Características",
+    "Memoria",
     [
      [
-      "Tipo de memoria interna",
-      "DDR4"
+      "Tipo",
+      "DDR4 SO-DIMM (portátil)"
      ],
      [
-      "Memoria interna",
-      "16 GB"
+      "Capacidad",
+      "16 GB (1 módulo)"
      ],
      [
-      "Velocidad de memoria del reloj",
-      "3200 MHz"
+      "Velocidad",
+      "3200 MHz (PC4-25600)"
+     ],
+     [
+      "Pines",
+      "260"
+     ],
+     [
+      "Voltaje",
+      "1,2 V"
+     ],
+     [
+      "Compatible con",
+      "Portátiles con ranura DDR4 SO-DIMM"
      ]
     ]
    ]
@@ -7979,24 +7991,37 @@
     "Características",
     [
      [
-      "Voltaje de alimentación",
-      "1.20"
-     ],
-     [
       "Velocidad",
       "3200 MHz"
+     ]
+    ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Tipo",
+      "DDR4 SO-DIMM (portátil)"
      ],
      [
-      "Velocidad de transferencia",
-      "3200 MHz"
+      "Capacidad",
+      "16 GB (1 módulo)"
      ],
      [
-      "Capacidad total gb",
-      "16"
+      "Estándar",
+      "PC4-25600"
      ],
      [
-      "Formato de memoria",
-      "SODIMM"
+      "Pines",
+      "260"
+     ],
+     [
+      "Voltaje",
+      "1,2 V"
+     ],
+     [
+      "Compatible con",
+      "Portátiles con ranura DDR4 SO-DIMM"
      ]
     ]
    ]
@@ -8035,28 +8060,41 @@
     "Características",
     [
      [
-      "Tipo de memoria",
-      "DDR4"
-     ],
-     [
-      "Factor de forma",
-      "CSODIMM"
-     ],
-     [
-      "Capacidades disponibles",
-      "8 GB, 16 GB, 24 GB, 32 GB, 48 GB"
-     ],
-     [
       "Velocidad",
       "3200 MHz"
      ],
      [
-      "Voltaje de funcionamiento",
-      "1,2 V (DDR4 estándar)"
-     ],
-     [
       "Temperatura de operación",
       "0 °C a 85 °C"
+     ]
+    ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Tipo",
+      "DDR4 SO-DIMM (portátil)"
+     ],
+     [
+      "Capacidad",
+      "32 GB (1 módulo)"
+     ],
+     [
+      "Estándar",
+      "PC4-25600"
+     ],
+     [
+      "Pines",
+      "260"
+     ],
+     [
+      "Voltaje",
+      "1,2 V"
+     ],
+     [
+      "Compatible con",
+      "Portátiles con ranura DDR4 SO-DIMM"
      ]
     ]
    ]
@@ -43432,6 +43470,27 @@
       "2666 MHz"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Estándar",
+      "PC4-21300"
+     ],
+     [
+      "Pines",
+      "260"
+     ],
+     [
+      "Voltaje",
+      "1,2 V"
+     ],
+     [
+      "Compatible con",
+      "Portátiles con ranura DDR4 SO-DIMM"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -43482,6 +43541,27 @@
      [
       "Velocidad",
       "3200 MHz"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Estándar",
+      "PC4-25600"
+     ],
+     [
+      "Pines",
+      "260"
+     ],
+     [
+      "Voltaje",
+      "1,2 V"
+     ],
+     [
+      "Compatible con",
+      "Portátiles con ranura DDR4 SO-DIMM"
      ]
     ]
    ]
@@ -135285,6 +135365,31 @@
       "4800 MHz"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Estándar",
+      "PC5-38400"
+     ],
+     [
+      "Pines",
+      "262"
+     ],
+     [
+      "Voltaje",
+      "1,1 V"
+     ],
+     [
+      "Integrado en el módulo",
+      "PMIC y ECC en el chip (estándar DDR5)"
+     ],
+     [
+      "Compatible con",
+      "Portátiles y mini PC con ranura DDR5 SO-DIMM"
+     ]
+    ]
    ]
   ],
   "cifras": [
@@ -135319,6 +135424,31 @@
       "5600 MHz"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Estándar",
+      "PC5-44800"
+     ],
+     [
+      "Pines",
+      "262"
+     ],
+     [
+      "Voltaje",
+      "1,1 V"
+     ],
+     [
+      "Integrado en el módulo",
+      "PMIC y ECC en el chip (estándar DDR5)"
+     ],
+     [
+      "Compatible con",
+      "Portátiles y mini PC con ranura DDR5 SO-DIMM"
+     ]
+    ]
    ]
   ],
   "cifras": [
@@ -135351,6 +135481,31 @@
      [
       "Velocidad",
       "5600 MHz"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Estándar",
+      "PC5-44800"
+     ],
+     [
+      "Pines",
+      "262"
+     ],
+     [
+      "Voltaje",
+      "1,1 V"
+     ],
+     [
+      "Integrado en el módulo",
+      "PMIC y ECC en el chip (estándar DDR5)"
+     ],
+     [
+      "Compatible con",
+      "Portátiles y mini PC con ranura DDR5 SO-DIMM"
      ]
     ]
    ]
@@ -138950,7 +139105,42 @@
   ]
  },
  "p6109": {
-  "resumen": "Memoria RAM Samsung de 8 GB DDR5 a 5600 MHz en formato SO-DIMM, para portátiles."
+  "resumen": "Memoria RAM Samsung de 8 GB DDR5 a 5600 MHz en formato SO-DIMM, para portátiles.",
+  "secciones": [
+   [
+    "Memoria",
+    [
+     [
+      "Capacidad",
+      "8 GB (1 módulo)"
+     ],
+     [
+      "Tipo",
+      "DDR5 SO-DIMM (portátil)"
+     ],
+     [
+      "Velocidad",
+      "5600 MHz (PC5-44800)"
+     ],
+     [
+      "Pines",
+      "262"
+     ],
+     [
+      "Voltaje",
+      "1,1 V"
+     ],
+     [
+      "Integrado en el módulo",
+      "PMIC y ECC en el chip (estándar DDR5)"
+     ],
+     [
+      "Compatible con",
+      "Portátiles y mini PC con ranura DDR5 SO-DIMM"
+     ]
+    ]
+   ]
+  ]
  },
  "p45397": {
   "resumen": "Espuma limpiadora en presentación de 16 onzas."
