@@ -11041,8 +11041,8 @@
    ]
   ],
   "caja": [
-   "Frente: Ventilador de 1 x 120 mm (1200 rpm).",
-   "Posterior: Ventilador de 1 x 120 mm (1200 rpm)."
+   "Frente: Ventilador de 1 x 120 mm (1200 rpm)",
+   "Posterior: Ventilador de 1 x 120 mm (1200 rpm)"
   ],
   "distintas": [
    0,
@@ -17128,6 +17128,12 @@
     ":1",
     "De contraste"
    ]
+  ],
+  "caja": [
+   "Cable de poder",
+   "Cable DisplayPort",
+   "Guía rápida",
+   "Tarjeta de garantía"
   ]
  },
  "p15445": {
@@ -22163,6 +22169,10 @@
     "titulo": "Conexión inalámbrica",
     "texto": "Modos de conexión: Triple (2.4 GHz, Bluetooth 5.0/3.0, USB‑C)."
    }
+  ],
+  "caja": [
+   "Adaptador",
+   "Cable"
   ]
  },
  "p20275": {
@@ -23898,6 +23908,11 @@
     "titulo": "Funciones",
     "texto": "106 gramos. Pies de PTFE de baja fricción. Pies de PTFE. 13 controles programables."
    }
+  ],
+  "caja": [
+   "Receptor Lightspeed USB-A",
+   "Adaptador a USB-C",
+   "Cable de carga"
   ]
  },
  "p19053": {
@@ -29850,6 +29865,12 @@
     "titulo": "Funciones",
     "texto": "Más: Micrófono mono."
    }
+  ],
+  "caja": [
+   "Clip",
+   "Montaje para trípode",
+   "Tapa de privacidad",
+   "Estuche"
   ]
  },
  "p62027": {
@@ -29962,6 +29983,10 @@
     "texto": "Micrófono integrado: Estéreo.",
     "foto": 4
    }
+  ],
+  "caja": [
+   "Trípode",
+   "Clip de montaje"
   ]
  },
  "p62051": {
@@ -30060,6 +30085,9 @@
     "titulo": "Sonido",
     "texto": "Audio: Micrófono dual omnidireccional con cancelación de ruido."
    }
+  ],
+  "caja": [
+   "Trípode"
   ]
  },
  "p45457": {
@@ -30339,6 +30367,14 @@
     "texto": "Material: metal completo.",
     "foto": 3
    }
+  ],
+  "caja": [
+   "Trípode",
+   "Soporte antivibración",
+   "Filtro anti-pop",
+   "Cable USB-A a USB-B",
+   "Manual",
+   "Sticker"
   ]
  },
  "p59015": {
@@ -31326,6 +31362,10 @@
     "texto": "Compatibilidad: PC, PS3, PS4, Xbox One, Xbox Series XS, Nintendo Switch, Android, iOS, Apple TV.",
     "foto": 4
    }
+  ],
+  "caja": [
+   "Palanca",
+   "Pedales"
   ]
  },
  "p45609": {
@@ -33454,10 +33494,10 @@
    ]
   ],
   "caja": [
-   "1 × Xiaomi Buds 6.",
-   "1 × Estuche de carga.",
-   "1 × Cable de carga USB Type-C.",
-   "1 × Manual del usuario."
+   "1 × Xiaomi Buds 6",
+   "1 × Estuche de carga",
+   "1 × Cable de carga USB Type-C",
+   "1 × Manual del usuario"
   ],
   "distintas": [
    0,
@@ -33649,10 +33689,10 @@
    ]
   ],
   "caja": [
-   "1 × Xiaomi Buds 6.",
-   "1 × Estuche de carga.",
-   "1 × Cable de carga USB Type-C.",
-   "1 × Manual del usuario."
+   "1 × Xiaomi Buds 6",
+   "1 × Estuche de carga",
+   "1 × Cable de carga USB Type-C",
+   "1 × Manual del usuario"
   ],
   "distintas": [
    0,
@@ -33844,10 +33884,10 @@
    ]
   ],
   "caja": [
-   "1 × Xiaomi Buds 6.",
-   "1 × Estuche de carga.",
-   "1 × Cable de carga USB Type-C.",
-   "1 × Manual del usuario."
+   "1 × Xiaomi Buds 6",
+   "1 × Estuche de carga",
+   "1 × Cable de carga USB Type-C",
+   "1 × Manual del usuario"
   ],
   "distintas": [
    0,
@@ -34040,10 +34080,10 @@
    ]
   ],
   "caja": [
-   "1 × Xiaomi Buds 6.",
-   "1 × Estuche de carga.",
-   "1 × Cable de carga USB Type-C.",
-   "1 × Manual del usuario."
+   "1 × Xiaomi Buds 6",
+   "1 × Estuche de carga",
+   "1 × Cable de carga USB Type-C",
+   "1 × Manual del usuario"
   ],
   "distintas": [
    0,
@@ -43692,6 +43732,10 @@
     "texto": "Materiales: Acero y plástico.",
     "foto": 4
    }
+  ],
+  "caja": [
+   "Ventiladores",
+   "Filtro de polvo"
   ]
  },
  "p16615": {
@@ -44153,6 +44197,10 @@
     "titulo": "Conectividad",
     "texto": "Puertos frontales: USB 3.0, USB-C 3.2 Gen 2, audio combinado."
    }
+  ],
+  "caja": [
+   "3 ventiladores ARGB",
+   "Filtro de polvo"
   ]
  },
  "p16547": {
@@ -56986,6 +57034,10 @@
     "titulo": "Diseño y medidas",
     "texto": "Alto: 43 mm. Profundidad: 46 mm. Longitud de cable: 85 mm. Peso del producto: 115 g."
    }
+  ],
+  "caja": [
+   "Cable USB-C de 2 m (C2C)",
+   "Convertidor USB-C a USB-A"
   ]
  },
  "p62004": {
@@ -57226,6 +57278,11 @@
     "texto": "Altura: 31,5 mm. Ancho: 110 mm. Profundidad: 31,5 mm. Altura: 51,5 mm.",
     "foto": 4
    }
+  ],
+  "caja": [
+   "Clip",
+   "Montaje para trípode",
+   "Tapa de privacidad"
   ]
  },
  "p62017": {
@@ -57578,11 +57635,11 @@
    ]
   ],
   "caja": [
-   "Palanca de cambios Logitech G RS H-Shifter.",
-   "Mordaza de sujeción para mesa.",
-   "Pernos.",
-   "Llave hexagonal.",
-   "Documentación del usuario."
+   "Palanca de cambios Logitech G RS H-Shifter",
+   "Mordaza de sujeción para mesa",
+   "Pernos",
+   "Llave hexagonal",
+   "Documentación del usuario"
   ],
   "distintas": [
    0,
@@ -57849,14 +57906,14 @@
    ]
   ],
   "caja": [
-   "Base del volante.",
-   "Wheel Hub.",
-   "Round Steering Wheel.",
-   "Fuente de alimentación.",
-   "Cable USB.",
-   "Abrazadera para mesa y base.",
-   "Herramientas y accesorios de montaje.",
-   "Documentación del usuario."
+   "Base del volante",
+   "Hub del volante",
+   "Volante redondo",
+   "Fuente de alimentación",
+   "Cable USB",
+   "Abrazadera para mesa y base",
+   "Herramientas y accesorios de montaje",
+   "Documentación del usuario"
   ],
   "distintas": [
    0,
@@ -59989,9 +60046,7 @@
   ],
   "caja": [
    "MacBook Neo",
-   "Adaptador de corriente USB-C de 20 W (1.5 m)",
-   "Certificada por ENERGY STAR®",
-   "Empaque fabricado con un 100% de fibra"
+   "Adaptador de corriente USB-C de 20 W (1.5 m)"
   ],
   "cifras": [
    [
@@ -63789,7 +63844,13 @@
    ]
   ],
   "caja": [
-   "Teléfono móvil | Adaptador | Cable USB tipo C | Herramienta para expulsar SIM | Funda protectora | Guía de inicio rápido y tarjeta de garantía | Información de seguridad"
+   "Teléfono móvil",
+   "Adaptador",
+   "Cable USB tipo C",
+   "Herramienta para expulsar SIM",
+   "Funda protectora",
+   "Guía de inicio rápido y tarjeta de garantía",
+   "Información de seguridad"
   ],
   "cifras": [
    [
@@ -64077,7 +64138,13 @@
    ]
   ],
   "caja": [
-   "Celular | Cargador | Cable USB tipo C | Extractor de SIM | Funda protectora | Información de seguridad | Guía de inicio rápido y tarjeta de garantía"
+   "Celular",
+   "Cargador",
+   "Cable USB tipo C",
+   "Extractor de SIM",
+   "Funda protectora",
+   "Información de seguridad",
+   "Guía de inicio rápido y tarjeta de garantía"
   ],
   "cifras": [
    [
@@ -64655,7 +64722,12 @@
    ]
   ],
   "caja": [
-   "Smartphone | Cable USB Type-C | Herramienta para expulsar SIM | Funda protectora | Cargador | Guía de inicio rápido y tarjeta de garantía"
+   "Smartphone",
+   "Cable USB Type-C",
+   "Herramienta para expulsar SIM",
+   "Funda protectora",
+   "Cargador",
+   "Guía de inicio rápido y tarjeta de garantía"
   ],
   "cifras": [
    [
@@ -80927,6 +80999,9 @@
     "texto": "Puertos: USB-C y USB-A.",
     "foto": 3
    }
+  ],
+  "caja": [
+   "Cable"
   ]
  },
  "adata65": {
@@ -100165,7 +100240,13 @@
    ]
   ],
   "caja": [
-   "Teléfono móvil | Adaptador | Cable USB Type-C | Herramienta de expulsión SIM | Funda protectora | Guía de inicio rápido y tarjeta de garantía | Información de seguridad"
+   "Teléfono móvil",
+   "Adaptador",
+   "Cable USB Type-C",
+   "Herramienta de expulsión SIM",
+   "Funda protectora",
+   "Guía de inicio rápido y tarjeta de garantía",
+   "Información de seguridad"
   ],
   "cifras": [
    [
@@ -108952,6 +109033,9 @@
     "texto": "Conexión: Alámbrica.",
     "foto": 5
    }
+  ],
+  "caja": [
+   "Base"
   ]
  },
  "p45650b": {
@@ -112618,6 +112702,10 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Cable de carga USB-C",
+   "Manual"
   ]
  },
  "rw6active": {
@@ -118526,6 +118614,10 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Dongle USB inalámbrico de 2,4 GHz",
+   "Cable USB-C a USB-A de 2 metros"
   ]
  },
  "p45515": {
@@ -122335,10 +122427,6 @@
    ]
   ],
   "caja": [
-   "ASUS GPU Tweak III",
-   "MuseTree",
-   "GeForce Game Ready",
-   "Controlador Studio",
    "1 x Manual de configuración rápida"
   ]
  },
@@ -122525,6 +122613,10 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "1 x Manual de configuración rápida",
+   "1 x Tarjeta de agradecimiento"
   ]
  },
  "p15340": {
@@ -122923,6 +123015,9 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Cable USB-C a USB-A"
   ]
  },
  "ipadair13": {
@@ -123152,6 +123247,12 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "1 control inalámbrico DualSense",
+   "Cable HDMI",
+   "Cable USB",
+   "Cable de alimentación"
   ]
  },
  "jblpbee2": {
@@ -123463,6 +123564,9 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Adaptador USB"
   ]
  },
  "p52410": {
@@ -123501,6 +123605,9 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Morral"
   ]
  },
  "p34339": {
@@ -124122,6 +124229,12 @@
     "texto": "Sube 130 mm, se inclina, gira y pivota a vertical.",
     "foto": 4
    }
+  ],
+  "caja": [
+   "Cable de poder",
+   "Cable DisplayPort",
+   "Guía rápida",
+   "Tarjeta de garantía"
   ]
  },
  "p15463": {
@@ -124318,6 +124431,14 @@
     "titulo": "Base ajustable",
     "texto": "Sube 130 mm, se inclina, gira y pivota; trae parlantes de 5 W."
    }
+  ],
+  "caja": [
+   "Cable de poder",
+   "Cable HDMI 2.1",
+   "Cable DisplayPort",
+   "Cable USB",
+   "Guía rápida",
+   "Tarjeta de garantía e informe de calibración de color"
   ]
  },
  "p15443": {
@@ -124519,6 +124640,10 @@
     "W",
     "Fuente recomendada"
    ]
+  ],
+  "caja": [
+   "Guía rápida",
+   "Adaptador de 12V-2x6 a 2 conectores PCIe de 8 pines"
   ]
  },
  "p31361": {
@@ -124749,7 +124874,11 @@
     ]
    ]
   ],
-  "resumen": "PC armado con AMD Ryzen 7 8700F, tarjeta de video RTX 3050 de 6 GB y monitor ASUS de 24\" a 146 Hz. Trae teclado y mouse."
+  "resumen": "PC armado con AMD Ryzen 7 8700F, tarjeta de video RTX 3050 de 6 GB y monitor ASUS de 24\" a 146 Hz. Trae teclado y mouse.",
+  "caja": [
+   "Teclado",
+   "Mouse 801 RGB"
+  ]
  },
  "p5382": {
   "resumen": "Memoria RAM Kingston Fury Beast de 16 GB DDR4 a 3200 MHz con latencia CL18 y 1,35 V, para PC de escritorio.",
@@ -126458,6 +126587,10 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Cable USB 3.0",
+   "Manual"
   ]
  },
  "p9025": {
@@ -126538,6 +126671,10 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Cable USB 3.0",
+   "Manual"
   ]
  },
  "p16328": {
@@ -126962,6 +127099,10 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Control inalámbrico Xbox",
+   "Cable HDMI"
   ]
  },
  "sa18": {
@@ -127414,6 +127555,10 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Cable de carga USB-C",
+   "Manual"
   ]
  },
  "p52412": {
@@ -127564,6 +127709,9 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Pasta térmica"
   ]
  },
  "p47045": {
@@ -127586,6 +127734,11 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Aplicador",
+   "Plantillas",
+   "Paños de limpieza"
   ]
  },
  "p15466": {
@@ -127763,6 +127916,9 @@
     "W",
     "Fuente recomendada"
    ]
+  ],
+  "caja": [
+   "Guía rápida"
   ]
  },
  "p31365": {
@@ -127849,6 +128005,10 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Reposamuñecas magnético",
+   "Cable USB-C"
   ]
  },
  "p20286": {
@@ -127957,6 +128117,11 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Extractor de teclas y de switches",
+   "5 switches de repuesto",
+   "Cable"
   ]
  },
  "p61215": {
@@ -128402,6 +128567,11 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "10 hojas",
+   "Cartucho",
+   "Cable USB-C"
   ]
  },
  "p15468": {
@@ -128589,6 +128759,12 @@
     "texto": "Sube 130 mm, gira ±160° y pivota ±90°.",
     "foto": 4
    }
+  ],
+  "caja": [
+   "Cable de poder",
+   "Cable DisplayPort",
+   "Guía rápida",
+   "Tarjeta de garantía"
   ]
  },
  "p34335": {
@@ -128979,6 +129155,9 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Brazo articulado"
   ]
  },
  "p45657": {
@@ -128993,6 +129172,10 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Estructura",
+   "Asiento"
   ]
  },
  "switch2z": {
@@ -129490,6 +129673,11 @@
     "",
     "Resistentes a salpicaduras"
    ]
+  ],
+  "caja": [
+   "Almohadillas",
+   "Estuche de carga",
+   "Manual"
   ]
  },
  "misspk": {
@@ -131390,6 +131578,13 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Cable USB-C",
+   "Receptor USB 2.4 GHz",
+   "Extractor de switches y teclas",
+   "4 switches de repuesto",
+   "Manual"
   ]
  },
  "p19250": {
