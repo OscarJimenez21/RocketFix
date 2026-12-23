@@ -829,7 +829,7 @@
   ]
  },
  "p52395": {
-  "resumen": "Portátil Lenovo IdeaPad Slim 3 en color azul con AMD Ryzen 5 7520U, 16 GB DDR5, SSD NVMe de 512 GB y pantalla de 15,6\".",
+  "resumen": "Portátil Lenovo IdeaPad Slim 3 en color azul con AMD Ryzen 5 7520U, 16 GB LPDDR5, SSD NVMe de 512 GB y pantalla Full HD de 15,6\".",
   "ficha": [
    [
     "Procesador",
@@ -858,27 +858,104 @@
   ],
   "secciones": [
    [
-    "Características",
+    "Procesador y memoria",
     [
      [
       "Procesador",
-      "AMD Ryz 5 7520U"
-     ],
-     [
-      "Memoria RAM",
-      "16 GB DDR5"
-     ],
-     [
-      "Unidad de estado sólido",
-      "M.2 NVMe 512 GB"
-     ],
-     [
-      "Pantalla",
-      "15,6″"
+      "AMD Ryzen 5 7520U (4 núcleos / 8 hilos, 2,8 / 4,3 GHz, 2 MB L2 / 4 MB L3)"
      ],
      [
       "Gráfica",
-      "AMD Graphics"
+      "AMD Radeon 610M integrada"
+     ],
+     [
+      "Memoria RAM",
+      "16 GB LPDDR5-5500, soldada (no se puede ampliar)"
+     ],
+     [
+      "Almacenamiento",
+      "SSD de 512 GB M.2 2242 NVMe"
+     ],
+     [
+      "Ranura de almacenamiento",
+      "Una ranura M.2 (hasta 1 TB)"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Pantalla",
+      "15,6\" Full HD (1920 × 1080), antirreflejo, formato 16:9"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "6 filas con teclado numérico"
+     ],
+     [
+      "Touchpad",
+      "69 × 104 mm, Precision TouchPad"
+     ],
+     [
+      "Parlantes",
+      "Estéreo 1,5 W × 2 hacia el usuario, con Dolby Audio"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ],
+     [
+      "Cámara",
+      "Con tapa de privacidad"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Batería",
+      "47 Wh con Rapid Charge Boost (2 h de uso con 15 min de carga)"
+     ],
+     [
+      "Autonomía",
+      "Hasta 14 h reproduciendo video 1080p"
+     ],
+     [
+      "Cargador",
+      "65 W, punta redonda"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4, 1 × jack de 3,5 mm, lector de tarjetas SD"
+     ],
+     [
+      "Ethernet",
+      "No tiene puerto de red"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "359,3 × 235 × 17,9 mm"
+     ],
+     [
+      "Peso",
+      "Desde 1,62 kg"
      ],
      [
       "Color",
@@ -896,23 +973,23 @@
   ],
   "destacados": [
    {
-    "titulo": "AMD Ryz 5 7520U",
-    "texto": "Procesador: AMD Ryz 5 7520U. Gráfica: AMD Graphics.",
+    "titulo": "AMD Ryzen 5 7520U",
+    "texto": "4 núcleos y 8 hilos hasta 4,3 GHz con gráfica AMD Radeon 610M, para estudio, oficina y entretenimiento.",
     "foto": 1
    },
    {
-    "titulo": "Pantalla de 15,6\"",
-    "texto": "Pantalla: 15,6″.",
+    "titulo": "Pantalla Full HD de 15,6\"",
+    "texto": "Resolución 1920 × 1080 antirreflejo, con teclado numérico completo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5.",
+    "titulo": "Carga rápida",
+    "texto": "Batería de 47 Wh: hasta 14 h de video y 2 h de uso con 15 minutos de carga.",
     "foto": 3
    },
    {
-    "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: M.2 NVMe 512 GB.",
+    "titulo": "Liviano y delgado",
+    "texto": "17,9 mm de grosor y desde 1,62 kg, con cámara con tapa de privacidad y Dolby Audio.",
     "foto": 5
    }
   ],
@@ -920,7 +997,7 @@
    [
     "16",
     "GB",
-    "De RAM DDR5"
+    "De RAM LPDDR5"
    ],
    [
     "512",
@@ -930,7 +1007,12 @@
    [
     "15,6",
     "\"",
-    "De pantalla"
+    "De pantalla Full HD"
+   ],
+   [
+    "47",
+    "Wh",
+    "De batería"
    ]
   ]
  },
@@ -97474,7 +97556,7 @@
   ]
  },
  "p52388": {
-  "resumen": "Portátil Lenovo IdeaPad Slim 3 15IRH10 con procesador Intel Core i5 13420H, 16 GB DDR5 de RAM, SSD de 512 GB y pantalla de 15,3\" WUXGA. Color Gris.",
+  "resumen": "Portátil Lenovo IdeaPad Slim 3 15IRH10 con Intel Core i5-13420H, 16 GB DDR5 de RAM, SSD de 512 GB y pantalla táctil de 15,3\" WUXGA. Color Gris.",
   "ficha": [
    [
     "Procesador",
@@ -97523,27 +97605,108 @@
   ],
   "secciones": [
    [
-    "Características",
+    "Procesador y memoria",
     [
      [
       "Procesador",
-      "Intel Core i5 13420H"
-     ],
-     [
-      "Memoria RAM",
-      "16 GB DDR5"
-     ],
-     [
-      "Unidad de estado sólido",
-      "M.2 NVMe 512 GB"
-     ],
-     [
-      "Pantalla",
-      "15,3″ WUXGA Antirreflejo Touch"
+      "Intel Core i5-13420H (8 núcleos: 4 P + 4 E, 12 hilos, hasta 4,6 GHz, 12 MB de caché)"
      ],
      [
       "Gráfica",
-      "Intel Graphics"
+      "Intel UHD Graphics integrada"
+     ],
+     [
+      "Memoria RAM",
+      "16 GB DDR5 (funciona a 4800 MHz)"
+     ],
+     [
+      "Almacenamiento",
+      "SSD de 512 GB M.2 2242 PCIe 4.0 NVMe"
+     ],
+     [
+      "Ranuras de almacenamiento",
+      "Dos ranuras M.2 2242 PCIe 4.0 x4 (una libre para ampliar)"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Pantalla",
+      "15,3\" WUXGA (1920 × 1200) IPS táctil, 60 Hz, formato 16:10"
+     ],
+     [
+      "Brillo",
+      "300 nits, antirreflejo"
+     ],
+     [
+      "Táctil",
+      "Multitáctil de 10 puntos"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "6 filas con teclado numérico, recorrido de 1,3 mm y tecla Copilot"
+     ],
+     [
+      "Touchpad",
+      "75 × 120 mm, Precision TouchPad"
+     ],
+     [
+      "Parlantes",
+      "Estéreo 2 W × 2, con Dolby Audio"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ],
+     [
+      "Cámara",
+      "Con tapa de privacidad"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Rapid Charge Boost",
+      "2 h de uso con 15 min de carga"
+     ],
+     [
+      "Cargador",
+      "65 W, punta redonda"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4, 1 × jack de 3,5 mm, lector de tarjetas SD"
+     ],
+     [
+      "Ethernet",
+      "No tiene puerto de red"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "343,4 × 239,5 × 16,9-18,9 mm"
+     ],
+     [
+      "Peso",
+      "Desde 1,59 kg"
      ],
      [
       "Color",
@@ -97561,23 +97724,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Intel Core i5 13420H",
-    "texto": "Procesador: Intel Core i5 13420H. Gráfica: Intel Graphics.",
+    "titulo": "Intel Core i5-13420H",
+    "texto": "8 núcleos (4 de rendimiento y 4 de eficiencia) y 12 hilos hasta 4,6 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Pantalla de 15,3\"",
-    "texto": "Pantalla: 15,3″ WUXGA Antirreflejo Touch.",
+    "titulo": "Pantalla táctil de 15,3\"",
+    "texto": "WUXGA (1920 × 1200) IPS en formato 16:10, 300 nits y antirreflejo, multitáctil de 10 puntos.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5.",
+    "titulo": "Espacio para crecer",
+    "texto": "Trae una segunda ranura M.2 PCIe 4.0 libre para agregar otro SSD.",
     "foto": 3
    },
    {
-    "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: M.2 NVMe 512 GB.",
+    "titulo": "Liviano",
+    "texto": "Desde 1,59 kg y menos de 19 mm de grosor, con tecla Copilot, Dolby Audio y lector de tarjetas SD.",
     "foto": 4
    }
   ],
@@ -133296,35 +133459,153 @@
   ],
   "secciones": [
    [
-    "Características",
+    "Procesador y memoria",
     [
      [
       "Procesador",
-      "Intel Core Ultra 7 255HX"
+      "Intel Core Ultra 7 255HX (20 núcleos: 8 P + 12 E, hasta 5,2 GHz, 30 MB de caché)"
+     ],
+     [
+      "NPU",
+      "Intel AI Boost, hasta 13 TOPS"
+     ],
+     [
+      "Tarjeta gráfica",
+      "NVIDIA GeForce RTX 5060 de 8 GB GDDR7, Boost 2497 MHz, TGP 115 W, DLSS 4"
      ],
      [
       "Memoria RAM",
       "32 GB DDR5"
      ],
      [
-      "Unidad de estado sólido",
-      "1 TB"
+      "Ranuras de memoria",
+      "Dos ranuras DDR5 SODIMM, doble canal"
      ],
+     [
+      "Almacenamiento",
+      "SSD de 1 TB M.2 PCIe 4.0 x4 NVMe"
+     ],
+     [
+      "Ranuras de almacenamiento",
+      "Dos ranuras M.2 PCIe 4.0 x4"
+     ],
+     [
+      "Chipset",
+      "Intel HM870"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
      [
       "Pantalla",
-      "15,1\" WQXGA OLED"
+      "15,1\" WQXGA (2560 × 1600) OLED, 165 Hz, brillante"
      ],
      [
-      "Tarjeta gráfica",
-      "NVIDIA GeForce RTX 5060 8 GB"
+      "Brillo",
+      "500 nits (hasta 1000 nits en HDR)"
      ],
+     [
+      "Color",
+      "100% DCI-P3, contraste 1.000.000:1, calibrada de fábrica con X-Rite"
+     ],
+     [
+      "Certificaciones",
+      "DisplayHDR True Black 600, Dolby Vision, TÜV Low Blue Light y Flicker Free"
+     ],
+     [
+      "Monitores externos",
+      "Hasta 3 por HDMI y USB-C (4 pantallas en total)"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "6 filas con teclado numérico, recorrido de 1,6 mm y tecla Copilot"
+     ],
+     [
+      "Touchpad",
+      "75 × 120 mm, Precision TouchPad"
+     ],
+     [
+      "Parlantes",
+      "Estéreo 2 W × 2, audio by HARMAN, con Nahimic Audio"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ],
+     [
+      "Cámara",
+      "Con obturador electrónico de privacidad"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Batería",
+      "80 Wh con Super Rapid Charge (0 a 70% en 30 min)"
+     ],
+     [
+      "Autonomía",
+      "Hasta 10,8 h reproduciendo video 1080p"
+     ],
+     [
+      "Cargador",
+      "245 W"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Ethernet",
+      "Gigabit (RJ-45), con Wake-on-LAN"
+     ],
+     [
+      "Puertos",
+      "3 × USB-A 5 Gbps (uno siempre encendido), 1 × USB-C 10 Gbps (carga 95-100 W y DisplayPort 2.1), 1 × Thunderbolt 4 (USB4 40 Gbps, DisplayPort 2.1), 1 × HDMI 2.1 (8K a 60 Hz), 1 × jack de 3,5 mm, 1 × RJ-45"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
      [
       "Sistema operativo",
       "Windows 11"
      ],
      [
+      "Seguridad",
+      "TPM 2.0 por firmware"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "344,9 × 255,35 × 19,95-21,54 mm"
+     ],
+     [
+      "Peso",
+      "Desde 1,9 kg"
+     ],
+     [
+      "Material",
+      "Tapa de aluminio anodizado, base de PC-ABS"
+     ],
+     [
       "Color",
-      "Black"
+      "Eclipse Black"
      ]
     ]
    ]
@@ -133350,6 +133631,27 @@
     "\"",
     "De pantalla WQXGA"
    ]
+  ],
+  "destacados": [
+   {
+    "titulo": "OLED de 165 Hz",
+    "texto": "Pantalla de 15,1\" WQXGA (2560 × 1600) con 100% DCI-P3, hasta 1000 nits en HDR, DisplayHDR True Black 600 y Dolby Vision, calibrada de fábrica con X-Rite.",
+    "foto": 2
+   },
+   {
+    "titulo": "RTX 5060 a 115 W",
+    "texto": "Intel Core Ultra 7 255HX de 20 núcleos con NVIDIA GeForce RTX 5060 de 8 GB GDDR7, TGP de 115 W y DLSS 4.",
+    "foto": 1
+   },
+   {
+    "titulo": "Fácil de ampliar",
+    "texto": "Dos ranuras DDR5 SODIMM y dos ranuras M.2 para agregar memoria o un segundo SSD."
+   },
+   {
+    "titulo": "Puertos para todo",
+    "texto": "Thunderbolt 4 y USB-C con carga de hasta 100 W, HDMI 2.1 hasta 8K, red Gigabit y tres USB-A. Maneja hasta 3 monitores externos.",
+    "foto": 3
+   }
   ]
  },
  "lnloq15ahp11": {
@@ -134476,31 +134778,128 @@
   ],
   "secciones": [
    [
-    "Características",
+    "Procesador y memoria",
     [
      [
       "Procesador",
-      "AMD Ryzen 7 260"
+      "AMD Ryzen 7 260 (8 núcleos / 16 hilos, 3,8 / 5,1 GHz, 8 MB L2 / 16 MB L3)"
+     ],
+     [
+      "NPU",
+      "AMD Ryzen AI, hasta 16 TOPS"
+     ],
+     [
+      "Tarjeta gráfica",
+      "NVIDIA GeForce RTX 5060 de 8 GB GDDR7, Boost 2497 MHz, TGP 115 W, DLSS 4"
      ],
      [
       "Memoria RAM",
       "16 GB DDR5"
      ],
      [
-      "Unidad de estado sólido",
-      "1 TB"
+      "Ranuras de memoria",
+      "Dos ranuras DDR5 SODIMM, doble canal (hasta 32 GB)"
      ],
+     [
+      "Almacenamiento",
+      "SSD de 1 TB M.2 PCIe 4.0 x4 NVMe"
+     ],
+     [
+      "Ranuras de almacenamiento",
+      "Dos ranuras M.2 (una PCIe 4.0 x4 y una PCIe 4.0 x2, libre para ampliar)"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
      [
       "Pantalla",
-      "15,1\" WQXGA OLED"
+      "15,1\" WQXGA (2560 × 1600) OLED, 165 Hz, 1 ms, brillante"
      ],
      [
-      "Tarjeta gráfica",
-      "NVIDIA GeForce RTX 5060 8 GB"
+      "Brillo",
+      "500 nits (hasta 1000 nits en HDR)"
      ],
      [
       "Color",
-      "Black"
+      "100% DCI-P3, contraste 1.000.000:1, calibrada de fábrica con X-Rite"
+     ],
+     [
+      "Certificaciones",
+      "DisplayHDR True Black 600, Dolby Vision, TÜV Low Blue Light y Flicker Free"
+     ],
+     [
+      "Monitores externos",
+      "Hasta 3 por HDMI y USB-C (4 pantallas en total)"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "6 filas con teclado numérico, recorrido de 1,6 mm y tecla Copilot"
+     ],
+     [
+      "Touchpad",
+      "75 × 120 mm, Precision TouchPad"
+     ],
+     [
+      "Parlantes",
+      "Estéreo 2 W × 2, audio by HARMAN, con Nahimic Audio"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ],
+     [
+      "Cámara",
+      "Con obturador electrónico de privacidad"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Ethernet",
+      "Gigabit (RJ-45)"
+     ],
+     [
+      "Puertos",
+      "3 × USB-A 5 Gbps (uno siempre encendido), 1 × USB-C 10 Gbps (carga 95-100 W y DisplayPort 2.1), 1 × USB-C USB4 40 Gbps (DisplayPort 1.4), 1 × HDMI 2.1 (8K a 60 Hz), 1 × jack de 3,5 mm, 1 × RJ-45"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Seguridad",
+      "TPM 2.0 por firmware"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "344,9 × 255,35 × 19,95-21,54 mm"
+     ],
+     [
+      "Peso",
+      "Desde 1,9 kg"
+     ],
+     [
+      "Material",
+      "Tapa de aluminio anodizado, base de PC-ABS"
+     ],
+     [
+      "Color",
+      "Eclipse Black"
      ]
     ]
    ]
@@ -134526,6 +134925,27 @@
     "\"",
     "De pantalla WQXGA"
    ]
+  ],
+  "destacados": [
+   {
+    "titulo": "OLED de 165 Hz",
+    "texto": "Pantalla de 15,1\" WQXGA (2560 × 1600) con 100% DCI-P3, hasta 1000 nits en HDR, DisplayHDR True Black 600 y Dolby Vision, calibrada de fábrica con X-Rite.",
+    "foto": 2
+   },
+   {
+    "titulo": "RTX 5060 a 115 W",
+    "texto": "AMD Ryzen 7 260 de 8 núcleos con NVIDIA GeForce RTX 5060 de 8 GB GDDR7, TGP de 115 W y DLSS 4.",
+    "foto": 1
+   },
+   {
+    "titulo": "Fácil de ampliar",
+    "texto": "Dos ranuras DDR5 SODIMM y dos ranuras M.2 para agregar memoria o un segundo SSD."
+   },
+   {
+    "titulo": "Puertos para todo",
+    "texto": "USB4 de 40 Gbps y USB-C con carga de hasta 100 W, HDMI 2.1 hasta 8K, red Gigabit y tres USB-A. Maneja hasta 3 monitores externos.",
+    "foto": 3
+   }
   ]
  },
  "lgmk220": {
