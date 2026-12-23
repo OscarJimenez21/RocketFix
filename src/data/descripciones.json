@@ -32147,40 +32147,58 @@
     "Volante",
     [
      [
-      "Altura",
-      "270 mm."
+      "Giro",
+      "900° de tope a tope"
      ],
      [
-      "Anchura",
-      "260 mm."
+      "Force feedback",
+      "Doble motor, con engranajes helicoidales"
      ],
      [
-      "Profundidad",
-      "278 mm."
+      "Materiales",
+      "Aro forrado en cuero cosido a mano, palancas de cambio en acero"
      ],
      [
-      "Peso sin cables",
-      "2,25 kg."
+      "Medidas",
+      "27 × 26 × 27,8 cm"
      ],
      [
-      "Altura",
-      "167 mm."
+      "Peso",
+      "2,25 kg sin cables"
+     ]
+    ]
+   ],
+   [
+    "Pedales",
+    [
+     [
+      "Pedales",
+      "3: acelerador, freno y embrague"
      ],
      [
-      "Anchura",
-      "428,5 mm."
+      "Medidas",
+      "16,7 × 42,85 × 31,1 cm"
      ],
      [
-      "Profundidad",
-      "311 mm."
+      "Peso",
+      "3,1 kg sin cables"
+     ]
+    ]
+   ],
+   [
+    "Compatibilidad",
+    [
+     [
+      "Consolas",
+      "Xbox Series X|S y Xbox One"
      ],
      [
-      "Peso sin cables",
-      "3,1 kg."
+      "Computador",
+      "Windows"
      ],
      [
-      "Volante",
-      "Xbox OneTM.\nWindows 10, 8.1, Windows 8 o Windows 7, macOS 10.10+."
+      "Conexión",
+      "USB, con cable"
      ]
     ]
    ]
@@ -84095,18 +84113,6 @@
     "Tamaño y peso",
     [
      [
-      "Alto",
-      "2,16 cm"
-     ],
-     [
-      "Ancho",
-      "5,71 cm"
-     ],
-     [
-      "Grosor",
-      "11,35 cm"
-     ],
-     [
       "Peso",
       "99 g"
      ]
@@ -84145,6 +84151,23 @@
      [
       "Funciona con",
       "iPad Pro de 13 pulgadas (M5) · iPad Pro de 13 pulgadas (M4) · iPad Pro de 12,9 pulgadas (6.ª generación) · iPad Pro de 12,9 pulgadas (5.ª generación) · iPad Pro de 12,9 pulgadas (4.ª generación) · iPad Pro de 12,9 pulgadas (3.ª generación) · iPad Pro de 12,9 pulgadas (2.ª generación) · iPad Pro de 12,9 pulgadas (1.ª generación) · iPad Pro de 11 pulgadas (M5) · iPad Pro de 11 pulgadas (M4) · iPad Pro de 11 pulgadas (4.ª generación) · iPad Pro de 11 pulgadas (3.ª generación) · iPad Pro de 11 pulgadas (2.ª generación) · iPad Pro de 11 pulgadas (1.ª generación) · y 66 modelos más"
+     ]
+    ]
+   ],
+   [
+    "Medidas",
+    [
+     [
+      "Alto",
+      "2,16 cm"
+     ],
+     [
+      "Ancho",
+      "5,71 cm"
+     ],
+     [
+      "Largo",
+      "11,35 cm"
      ]
     ]
    ]
@@ -130141,6 +130164,35 @@
       "Sí"
      ]
     ]
+   ],
+   [
+    "M?s datos",
+    [
+     [
+      "Respuesta h?ptica",
+      "S?"
+     ],
+     [
+      "Gatillos adaptativos",
+      "S?"
+     ],
+     [
+      "Micr?fono",
+      "Integrado"
+     ],
+     [
+      "Bot?n Crear",
+      "S?"
+     ],
+     [
+      "Conector de aud?fonos",
+      "3,5 mm"
+     ],
+     [
+      "Carga",
+      "USB-C"
+     ]
+    ]
    ]
   ]
  },
@@ -130191,6 +130243,31 @@
      [
       "Barra de luz",
       "Sí"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Respuesta háptica",
+      "Sí"
+     ],
+     [
+      "Gatillos adaptativos",
+      "Sí"
+     ],
+     [
+      "Micrófono",
+      "Integrado"
+     ],
+     [
+      "Botón Crear",
+      "Sí"
+     ],
+     [
+      "Carga",
+      "USB-C"
      ]
     ]
    ]
