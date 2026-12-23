@@ -54,8 +54,15 @@ export function CifrasProducto({ cifras, nombre }: { cifras: [string, string, st
     lo esencial del producto junto al nombre, en la primera pantalla, como «Mira lo más destacado» de Apple o los datos
     cortos de Éxito. Usa las cifras; si el producto no tiene, los primeros datos de su ficha */
 export function EsencialProducto({ cifras, filas, total }: { cifras: [string, string, string][]; filas: [string, string][]; total: number }) {
+  // 22/12/2026: sin cifras, se prefieren datos cortos que se lean de un vistazo (no textos largos ni de varias líneas,
+  // ni un «Sí» suelto, ni la referencia del modelo); si no alcanzan, se usan las filas como vienen
+  const cortas = filas.filter(([k, v]) => {
+    const s = String(v).trim();
+    return s.length <= 32 && !s.includes("\n") && !/^(s[ií]|no)$/i.test(s) && !/^(referencia|modelo|modelo alfanum[eé]rico)$/i.test(String(k).trim());
+  });
+  const fuente = cortas.length >= 2 ? cortas : filas;
   const datos = cifras.length ? cifras.slice(0, 4).map(([v, u, t]) => ({ grande: `${v} ${u}`.trim(), chico: t }))
-    : filas.slice(0, 4).map(([k, v]) => ({ grande: v, chico: k }));
+    : fuente.slice(0, 4).map(([k, v]) => ({ grande: v, chico: k }));
   if (datos.length < 2) return null;
   return (
     <div className="mt-4">
