@@ -134042,6 +134042,48 @@
       "PC de escritorio"
      ]
     ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Configuración",
+      "Kit de 2 módulos (2 × 32 GB)"
+     ],
+     [
+      "Velocidad base",
+      "4800 MT/s, CL40, 1,1 V"
+     ],
+     [
+      "Perfiles",
+      "Intel XMP 3.0 y AMD EXPO"
+     ],
+     [
+      "PMIC",
+      "Desbloqueado"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Color",
+      "Gris (gunmetal)"
+     ],
+     [
+      "Disipador",
+      "Metálico"
+     ],
+     [
+      "Medidas por módulo",
+      "0,7 × 13,7 × 4,3 cm"
+     ],
+     [
+      "Peso por módulo",
+      "52 g"
+     ]
+    ]
    ]
   ],
   "cifras": [
@@ -137591,7 +137633,47 @@
   ]
  },
  "p5357": {
-  "resumen": "Memoria RAM Patriot Viper Steel de 8 GB DDR4 a 3200 MHz para PC de escritorio."
+  "resumen": "Memoria RAM Patriot Viper Steel de 8 GB DDR4 a 3200 MHz para PC de escritorio.",
+  "secciones": [
+   [
+    "Memoria",
+    [
+     [
+      "Tipo",
+      "DDR4 para computador de escritorio (UDIMM)"
+     ],
+     [
+      "Capacidad",
+      "8 GB (1 módulo)"
+     ],
+     [
+      "Velocidad",
+      "3200 MT/s"
+     ],
+     [
+      "Perfil de overclock",
+      "Intel XMP 2.0"
+     ],
+     [
+      "Compatible con",
+      "Plataformas Intel y AMD"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Disipador",
+      "Aluminio de alto rendimiento con acabado tipo acero"
+     ],
+     [
+      "Control de calidad",
+      "Probada a mano y validada para compatibilidad"
+     ]
+    ]
+   ]
+  ]
  },
  "p6109": {
   "resumen": "Memoria RAM Samsung de 8 GB DDR5 a 5600 MHz en formato SO-DIMM, para portátiles."
