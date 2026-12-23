@@ -4676,11 +4676,6 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "2 x DisplayPort 1.4 (máx. 8K @ 30Hz). 2 x DisplayPort. 1 x BIOS FlashBack™ button.",
-    "foto": 2
-   },
-   {
     "titulo": "AMD B850",
     "texto": "Socket: AMD AM5. Procesadores soportados: AMD Ryzen™ Series 9000 / 8000 / 7000. Chipset: AMD B850. Especificaciones dependen del CPU instalado.",
     "foto": 3
@@ -4870,16 +4865,6 @@
    4
   ],
   "destacados": [
-   {
-    "titulo": "Pantalla de 12\"",
-    "texto": "1 botón BIOS FlashBack™. 1 x encabezado de audio del panel frontal (F_AUDIO). 1 x Conector del panel frontal del sistema de 10 pines y. 12 pulgadas x 9,6 pulgadas (30,5 cm x 24,4 cm).",
-    "foto": 2
-   },
-   {
-    "titulo": "Rendimiento",
-    "texto": "Consulte https: //www.asus.com/support/download-center/ para ver la lista de CPU compatibles. Gráficos: 1 puerto HDMI ™. Gráficos: ** 2 puertos USB4® ( 40 Gbps) que admiten salidas de pantalla USB Type-C® ***. Gráficos: *.",
-    "foto": 4
-   },
    {
     "titulo": "Sonido",
     "texto": "5 conectores de audio. ASUS DriverHub. Procesamiento de audio DTS."
@@ -13794,7 +13779,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
+    "titulo": "Salidas de video",
     "texto": "Máximas pantallas por tarjeta de video: 4. Cantidad de DisplayPorts: 3. Versión de DisplayPort: 2.1b.",
     "foto": 1
    },
@@ -13987,7 +13972,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
+    "titulo": "Salidas de video",
     "texto": "Máximas pantallas por tarjeta de video: 4. Cantidad de DisplayPorts: 2. Versión de DisplayPort: 2.1b.",
     "foto": 1
    },
@@ -39962,11 +39947,6 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "2 x DisplayPort** 1 x puerto. 2 x DisplayPort. BIOS FlashBack ™. 1 x encabezado de audio del panel frontal (AAFP).",
-    "foto": 2
-   },
-   {
     "titulo": "Rendimiento",
     "texto": "Socket AMD AM5: Listo para procesadores de escritorio AMD Ryzen™ Serie 7000. Procesadores de escritorio AMD Ryzen ™ serie 7000*: 1 x ranura PCIe 4.0 x16. 1 cabezal del ventilador de la CPU de 4 pines. TurboV EVO.",
     "foto": 3
@@ -39975,10 +39955,6 @@
     "titulo": "Batería y carga",
     "texto": "Solución de alimentación mejorada: PCB de seis capas, chokes de aleación, componentes TUF de grado militar y DIGI+ VRM para máxima durabilidad. 1 conector de alimentación principal de 24 pines. 1 conector de alimentación de +12 V de 8 pines.",
     "foto": 4
-   },
-   {
-    "titulo": "Iluminación RGB",
-    "texto": "Iluminación Aura Sync RGB: Puertos Gen 2 direccionables incorporados para tiras de LED RGB, sincronizados fácilmente con hardware compatible con Aura Sync. 1 x encabezado Aura RGB. Q-LED Core. BIOS FlashBack ™ LED."
    }
   ]
  },
@@ -47322,7 +47298,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
+    "titulo": "Salidas de video",
     "texto": "Máximas pantallas por tarjeta de video: 4. Cantidad de DisplayPorts: 3. Versión de DisplayPort: 2.1b.",
     "foto": 1
    },
@@ -107285,7 +107261,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
+    "titulo": "Salidas de video",
     "texto": "Máximas pantallas por tarjeta de video: 4. Cantidad de DisplayPorts: 3. Versión de DisplayPort: 2.1b.",
     "foto": 1
    },
