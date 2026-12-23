@@ -12256,6 +12256,15 @@
       "3 pines"
      ]
     ]
+   ],
+   [
+    "Color",
+    [
+     [
+      "Color",
+      "Negro"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -29263,6 +29272,15 @@
       "Windows 10/11, macOS 10.5 o posterior y Linux"
      ]
     ]
+   ],
+   [
+    "Color",
+    [
+     [
+      "Color",
+      "Negro"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -35114,6 +35132,15 @@
      [
       "Rango de comunicación",
       "10m (en espacios abiertos sin obstáculos)"
+     ]
+    ]
+   ],
+   [
+    "Color",
+    [
+     [
+      "Color",
+      "Blanca"
      ]
     ]
    ]
@@ -44170,10 +44197,43 @@
      [
       "Velocidad",
       "6000 MHz"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
      [
       "Disipador",
-      "Sí"
+      "Aluminio, de perfil bajo"
+     ],
+     [
+      "Medidas",
+      "136,34 × 33,21 × 6,2 mm"
+     ],
+     [
+      "Perfiles",
+      "Intel XMP 3.0 y AMD EXPO"
+     ],
+     [
+      "Velocidad base (SPD)",
+      "4800 MT/s, CL40-40-40-77, 1,1 V"
+     ],
+     [
+      "Formato",
+      "UDIMM de 288 pines"
+     ],
+     [
+      "Tecnología",
+      "PMIC en el módulo y ODECC"
+     ],
+     [
+      "Uso",
+      "Juegos y overclocking"
+     ],
+     [
+      "Garantía del fabricante",
+      "Limitada de por vida"
      ]
     ]
    ]
@@ -44236,6 +44296,39 @@
      [
       "Iluminación",
       "RGB"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Altura",
+      "42,5 mm"
+     ],
+     [
+      "Perfiles",
+      "Intel XMP 3.0 y AMD EXPO"
+     ],
+     [
+      "Velocidad base (SPD)",
+      "4800 MT/s, CL40-40-40-77, 1,1 V"
+     ],
+     [
+      "Formato",
+      "UDIMM de 288 pines"
+     ],
+     [
+      "Tecnología",
+      "PMIC en el módulo y ODECC"
+     ],
+     [
+      "Uso",
+      "Juegos y overclocking"
+     ],
+     [
+      "Garantía del fabricante",
+      "Limitada de por vida"
      ]
     ]
    ]
@@ -51302,6 +51395,43 @@
       "DCP-T430W"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Resolución de impresión",
+      "Hasta 1200 × 6000 dpi"
+     ],
+     [
+      "Resolución del escáner",
+      "Hasta 1200 × 2400 dpi (óptica)"
+     ],
+     [
+      "Velocidad",
+      "Hasta 27 ppm negro / 11 ppm color (modo ECO)"
+     ],
+     [
+      "Tanques",
+      "4 tanques separados: negro, cian, magenta y amarillo"
+     ],
+     [
+      "Rendimiento de tinta",
+      "Botellas BTD100: negro ~7.500 páginas, color ~5.000 páginas"
+     ],
+     [
+      "Conectividad",
+      "Wi-Fi, AirPrint"
+     ],
+     [
+      "Memoria",
+      "128 MB"
+     ],
+     [
+      "Peso",
+      "6,3 kg"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -53004,6 +53134,17 @@
   "resumen": "Soporte North Bayou (NB) A5-XS plateado para un monitor de 17\" a 32\", con brazo articulado para ajustar altura, inclinación y giro.",
   "distintas": [
    0
+  ],
+  "secciones": [
+   [
+    "Color",
+    [
+     [
+      "Color",
+      "Plata"
+     ]
+    ]
+   ]
   ]
  },
  "p45615": {
@@ -56129,6 +56270,15 @@
       "Batería Recargable Litio"
      ]
     ]
+   ],
+   [
+    "Color",
+    [
+     [
+      "Color",
+      "Negro"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -57085,6 +57235,15 @@
       "Sí, para ajustar DPI y macros"
      ]
     ]
+   ],
+   [
+    "Color",
+    [
+     [
+      "Color",
+      "Blanco"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -57339,6 +57498,15 @@
      [
       "Voltaje",
       "No aplica"
+     ]
+    ]
+   ],
+   [
+    "Color",
+    [
+     [
+      "Color",
+      "Blanco"
      ]
     ]
    ]
@@ -62522,6 +62690,15 @@
      [
       "Detalle",
       "Logotipo holográfico Chromatic"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Compatible con",
+      "Razer Blade 14 y portátiles de tamaño similar"
      ]
     ]
    ]
@@ -87589,6 +87766,15 @@
       "GNSS incorporado: compatible · Altavoz: compatible · Llamada Bluetooth: compatible · Conectividad inalámbrica: Bluetooth® 5.3 · Sistema operativo: Xiaomi HyperOS · Compatibilidad: solo admite teléfonos inteligentes con Android 8.0 o iOS 12.0 y versiones posteriores"
      ]
     ]
+   ],
+   [
+    "Color",
+    [
+     [
+      "Color",
+      "Negro"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -87818,6 +88004,15 @@
      [
       "Micrófono",
       "Sí"
+     ]
+    ]
+   ],
+   [
+    "Color",
+    [
+     [
+      "Color",
+      "Blanco"
      ]
     ]
    ]
@@ -131184,20 +131379,33 @@
       "M.2 2280"
      ],
      [
-      "Lectura",
-      "hasta 10.000 MB/s"
-     ],
-     [
-      "Escritura",
-      "hasta 8.700 MB/s"
-     ],
-     [
       "Resistencia",
       "1.200 TBW"
      ],
      [
       "Temperatura de uso",
       "0 °C a 70 °C"
+     ]
+    ]
+   ],
+   [
+    "Rendimiento",
+    [
+     [
+      "Lectura",
+      "hasta 11.000 MB/s"
+     ],
+     [
+      "Escritura",
+      "hasta 9.500 MB/s"
+     ],
+     [
+      "Memoria",
+      "NAND TLC Micron G9"
+     ],
+     [
+      "Referencia",
+      "CT2000P510SSD8"
      ]
     ]
    ]
@@ -137197,6 +137405,40 @@
       "136 kg"
      ]
     ]
+   ],
+   [
+    "Color",
+    [
+     [
+      "Color",
+      "Negra"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Peso de la silla",
+      "30,1 kg"
+     ],
+     [
+      "Pistón",
+      "Clase 4"
+     ],
+     [
+      "Base",
+      "Metálica, ruedas de 60 mm"
+     ],
+     [
+      "Altura recomendada",
+      "160 a 200 cm"
+     ],
+     [
+      "Posiciones de reclinación",
+      "20"
+     ]
+    ]
    ]
   ],
   "cifras": [
@@ -141636,33 +141878,31 @@
      ],
      [
       "Tamaño del portátil",
-      "Hasta 15,6\""
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Peso",
-      "400 g"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
+      "Hasta 15,6\" (sirve hasta 16\")"
+     ],
      [
       "Capacidad",
-      "27 L"
+      "18 L"
      ],
      [
       "Material",
-      "Poliéster"
+      "Poliéster resistente al agua"
      ],
      [
-      "Bolsillos",
-      "5, uno para botella"
+      "Peso",
+      "Aprox. 0,46 kg"
+     ],
+     [
+      "Color",
+      "Negro"
+     ],
+     [
+      "Referencia",
+      "TSB968GL"
+     ],
+     [
+      "Garantía del fabricante",
+      "Limitada de por vida"
      ]
     ]
    ]
@@ -141716,6 +141956,14 @@
      [
       "Tamaño del portátil",
       "Hasta 15,6\""
+     ],
+     [
+      "Capacidad",
+      "16 L"
+     ],
+     [
+      "Peso",
+      "0,47 kg"
      ],
      [
       "Color",
