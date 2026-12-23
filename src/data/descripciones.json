@@ -38871,37 +38871,122 @@
   "resumen": "Procesador Intel Core i5 14400 de 10 núcleos (6 de rendimiento y 4 de eficiencia) y 16 hilos para socket LGA1700, con gráficos Intel UHD integrados.",
   "secciones": [
    [
-    "Características",
+    "Procesador",
     [
      [
-      "Características",
-      "Cantidad de núcleos 10\nCantidad de Performance-cores6\nCantidad de Efficient-cores4\nCantidad de subprocesos 16\nFrecuencia turbo máxima 4,7 GHz\nFrecuencia turbo máxima del Performance-core 4,7 GHz\nFrecuencia turbo máxima de Efficient-core 3,5 GHz\nFrecuencia base de Performance-core2,5 GHz\nFrecuencia base de Efficient-core1,8 GHz\nCaché Caché inteligente Intel® de 20 MB\nCaché L2 total9,5MB\nPotencia base del procesador 65 vatios\nPotencia turbo máxima 148 vatios"
+      "Modelo",
+      "Intel Core i5-14400 (14.ª generación)"
+     ],
+     [
+      "Socket",
+      "LGA1700"
+     ],
+     [
+      "Núcleos",
+      "10 (6 de rendimiento + 4 de eficiencia)"
+     ],
+     [
+      "Hilos",
+      "16"
+     ],
+     [
+      "Frecuencia turbo máxima",
+      "4,7 GHz"
+     ],
+     [
+      "Turbo de los núcleos de eficiencia",
+      "3,5 GHz"
+     ],
+     [
+      "Frecuencia base",
+      "2,5 GHz (rendimiento) · 1,8 GHz (eficiencia)"
+     ],
+     [
+      "Caché",
+      "20 MB Intel Smart Cache · 9,5 MB de L2"
+     ],
+     [
+      "Potencia base",
+      "65 W"
+     ],
+     [
+      "Potencia turbo máxima",
+      "148 W"
+     ],
+     [
+      "Lanzamiento",
+      "Primer trimestre de 2024"
      ]
     ]
    ],
    [
-    "Información complementaria",
+    "Memoria",
     [
      [
-      "Información complementaria",
-      "Estado Lanzado\nFecha de lanzamiento Q1'24\nOpciones integradas disponibles Sí"
+      "Capacidad máxima",
+      "192 GB"
      ],
      [
-      "Información complementaria",
-      "Tamaño de memoria máximo (depende del tipo de memoria) 192 GB\nTipos de memoria Hasta DDR5 4800 MT/s, Hasta DDR4 3200 MT/s\nCantidad máxima de canales de memoria 2\nMáximo de ancho de banda de memoria 76,8 GB/s"
+      "Tipos de memoria",
+      "DDR5 hasta 4800 MT/s · DDR4 hasta 3200 MT/s"
      ],
      [
-      "Información complementaria",
-      "Nombre de GPU ‡ Gráficos Intel® UHD 730\nFrecuencia dinámica máxima de gráficos 1,55 GHz\nSalida de gráficos eDP 1.4b, DP 1.4a, HDMI 2.1\nUnidades de ejecución 24\nResolución máxima (HDMI)‡ 4096 x 2160 a 60 Hz\nResolución máxima (DP)‡ 7680 x 4320 a 60 Hz\nResolución máxima (eDP – panel plano integrado)‡ 5120 x 3200 a 120 Hz\nCompatibilidad con DirectX* 12\nCompatibilidad con OpenGL* 4.5\nCompatibilidad con OpenCL* 3.0\nMotores de códec multiformato 1\nVídeo de sincronización rápida Intel® Sí\nTecnología Intel® Clear Video HD Sí\nCantidad de pantallas admitidas ‡4\nID de dispositivo0x4682/0xA782"
+      "Canales",
+      "2"
+     ],
+     [
+      "Ancho de banda máximo",
+      "76,8 GB/s"
      ]
     ]
    ],
    [
-    "Opciones de expansión",
+    "Gráficos integrados",
     [
      [
-      "Opciones de expansión",
-      "Revisión de la interfaz de medios directa (DMI)4.0\nCantidad máxima de carriles DMI8\nEscalabilidad1S solamente\nRevisión de PCI Express 5.0 y 4.0\nConfiguraciones de PCI Express ‡ Hasta 1×16+4, 2×8+4\nCantidad máxima de líneas PCI Express 20"
+      "GPU",
+      "Intel UHD Graphics 730"
+     ],
+     [
+      "Frecuencia máxima",
+      "1,55 GHz"
+     ],
+     [
+      "Unidades de ejecución",
+      "24"
+     ],
+     [
+      "Salidas",
+      "eDP 1.4b, DisplayPort 1.4a y HDMI 2.1"
+     ],
+     [
+      "Pantallas a la vez",
+      "4"
+     ],
+     [
+      "Resolución máxima",
+      "7680 × 4320 a 60 Hz (DisplayPort) · 4096 × 2160 a 60 Hz (HDMI)"
+     ],
+     [
+      "DirectX / OpenGL",
+      "12 / 4.5"
+     ]
+    ]
+   ],
+   [
+    "Expansión",
+    [
+     [
+      "PCI Express",
+      "5.0 y 4.0, hasta 20 líneas"
+     ],
+     [
+      "Configuraciones PCIe",
+      "1×16+4 o 2×8+4"
+     ],
+     [
+      "DMI",
+      "4.0, 8 carriles"
      ]
     ]
    ]
