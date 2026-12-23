@@ -7143,7 +7143,7 @@
      ],
      [
       "Dimensiones",
-      "24.4 × 24,4 cm"
+      "24,4 × 24,4 cm"
      ]
     ]
    ],
@@ -7572,7 +7572,7 @@
      ],
      [
       "Voltaje",
-      "1.35V"
+      "1,35V"
      ]
     ]
    ]
@@ -7640,7 +7640,7 @@
      ],
      [
       "Voltaje SPD",
-      "1.2V"
+      "1,2V"
      ],
      [
       "Velocidad nominal",
@@ -7763,7 +7763,7 @@
      ],
      [
       "Voltaje de operación",
-      "1.35V"
+      "1,35V"
      ],
      [
       "Perfil de overclocking",
@@ -8792,7 +8792,7 @@
      ],
      [
       "Corriente de entrada",
-      "11A–5.5A"
+      "11A–5,5A"
      ],
      [
       "Frecuencia de entrada",
@@ -9001,11 +9001,11 @@
      ],
      [
       "Rango de entrada AC",
-      "100–240 V Voltajes de salida DC: +3.3V, +5V, +12V, -12V, +5Vsb Carga máxima:"
+      "100–240 V Voltajes de salida DC: +3,3V, +5V, +12V, -12V, +5Vsb Carga máxima:"
      ],
      [
       "+3.3V",
-      "20A\n+5V: 20A\n+12V: 54A\n-12V: 0.3A\n+5Vsb: 2.5A"
+      "20A\n+5V: 20A\n+12V: 54A\n-12V: 0,3A\n+5Vsb: 2,5A"
      ],
      [
       "Características",
@@ -9137,15 +9137,15 @@
      ],
      [
       "Voltajes de salida DC",
-      "+3.3V, +5V, +12V, -12V, +5Vsb"
+      "+3,3V, +5V, +12V, -12V, +5Vsb"
      ],
      [
       "Carga máxima",
-      "+3.3V: 20A\n+5V: 20A\n+12V: 62.5A\n-12V: 0.3A\n+5Vsb: 2.5A"
+      "+3,3V: 20A\n+5V: 20A\n+12V: 62,5A\n-12V: 0,3A\n+5Vsb: 2,5A"
      ],
      [
       "Carga combinada",
-      "+3.3V: 120W\n+5V: 120W\n+12V: 750W\n-12V: 3,6 W\n+5Vsb: 12,5 W"
+      "+3,3V: 120W\n+5V: 120W\n+12V: 750W\n-12V: 3,6 W\n+5Vsb: 12,5 W"
      ],
      [
       "Salida total",
@@ -9356,15 +9356,15 @@
      ],
      [
       "Voltaje de salida de CC",
-      "+5V | +3.3V | +12V | -12V | +5Vsb"
+      "+5V | +3,3V | +12V | -12V | +5Vsb"
      ],
      [
       "Potencia total de salida",
-      "+5V: 17A, +3.3V:19A, +12V:46A, -12V:0.3A, +5Vsb:2.5A"
+      "+5V: 17A, +3,3V:19A, +12V:46A, -12V:0,3A, +5Vsb:2,5A"
      ],
      [
       "Excursión de potencia",
-      "+5V/+3.3V:110W, +12V:552W, -12V:3,6 W, +5Vsb:12,5 W"
+      "+5V/+3,3V:110W, +12V:552W, -12V:3,6 W, +5Vsb:12,5 W"
      ],
      [
       "Temperatura de operación",
@@ -10432,7 +10432,7 @@
      ],
      [
       "Dimensiones",
-      "390 x 203.5 x 430 mm (con protuberancias) / 377 x 203.5 x 410 mm (sin protuberancias)"
+      "390 x 203,5 x 430 mm (con protuberancias) / 377 x 203,5 x 410 mm (sin protuberancias)"
      ],
      [
       "Compatibilidad de placas",
@@ -11262,7 +11262,7 @@
     [
      [
       "Dimensiones",
-      "235 x 493 x 460 mm\n9.3 x 19.4 x 18.1 in"
+      "235 x 493 x 460 mm"
      ]
     ]
    ],
@@ -11370,15 +11370,15 @@
     [
      [
       "Longitud máxima GPU",
-      "400 mm / 15.7 in"
+      "400 mm"
      ],
      [
       "Altura máxima cooler CPU",
-      "175 mm / 6.9 in"
+      "175 mm"
      ],
      [
       "Longitud máxima PSU",
-      "200 mm / 7.9 in"
+      "200 mm"
      ]
     ]
    ]
@@ -11437,7 +11437,7 @@
     [
      [
       "Dimensiones",
-      "235 x 493 x 460 mm\n9.3 x 19.4 x 18.1 in"
+      "235 x 493 x 460 mm"
      ]
     ]
    ],
@@ -11562,15 +11562,15 @@
     [
      [
       "Longitud máxima GPU",
-      "400 mm / 15.7 in"
+      "400 mm"
      ],
      [
       "Altura máxima cooler CPU",
-      "175 mm / 6.9 in"
+      "175 mm"
      ],
      [
       "Longitud máxima PSU",
-      "200 mm / 7.9 in"
+      "200 mm"
      ]
     ]
    ]
@@ -12153,11 +12153,11 @@
      ],
      [
       "Voltaje de funcionamiento del ventilador",
-      "CC 5V～13.8V"
+      "CC 5V～13,8V"
      ],
      [
       "Corriente nominal del ventilador",
-      "0.20A (Máx)"
+      "0,20A (Máx)"
      ],
      [
       "Disipación de potencia",
@@ -12384,7 +12384,7 @@
      ],
      [
       "Voltaje de operación",
-      "Ventilador: DC 6 ~ 13.2V / ARGB: DC 4.5 ~ 5.2V"
+      "Ventilador: DC 6 ~ 13,2V / ARGB: DC 4.5 ~ 5,2V"
      ],
      [
       "Corriente nominal",
@@ -12677,7 +12677,7 @@
      ],
      [
       "Corriente nominal",
-      "0.25A"
+      "0,25A"
      ],
      [
       "Consumo de energía",
@@ -13753,7 +13753,7 @@
      ],
      [
       "Densidad",
-      "3.4 g/cm³"
+      "3,4 g/cm³"
      ],
      [
       "Compresibilidad",
@@ -13857,7 +13857,7 @@
      ],
      [
       "Gravedad específica",
-      "3.4 g/cm³"
+      "3,4 g/cm³"
      ],
      [
       "Ratio de compresión",
@@ -18397,11 +18397,11 @@
     [
      [
       "Con peana",
-      "614.1 × 461.8 × 220 mm"
+      "614,1 × 461,8 × 220 mm"
      ],
      [
       "Sin peana",
-      "614.1 × 358.8 × 49,1 mm"
+      "614,1 × 358,8 × 49,1 mm"
      ],
      [
       "Empaque",
@@ -18983,7 +18983,7 @@
      ],
      [
       "Salida CC",
-      "32W(19V/1.7A)"
+      "32W(19V/1,7A)"
      ],
      [
       "Tamaño",
@@ -19253,7 +19253,7 @@
      ],
      [
       "Salida CC",
-      "19V 1.3A"
+      "19V 1,3A"
      ]
     ]
    ],
@@ -19828,7 +19828,7 @@
     [
      [
       "Dimensiones con base",
-      "811.3 × 277.3 × 521,5 mm"
+      "811,3 × 277,3 × 521,5 mm"
      ],
      [
       "Peso neto con base",
@@ -19858,7 +19858,7 @@
     [
      [
       "Entrada",
-      "24V⎓2.71A"
+      "24V⎓2,71A"
      ],
      [
       "Potencia nominal",
@@ -22976,7 +22976,7 @@
     [
      [
       "Medidas",
-      "16.5 × 9.8 × 3,8 cm"
+      "16,5 × 9,8 × 3,8 cm"
      ]
     ]
    ],
@@ -23185,7 +23185,7 @@
      ],
      [
       "Dimensiones",
-      "5×15.5×4,3 cm"
+      "5×15,5×4,3 cm"
      ],
      [
       "Extras",
@@ -25685,7 +25685,7 @@
     [
      [
       "Dimensiones",
-      "29.7 x 10.6 x 3,5 cm"
+      "29,7 x 10,6 x 3,5 cm"
      ],
      [
       "Botones programables",
@@ -26071,7 +26071,7 @@
      ],
      [
       "Tamaño",
-      "5 x 10.0 x 16,0 cm."
+      "5 x 10,0 x 16,0 cm."
      ],
      [
       "Peso",
@@ -28937,7 +28937,7 @@
      ],
      [
       "Conexión",
-      "Inalámbrica USB 2.4 GHz"
+      "Inalámbrica USB 2,4 GHz"
      ],
      [
       "Botones",
@@ -29593,7 +29593,7 @@
      ],
      [
       "Ancho del respaldo",
-      "33 cm / 13 in"
+      "33 cm"
      ],
      [
       "Altura del respaldo",
@@ -29737,7 +29737,7 @@
      ],
      [
       "Ancho del respaldo",
-      "33 cm / 13 in"
+      "33 cm"
      ],
      [
       "Altura del respaldo",
@@ -29881,7 +29881,7 @@
      ],
      [
       "Ancho del respaldo",
-      "33 cm / 13 in"
+      "33 cm"
      ],
      [
       "Altura del respaldo",
@@ -33090,7 +33090,7 @@
      ],
      [
       "Dimensiones",
-      "40.5 × 19.72 × 10,29 mm"
+      "40,5 × 19,72 × 10,29 mm"
      ],
      [
       "Antenas",
@@ -33755,7 +33755,7 @@
     [
      [
       "Dimensiones del reloj",
-      "47.5 × 41.1 × 11,3 mm (sin incluir correa ni protuberancias)"
+      "47,5 × 41,1 × 11,3 mm (sin incluir correa ni protuberancias)"
      ],
      [
       "Peso",
@@ -34157,11 +34157,11 @@
     [
      [
       "Peso de un solo auricular",
-      "4.5g (±0.2g)"
+      "4,5g (±0,2g)"
      ],
      [
       "Peso del estuche de carga",
-      "35.2g (±2g)"
+      "35,2g (±2g)"
      ],
      [
       "Dimensiones del estuche de carga",
@@ -34169,7 +34169,7 @@
      ],
      [
       "Peso total",
-      "45.3g (±2g)"
+      "45,3g (±2g)"
      ]
     ]
    ],
@@ -34364,7 +34364,7 @@
      ],
      [
       "Dimensiones de un auricular",
-      "30.59 × 21.33 × 23,2 mm (almohadilla M)"
+      "30,59 × 21,33 × 23,2 mm (almohadilla M)"
      ],
      [
       "Peso de un auricular",
@@ -34512,15 +34512,15 @@
      ],
      [
       "Peso de un solo audífono",
-      "Aprox. 5.2g"
+      "Aprox. 5,2g"
      ],
      [
       "Peso del estuche de carga",
-      "Aprox. 36.1g"
+      "Aprox. 36,1g"
      ],
      [
       "Peso total",
-      "Aprox. 46.5g"
+      "Aprox. 46,5g"
      ]
     ]
    ],
@@ -34630,15 +34630,15 @@
     [
      [
       "Peso de un solo audífono",
-      "5.2g"
+      "5,2g"
      ],
      [
       "Peso del estuche de carga",
-      "36.1g"
+      "36,1g"
      ],
      [
       "Peso total",
-      "46.5g"
+      "46,5g"
      ]
     ]
    ],
@@ -44579,7 +44579,7 @@
      ],
      [
       "Corriente de entrada",
-      "15A-7.5A"
+      "15A-7,5A"
      ],
      [
       "Rango de frecuencia de entrada",
@@ -44831,7 +44831,7 @@
      ],
      [
       "Corriente de entrada",
-      "15A-7.5A"
+      "15A-7,5A"
      ],
      [
       "Rango de frecuencia de entrada",
@@ -45206,11 +45206,11 @@
      ],
      [
       "Voltaje de salida de CC",
-      "+5V | +3.3V | +12V | -12V | +5Vsb"
+      "+5V | +3,3V | +12V | -12V | +5Vsb"
      ],
      [
       "Potencia total de salida",
-      "+5V/+3.3V :22A, +12V:62.5A, -12V:0.3A, +5Vsb:3A"
+      "+5V/+3,3V :22A, +12V:62,5A, -12V:0,3A, +5Vsb:3A"
      ],
      [
       "Excursión de potencia",
@@ -45343,7 +45343,7 @@
      ],
      [
       "Voltaje de salida de CC",
-      "+5V | +3.3V | +12V | -12V | +5Vsb"
+      "+5V | +3,3V | +12V | -12V | +5Vsb"
      ],
      [
       "Potencia total de salida",
@@ -48061,7 +48061,7 @@
      ],
      [
       "Corriente nominal",
-      "Ventilador: ≤ 0.29A±10% | LED: ≤ 0.28A±10%"
+      "Ventilador: ≤ 0,29A±10% | LED: ≤ 0,28A±10%"
      ]
     ]
    ]
@@ -48368,7 +48368,7 @@
      ],
      [
       "Medidas (ancho × fondo × alto)",
-      "82.9 x 73.3 x 50,7 mm"
+      "82,9 x 73,3 x 50,7 mm"
      ],
      [
       "Material de la placa fría",
@@ -50671,11 +50671,11 @@
     [
      [
       "Con base",
-      "540 x 424.3 x 193,9 mm"
+      "540 x 424,3 x 193,9 mm"
      ],
      [
       "Sin base",
-      "540 x 324.8 x 50,6 mm"
+      "540 x 324,8 x 50,6 mm"
      ],
      [
       "Embalaje",
@@ -50763,7 +50763,7 @@
      ],
      [
       "Área de visualización de la pantalla (H x V)",
-      "596.73 x 335,66 mm"
+      "596,73 x 335,66 mm"
      ],
      [
       "Superficie de visualización",
@@ -51010,15 +51010,15 @@
     [
      [
       "Dimensión física (An x Al x Pr)",
-      "61.22 x 53.81 x 21,50 cm (24,10\" x 21,19\" x 8,46\")"
+      "61,22 x 53,81 x 21,50 cm (24,10\" x 21,19\" x 8,46\")"
      ],
      [
       "Phys. Dimension without Stand (W x H x D)",
-      "61.22 x 36.29 x 4,41 cm (24,10\" x 14,29\" x 1,74\")"
+      "61,22 x 36,29 x 4,41 cm (24,10\" x 14,29\" x 1,74\")"
      ],
      [
       "Dimensiones de la caja (An x Al x Pr)",
-      "69.10 x 42.70 x 13,80 cm (27,20\" x 16,81\" x 5,43\")"
+      "69,10 x 42,70 x 13,80 cm (27,20\" x 16,81\" x 5,43\")"
      ]
     ]
    ],
@@ -51709,11 +51709,11 @@
      ],
      [
       "Medidas con base (An × Pr × Al)",
-      "613.5 x 249.7 x 438,5 mm"
+      "613,5 x 249,7 x 438,5 mm"
      ],
      [
       "Medidas sin base (An × Pr × Al)",
-      "613.5 x 62.1 x 362,5 mm"
+      "613,5 x 62,1 x 362,5 mm"
      ],
      [
       "Accesorios",
@@ -52162,7 +52162,7 @@
      ],
      [
       "Longitud del cable",
-      "1.8m"
+      "1,8m"
      ],
      [
       "Sonido envolvente",
@@ -54182,7 +54182,7 @@
      ],
      [
       "Dimensiones",
-      "5×15.5×4,3 cm"
+      "5×15,5×4,3 cm"
      ],
      [
       "Extras",
@@ -54262,7 +54262,7 @@
      ],
      [
       "Conexión",
-      "cable USB-C a USB-C con adaptador USB-A extraíble, dongle USB 2.4 GHz, Bluetooth 5.0/3.0"
+      "cable USB-C a USB-C con adaptador USB-A extraíble, dongle USB 2,4 GHz, Bluetooth 5.0/3.0"
      ],
      [
       "Matriz",
@@ -54509,7 +54509,7 @@
     [
      [
       "Modos de conexión",
-      "Cable USB-C a USB-C con adaptador USB-A extraíble\nDongle inalámbrico USB 2.4 GHz\nBluetooth 5.0 / 3.0"
+      "Cable USB-C a USB-C con adaptador USB-A extraíble\nDongle inalámbrico USB 2,4 GHz\nBluetooth 5.0 / 3.0"
      ],
      [
       "Compatibilidad",
@@ -62069,7 +62069,7 @@
     [
      [
       "Dimensiones",
-      "(120.8 × 78.5 × 20,9 mm)"
+      "(120,8 × 78,5 × 20,9 mm)"
      ],
      [
       "Tipo de Antena",
@@ -66617,7 +66617,7 @@
      ],
      [
       "Medidas",
-      "162.16 × 74.92 × 8,24 mm · 180g"
+      "162,16 × 74,92 × 8,24 mm · 180g"
      ],
      [
       "Colores de la marca",
@@ -68114,11 +68114,11 @@
      ],
      [
       "Negro Ocaso y Azul Escarcha",
-      "210.14g"
+      "210,14g"
      ],
      [
       "Violeta Lavanda",
-      "205.13g"
+      "205,13g"
      ],
      [
       "Resistencia",
@@ -69886,7 +69886,7 @@
      ],
      [
       "Peso",
-      "205.9g"
+      "205,9g"
      ],
      [
       "Colores de la marca",
@@ -81731,11 +81731,11 @@
     [
      [
       "Dimensiones de los auriculares (HxWxD, mm)",
-      "19.2 x 17.1 x 22,2 mm"
+      "19,2 x 17,1 x 22,2 mm"
      ],
      [
       "Dimensiones del estuche (HxWxD, mm)",
-      "50.0 x 50.0 x 27,7 mm"
+      "50,0 x 50,0 x 27,7 mm"
      ],
      [
       "Peso del estuche (g)",
@@ -81993,7 +81993,7 @@
     [
      [
       "Peso de un audífono",
-      "4.2g (±0.2g)"
+      "4,2g (±0,2g)"
      ],
      [
       "Dimensiones de un audífono",
@@ -82001,7 +82001,7 @@
      ],
      [
       "Peso del estuche de carga",
-      "38.5g (±1g)"
+      "38,5g (±1g)"
      ],
      [
       "Dimensiones del estuche de carga",
@@ -82270,7 +82270,7 @@
     [
      [
       "Peso de un audífono",
-      "3.6g"
+      "3,6g"
      ],
      [
       "Dimensiones de un audífono",
@@ -82278,7 +82278,7 @@
      ],
      [
       "Peso del estuche de carga",
-      "32.8g"
+      "32,8g"
      ],
      [
       "Dimensiones del estuche de carga",
@@ -82651,7 +82651,7 @@
      ],
      [
       "Batería",
-      "Iones de litio, 7.3V, 5200 mAh"
+      "Iones de litio, 7,3V, 5200 mAh"
      ],
      [
       "Carga de batería",
@@ -83214,7 +83214,7 @@
     [
      [
       "Dimensión (anch. x alt. x prof.)",
-      "46.0 x 64.2 x 28,0 mm"
+      "46,0 x 64,2 x 28,0 mm"
      ],
      [
       "Peso",
@@ -83301,7 +83301,7 @@
      ],
      [
       "Dimensión (anch. x alt. x prof.)",
-      "43.5 x 60.8 x 28 mm"
+      "43,5 x 60,8 x 28 mm"
      ],
      [
       "Peso",
@@ -83400,7 +83400,7 @@
     [
      [
       "Dimensión (anch. x alt. x prof.)",
-      "38.9 x 24.2 x 55,8 mm"
+      "38,9 x 24,2 x 55,8 mm"
      ],
      [
       "Peso",
@@ -84601,11 +84601,11 @@
     [
      [
       "Voltaje nominal de salida",
-      "24.2V"
+      "24,2V"
      ],
      [
       "Corriente de entrada",
-      "1.5A máx."
+      "1,5A máx."
      ],
      [
       "Voltaje de entrada",
@@ -84748,11 +84748,11 @@
     [
      [
       "Voltaje de salida nominal",
-      "24.2V"
+      "24,2V"
      ],
      [
       "Corriente de entrada",
-      "1.5A máx."
+      "1,5A máx."
      ],
      [
       "Voltaje de entrada",
@@ -84900,7 +84900,7 @@
      ],
      [
       "Corriente de entrada",
-      "1.5A Max"
+      "1,5A Max"
      ],
      [
       "Voltaje de entrada",
@@ -85270,11 +85270,11 @@
      ],
      [
       "Equipo con base (A x Al x P)",
-      "957.8 x 609 x 157 mm"
+      "957,8 x 609 x 157 mm"
      ],
      [
       "Equipo sin base (A x Al x P)",
-      "957.8 x 558.8 x 76,3 mm"
+      "957,8 x 558,8 x 76,3 mm"
      ],
      [
       "Base (básica) [A x P]",
@@ -85621,7 +85621,7 @@
     [
      [
       "Dimensiones",
-      "9 × 26.94 × 9,99 mm"
+      "9 × 26,94 × 9,99 mm"
      ],
      [
       "Peso",
@@ -86175,7 +86175,7 @@
     [
      [
       "Peso de un audífono",
-      "3.6g"
+      "3,6g"
      ],
      [
       "Dimensiones de un audífono",
@@ -86183,7 +86183,7 @@
      ],
      [
       "Peso del estuche de carga",
-      "32.8g"
+      "32,8g"
      ],
      [
       "Dimensiones del estuche de carga",
@@ -86316,15 +86316,15 @@
      ],
      [
       "Peso de un solo audífono",
-      "Aprox. 5.2g"
+      "Aprox. 5,2g"
      ],
      [
       "Peso del estuche de carga",
-      "Aprox. 36.1g"
+      "Aprox. 36,1g"
      ],
      [
       "Peso total",
-      "Aprox. 46.5g"
+      "Aprox. 46,5g"
      ]
     ]
    ],
@@ -86959,15 +86959,15 @@
      ],
      [
       "Equipo con base (A x Al x P)",
-      "733.2 x 451.8 x 117,3 mm"
+      "733,2 x 451,8 x 117,3 mm"
      ],
      [
       "Equipo sin base (A x Al x P)",
-      "733.2 x 438.9 x 72,2 mm"
+      "733,2 x 438,9 x 72,2 mm"
      ],
      [
       "Base (básica) [A x P]",
-      "601.7 x 117,3 mm"
+      "601,7 x 117,3 mm"
      ],
      [
       "Especificaciones de VESA",
@@ -104340,7 +104340,7 @@
      ],
      [
       "Carga por cable",
-      "Soporta hasta 45W (11V/4.1A) de super carga"
+      "Soporta hasta 45W (11V/4,1A) de super carga"
      ],
      [
       "Carga estándar",
@@ -104697,7 +104697,7 @@
     [
      [
       "Velocidad del procesador",
-      "(1x 3.2 GHz/3 x 3.0 GHz/4 x 2,1 GHz)"
+      "(1x 3,2 GHz/3 x 3,0 GHz/4 x 2,1 GHz)"
      ]
     ]
    ],
@@ -106126,7 +106126,7 @@
      ],
      [
       "Wi-Fi",
-      "Compatible con Wi-Fi 2.4 GHz, Wi-Fi 5 GHz · Wi-Fi Direct"
+      "Compatible con Wi-Fi 2,4 GHz, Wi-Fi 5 GHz · Wi-Fi Direct"
      ]
     ]
    ],
@@ -107271,7 +107271,7 @@
      ],
      [
       "Peso",
-      "218.4g (Negro y Blanco) / 219g (Verde Estelar)"
+      "218,4g (Negro y Blanco) / 219g (Verde Estelar)"
      ],
      [
       "Resistencia",
@@ -109154,7 +109154,7 @@
      ],
      [
       "Medidas",
-      "235.7 × 154.5 × 7,5 mm"
+      "235,7 × 154,5 × 7,5 mm"
      ],
      [
       "Cuerpo",
@@ -110485,11 +110485,11 @@
      ],
      [
       "Voltaje de salida de CC",
-      "+5V | +3.3V | +12V | -12V | +5Vsb"
+      "+5V | +3,3V | +12V | -12V | +5Vsb"
      ],
      [
       "Potencia total de salida",
-      "+5V/+3.3V :22A, +12V:70.8A, -12V:0.3A, +5Vsb:3A"
+      "+5V/+3,3V :22A, +12V:70,8A, -12V:0,3A, +5Vsb:3A"
      ],
      [
       "Excursión de potencia",
@@ -117621,7 +117621,7 @@
      ],
      [
       "Corriente de salida",
-      "1.3A"
+      "1,3A"
      ],
      [
       "Voltaje de entrada",
@@ -120701,11 +120701,11 @@
      ],
      [
       "Medidas con base (An × Pr × Al)",
-      "613.5 x 249.7 x 438,5 mm"
+      "613,5 x 249,7 x 438,5 mm"
      ],
      [
       "Medidas sin base (An × Pr × Al)",
-      "613.5 x 62.1 x 362,5 mm"
+      "613,5 x 62,1 x 362,5 mm"
      ],
      [
       "Accesorios",
@@ -122325,7 +122325,7 @@
      ],
      [
       "Voltaje",
-      "1.1V – 1.35V"
+      "1,1V – 1,35V"
      ],
      [
       "Formato",
@@ -123563,7 +123563,7 @@
      ],
      [
       "Dimensiones",
-      "7×8.1×4,1 cm."
+      "7×8,1×4,1 cm."
      ]
     ]
    ]
@@ -123621,7 +123621,7 @@
      ],
      [
       "Dimensiones",
-      "2×9.2×4,2 cm"
+      "2×9,2×4,2 cm"
      ],
      [
       "Sistema de Pesas",
@@ -125114,7 +125114,7 @@
     [
      [
       "Dimensiones",
-      "24.4 × 24,4 cm (9,6″ × 9,6″)"
+      "24,4 × 24,4 cm (9,6″ × 9,6″)"
      ],
      [
       "Más",
@@ -125356,7 +125356,7 @@
     [
      [
       "Dimensiones",
-      "30.5 × 24,4 cm (12″ × 9,6″)"
+      "30,5 × 24,4 cm (12″ × 9,6″)"
      ],
      [
       "Más",
@@ -125945,7 +125945,7 @@
      ],
      [
       "Wireless",
-      "Wi-Fi 7 (MU-MIMO, 2.4 GHz/5 GHz/6 GHz, hasta 5.8 Gbps)"
+      "Wi-Fi 7 (MU-MIMO, 2,4 GHz/5 GHz/6 GHz, hasta 5,8 Gbps)"
      ],
      [
       "Más",
@@ -126076,7 +126076,7 @@
      ],
      [
       "Wireless",
-      "Wi-Fi 7 (802.11be), 2×2, bandas 2.4/5/6 GHz, hasta 2.9 Gbps"
+      "Wi-Fi 7 (802.11be), 2×2, bandas 2.4/5/6 GHz, hasta 2,9 Gbps"
      ],
      [
       "Bluetooth",
@@ -126205,7 +126205,7 @@
     [
      [
       "Dimensiones",
-      "30.5 × 24,4 cm (12″ × 9,6″)"
+      "30,5 × 24,4 cm (12″ × 9,6″)"
      ],
      [
       "Más",
@@ -126535,11 +126535,11 @@
      ],
      [
       "Voltajes de salida DC",
-      "+3.3V, +5V, +12V, -12V, +5Vsb"
+      "+3,3V, +5V, +12V, -12V, +5Vsb"
      ],
      [
       "Carga máxima",
-      "30A / 25A / 100A / 0.3A / 3ª"
+      "30A / 25A / 100A / 0,3A / 3ª"
      ],
      [
       "Carga combinada",
@@ -127440,7 +127440,7 @@
      ],
      [
       "Área de visualización",
-      "590.42 × 333,72 mm"
+      "590,42 × 333,72 mm"
      ],
      [
       "Superficie",
@@ -127574,15 +127574,15 @@
     [
      [
       "Con base",
-      "60.5 × 50.0 × 18,8 cm – 6,6 kg"
+      "60,5 × 50,0 × 18,8 cm – 6,6 kg"
      ],
      [
       "Sin base",
-      "60.5 × 36.8 × 6,3 cm – 4,8 kg"
+      "60,5 × 36,8 × 6,3 cm – 4,8 kg"
      ],
      [
       "Caja",
-      "78.0 × 47.0 × 18,6 cm – 8,6 kg"
+      "78,0 × 47,0 × 18,6 cm – 8,6 kg"
      ]
     ]
    ],
@@ -127651,7 +127651,7 @@
      ],
      [
       "Dimensiones del empaque",
-      "5 × 8.5 × 8,5 cm"
+      "5 × 8,5 × 8,5 cm"
      ],
      [
       "Color",
@@ -131668,7 +131668,7 @@
     [
      [
       "Dimensiones",
-      "Ø 67.5 × 66 mm"
+      "Ø 67,5 × 66 mm"
      ],
      [
       "Conectores",
@@ -139424,7 +139424,7 @@
      ],
      [
       "Accesorios incluidos",
-      "Cable USB-C, receptor USB 2.4 GHz, extractor de switches y teclas, 4 switches de repuesto y manual"
+      "Cable USB-C, receptor USB 2,4 GHz, extractor de switches y teclas, 4 switches de repuesto y manual"
      ]
     ]
    ]
