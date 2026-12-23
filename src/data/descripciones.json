@@ -24816,41 +24816,19 @@
   "resumen": "Durante más de una década, la línea Razer DeathAdder ha sido un pilar en el ámbito mundial de los deportes electrónicos. Se ha ganado una reputación de confiabilidad que los jugadores juran debido a su durabilidad y ergonomía comprobadas. Ahora, lo estamos haciendo aún más accesible con su último sucesor: el Razer DeathAdder Essential.",
   "secciones": [
    [
-    "Cable",
-    [
-     [
-      "Longitud del cable",
-      "2,1 m / 6,89 pies"
-     ],
-     [
-      "Más",
-      "Cable estándar"
-     ]
-    ]
-   ],
-   [
-    "Tamaño aproximado",
-    [
-     [
-      "Longitud",
-      "127,0 mm/5,00 pulgadas"
-     ],
-     [
-      "Ancho",
-      "61,7 mm/2,43 pulgadas"
-     ],
-     [
-      "Altura",
-      "42,7 mm / 1,68 pulgadas"
-     ]
-    ]
-   ],
-   [
     "Medidas y peso",
     [
      [
       "Peso",
       "96 g"
+     ],
+     [
+      "Medidas",
+      "Largo 127,3 mm · ancho 72,7 mm · alto 42,8 mm"
+     ],
+     [
+      "Cable",
+      "Estándar de 1,8 m"
      ]
     ]
    ],
@@ -24872,6 +24850,31 @@
      [
       "Orientación",
       "Diestro"
+     ]
+    ]
+   ],
+   [
+    "Rendimiento",
+    [
+     [
+      "Velocidad máxima",
+      "220 IPS"
+     ],
+     [
+      "Aceleración máxima",
+      "30 G"
+     ],
+     [
+      "Switches",
+      "Mecánicos"
+     ],
+     [
+      "Vida útil de los switches",
+      "10 millones de clics"
+     ],
+     [
+      "Iluminación",
+      "Verde de un solo color"
      ]
     ]
    ]
@@ -55081,6 +55084,36 @@
       "Perfil integrado"
      ]
     ]
+   ],
+   [
+    "Rendimiento",
+    [
+     [
+      "Velocidad máxima",
+      "300 IPS"
+     ],
+     [
+      "Aceleración máxima",
+      "35 G"
+     ],
+     [
+      "Botones programables",
+      "6"
+     ],
+     [
+      "Vida útil de los switches",
+      "90 millones de clics"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "Largo 119,6 mm · ancho 62,5 mm · alto 38,1 mm"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -55107,6 +55140,10 @@
     "titulo": "Iluminación RGB",
     "texto": "Iluminación: Razer Chroma RGB con iluminación inferior."
    }
+  ],
+  "caja": [
+   "Mouse Razer Cobra",
+   "Guía de información del producto"
   ]
  },
  "p19200": {
@@ -55139,15 +55176,6 @@
     ]
    ],
    [
-    "Medidas y peso",
-    [
-     [
-      "Peso",
-      "82 g"
-     ]
-    ]
-   ],
-   [
     "Más detalles",
     [
      [
@@ -55165,6 +55193,48 @@
      [
       "Orientación",
       "Diestro"
+     ]
+    ]
+   ],
+   [
+    "Rendimiento",
+    [
+     [
+      "Conexión",
+      "Inalámbrica Razer HyperSpeed 2,4 GHz y Bluetooth"
+     ],
+     [
+      "Velocidad máxima",
+      "300 IPS"
+     ],
+     [
+      "Aceleración máxima",
+      "35 G"
+     ],
+     [
+      "Switches",
+      "Mecánicos Razer de 2.ª generación"
+     ],
+     [
+      "Vida útil de los switches",
+      "60 millones de clics"
+     ],
+     [
+      "Memoria integrada",
+      "Guarda DPI y asignación de botones"
+     ],
+     [
+      "Patas",
+      "100 % PTFE sin teñir"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "86 – 103 g (según la pila que use)"
      ]
     ]
    ]
