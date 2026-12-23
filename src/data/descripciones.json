@@ -1773,7 +1773,7 @@
     "De procesador"
    ],
    [
-    "4.7",
+    "4,7",
     "GHz",
     "De frecuencia máxima"
    ]
@@ -2641,7 +2641,7 @@
     "De procesador"
    ],
    [
-    "5.5",
+    "5,5",
     "GHz",
     "De frecuencia máxima"
    ]
@@ -2883,7 +2883,7 @@
     "De procesador"
    ],
    [
-    "5.7",
+    "5,7",
     "GHz",
     "De frecuencia máxima"
    ]
@@ -3060,7 +3060,7 @@
     "De procesador"
    ],
    [
-    "5.7",
+    "5,7",
     "GHz",
     "De frecuencia máxima"
    ]
@@ -6176,7 +6176,7 @@
     "De procesador"
    ],
    [
-    "5.2",
+    "5,2",
     "GHz",
     "De frecuencia máxima"
    ],
@@ -6383,7 +6383,7 @@
     "De procesador"
    ],
    [
-    "5.0",
+    "5,0",
     "GHz",
     "De frecuencia máxima"
    ]
@@ -6629,7 +6629,7 @@
     "De procesador"
    ],
    [
-    "5.6",
+    "5,6",
     "GHz",
     "De frecuencia máxima"
    ],
@@ -7606,7 +7606,7 @@
    },
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje: 1.35V.",
+    "texto": "Voltaje: 1,35V.",
     "foto": 2
    },
    {
@@ -7724,7 +7724,7 @@
    },
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje probado: 1.35. Voltaje SPD: 1.2V.",
+    "texto": "Voltaje probado: 1.35. Voltaje SPD: 1,2V.",
     "foto": 2
    },
    {
@@ -7815,7 +7815,7 @@
    },
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje de operación: 1.35V.",
+    "texto": "Voltaje de operación: 1,35V.",
     "foto": 3
    },
    {
@@ -8120,7 +8120,7 @@
    },
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje de funcionamiento: 1.2 V (DDR4 estándar).",
+    "texto": "Voltaje de funcionamiento: 1,2 V (DDR4 estándar).",
     "foto": 3
    }
   ]
@@ -8828,7 +8828,7 @@
   "destacados": [
    {
     "titulo": "Potencia de 700 W",
-    "texto": "Potencia nominal: 700W. Voltaje de entrada: 100–240 VAC. Corriente de entrada: 11A–5.5A. PFC: Active PFC (Power Factor Correction activo).",
+    "texto": "Potencia nominal: 700W. Voltaje de entrada: 100–240 VAC. Corriente de entrada: 11A–5,5A. PFC: Active PFC (Power Factor Correction activo).",
     "foto": 1
    },
    {
@@ -9063,7 +9063,7 @@
    },
    {
     "titulo": "Funciones",
-    "texto": "Rango de entrada AC: 100–240 V Voltajes de salida DC: +3.3V, +5V, +12V, -12V, +5Vsb Carga máxima:. 20A. +5V: 20A. +12V: 54A.",
+    "texto": "Rango de entrada AC: 100–240 V Voltajes de salida DC: +3,3V, +5V, +12V, -12V, +5Vsb Carga máxima:. 20A. +5V: 20A. +12V: 54A.",
     "foto": 4
    },
    {
@@ -9186,7 +9186,7 @@
     "De potencia"
    ],
    [
-    "2.2",
+    "2,2",
     "kg",
     "De peso"
    ]
@@ -9916,7 +9916,7 @@
     [
      [
       "Tamaños de disco duro soportados",
-      "2.5,3.5\""
+      "2.5,3,5\""
      ]
     ]
    ],
@@ -10079,7 +10079,7 @@
   "destacados": [
    {
     "titulo": "Pantalla de 3,5\"",
-    "texto": "Tamaños de disco duro soportados: 2.5,3.5\". Panel(es) de vidrio templado.",
+    "texto": "Tamaños de disco duro soportados: 2.5,3,5\". Panel(es) de vidrio templado.",
     "foto": 1
    },
    {
@@ -10107,7 +10107,7 @@
     [
      [
       "Tamaños de disco duro soportados",
-      "2.5,3.5\""
+      "2.5,3,5\""
      ]
     ]
    ],
@@ -10594,7 +10594,7 @@
      ],
      [
       "Bahías internas",
-      "2 x 3.5”, 4 x 2.5”"
+      "2 x 3,5”, 4 x 2,5”"
      ]
     ]
    ],
@@ -11450,7 +11450,7 @@
      ],
      [
       "Más",
-      "Pantalla IPS de 9.16”"
+      "Pantalla IPS de 9,16”"
      ]
     ]
    ],
@@ -11725,7 +11725,7 @@
      ],
      [
       "Bahías de unidad",
-      "2x 3.5”\n2x 2.5”"
+      "2x 3,5”\n2x 2,5”"
      ],
      [
       "Peso",
@@ -11806,7 +11806,7 @@
     "Incluidos"
    ],
    [
-    "6.1",
+    "6,1",
     "kg",
     "De peso"
    ]
@@ -11824,7 +11824,7 @@
    },
    {
     "titulo": "Formato",
-    "texto": "Factor de forma: ATX, Micro-ATX, Mini-ITX. 2x 3.5”. 2x 2.5”. Más: Soporte de radiadores.",
+    "texto": "Factor de forma: ATX, Micro-ATX, Mini-ITX. 2x 3,5”. 2x 2,5”. Más: Soporte de radiadores.",
     "foto": 5
    },
    {
@@ -12001,7 +12001,7 @@
   "destacados": [
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje nominal: FAN DC 12 V | LED DC 5 V. Voltaje de operación: FAN DC 10.5–13 V | LED DC 4.5–5.5 V. Corriente nominal: FAN 0.2 A | LED 0.55 A.",
+    "texto": "Voltaje nominal: FAN DC 12 V | LED DC 5 V. Voltaje de operación: FAN DC 10.5–13 V | LED DC 4.5–5,5 V. Corriente nominal: FAN 0,2 A | LED 0,55 A.",
     "foto": 1
    },
    {
@@ -12209,7 +12209,7 @@
   "destacados": [
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje nominal del ventilador: CC 12V. Voltaje de arranque del ventilador: CC 5V. Voltaje de funcionamiento del ventilador: CC 5V～13.8V. Corriente nominal del ventilador: 0.20A (Máx).",
+    "texto": "Voltaje nominal del ventilador: CC 12V. Voltaje de arranque del ventilador: CC 5V. Voltaje de funcionamiento del ventilador: CC 5V～13,8V. Corriente nominal del ventilador: 0,20A (Máx).",
     "foto": 1
    },
    {
@@ -12304,7 +12304,7 @@
   "destacados": [
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje nominal: FAN DC 12 V | LED DC 5 V. Voltaje de operación: FAN DC 10.5–13 V | LED DC 4.5–5.5 V. Corriente nominal: FAN 0.5 A | LED 1.4 A.",
+    "texto": "Voltaje nominal: FAN DC 12 V | LED DC 5 V. Voltaje de operación: FAN DC 10.5–13 V | LED DC 4.5–5,5 V. Corriente nominal: FAN 0,5 A | LED 1,4 A.",
     "foto": 1
    },
    {
@@ -12404,7 +12404,7 @@
   "destacados": [
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje nominal: Ventilador : DC 12V / ARGB : DC 5V. Voltaje de operación: Ventilador : DC 6 ~ 13.2V / ARGB : DC 4.5 ~ 5.2V. Corriente nominal: Ventilador : 0.22 ± 10%A / ARGB : 0.80 ± 10%A.",
+    "texto": "Voltaje nominal: Ventilador : DC 12V / ARGB : DC 5V. Voltaje de operación: Ventilador : DC 6 ~ 13,2V / ARGB : DC 4.5 ~ 5,2V. Corriente nominal: Ventilador : 0.22 ± 10%A / ARGB : 0.80 ± 10%A.",
     "foto": 1
    },
    {
@@ -12503,7 +12503,7 @@
   "destacados": [
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje nominal: FAN DC 12 V / LED DC 5 V. Voltaje de operación: FAN DC 6.0 – 13.2 V / LED DC 3.7 – 5.5 V. Corriente nominal: FAN 0.35 A / LED 1 A.",
+    "texto": "Voltaje nominal: FAN DC 12 V / LED DC 5 V. Voltaje de operación: FAN DC 6.0 – 13,2 V / LED DC 3.7 – 5,5 V. Corriente nominal: FAN 0,35 A / LED 1 A.",
     "foto": 1
    },
    {
@@ -12757,7 +12757,7 @@
   "destacados": [
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje nominal: 12VDC. Corriente nominal: 0.25A.",
+    "texto": "Voltaje nominal: 12VDC. Corriente nominal: 0,25A.",
     "foto": 1
    },
    {
@@ -13517,12 +13517,12 @@
     "De velocidad máxima del ventilador"
    ],
    [
-    "59.23",
+    "59,23",
     "CFM",
     "De flujo de aire"
    ],
    [
-    "1.79",
+    "1,79",
     "kg",
     "De peso"
    ]
@@ -13807,7 +13807,7 @@
   "destacados": [
    {
     "titulo": "Materiales y resistencia",
-    "texto": "Composición: Base de silicona con relleno especial. Dureza: 55 Shore OO. Densidad: 3.4 g/cm³. Compresibilidad: Puede comprimirse de 0,5 mm a 0,3 mm, compensando diferencias de altura de hasta 0,2 mm.",
+    "texto": "Composición: Base de silicona con relleno especial. Dureza: 55 Shore OO. Densidad: 3,4 g/cm³. Compresibilidad: Puede comprimirse de 0,5 mm a 0,3 mm, compensando diferencias de altura de hasta 0,2 mm.",
     "foto": 1
    },
    {
@@ -13910,7 +13910,7 @@
   "destacados": [
    {
     "titulo": "Materiales y resistencia",
-    "texto": "Composición: Base de silicona con relleno especial. Dureza: 55 Shore OO. Gravedad específica: 3.4 g/cm³. Resistencia: 13.7 psi.",
+    "texto": "Composición: Base de silicona con relleno especial. Dureza: 55 Shore OO. Gravedad específica: 3,4 g/cm³. Resistencia: 13.7 psi.",
     "foto": 1
    },
    {
@@ -14090,7 +14090,7 @@
   "destacados": [
    {
     "titulo": "Funciones",
-    "texto": "Viscosidad: 35,000 – 38,000 Poise. Densidad: 2.9 g/cm³. Temperatura de uso continuo: -50 °C a 250 °C. Resistividad de volumen: 1.7 × 10¹² Ω, cm.",
+    "texto": "Viscosidad: 35,000 – 38,000 Poise. Densidad: 2,9 g/cm³. Temperatura de uso continuo: -50 °C a 250 °C. Resistividad de volumen: 1.7 × 10¹² Ω, cm.",
     "foto": 1
    },
    {
@@ -14237,7 +14237,7 @@
   "destacados": [
    {
     "titulo": "Funciones",
-    "texto": "Viscosidad: 35,000 – 38,000 Poise. Densidad: 2.9 g/cm³. Temperatura de uso continuo: -50 °C a 250 °C. Resistividad de volumen: 1.7 × 10¹² Ω, cm.",
+    "texto": "Viscosidad: 35,000 – 38,000 Poise. Densidad: 2,9 g/cm³. Temperatura de uso continuo: -50 °C a 250 °C. Resistividad de volumen: 1.7 × 10¹² Ω, cm.",
     "foto": 1
    },
    {
@@ -15391,7 +15391,7 @@
     "De velocidad de lectura"
    ],
    [
-    "0.2",
+    "0,2",
     "g",
     "De peso"
    ]
@@ -15521,7 +15521,7 @@
    },
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje: 3.3 V.",
+    "texto": "Voltaje: 3,3 V.",
     "foto": 2
    },
    {
@@ -15630,7 +15630,7 @@
     "De velocidad de lectura"
    ],
    [
-    "0.2",
+    "0,2",
     "g",
     "De peso"
    ]
@@ -15642,7 +15642,7 @@
    },
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje: 3.3 V."
+    "texto": "Voltaje: 3,3 V."
    },
    {
     "titulo": "Teclado y switches",
@@ -15750,7 +15750,7 @@
    },
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje: 3.3 V.",
+    "texto": "Voltaje: 3,3 V.",
     "foto": 2
    },
    {
@@ -15997,7 +15997,7 @@
     "De velocidad de lectura"
    ],
    [
-    "0.2",
+    "0,2",
     "g",
     "De peso"
    ]
@@ -16010,7 +16010,7 @@
    },
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje: 3.3 V.",
+    "texto": "Voltaje: 3,3 V.",
     "foto": 2
    },
    {
@@ -22251,7 +22251,7 @@
   ],
   "cifras": [
    [
-    "1.8",
+    "1,8",
     "m",
     "De largo"
    ],
@@ -26230,7 +26230,7 @@
     "De batería"
    ],
    [
-    "229.4",
+    "229,4",
     "g",
     "De peso"
    ]
@@ -29703,7 +29703,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Ancho del respaldo: 33 cm / 13 in. Altura del respaldo: 81 cm / 31,9 in. Ancho del asiento: 54 cm / 21,2 in. Profundidad del asiento: 50 cm / 19,7 in.",
+    "texto": "Ancho del respaldo: 33 cm. Altura del respaldo: 81 cm / 31,9 in. Ancho del asiento: 54 cm / 21,2 in. Profundidad del asiento: 50 cm / 19,7 in.",
     "foto": 3
    }
   ],
@@ -29847,7 +29847,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Ancho del respaldo: 33 cm / 13 in. Altura del respaldo: 81 cm / 31,9 in. Ancho del asiento: 54 cm / 21,2 in. Profundidad del asiento: 50 cm / 19,7 in.",
+    "texto": "Ancho del respaldo: 33 cm. Altura del respaldo: 81 cm / 31,9 in. Ancho del asiento: 54 cm / 21,2 in. Profundidad del asiento: 50 cm / 19,7 in.",
     "foto": 4
    }
   ],
@@ -29975,7 +29975,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Ancho del respaldo: 33 cm / 13 in. Altura del respaldo: 81 cm / 31,9 in. Ancho del asiento: 54 cm / 21,2 in. Profundidad del asiento: 50 cm / 19,7 in."
+    "texto": "Ancho del respaldo: 33 cm. Altura del respaldo: 81 cm / 31,9 in. Ancho del asiento: 54 cm / 21,2 in. Profundidad del asiento: 50 cm / 19,7 in."
    }
   ],
   "cifras": [
@@ -33487,7 +33487,7 @@
    },
    {
     "titulo": "Potencia de 300 W",
-    "texto": "Potencia nominal: 300 W. Potencia máxima: 500 W. Potencia de salida máxima: 36,3 W. Corriente de entrada: 1.0 A.",
+    "texto": "Potencia nominal: 300 W. Potencia máxima: 500 W. Potencia de salida máxima: 36,3 W. Corriente de entrada: 1,0 A.",
     "foto": 4
    }
   ]
@@ -33525,7 +33525,7 @@
      ],
      [
       "Más",
-      "TFT a color de 1.47”\n172 × 320 píxeles\n247 PPI\n100 opciones personalizables\n60 Hz"
+      "TFT a color de 1,47”\n172 × 320 píxeles\n247 PPI\n100 opciones personalizables\n60 Hz"
      ]
     ]
    ],
@@ -33593,7 +33593,7 @@
   "destacados": [
    {
     "titulo": "Pantalla de 1,47\"",
-    "texto": "TFT a color de 1.47”. 172 × 320 píxeles. 247 PPI. 100 opciones personalizables.",
+    "texto": "TFT a color de 1,47”. 172 × 320 píxeles. 247 PPI. 100 opciones personalizables.",
     "foto": 1
    },
    {
@@ -33624,7 +33624,7 @@
      ],
      [
       "Más",
-      "1.85”\n390 × 450 píxeles\n1200 nits\n322 PPI\n>50 Hz\n71.2 %"
+      "1,85”\n390 × 450 píxeles\n1200 nits\n322 PPI\n>50 Hz\n71.2 %"
      ],
      [
       "Tipo de pantalla",
@@ -33727,7 +33727,7 @@
   "destacados": [
    {
     "titulo": "Pantalla de 1,85\"",
-    "texto": "1.85”. 390 × 450 píxeles. 1200 nits. 322 PPI.",
+    "texto": "1,85”. 390 × 450 píxeles. 1200 nits. 322 PPI.",
     "foto": 1
    },
    {
@@ -33905,7 +33905,7 @@
     "De brillo"
    ],
    [
-    "33.5",
+    "33,5",
     "g",
     "De peso"
    ]
@@ -34256,7 +34256,7 @@
     "De autonomía, según el fabricante"
    ],
    [
-    "4.5",
+    "4,5",
     "g",
     "De peso"
    ]
@@ -34464,7 +34464,7 @@
     "De autonomía, según el fabricante"
    ],
    [
-    "5.0",
+    "5,0",
     "g",
     "De peso"
    ]
@@ -34581,7 +34581,7 @@
     "De batería"
    ],
    [
-    "5.2",
+    "5,2",
     "g",
     "De peso"
    ]
@@ -37058,7 +37058,7 @@
     "De procesador"
    ],
    [
-    "4.6",
+    "4,6",
     "GHz",
     "De frecuencia máxima"
    ]
@@ -37212,7 +37212,7 @@
     "De procesador"
    ],
    [
-    "4.6",
+    "4,6",
     "GHz",
     "De frecuencia máxima"
    ]
@@ -37371,7 +37371,7 @@
     "De procesador"
    ],
    [
-    "4.6",
+    "4,6",
     "GHz",
     "De frecuencia máxima"
    ]
@@ -37531,7 +37531,7 @@
     "De procesador"
    ],
    [
-    "5.3",
+    "5,3",
     "GHz",
     "De frecuencia máxima"
    ]
@@ -37687,7 +37687,7 @@
     "De procesador"
    ],
    [
-    "5.6",
+    "5,6",
     "GHz",
     "De frecuencia máxima"
    ]
@@ -38055,7 +38055,7 @@
     "De procesador"
    ],
    [
-    "5.4",
+    "5,4",
     "GHz",
     "De frecuencia máxima"
    ]
@@ -38213,7 +38213,7 @@
     "De procesador"
    ],
    [
-    "5.2",
+    "5,2",
     "GHz",
     "De frecuencia máxima"
    ]
@@ -38439,7 +38439,7 @@
     "De memoria de video"
    ],
    [
-    "5.6",
+    "5,6",
     "GHz",
     "De frecuencia máxima"
    ]
@@ -38677,7 +38677,7 @@
     "De procesador"
    ],
    [
-    "5.5",
+    "5,5",
     "GHz",
     "De frecuencia máxima"
    ]
@@ -38978,7 +38978,7 @@
     "De procesador"
    ],
    [
-    "4.40",
+    "4,40",
     "GHz",
     "De frecuencia máxima"
    ],
@@ -39564,7 +39564,7 @@
     "De procesador"
    ],
    [
-    "5.3",
+    "5,3",
     "GHz",
     "De frecuencia máxima"
    ],
@@ -39987,7 +39987,7 @@
     "De procesador"
    ],
    [
-    "5.6",
+    "5,6",
     "GHz",
     "De frecuencia máxima"
    ],
@@ -44630,7 +44630,7 @@
   "destacados": [
    {
     "titulo": "Energía y protección",
-    "texto": "Modular: Full-Modular. Voltaje de entrada: 100V-240V. Corriente de entrada: 15A-7.5A. PFC: Active PFC.",
+    "texto": "Modular: Full-Modular. Voltaje de entrada: 100V-240V. Corriente de entrada: 15A-7,5A. PFC: Active PFC.",
     "foto": 1
    },
    {
@@ -44787,7 +44787,7 @@
   "destacados": [
    {
     "titulo": "Energía y protección",
-    "texto": "Modularidad: Totalmente modular. Voltaje de entrada: 100–240 V. Corriente de entrada: 13 A – 6.5 A. PFC: Activo.",
+    "texto": "Modularidad: Totalmente modular. Voltaje de entrada: 100–240 V. Corriente de entrada: 13 A – 6,5 A. PFC: Activo.",
     "foto": 1
    },
    {
@@ -44887,7 +44887,7 @@
     "De potencia"
    ],
    [
-    "3.66",
+    "3,66",
     "kg",
     "De peso"
    ]
@@ -44895,7 +44895,7 @@
   "destacados": [
    {
     "titulo": "Energía y protección",
-    "texto": "Modular: Full-Modular. Voltaje de entrada: 100V-240V. Corriente de entrada: 15A-7.5A. PFC: Active PFC.",
+    "texto": "Modular: Full-Modular. Voltaje de entrada: 100V-240V. Corriente de entrada: 15A-7,5A. PFC: Active PFC.",
     "foto": 1
    },
    {
@@ -45142,7 +45142,7 @@
   "destacados": [
    {
     "titulo": "Energía y protección",
-    "texto": "Estabilidad de Potencia: Entrega una potencia continua y estable con salidas de +5V: 17A, +3.3V: 19A, +12V: 54A, -12V: 0.3A, y +5Vsb: 2.5A.",
+    "texto": "Estabilidad de Potencia: Entrega una potencia continua y estable con salidas de +5V: 17A, +3,3V: 19A, +12V: 54A, -12V: 0,3A, y +5Vsb: 2,5A.",
     "foto": 1
    },
    {
@@ -45272,7 +45272,7 @@
     "De velocidad máxima del ventilador"
    ],
    [
-    "1.8",
+    "1,8",
     "kg",
     "De peso"
    ]
@@ -45415,7 +45415,7 @@
     "De potencia"
    ],
    [
-    "2.5",
+    "2,5",
     "kg",
     "De peso"
    ]
@@ -45579,8 +45579,8 @@
     "Incluidos"
    ],
    [
-    "6.3",
-    "Kg",
+    "6,3",
+    "kg",
     "De peso"
    ]
   ],
@@ -45829,8 +45829,8 @@
     "Incluidos"
    ],
    [
-    "7.70",
-    "Kg",
+    "7,70",
+    "kg",
     "De peso"
    ]
   ],
@@ -45981,8 +45981,8 @@
     "Incluidos"
    ],
    [
-    "6.34",
-    "Kg",
+    "6,34",
+    "kg",
     "De peso"
    ]
   ],
@@ -47870,7 +47870,7 @@
     "Incluidos"
    ],
    [
-    "8.75",
+    "8,75",
     "kg",
     "De peso"
    ]
@@ -47986,7 +47986,7 @@
     "De velocidad máxima del ventilador"
    ],
    [
-    "78.2",
+    "78,2",
     "CFM",
     "De flujo de aire"
    ]
@@ -48081,7 +48081,7 @@
     "De velocidad máxima del ventilador"
    ],
    [
-    "65.08",
+    "65,08",
     "CFM",
     "De flujo de aire"
    ]
@@ -48089,7 +48089,7 @@
   "destacados": [
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje nominal: Ventilador: DC 12 V | LED: DC 5 V. Voltaje de operación: Ventilador: DC 6.0-13.2 V | LED: DC 4.5-5.2 V. Corriente nominal: Ventilador : ≤ 0.29A±10% | LED : ≤ 0.28A±10%.",
+    "texto": "Voltaje nominal: Ventilador: DC 12 V | LED: DC 5 V. Voltaje de operación: Ventilador: DC 6.0-13,2 V | LED: DC 4.5-5,2 V. Corriente nominal: Ventilador : ≤ 0,29A±10% | LED : ≤ 0,28A±10%.",
     "foto": 1
    },
    {
@@ -48192,7 +48192,7 @@
     "De velocidad máxima del ventilador"
    ],
    [
-    "75.38",
+    "75,38",
     "CFM",
     "De flujo de aire"
    ],
@@ -48210,7 +48210,7 @@
   "destacados": [
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje nominal: 12 VDC (ventilador) / 5 VDC (LED). Corriente nominal: 0.2 A (ventilador) / 1.1 A (LED).",
+    "texto": "Voltaje nominal: 12 VDC (ventilador) / 5 VDC (LED). Corriente nominal: 0,2 A (ventilador) / 1,1 A (LED).",
     "foto": 1
    },
    {
@@ -48463,7 +48463,7 @@
     "De velocidad máxima del ventilador"
    ],
    [
-    "62.53",
+    "62,53",
     "CFM",
     "De flujo de aire"
    ]
@@ -48471,7 +48471,7 @@
   "destacados": [
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje nominal: 12 VDC. Corriente nominal: 0.35 A. Corriente nominal: 0.3 A (ventilador) / 0.6 A (LED). Voltaje nominal: 12 VDC (ventilador) / 5 VDC (LED).",
+    "texto": "Voltaje nominal: 12 VDC. Corriente nominal: 0,35 A. Corriente nominal: 0,3 A (ventilador) / 0,6 A (LED). Voltaje nominal: 12 VDC (ventilador) / 5 VDC (LED).",
     "foto": 1
    },
    {
@@ -50572,7 +50572,7 @@
     [
      [
       "Tamaño",
-      "23.8” plano"
+      "23,8” plano"
      ],
      [
       "Resolución",
@@ -50705,7 +50705,7 @@
   ],
   "cifras": [
    [
-    "23.8",
+    "23,8",
     "pulgadas",
     "De pantalla"
    ],
@@ -51073,7 +51073,7 @@
     "De brillo"
    ],
    [
-    "5.78",
+    "5,78",
     "kg",
     "De peso"
    ]
@@ -51446,11 +51446,11 @@
     [
      [
       "Dimensiones con peana (Ancho x Alto x Profundo)",
-      "27.6“ x 20.0” x 8.9”"
+      "27.6“ x 20,0” x 8,9”"
      ],
      [
       "Dimensiones sin peana (Ancho x Alto x Profundo)",
-      "27.6“ x 16.6” x 4.4” x 4.4”"
+      "27.6“ x 16,6” x 4,4” x 4,4”"
      ],
      [
       "Peso con base",
@@ -51734,7 +51734,7 @@
     "De frecuencia de pantalla"
    ],
    [
-    "0.5",
+    "0,5",
     "ms",
     "De tiempo de respuesta"
    ],
@@ -51744,7 +51744,7 @@
     "De brillo"
    ],
    [
-    "4.2",
+    "4,2",
     "kg",
     "De peso"
    ]
@@ -52204,7 +52204,7 @@
     "De diámetro del driver"
    ],
    [
-    "1.8",
+    "1,8",
     "m",
     "De largo"
    ]
@@ -53284,7 +53284,7 @@
   ],
   "cifras": [
    [
-    "1.8",
+    "1,8",
     "m",
     "De largo"
    ],
@@ -53584,7 +53584,7 @@
   ],
   "cifras": [
    [
-    "1.8",
+    "1,8",
     "m",
     "De largo"
    ],
@@ -54323,7 +54323,7 @@
    },
    {
     "titulo": "Conexión inalámbrica",
-    "texto": "Conexión: cable USB-C a USB-C con adaptador USB-A extraíble, dongle USB 2.4 GHz, Bluetooth 5.0/3.0."
+    "texto": "Conexión: cable USB-C a USB-C con adaptador USB-A extraíble, dongle USB 2,4 GHz, Bluetooth 5.0/3.0."
    }
   ]
  },
@@ -54542,7 +54542,7 @@
    },
    {
     "titulo": "Conexión inalámbrica",
-    "texto": "Cable USB-C a USB-C con adaptador USB-A extraíble. Dongle inalámbrico USB 2.4 GHz. Bluetooth 5.0 / 3.0.",
+    "texto": "Cable USB-C a USB-C con adaptador USB-A extraíble. Dongle inalámbrico USB 2,4 GHz. Bluetooth 5.0 / 3.0.",
     "foto": 4
    }
   ]
@@ -65822,7 +65822,7 @@
     [
      [
       "Tamaño",
-      "174,1 mm (6.9\", rectángulo completo) / 171,5 mm (6.8\", esquinas redondeadas)"
+      "174,1 mm (6,9\", rectángulo completo) / 171,5 mm (6,8\", esquinas redondeadas)"
      ],
      [
       "Resolución",
@@ -65842,7 +65842,7 @@
      ],
      [
       "Tamaño (pantalla secundaria)",
-      "104,8 mm (4.1\", rectángulo completo) / 102,3 mm (4.0\", contemplando esquinas redondeadas)"
+      "104,8 mm (4,1\", rectángulo completo) / 102,3 mm (4,0\", contemplando esquinas redondeadas)"
      ],
      [
       "Resolución (pantalla secundaria)",
@@ -69757,7 +69757,7 @@
     [
      [
       "Cámara principal de 50MP",
-      "Light Fusion 800, 1/1.55\", 2.0μm Super Pixel 4 en 1"
+      "Light Fusion 800, 1/1,55\", 2.0μm Super Pixel 4 en 1"
      ],
      [
       "lente 6P",
@@ -69778,7 +69778,7 @@
     [
      [
       "Cámara frontal de 32MP",
-      "1/3.6\", f/2.2"
+      "1/3,6\", f/2.2"
      ],
      [
       "Cámara",
@@ -69960,7 +69960,7 @@
    },
    {
     "titulo": "Cámara de 50 MP",
-    "texto": "Cámara principal de 50 MP (Light Fusion 800, 1/1.55\", 2.0μm Super Pixel 4 en 1). Cámara ultra gran angular de 8 MP (f/2.2).",
+    "texto": "Cámara principal de 50 MP (Light Fusion 800, 1/1,55\", 2.0μm Super Pixel 4 en 1). Cámara ultra gran angular de 8 MP (f/2.2).",
     "foto": 2
    },
    {
@@ -71196,7 +71196,7 @@
   ],
   "cifras": [
    [
-    "6.74",
+    "6,74",
     "pulgadas",
     "De pantalla"
    ],
@@ -72362,7 +72362,7 @@
   ],
   "cifras": [
    [
-    "6.75",
+    "6,75",
     "pulgadas",
     "De pantalla"
    ],
@@ -72528,7 +72528,7 @@
   ],
   "cifras": [
    [
-    "6.75",
+    "6,75",
     "pulgadas",
     "De pantalla"
    ],
@@ -77293,7 +77293,7 @@
   ],
   "cifras": [
    [
-    "10.4",
+    "10,4",
     "pulgadas",
     "De pantalla"
    ],
@@ -77826,7 +77826,7 @@
   ],
   "cifras": [
    [
-    "8.7",
+    "8,7",
     "pulgadas",
     "De pantalla"
    ],
@@ -79945,7 +79945,7 @@
      ],
      [
       "Pantalla",
-      "Pantalla AMOLED cuadrada de 1.96” · Resolución: 410 × 502, 332 PPP"
+      "Pantalla AMOLED cuadrada de 1,96” · Resolución: 410 × 502, 332 PPP"
      ],
      [
       "Especificaciones",
@@ -80037,7 +80037,7 @@
   "destacados": [
    {
     "titulo": "Pantalla de 1,96\"",
-    "texto": "Pantalla: Pantalla AMOLED cuadrada de 1.96”, Resolución: 410 × 502, 332 PPP.",
+    "texto": "Pantalla: Pantalla AMOLED cuadrada de 1,96”, Resolución: 410 × 502, 332 PPP.",
     "foto": 1
    },
    {
@@ -81795,7 +81795,7 @@
     "De batería"
    ],
    [
-    "5.6",
+    "5,6",
     "g",
     "De peso"
    ]
@@ -81818,7 +81818,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Peso de auriculares (g): 5,6 g. Dimensiones de los auriculares (HxWxD, mm): 19.2 x 17.1 x 22,2 mm. Dimensiones del estuche (HxWxD, mm): 50.0 x 50.0 x 27,7 mm. Peso del estuche (g): 40 g."
+    "texto": "Peso de auriculares (g): 5,6 g. Dimensiones de los auriculares (HxWxD, mm): 19,2 x 17,1 x 22,2 mm. Dimensiones del estuche (HxWxD, mm): 50,0 x 50,0 x 27,7 mm. Peso del estuche (g): 40 g."
    }
   ]
  },
@@ -82093,7 +82093,7 @@
     "De autonomía, según el fabricante"
    ],
    [
-    "4.2",
+    "4,2",
     "g",
     "De peso"
    ]
@@ -82358,12 +82358,12 @@
     "De batería"
    ],
    [
-    "7.5",
+    "7,5",
     "horas",
     "De autonomía, según el fabricante"
    ],
    [
-    "3.6",
+    "3,6",
     "g",
     "De peso"
    ]
@@ -82706,7 +82706,7 @@
   "destacados": [
    {
     "titulo": "Batería de 5.200 mAh",
-    "texto": "Batería: Iones de litio, 7.3V, 5.200 mAh. Carga de batería: 5V 3A, 9V 2A, 12V 2A (12V 2A 4 horas).",
+    "texto": "Batería: Iones de litio, 7,3V, 5.200 mAh. Carga de batería: 5V 3A, 9V 2A, 12V 2A (12V 2A 4 horas).",
     "foto": 2
    },
    {
@@ -83343,12 +83343,12 @@
   ],
   "cifras": [
    [
-    "1.8",
+    "1,8",
     "m",
     "De largo"
    ],
    [
-    "82.57",
+    "82,57",
     "g",
     "De peso"
    ]
@@ -83356,7 +83356,7 @@
   "destacados": [
    {
     "titulo": "Batería y carga",
-    "texto": "Voltaje de salida (máx., carga normal): 5 V. Voltaje de salida (máx., carga rápida): PDO : 9 V, 15 V, 20 V / PPS : 5.0-20.0 V. Corriente de salida (máx., carga normal): 3 A. Corriente de salida (máx., carga rápida): PDO : 3 A(9 V, 15 V), 2.25 A(20 V) / PPS : 2.25 A(5.0-20.0 V).",
+    "texto": "Voltaje de salida (máx., carga normal): 5 V. Voltaje de salida (máx., carga rápida): PDO : 9 V, 15 V, 20 V / PPS : 5.0-20,0 V. Corriente de salida (máx., carga normal): 3 A. Corriente de salida (máx., carga rápida): PDO : 3 A(9 V, 15 V), 2,25 A(20 V) / PPS : 2,25 A(5.0-20,0 V).",
     "foto": 1
    },
    {
@@ -83444,7 +83444,7 @@
   "destacados": [
    {
     "titulo": "Batería y carga",
-    "texto": "Voltaje de salida (máx., carga normal): 5 V. Voltaje de salida (máx., carga rápida): PDO : 9 V / PPS : 3.3-5.9 V or 3.3-11.0 V. Corriente de salida (máx., carga normal): 3 A. Corriente de salida (máx., carga rápida): PDO : 2.77 A(9 V) / PPS : 3.0 A(3.3-5.9 V) or 2.25 A(3.3-11.0 V).",
+    "texto": "Voltaje de salida (máx., carga normal): 5 V. Voltaje de salida (máx., carga rápida): PDO : 9 V / PPS : 3.3-5,9 V or 3.3-11,0 V. Corriente de salida (máx., carga normal): 3 A. Corriente de salida (máx., carga rápida): PDO : 2,77 A(9 V) / PPS : 3,0 A(3.3-5,9 V) or 2,25 A(3.3-11,0 V).",
     "foto": 1
    },
    {
@@ -84651,7 +84651,7 @@
    },
    {
     "titulo": "Potencia de 300 W",
-    "texto": "Potencia nominal del motor: 300W. Potencia máxima del motor: 500W. Voltaje nominal de salida: 24.2V. Corriente de entrada: 1.5A máx.",
+    "texto": "Potencia nominal del motor: 300W. Potencia máxima del motor: 500W. Voltaje nominal de salida: 24,2V. Corriente de entrada: 1,5A máx.",
     "foto": 2
    },
    {
@@ -84799,7 +84799,7 @@
    },
    {
     "titulo": "Potencia de 300 W",
-    "texto": "Potencia nominal del motor: 300W. Potencia máxima del motor: 500W. Voltaje de salida nominal: 24.2V. Corriente de entrada: 1.5A máx.",
+    "texto": "Potencia nominal del motor: 300W. Potencia máxima del motor: 500W. Voltaje de salida nominal: 24,2V. Corriente de entrada: 1,5A máx.",
     "foto": 2
    },
    {
@@ -84945,7 +84945,7 @@
    },
    {
     "titulo": "Potencia de 400 W",
-    "texto": "Potencia nominal del motor: 400W. Potencia máxima del motor: 800W. Voltaje de salida nominal: 41V. Corriente de entrada: 1.5A Max.",
+    "texto": "Potencia nominal del motor: 400W. Potencia máxima del motor: 800W. Voltaje de salida nominal: 41V. Corriente de entrada: 1,5A Max.",
     "foto": 4
    },
    {
@@ -85692,7 +85692,7 @@
     "De brillo"
    ],
    [
-    "16.5",
+    "16,5",
     "g",
     "De peso"
    ]
@@ -85715,7 +85715,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones: 9 × 26.94 × 9,99 mm. Peso: 16,5 g (sin correa)."
+    "texto": "Dimensiones: 9 × 26,94 × 9,99 mm. Peso: 16,5 g (sin correa)."
    }
   ]
  },
@@ -85882,7 +85882,7 @@
      ],
      [
       "Pantalla",
-      "Pantalla AMOLED cuadrada de 1.96” · Resolución: 410 × 502, 332 PPP"
+      "Pantalla AMOLED cuadrada de 1,96” · Resolución: 410 × 502, 332 PPP"
      ],
      [
       "Especificaciones",
@@ -85900,7 +85900,7 @@
   "destacados": [
    {
     "titulo": "Pantalla de 1,96\"",
-    "texto": "Pantalla: Pantalla AMOLED cuadrada de 1.96”, Resolución: 410 × 502, 332 PPP.",
+    "texto": "Pantalla: Pantalla AMOLED cuadrada de 1,96”, Resolución: 410 × 502, 332 PPP.",
     "foto": 1
    },
    {
@@ -86048,7 +86048,7 @@
   "destacados": [
    {
     "titulo": "Pantalla de 1,96\"",
-    "texto": "Pantalla: Resolución: 410 × 502 píxeles, 332ppi, Pantalla AMOLED cuadrada de 1.96\", Brillo: hasta 1500 nits de brillo máximo.",
+    "texto": "Pantalla: Resolución: 410 × 502 píxeles, 332ppi, Pantalla AMOLED cuadrada de 1,96\", Brillo: hasta 1500 nits de brillo máximo.",
     "foto": 1
    },
    {
@@ -86259,12 +86259,12 @@
     "De batería"
    ],
    [
-    "7.5",
+    "7,5",
     "horas",
     "De autonomía, según el fabricante"
    ],
    [
-    "3.6",
+    "3,6",
     "g",
     "De peso"
    ]
@@ -86386,7 +86386,7 @@
     "De batería"
    ],
    [
-    "5.2",
+    "5,2",
     "g",
     "De peso"
    ]
@@ -104483,7 +104483,7 @@
    },
    {
     "titulo": "Batería de hasta 7.500 mAh",
-    "texto": "Capacidad: LBU-LX1: 7.000 mAh (valor típico) LBU-LX2&LBU-LX3: 7.500 mAh (valor típico) · LBU-LX1:. Tipo: Batería de polímero de iones de litio. Carga por cable: Soporta hasta 45W (11V/4.1A) de super carga.",
+    "texto": "Capacidad: LBU-LX1: 7.000 mAh (valor típico) LBU-LX2&LBU-LX3: 7.500 mAh (valor típico) · LBU-LX1:. Tipo: Batería de polímero de iones de litio. Carga por cable: Soporta hasta 45W (11V/4,1A) de super carga.",
     "foto": 3
    }
   ],
@@ -109282,7 +109282,7 @@
   ],
   "cifras": [
    [
-    "10.1",
+    "10,1",
     "pulgadas",
     "De pantalla"
    ],
@@ -112004,7 +112004,7 @@
   ],
   "cifras": [
    [
-    "1.8",
+    "1,8",
     "m",
     "De largo"
    ],
@@ -120726,7 +120726,7 @@
     "De frecuencia de pantalla"
    ],
    [
-    "0.5",
+    "0,5",
     "ms",
     "De tiempo de respuesta"
    ],
@@ -120736,7 +120736,7 @@
     "De brillo"
    ],
    [
-    "4.7",
+    "4,7",
     "kg",
     "De peso"
    ]
@@ -120972,7 +120972,7 @@
   ],
   "cifras": [
    [
-    "1.5",
+    "1,5",
     "m",
     "De largo"
    ],
@@ -130827,7 +130827,7 @@
      ],
      [
       "Bahías internas",
-      "2x 3.5″, 2x 2,5″"
+      "2x 3,5″, 2x 2,5″"
      ],
      [
       "Más",
@@ -130940,7 +130940,7 @@
      ],
      [
       "Bahías internas",
-      "1x 3.5”\n2x 2.5”"
+      "1x 3,5”\n2x 2,5”"
      ],
      [
       "Ranuras de expansión",
