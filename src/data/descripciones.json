@@ -1753,7 +1753,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "Número de núcleos de CPU: 6. Número de subprocesos: 12. Multihilo simultáneo (SMT). Frecuencia base: 4.1 GHz.",
+    "texto": "Número de núcleos de CPU: 6. Número de subprocesos: 12. Multihilo simultáneo (SMT). Frecuencia base: 4,1 GHz.",
     "foto": 1
    },
    {
@@ -1946,7 +1946,7 @@
   ]
  },
  "p2094": {
-  "resumen": "Especificaciones generales: Disponibilidad regional Global Plataforma: Computadora de escritorio Familia de productos: Procesadores AMD Ryzen™ Línea de productos: Procesadores de escritorio AMD Ryzen™ 5 serie 8000 G con gráficos Radeon™ ° de núcleos de CPU: 6 ° de subprocesos: 12 Reloj de aumento máx.: Hasta 5.0 GHz Reloj base: 3,5 GHz Caché L2 total: 6MB Caché L3 total: 16MB TDP/TDP predeterminado: 65W TDP configurable de AMD (cTDP): 45-65W Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm Paquete: AM5 máx.: 95ºC Fecha de lanzamiento: 31/1/2024 *Compatible con SO: Windows 11 – edición de 64 bits, Windows 10 edición de 64 bits, RHEL x86 edición de 64·bits, Ubuntu x86 edición de 64·bits, *El soporte del sistema operativo (SO) variará según el fabricante.",
+  "resumen": "Especificaciones generales: Disponibilidad regional Global Plataforma: Computadora de escritorio Familia de productos: Procesadores AMD Ryzen™ Línea de productos: Procesadores de escritorio AMD Ryzen™ 5 serie 8000 G con gráficos Radeon™ ° de núcleos de CPU: 6 ° de subprocesos: 12 Reloj de aumento máx.: Hasta 5,0 GHz Reloj base: 3,5 GHz Caché L2 total: 6MB Caché L3 total: 16MB TDP/TDP predeterminado: 65W TDP configurable de AMD (cTDP): 45-65W Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm Paquete: AM5 máx.: 95ºC Fecha de lanzamiento: 31/1/2024 *Compatible con SO: Windows 11 – edición de 64 bits, Windows 10 edición de 64 bits, RHEL x86 edición de 64·bits, Ubuntu x86 edición de 64·bits, *El soporte del sistema operativo (SO) variará según el fabricante.",
   "secciones": [
    [
     "Características",
@@ -2069,7 +2069,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "° de núcleos de CPU: 6. Reloj de aumento máx.: Hasta 5.0 GHz. Reloj base: 3,5 GHz. Caché L2 total: 6MB.",
+    "texto": "° de núcleos de CPU: 6. Reloj de aumento máx.: Hasta 5,0 GHz. Reloj base: 3,5 GHz. Caché L2 total: 6MB.",
     "foto": 1
    },
    {
@@ -2089,7 +2089,7 @@
   ]
  },
  "p2092": {
-  "resumen": "Especificaciones generales: Disponibilidad regional: Global Plataforma: Computadora de escritorio Familia de productos: Procesadores AMD Ryzen™ Línea de productos: Procesadores de escritorio AMD Ryzen™ 5 serie 8000 G con gráficos Radeon™ ° de núcleos de CPU: 6 ° de subprocesos: 12 Reloj de aumento máx.: Hasta 5.0 GHz Reloj base: 4,3 GHz Total oculto L2: 6MB Total oculto L3: 16MB TDP/TDP predeterminado: 65W TDP configurable de AMD (cTDP): 45-65W Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm Desbloqueado: Sí AM5 máx.: 95ºC *Compatible con SO: Windows 11 – edición de 64 bits, Windows 10 edición de 64 bits.",
+  "resumen": "Especificaciones generales: Disponibilidad regional: Global Plataforma: Computadora de escritorio Familia de productos: Procesadores AMD Ryzen™ Línea de productos: Procesadores de escritorio AMD Ryzen™ 5 serie 8000 G con gráficos Radeon™ ° de núcleos de CPU: 6 ° de subprocesos: 12 Reloj de aumento máx.: Hasta 5,0 GHz Reloj base: 4,3 GHz Total oculto L2: 6MB Total oculto L3: 16MB TDP/TDP predeterminado: 65W TDP configurable de AMD (cTDP): 45-65W Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm Desbloqueado: Sí AM5 máx.: 95ºC *Compatible con SO: Windows 11 – edición de 64 bits, Windows 10 edición de 64 bits.",
   "secciones": [
    [
     "Características",
@@ -2229,7 +2229,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "° de núcleos de CPU: 6. Reloj de aumento máx.: Hasta 5.0 GHz. Reloj base: 4,3 GHz. Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm.",
+    "texto": "° de núcleos de CPU: 6. Reloj de aumento máx.: Hasta 5,0 GHz. Reloj base: 4,3 GHz. Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm.",
     "foto": 1
    },
    {
@@ -2249,7 +2249,7 @@
   ]
  },
  "p2093": {
-  "resumen": "Especificaciones generales: Disponibilidad regional: Global Plataforma: Computadora de escritorio Familia de productos: Procesadores AMD Ryzen™ Línea de productos: Procesadores de escritorio AMD Ryzen™ 7 8000 serie G con gráficos Radeon™ ° de núcleos de CPU: 8 ° de subprocesos: dieciséis Reloj de aumento máx: Hasta 5.1 GHz Reloj base: 4,2 GHz Total oculto L2: 8MB Total oculto L3: 16MB TDP/TDP predeterminado: 65W TDP configurable de AMD (cTDP): 45-65W Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm Desbloqueado: Sí Paquete: AM5 máx.: 95ºC Compatible con SO: Windows 11 – edición de 64 bits, Windows 10 edición de 64 bits.",
+  "resumen": "Especificaciones generales: Disponibilidad regional: Global Plataforma: Computadora de escritorio Familia de productos: Procesadores AMD Ryzen™ Línea de productos: Procesadores de escritorio AMD Ryzen™ 7 8000 serie G con gráficos Radeon™ ° de núcleos de CPU: 8 ° de subprocesos: dieciséis Reloj de aumento máx: Hasta 5,1 GHz Reloj base: 4,2 GHz Total oculto L2: 8MB Total oculto L3: 16MB TDP/TDP predeterminado: 65W TDP configurable de AMD (cTDP): 45-65W Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm Desbloqueado: Sí Paquete: AM5 máx.: 95ºC Compatible con SO: Windows 11 – edición de 64 bits, Windows 10 edición de 64 bits.",
   "secciones": [
    [
     "Características",
@@ -2391,7 +2391,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "° de núcleos de CPU: 8. Reloj de aumento máx: Hasta 5.1 GHz. Reloj base: 4,2 GHz. Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm.",
+    "texto": "° de núcleos de CPU: 8. Reloj de aumento máx: Hasta 5,1 GHz. Reloj base: 4,2 GHz. Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm.",
     "foto": 1
    },
    {
@@ -2621,7 +2621,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "º de núcleos de CPU: 8. Reloj turbo máximo: Hasta 5.5 GHz. Reloj base: 3.8 GHz. Caché L1: 640 KB.",
+    "texto": "º de núcleos de CPU: 8. Reloj turbo máximo: Hasta 5,5 GHz. Reloj base: 3,8 GHz. Caché L1: 640 KB.",
     "foto": 1
    },
    {
@@ -2863,7 +2863,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "º de núcleos de CPU: 16. Reloj turbo máximo: Hasta 5.7 GHz. Reloj base: 4.3 GHz. Caché L1: 1280 KB.",
+    "texto": "º de núcleos de CPU: 16. Reloj turbo máximo: Hasta 5,7 GHz. Reloj base: 4,3 GHz. Caché L1: 1280 KB.",
     "foto": 1
    },
    {
@@ -2884,7 +2884,7 @@
   ]
  },
  "p2102": {
-  "resumen": "El procesador AMD Ryzen 9 9950X es una máquina poderosa diseñada para tareas de alto rendimiento, como videojuegos y creación de contenido. Cuenta con 16 núcleos y 32 hilos, una frecuencia base de 4.3 GHz y puede alcanzar una frecuencia máxima de hasta 5.7 GHz. Además, incluye gráficos integrados Radeon, lo que lo hace versátil para diversas configuraciones",
+  "resumen": "El procesador AMD Ryzen 9 9950X es una máquina poderosa diseñada para tareas de alto rendimiento, como videojuegos y creación de contenido. Cuenta con 16 núcleos y 32 hilos, una frecuencia base de 4,3 GHz y puede alcanzar una frecuencia máxima de hasta 5,7 GHz. Además, incluye gráficos integrados Radeon, lo que lo hace versátil para diversas configuraciones",
   "secciones": [
    [
     "Características",
@@ -3040,7 +3040,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "º de núcleos de CPU: 16. Reloj turbo máximo: Hasta 5.7 GHz. Reloj base: 3 GHz. Caché L1: 1280 KB.",
+    "texto": "º de núcleos de CPU: 16. Reloj turbo máximo: Hasta 5,7 GHz. Reloj base: 3 GHz. Caché L1: 1280 KB.",
     "foto": 1
    },
    {
@@ -4823,7 +4823,7 @@
   "destacados": [
    {
     "titulo": "AMD B850",
-    "texto": "Socket AM5 para procesadores AMD Ryzen™ 9000, 8000 y 7000. Chipset: AMD B850. Gráficos: 1 puerto HDMI™ (4K@60Hz, HDMI 2.1). PCIe 4.0 x16 (Ryzen™ 8000 y chipset B850).",
+    "texto": "Socket AM5 para procesadores AMD Ryzen™ 9000, 8000 y 7000. Chipset: AMD B850. Gráficos: 1 puerto HDMI™ (4K@60 Hz, HDMI 2.1). PCIe 4.0 x16 (Ryzen™ 8000 y chipset B850).",
     "foto": 1
    },
    {
@@ -4833,7 +4833,7 @@
    },
    {
     "titulo": "Teclado y switches",
-    "texto": "Micro-ATX. 24.4 cm x 22.1 cm."
+    "texto": "Micro-ATX. 24,4 cm x 22,1 cm."
    },
    {
     "titulo": "Iluminación RGB",
@@ -6367,7 +6367,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "Núcleos totales: 14 (6 P‑Cores + 8 E‑Cores). Hilos: 14. Frecuencia base: 3.4 GHz. Frecuencia turbo máxima: 5.0 GHz.",
+    "texto": "Núcleos totales: 14 (6 P‑Cores + 8 E‑Cores). Hilos: 14. Frecuencia base: 3,4 GHz. Frecuencia turbo máxima: 5,0 GHz.",
     "foto": 1
    },
    {
@@ -8069,7 +8069,7 @@
   ]
  },
  "p12121": {
-  "resumen": "La unidad de estado sólido SSD Patriot P210 2.5″ SSD SATA III es la manera perfecta de mejorar el rendimiento de su computadora. Patriot P210 ofrece velocidades de transferencia rápidas para acelerar la carga de aplicaciones y proporcionar una mejor eficiencia y productividad",
+  "resumen": "La unidad de estado sólido SSD Patriot P210 2,5″ SSD SATA III es la manera perfecta de mejorar el rendimiento de su computadora. Patriot P210 ofrece velocidades de transferencia rápidas para acelerar la carga de aplicaciones y proporcionar una mejor eficiencia y productividad",
   "secciones": [
    [
     "Características",
@@ -9362,7 +9362,7 @@
   "destacados": [
    {
     "titulo": "Energía y protección",
-    "texto": "Clasificación 80 PLUS: BRONZE. Protecciones: OVP / OPP / SCP / UVP / OTP / SIP. PFC: > 0.99 @ Carga típica. Voltaje de entrada: 100-240V, 47~63Hz.",
+    "texto": "Clasificación 80 PLUS: BRONZE. Protecciones: OVP / OPP / SCP / UVP / OTP / SIP. PFC: > 0.99 @ Carga típica. Voltaje de entrada: 100-240V, 47~63 Hz.",
     "foto": 1
    },
    {
@@ -9498,7 +9498,7 @@
   "destacados": [
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "3.5″: 1. 2.5″: 1.",
+    "texto": "3,5″: 1. 2,5″: 1.",
     "foto": 1
    },
    {
@@ -10029,7 +10029,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 3.5\"",
+    "titulo": "Pantalla de 3,5\"",
     "texto": "Tamaños de disco duro soportados: 2.5,3.5\". Panel(es) de vidrio templado.",
     "foto": 1
    },
@@ -10040,7 +10040,7 @@
    },
    {
     "titulo": "Conectividad",
-    "texto": "Cantidad de puertos tipo A USB 3.2 Gen 1: 2. Número de puertos USB 3.2 Gen 2x2 Tipo C: 1. Número de puertos 3.5\": 2. Gestión de cables.",
+    "texto": "Cantidad de puertos tipo A USB 3.2 Gen 1: 2. Número de puertos USB 3.2 Gen 2x2 Tipo C: 1. Número de puertos 3,5\": 2. Gestión de cables.",
     "foto": 5
    },
    {
@@ -10221,7 +10221,7 @@
    },
    {
     "titulo": "Conectividad",
-    "texto": "Cantidad de puertos tipo A USB 3.2 Gen 1: 2. Número de puertos USB 3.2 Gen 2x2 Tipo C: 1. Número de puertos 3.5\": 2.",
+    "texto": "Cantidad de puertos tipo A USB 3.2 Gen 1: 2. Número de puertos USB 3.2 Gen 2x2 Tipo C: 1. Número de puertos 3,5\": 2.",
     "foto": 5
    },
    {
@@ -10343,7 +10343,7 @@
   "destacados": [
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "4 × 2.5″. 2 × combinadas 2.5″/3.5″.",
+    "texto": "4 × 2,5″. 2 × combinadas 2,5″/3,5″.",
     "foto": 1
    },
    {
@@ -10358,7 +10358,7 @@
    },
    {
     "titulo": "Compatibilidad",
-    "texto": "Placas base: EATX (12″ × 10.9″), ATX, Micro-ATX, Mini-ITX. Ranuras: 8 horizontales + 2 verticales adicionales.",
+    "texto": "Placas base: EATX (12″ × 10,9″), ATX, Micro-ATX, Mini-ITX. Ranuras: 8 horizontales + 2 verticales adicionales.",
     "foto": 4
    }
   ]
@@ -10439,17 +10439,17 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "Cooler de CPU: hasta 163.5 mm. GPU: hasta 365 mm (sin ventiladores ni radiador frontal).",
+    "texto": "Cooler de CPU: hasta 163,5 mm. GPU: hasta 365 mm (sin ventiladores ni radiador frontal).",
     "foto": 1
    },
    {
     "titulo": "Conectividad",
-    "texto": "1x USB 3.2 Gen 1 Type‑A. 1x USB 3.2 Gen 1 Type‑C. Gestión de cables: 18.5 mm.",
+    "texto": "1x USB 3.2 Gen 1 Type‑A. 1x USB 3.2 Gen 1 Type‑C. Gestión de cables: 18,5 mm.",
     "foto": 2
    },
    {
     "titulo": "Compatibilidad",
-    "texto": "Compatibilidad de placas: ITX / Micro ATX. Ranuras de expansión: 4. Bahías internas: 1x 3.5″ / 1x 2.5″ (máx. 2). Fuente de poder soportada: ATX (longitud máxima 160 mm).",
+    "texto": "Compatibilidad de placas: ITX / Micro ATX. Ranuras de expansión: 4. Bahías internas: 1x 3,5″ / 1x 2,5″ (máx. 2). Fuente de poder soportada: ATX (longitud máxima 160 mm).",
     "foto": 3
    },
    {
@@ -10830,7 +10830,7 @@
    },
    {
     "titulo": "Compatibilidad",
-    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX. Bahías de 3,5\": 2. Bahías de 2,5\": 2+1 (converted from 3.5\" drive bays). Ranuras de expansión: 7.",
+    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX. Bahías de 3,5\": 2. Bahías de 2,5\": 2+1 (converted from 3,5\" drive bays). Ranuras de expansión: 7.",
     "foto": 2
    },
    {
@@ -10958,7 +10958,7 @@
    },
    {
     "titulo": "Compatibilidad",
-    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX / E-ATX. Bahías de 3,5\": 2. Bahías de 2,5\": 1+1(converted from 3.5\" drive bays). Ranuras de expansión: 7.",
+    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX / E-ATX. Bahías de 3,5\": 2. Bahías de 2,5\": 1+1(converted from 3,5\" drive bays). Ranuras de expansión: 7.",
     "foto": 2
    },
    {
@@ -11308,7 +11308,7 @@
    },
    {
     "titulo": "Compatibilidad",
-    "texto": "Placas madre compatibles: Mini ITX / Micro ATX / ATX / CEB. Bahías 3.5″: 2. Bahías 2.5″: 2 + 2 (convertibles desde bahías 3.5″).",
+    "texto": "Placas madre compatibles: Mini ITX / Micro ATX / ATX / CEB. Bahías 3,5″: 2. Bahías 2,5″: 2 + 2 (convertibles desde bahías 3,5″).",
     "foto": 5
    }
   ]
@@ -11496,7 +11496,7 @@
    },
    {
     "titulo": "Compatibilidad",
-    "texto": "Placas madre compatibles: Mini ITX / Micro ATX / ATX / CEB. Bahías 3.5″: 2. Bahías 2.5″: 2 + 2 (convertibles desde bahías 3.5″)."
+    "texto": "Placas madre compatibles: Mini ITX / Micro ATX / ATX / CEB. Bahías 3,5″: 2. Bahías 2,5″: 2 + 2 (convertibles desde bahías 3,5″)."
    }
   ]
  },
@@ -11726,7 +11726,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones: 482 x 200 x 400 mm. Peso: 6.1 kg (VALORAIRPLUSMTA). Longitud de GPU: hasta 340 mm (con ventiladores preinstalados). Altura del enfriador de aire de CPU: hasta 160 mm."
+    "texto": "Dimensiones: 482 x 200 x 400 mm. Peso: 6,1 kg (VALORAIRPLUSMTA). Longitud de GPU: hasta 340 mm (con ventiladores preinstalados). Altura del enfriador de aire de CPU: hasta 160 mm."
    }
   ]
  },
@@ -12106,7 +12106,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Presión estática máxima: 1.65 mm H2O ±10%. Flujo de aire máximo: 65 CFM. Nivel de ruido: 32 dB(A). Protección del ventilador: Reinicio Automático.",
+    "texto": "Presión estática máxima: 1,65 mm H2O ±10%. Flujo de aire máximo: 65 CFM. Nivel de ruido: 32 dB(A). Protección del ventilador: Reinicio Automático.",
     "foto": 2
    },
    {
@@ -12492,7 +12492,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Presión estática máxima: Estándar, 2.74 mm-H2O, Reversa, 3.29 mm-H2O. Flujo de aire máximo: Padrão, 54,82 ± 10% CFM (Média), Reverso, 49,27 ± 10% CFM (Média). Nivel de ruido: Estándar, 23.36 dBA (Promedio), Reversa, 31.36 dBA (Promedio). Protección del ventilador: Reinicio Automático.",
+    "texto": "Presión estática máxima: Estándar, 2,74 mm-H2O, Reversa, 3,29 mm-H2O. Flujo de aire máximo: Padrão, 54,82 ± 10% CFM (Média), Reverso, 49,27 ± 10% CFM (Média). Nivel de ruido: Estándar, 23.36 dBA (Promedio), Reversa, 31.36 dBA (Promedio). Protección del ventilador: Reinicio Automático.",
     "foto": 4
    },
    {
@@ -13437,7 +13437,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones: 120 × 120 × 25 mm. Dimensiones: 394 × 120 × 27 mm. Neto: 1.79 kg.",
+    "texto": "Dimensiones: 120 × 120 × 25 mm. Dimensiones: 394 × 120 × 27 mm. Neto: 1,79 kg.",
     "foto": 4
    }
   ]
@@ -13609,7 +13609,7 @@
   ]
  },
  "p47041": {
-  "resumen": "El Arctic TP‑3 Thermal Pad X2 (200x100 mm, 0.5 mm) es una solución térmica versátil y segura, ideal para quienes buscan mejorar la refrigeración de sus equipos electrónicos con un producto duradero, flexible y de alto rendimiento.",
+  "resumen": "El Arctic TP‑3 Thermal Pad X2 (200x100 mm, 0,5 mm) es una solución térmica versátil y segura, ideal para quienes buscan mejorar la refrigeración de sus equipos electrónicos con un producto duradero, flexible y de alto rendimiento.",
   "secciones": [
    [
     "Dimensiones y formato",
@@ -13699,7 +13699,7 @@
   "destacados": [
    {
     "titulo": "Materiales y resistencia",
-    "texto": "Composición: Base de silicona con relleno especial. Dureza: 55 Shore OO. Densidad: 3.4 g/cm³. Compresibilidad: Puede comprimirse de 0.5 mm a 0.3 mm, compensando diferencias de altura de hasta 0.2 mm.",
+    "texto": "Composición: Base de silicona con relleno especial. Dureza: 55 Shore OO. Densidad: 3.4 g/cm³. Compresibilidad: Puede comprimirse de 0,5 mm a 0,3 mm, compensando diferencias de altura de hasta 0,2 mm.",
     "foto": 1
    },
    {
@@ -13708,7 +13708,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Medidas: 200 × 100 mm. Grosor: 0.5 mm."
+    "texto": "Medidas: 200 × 100 mm. Grosor: 0,5 mm."
    }
   ]
  },
@@ -13815,7 +13815,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Medidas: 200 × 100 mm. Grosor: 1.0 mm."
+    "texto": "Medidas: 200 × 100 mm. Grosor: 1,0 mm."
    }
   ]
  },
@@ -15286,7 +15286,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Medidas: 15 × 11 × 1 mm. Peso: 0.2 g.",
+    "texto": "Medidas: 15 × 11 × 1 mm. Peso: 0,2 g.",
     "foto": 3
    }
   ]
@@ -15407,7 +15407,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Tarjeta microSDXC: 11 × 15 × 1 mm. Adaptador SD (opcional): 24 × 32 × 2.1 mm."
+    "texto": "Tarjeta microSDXC: 11 × 15 × 1 mm. Adaptador SD (opcional): 24 × 32 × 2,1 mm."
    }
   ]
  },
@@ -15637,7 +15637,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Tarjeta microSDXC: 11 × 15 × 1 mm. Adaptador SD (opcional): 24 × 32 × 2.1 mm."
+    "texto": "Tarjeta microSDXC: 11 × 15 × 1 mm. Adaptador SD (opcional): 24 × 32 × 2,1 mm."
    }
   ],
   "cifras": [
@@ -16087,7 +16087,7 @@
   ]
  },
  "p45625": {
-  "resumen": "El Trust Cyclone Cooling Stand es una base de refrigeración ligera y ajustable, equipada con dos ventiladores silenciosos que mantienen tu portátil a una temperatura óptima, ofreciendo comodidad y estabilidad para equipos de hasta 15.6 pulgadas.",
+  "resumen": "El Trust Cyclone Cooling Stand es una base de refrigeración ligera y ajustable, equipada con dos ventiladores silenciosos que mantienen tu portátil a una temperatura óptima, ofreciendo comodidad y estabilidad para equipos de hasta 15,6 pulgadas.",
   "secciones": [
    [
     "General",
@@ -16193,8 +16193,8 @@
     "foto": 1
    },
    {
-    "titulo": "Pantalla de 15.6\"",
-    "texto": "Tamaño máximo de portátil: 15.6″.",
+    "titulo": "Pantalla de 15,6\"",
+    "texto": "Tamaño máximo de portátil: 15,6″.",
     "foto": 2
    },
    {
@@ -16857,7 +16857,7 @@
   ]
  },
  "p15418": {
-  "resumen": "Monitor gamer ASUS ROG Strix XG27ACMS de 27” QHD con panel Fast IPS, frecuencia de 320Hz y respuesta ultrarrápida de 0.3ms, ideal para máxima fluidez y precisión en juegos competitivos.",
+  "resumen": "Monitor gamer ASUS ROG Strix XG27ACMS de 27” QHD con panel Fast IPS, frecuencia de 320 Hz y respuesta ultrarrápida de 0,3 ms, ideal para máxima fluidez y precisión en juegos competitivos.",
   "secciones": [
    [
     "Pantalla",
@@ -17116,7 +17116,7 @@
   ]
  },
  "p15360": {
-  "resumen": "El monitor Gigabyte de 27″ SSIPS 2K QHD. Este modelo destaca por su tiempo de respuesta de 1ms y su impresionante frecuencia de actualización de 180Hz, ideal para gaming o tareas de alto rendimiento.",
+  "resumen": "El monitor Gigabyte de 27″ SSIPS 2K QHD. Este modelo destaca por su tiempo de respuesta de 1ms y su impresionante frecuencia de actualización de 180 Hz, ideal para gaming o tareas de alto rendimiento.",
   "secciones": [
    [
     "Pantalla",
@@ -17321,7 +17321,7 @@
   ]
  },
  "p15433": {
-  "resumen": "El Gigabyte GO27Q24G es un monitor WOLED QHD de 27″ con 240 Hz, HDR True Black 400 y respuesta ultrarrápida de 0.03 ms, diseñado para ofrecer máxima fluidez, precisión de color y ergonomía avanzada en entornos gaming y profesionales.",
+  "resumen": "El Gigabyte GO27Q24G es un monitor WOLED QHD de 27″ con 240 Hz, HDR True Black 400 y respuesta ultrarrápida de 0,03 ms, diseñado para ofrecer máxima fluidez, precisión de color y ergonomía avanzada en entornos gaming y profesionales.",
   "secciones": [
    [
     "Pantalla",
@@ -17760,7 +17760,7 @@
   ]
  },
  "p15445": {
-  "resumen": "El LG UltraGear™ 25G523B-B ofrece un rendimiento competitivo con 200Hz, 1ms de respuesta y compatibilidad con FreeSync Premium y G-SYNC, siendo una opción ideal para gamers que buscan velocidad y precisión en un monitor compacto.",
+  "resumen": "El LG UltraGear™ 25G523B-B ofrece un rendimiento competitivo con 200 Hz, 1ms de respuesta y compatibilidad con FreeSync Premium y G-SYNC, siendo una opción ideal para gamers que buscan velocidad y precisión en un monitor compacto.",
   "secciones": [
    [
     "Pantalla",
@@ -18547,7 +18547,7 @@
   ]
  },
  "p15427": {
-  "resumen": "LG UltraGear 27G440A-B de 27”: monitor gamer IPS Full HD con 240Hz y 1ms, colores sRGB 99% y compatibilidad con G-SYNC y FreeSync Premium Pro para máxima fluidez en cada partida.",
+  "resumen": "LG UltraGear 27G440A-B de 27”: monitor gamer IPS Full HD con 240 Hz y 1ms, colores sRGB 99% y compatibilidad con G-SYNC y FreeSync Premium Pro para máxima fluidez en cada partida.",
   "secciones": [
    [
     "Pantalla",
@@ -18998,7 +18998,7 @@
    },
    {
     "titulo": "Potencia de 36 W",
-    "texto": "Consumo de potencia (Típ): 36W. Consumo de potencia (Modo suspensión): Less than 0.5W (HDMI/DP input condition). Consumo de potencia (DC apagado): Less than 0.3W.",
+    "texto": "Consumo de potencia (Típ): 36W. Consumo de potencia (Modo suspensión): Less than 0,5 W (HDMI/DP input condition). Consumo de potencia (DC apagado): Less than 0,3 W.",
     "foto": 3
    },
    {
@@ -19649,7 +19649,7 @@
   ]
  },
  "p15344": {
-  "resumen": "Xiaomi Curved Gaming Monitor G34WQi 2026: pantalla curva de 34” WQHD, 180Hz y 1ms para máxima fluidez e inmersión en juegos.",
+  "resumen": "Xiaomi Curved Gaming Monitor G34WQi 2026: pantalla curva de 34” WQHD, 180 Hz y 1ms para máxima fluidez e inmersión en juegos.",
   "secciones": [
    [
     "Pantalla",
@@ -19898,7 +19898,7 @@
   ]
  },
  "p31348": {
-  "resumen": "Los Lenovo Legion H300 son unos auriculares gaming con sonido estéreo potente, micrófono retráctil con controles integrados y diseño cómodo, ideales para largas sesiones de juego con conexión universal de 3.5 mm.",
+  "resumen": "Los Lenovo Legion H300 son unos auriculares gaming con sonido estéreo potente, micrófono retráctil con controles integrados y diseño cómodo, ideales para largas sesiones de juego con conexión universal de 3,5 mm.",
   "secciones": [
    [
     "Puertos",
@@ -20507,7 +20507,7 @@
    },
    {
     "titulo": "Sonido",
-    "texto": "Drivers: Razer™ TriForce de 40 mm. Respuesta de frecuencia (audífonos): 20 Hz – 20 kHz. Impedancia: 32 Ω. Sensibilidad: 92.5 dB SPL/mW @ 1 kHz.",
+    "texto": "Drivers: Razer™ TriForce de 40 mm. Respuesta de frecuencia (audífonos): 20 Hz – 20 kHz. Impedancia: 32 Ω. Sensibilidad: 92,5 dB SPL/mW @ 1 kHz.",
     "foto": 2
    },
    {
@@ -20523,7 +20523,7 @@
   ]
  },
  "p31307": {
-  "resumen": "Auriculares Redragon Ares H120 RGB con sonido envolvente, micrófono abatible y diseño liviano. Con conexión dual 3.5 mm + USB para iluminación, ofrecen comodidad prolongada y comunicación clara en sesiones de juego intensas.",
+  "resumen": "Auriculares Redragon Ares H120 RGB con sonido envolvente, micrófono abatible y diseño liviano. Con conexión dual 3,5 mm + USB para iluminación, ofrecen comodidad prolongada y comunicación clara en sesiones de juego intensas.",
   "secciones": [
    [
     "Características",
@@ -20610,7 +20610,7 @@
    },
    {
     "titulo": "Conectividad",
-    "texto": "Conexión: Doble P2 de 3.5 mm (audio y micrófono) + USB para iluminación LED.",
+    "texto": "Conexión: Doble P2 de 3,5 mm (audio y micrófono) + USB para iluminación LED.",
     "foto": 2
    },
    {
@@ -20990,7 +20990,7 @@
    },
    {
     "titulo": "Conectividad",
-    "texto": "Entrada: Jack 3.5 mm. Cable: Trenzado de 2.0 metros con control integrado.",
+    "texto": "Entrada: Jack 3,5 mm. Cable: Trenzado de 2.0 metros con control integrado.",
     "foto": 2
    },
    {
@@ -22028,7 +22028,7 @@
   ]
  },
  "p20237": {
-  "resumen": "Diseño elegante y discreto, con interruptores mecánicos GL de 1.3 mm de punto de actuación, lo que proporciona una respuesta rápida",
+  "resumen": "Diseño elegante y discreto, con interruptores mecánicos GL de 1,3 mm de punto de actuación, lo que proporciona una respuesta rápida",
   "secciones": [
    [
     "Características",
@@ -22700,7 +22700,7 @@
    },
    {
     "titulo": "Funciones",
-    "texto": "Controles: Perilla multifunción dedicada. Contenido de la caja: teclado, receptor 2.4 GHz, cable USB‑C, manual.",
+    "texto": "Controles: Perilla multifunción dedicada. Contenido de la caja: teclado, receptor 2,4 GHz, cable USB‑C, manual.",
     "foto": 3
    },
    {
@@ -22709,8 +22709,8 @@
     "foto": 5
    },
    {
-    "titulo": "Batería de 4000 mAh",
-    "texto": "Batería: Recargable de 4000 mAh."
+    "titulo": "Batería de 4.000 mAh",
+    "texto": "Batería: Recargable de 4.000 mAh."
    }
   ]
  },
@@ -22844,7 +22844,7 @@
   "destacados": [
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Capacidad: 1600 mAh.",
+    "texto": "Capacidad: 1.600 mAh.",
     "foto": 1
    },
    {
@@ -22858,7 +22858,7 @@
    },
    {
     "titulo": "Conexión inalámbrica",
-    "texto": "Modos de conexión: Triple (2.4 GHz, Bluetooth 5.0/3.0, USB‑C)."
+    "texto": "Modos de conexión: Triple (2,4 GHz, Bluetooth 5.0/3.0, USB‑C)."
    }
   ],
   "caja": [
@@ -22918,7 +22918,7 @@
   "destacados": [
    {
     "titulo": "Teclado y switches",
-    "texto": "Tipo de teclado: Mecánico 60%. Switches: Magnéticos Hall Effect ajustables (0.1 mm – 4.0 mm). Formato: Compacto, 61 teclas.",
+    "texto": "Tipo de teclado: Mecánico 60%. Switches: Magnéticos Hall Effect ajustables (0,1 mm – 4,0 mm). Formato: Compacto, 61 teclas.",
     "foto": 2
    },
    {
@@ -24077,7 +24077,7 @@
   ]
  },
  "p19302": {
-  "resumen": "El Lenovo M210 RGB Gaming Mouse es un periférico ergonómico con sensor óptico de hasta 8000 DPI, retroiluminación RGB, cable trenzado de 1.8 m y construcción duradera, ideal para gaming y productividad.",
+  "resumen": "El Lenovo M210 RGB Gaming Mouse es un periférico ergonómico con sensor óptico de hasta 8000 DPI, retroiluminación RGB, cable trenzado de 1,8 m y construcción duradera, ideal para gaming y productividad.",
   "secciones": [
    [
     "General",
@@ -24235,7 +24235,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Profundidad: 67 mm. Alto: 38.7 mm. Longitud de cable: 125.3 mm. Dimensiones del paquete: 90 × 42 × 135 mm.",
+    "texto": "Profundidad: 67 mm. Alto: 38,7 mm. Longitud de cable: 125,3 mm. Dimensiones del paquete: 90 × 42 × 135 mm.",
     "foto": 5
    }
   ]
@@ -25122,7 +25122,7 @@
    },
    {
     "titulo": "Conexión inalámbrica",
-    "texto": "Modos de conexión: Triple (inalámbrica 2.4 GHz, Bluetooth 5.0 y cableada USB‑C). Cable: Paracord “Superflex” USB‑C desmontable.",
+    "texto": "Modos de conexión: Triple (inalámbrica 2,4 GHz, Bluetooth 5.0 y cableada USB‑C). Cable: Paracord “Superflex” USB‑C desmontable.",
     "foto": 3
    },
    {
@@ -25228,7 +25228,7 @@
    },
    {
     "titulo": "Conectividad",
-    "texto": "Cable: Ultraflex USB de 1.0 m. Conexión: Cableado USB.",
+    "texto": "Cable: Ultraflex USB de 1,0 m. Conexión: Cableado USB.",
     "foto": 3
    },
    {
@@ -25384,7 +25384,7 @@
    },
    {
     "titulo": "Conectividad",
-    "texto": "Cable: Trenzado, 1.8 m. Cable: Trenzado, 1.8 m.",
+    "texto": "Cable: Trenzado, 1,8 m. Cable: Trenzado, 1,8 m.",
     "foto": 4
    }
   ]
@@ -25551,7 +25551,7 @@
    },
    {
     "titulo": "Conectividad",
-    "texto": "Conexión: Cable Paracord de 1.8 m. Cable: USB cableado.",
+    "texto": "Conexión: Cable Paracord de 1,8 m. Cable: USB cableado.",
     "foto": 3
    },
    {
@@ -25911,7 +25911,7 @@
   ]
  },
  "p45634": {
-  "resumen": "El Redragon G832 Kaiser es un mando inalámbrico con sticks magnéticos anti‑drift, gatillos analógicos exclusivos para PS5, batería de 1000 mAh con protección avanzada y funciones multimedia integradas, diseñado para ofrecer precisión, durabilidad y compatibilidad total en PlayStation 5 y PC.",
+  "resumen": "El Redragon G832 Kaiser es un mando inalámbrico con sticks magnéticos anti‑drift, gatillos analógicos exclusivos para PS5, batería de 1.000 mAh con protección avanzada y funciones multimedia integradas, diseñado para ofrecer precisión, durabilidad y compatibilidad total en PlayStation 5 y PC.",
   "secciones": [
    [
     "General",
@@ -26035,7 +26035,7 @@
    },
    {
     "titulo": "Sonido",
-    "texto": "Altavoz integrado. Jack de 3.5 mm."
+    "texto": "Altavoz integrado. Jack de 3,5 mm."
    },
    {
     "titulo": "Funciones",
@@ -26120,8 +26120,8 @@
     "foto": 2
    },
    {
-    "titulo": "Batería de 1000 mAh",
-    "texto": "Batería: 1000 mAh con protección térmica NTC.",
+    "titulo": "Batería de 1.000 mAh",
+    "texto": "Batería: 1.000 mAh con protección térmica NTC.",
     "foto": 3
    },
    {
@@ -28550,7 +28550,7 @@
    },
    {
     "titulo": "Batería",
-    "texto": "Capacidad de batería: 2000 mAh.",
+    "texto": "Capacidad de batería: 2.000 mAh.",
     "foto": 4
    },
    {
@@ -28682,7 +28682,7 @@
    },
    {
     "titulo": "Conectividad",
-    "texto": "Tipo de conexión: Conexión inalámbrica de 2.4 GHz. Radio de acción inalámbrico: 10 metros. Conexión / Encendido: Sí, interruptor de encendido/apagado."
+    "texto": "Tipo de conexión: Conexión inalámbrica de 2,4 GHz. Radio de acción inalámbrico: 10 metros. Conexión / Encendido: Sí, interruptor de encendido/apagado."
    },
    {
     "titulo": "Funciones",
@@ -28708,7 +28708,7 @@
   ]
  },
  "p19211": {
-  "resumen": "Tecnología inalambrica 2.4 GHz Receptor micro USB Resolución 1200 DPI Cuenta con botón de encendido y apagado Tecnología Smart link para conexión automática.",
+  "resumen": "Tecnología inalambrica 2,4 GHz Receptor micro USB Resolución 1200 DPI Cuenta con botón de encendido y apagado Tecnología Smart link para conexión automática.",
   "secciones": [
    [
     "Características",
@@ -28727,7 +28727,7 @@
   "destacados": [
    {
     "titulo": "Conectividad",
-    "texto": "Tecnología inalambrica 2.4 GHz. Receptor micro USB. Tecnología Smart link para conexión automática.",
+    "texto": "Tecnología inalambrica 2,4 GHz. Receptor micro USB. Tecnología Smart link para conexión automática.",
     "foto": 1
    },
    {
@@ -29289,7 +29289,7 @@
    },
    {
     "titulo": "Conexión inalámbrica",
-    "texto": "Tecnología inalámbrica: RF 2.4 GHz y Bluetooth. Alcance inalámbrico: 10 m. Compatibilidad USB: 1.1, 2.0, 3.0.",
+    "texto": "Tecnología inalámbrica: RF 2,4 GHz y Bluetooth. Alcance inalámbrico: 10 m. Compatibilidad USB: 1.1, 2.0, 3.0.",
     "foto": 5
    },
    {
@@ -30146,7 +30146,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Peso: 19.9 kg (43.87 lb). Peso neto: 19.9 (kg). Medidas sin empaque (largo × ancho × alto): 680 x 675 x 1145 (mm)."
+    "texto": "Peso: 19,9 kg (43.87 lb). Peso neto: 19.9 (kg). Medidas sin empaque (largo × ancho × alto): 680 x 675 x 1145 (mm)."
    }
   ],
   "cifras": [
@@ -30625,7 +30625,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Peso: 24.6 kg (54.2 lb). Peso neto: 24.6(kg). Medidas sin empaque (ancho × alto × fondo): 670 x 860 x 990 (mm)."
+    "texto": "Peso: 24,6 kg (54.2 lb). Peso neto: 24.6(kg). Medidas sin empaque (ancho × alto × fondo): 670 x 860 x 990 (mm)."
    }
   ]
  },
@@ -30862,7 +30862,7 @@
    },
    {
     "titulo": "Micrófono",
-    "texto": "Radio de acción del micrófono: hasta 1.22 m.",
+    "texto": "Radio de acción del micrófono: hasta 1,22 m.",
     "foto": 4
    },
    {
@@ -31187,7 +31187,7 @@
    },
    {
     "titulo": "Sonido",
-    "texto": "Respuesta de frecuencia: 70Hz-20KHz."
+    "texto": "Respuesta de frecuencia: 70 Hz-20KHz."
    },
    {
     "titulo": "Refrigeración",
@@ -31387,7 +31387,7 @@
   "destacados": [
    {
     "titulo": "Sonido",
-    "texto": "Unidad de micrófono: condensador grande de 16 mm. Sensibilidad: -45 ± 3dB. Impedancia de salida: ≤2.2kΩ. Respuesta de frecuencia: 20Hz-20kHz.",
+    "texto": "Unidad de micrófono: condensador grande de 16 mm. Sensibilidad: -45 ± 3dB. Impedancia de salida: ≤2.2kΩ. Respuesta de frecuencia: 20 Hz-20kHz.",
     "foto": 1
    },
    {
@@ -32093,7 +32093,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Altura (volante): 270 mm. Anchura (volante): 260 mm. Profundidad (volante): 278 mm. Peso (volante): 2.25 kg."
+    "texto": "Altura (volante): 270 mm. Anchura (volante): 260 mm. Profundidad (volante): 278 mm. Peso (volante): 2,25 kg."
    }
   ]
  },
@@ -32588,7 +32588,7 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Capacidad nominal: 2000 mAh (14,4 Wh)."
+    "texto": "Capacidad nominal: 2.000 mAh (14,4 Wh)."
    },
    {
     "titulo": "Sensor de precisión",
@@ -32817,7 +32817,7 @@
   "destacados": [
    {
     "titulo": "Conectividad",
-    "texto": "Interfaz: USB 3.0. Estándares: IEEE 802.11ac/a/n/g/b. Frecuencias: 2.4 GHz y 5 GHz. 5 GHz: hasta 867 Mbps (11ac), 300 Mbps (11n), 54 Mbps (11a).",
+    "texto": "Interfaz: USB 3.0. Estándares: IEEE 802.11ac/a/n/g/b. Frecuencias: 2,4 GHz y 5 GHz. 5 GHz: hasta 867 Mbps (11ac), 300 Mbps (11n), 54 Mbps (11a).",
     "foto": 1
    },
    {
@@ -32962,7 +32962,7 @@
    },
    {
     "titulo": "Conectividad",
-    "texto": "Wi‑Fi: 2.4 GHz / 5 GHz. Bluetooth: 5.1."
+    "texto": "Wi‑Fi: 2,4 GHz / 5 GHz. Bluetooth: 5.1."
    },
    {
     "titulo": "Compatibilidad",
@@ -33140,7 +33140,7 @@
    },
    {
     "titulo": "Potencia de 300 W",
-    "texto": "Potencia nominal: 300 W. Potencia máxima: 500 W. Potencia de salida máxima: 36.3 W. Corriente de entrada: 1.0 A.",
+    "texto": "Potencia nominal: 300 W. Potencia máxima: 500 W. Potencia de salida máxima: 36,3 W. Corriente de entrada: 1.0 A.",
     "foto": 4
    }
   ]
@@ -33245,7 +33245,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 1.47\"",
+    "titulo": "Pantalla de 1,47\"",
     "texto": "TFT a color de 1.47”. 172 × 320 píxeles. 247 PPI. 100 opciones personalizables.",
     "foto": 1
    },
@@ -33379,7 +33379,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 1.85\"",
+    "titulo": "Pantalla de 1,85\"",
     "texto": "1.85”. 390 × 450 píxeles. 1200 nits. 322 PPI.",
     "foto": 1
    },
@@ -33753,7 +33753,7 @@
   "destacados": [
    {
     "titulo": "Sonido",
-    "texto": "Driver de 14.2 mm con diafragma de titanio: para sonido claro y detallado. Doble micrófono con IA: que asegura llamadas nítidas y reducción de ruido de viento.",
+    "texto": "Driver de 14,2 mm con diafragma de titanio: para sonido claro y detallado. Doble micrófono con IA: que asegura llamadas nítidas y reducción de ruido de viento.",
     "foto": 2
    },
    {
@@ -33927,7 +33927,7 @@
    },
    {
     "titulo": "Sonido",
-    "texto": "Rango de respuesta de frecuencia: 20Hz a 20kHz. Impedancia del altavoz: 32Ω.",
+    "texto": "Rango de respuesta de frecuencia: 20 Hz a 20kHz. Impedancia del altavoz: 32Ω.",
     "foto": 4
    },
    {
@@ -34029,7 +34029,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones de un solo audífono: 13 mm × 21.34 mm × 23.5 mm. Dimensiones del estuche de carga: 01 mm × 51.71 mm × 24.80 mm. Peso de un solo audífono: 0g. Peso total: 2g.",
+    "texto": "Dimensiones de un solo audífono: 13 mm × 21,34 mm × 23,5 mm. Dimensiones del estuche de carga: 01 mm × 51,71 mm × 24,80 mm. Peso de un solo audífono: 0g. Peso total: 2g.",
     "foto": 4
    }
   ]
@@ -34286,7 +34286,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones de un solo audífono: 30.6 mm × 21.4 mm × 24.5 mm. Dimensiones del estuche de carga: 61.05 mm × 48.28 mm × 25.17 mm. Peso de un solo audífono: Aprox. 5.2g. Peso del estuche de carga: Aprox. 36.1g.",
+    "texto": "Dimensiones de un solo audífono: 30,6 mm × 21,4 mm × 24,5 mm. Dimensiones del estuche de carga: 61,05 mm × 48,28 mm × 25,17 mm. Peso de un solo audífono: Aprox. 5,2 g. Peso del estuche de carga: Aprox. 36,1 g.",
     "foto": 5
    }
   ]
@@ -34409,7 +34409,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones de un solo audífono: 6 mm × 21.4 mm × 24.5 mm. Dimensiones del estuche de carga: 05 mm × 48.28 mm × 25.17 mm. Peso de un solo audífono: 5.2g. Peso del estuche de carga: 36.1g.",
+    "texto": "Dimensiones de un solo audífono: 6 mm × 21,4 mm × 24,5 mm. Dimensiones del estuche de carga: 05 mm × 48,28 mm × 25,17 mm. Peso de un solo audífono: 5,2 g. Peso del estuche de carga: 36,1 g.",
     "foto": 4
    }
   ]
@@ -35505,7 +35505,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "° de núcleos de CPU: 8. Reloj de aumento máx: Hasta 5.1 GHz. Reloj base: 4,2 GHz. Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm.",
+    "texto": "° de núcleos de CPU: 8. Reloj de aumento máx: Hasta 5,1 GHz. Reloj base: 4,2 GHz. Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm.",
     "foto": 1
    },
    {
@@ -36744,7 +36744,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "Núcleos: 6. Hilos: 12. Frecuencia base: 3.6 GHz. Frecuencia máxima (boost): Hasta 4.6 GHz.",
+    "texto": "Núcleos: 6. Hilos: 12. Frecuencia base: 3,6 GHz. Frecuencia máxima (boost): Hasta 4,6 GHz.",
     "foto": 1
    },
    {
@@ -36898,7 +36898,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "Núcleos: 8. Hilos: 16. Frecuencia base: 3.4 GHz. Frecuencia máxima (boost): Hasta 4.6 GHz.",
+    "texto": "Núcleos: 8. Hilos: 16. Frecuencia base: 3,4 GHz. Frecuencia máxima (boost): Hasta 4,6 GHz.",
     "foto": 1
    },
    {
@@ -37057,7 +37057,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "Núcleos: 8. Hilos: 16. Frecuencia base: 3.8 GHz. Frecuencia máxima (boost): Hasta 4.6 GHz.",
+    "texto": "Núcleos: 8. Hilos: 16. Frecuencia base: 3,8 GHz. Frecuencia máxima (boost): Hasta 4,6 GHz.",
     "foto": 1
    },
    {
@@ -37217,7 +37217,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "Núcleos: 6. Hilos: 12. Frecuencia base: 4.7 GHz. Frecuencia máxima (boost): Hasta 5.3 GHz.",
+    "texto": "Núcleos: 6. Hilos: 12. Frecuencia base: 4,7 GHz. Frecuencia máxima (boost): Hasta 5,3 GHz.",
     "foto": 1
    },
    {
@@ -37373,7 +37373,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "Núcleos: 12. Hilos: 24. Frecuencia base: 4.7 GHz. Frecuencia máxima (boost): Hasta 5.6 GHz.",
+    "texto": "Núcleos: 12. Hilos: 24. Frecuencia base: 4,7 GHz. Frecuencia máxima (boost): Hasta 5,6 GHz.",
     "foto": 1
    },
    {
@@ -37517,7 +37517,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "Núcleos: 8. Hilos: 16. Frecuencia base: 4.1 GHz. Frecuencia máxima (boost): Hasta 5 GHz.",
+    "texto": "Núcleos: 8. Hilos: 16. Frecuencia base: 4,1 GHz. Frecuencia máxima (boost): Hasta 5 GHz.",
     "foto": 1
    },
    {
@@ -37741,7 +37741,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "º de núcleos de CPU: 6. Reloj turbo máximo: Hasta 5.4 GHz. Reloj base: 3.9 GHz. Caché L1: 480 KB.",
+    "texto": "º de núcleos de CPU: 6. Reloj turbo máximo: Hasta 5,4 GHz. Reloj base: 3,9 GHz. Caché L1: 480 KB.",
     "foto": 1
    },
    {
@@ -37899,7 +37899,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "Núcleos: 8. Hilos: 16. Frecuencia base: 4.7 GHz. Frecuencia máxima (boost): Hasta 5.2 GHz.",
+    "texto": "Núcleos: 8. Hilos: 16. Frecuencia base: 4,7 GHz. Frecuencia máxima (boost): Hasta 5,2 GHz.",
     "foto": 1
    },
    {
@@ -38125,7 +38125,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "Núcleos: 8. Hilos: 16. Frecuencia base: 4.7 GHz. Frecuencia turbo máxima: 5.6 GHz.",
+    "texto": "Núcleos: 8. Hilos: 16. Frecuencia base: 4,7 GHz. Frecuencia turbo máxima: 5,6 GHz.",
     "foto": 1
    },
    {
@@ -38363,7 +38363,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "º de núcleos de CPU: 12. Reloj turbo máximo: Hasta 5.5 GHz. Reloj base: 4 GHz. Caché L1: 960 KB.",
+    "texto": "º de núcleos de CPU: 12. Reloj turbo máximo: Hasta 5,5 GHz. Reloj base: 4 GHz. Caché L1: 960 KB.",
     "foto": 2
    },
    {
@@ -44469,7 +44469,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Medidas: 160(L)*150(W)*86(H). Peso neto: 3.66kg.",
+    "texto": "Medidas: 160(L)*150(W)*86(H). Peso neto: 3,66 kg.",
     "foto": 4
    }
   ]
@@ -44779,7 +44779,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones: 150 x 150 x 86 mm. Peso: 1.8 kg."
+    "texto": "Dimensiones: 150 x 150 x 86 mm. Peso: 1,8 kg."
    }
   ]
  },
@@ -44922,7 +44922,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones: 210 x 150 x 86 mm. Peso: Producto + cables：2.5kg + 1.84kg (5.51lb+4.06lb) ±5%.",
+    "texto": "Dimensiones: 210 x 150 x 86 mm. Peso: Producto + cables：2,5 kg + 1,84 kg (5.51lb+4.06lb) ±5%.",
     "foto": 4
    }
   ]
@@ -46089,7 +46089,7 @@
    },
    {
     "titulo": "Compatibilidad",
-    "texto": "EATX (12″x10.9″). ATX. Micro-ATX. Mini-ITX.",
+    "texto": "EATX (12″x10,9″). ATX. Micro-ATX. Mini-ITX.",
     "foto": 3
    },
    {
@@ -46167,7 +46167,7 @@
    },
    {
     "titulo": "Compatibilidad",
-    "texto": "Compatibilidad de placa base: EATX (12″ × 10.9″), ATX, Micro-ATX y Mini-ITX."
+    "texto": "Compatibilidad de placa base: EATX (12″ × 10,9″), ATX, Micro-ATX y Mini-ITX."
    },
    {
     "titulo": "Funciones",
@@ -46484,7 +46484,7 @@
    },
    {
     "titulo": "Compatibilidad",
-    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX. Bahías de 3,5\": 2. Bahías de 2,5\": 2+2 (converted from 3.5\" drive bays). Ranuras de expansión: 7.",
+    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX. Bahías de 3,5\": 2. Bahías de 2,5\": 2+2 (converted from 3,5\" drive bays). Ranuras de expansión: 7.",
     "foto": 2
    },
    {
@@ -46624,7 +46624,7 @@
    },
    {
     "titulo": "Compatibilidad",
-    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX. Bahías de 3,5\": 2. Bahías de 2,5\": 2+1 (converted from 3.5\" drive bays). Ranuras de expansión: 7.",
+    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX. Bahías de 3,5\": 2. Bahías de 2,5\": 2+1 (converted from 3,5\" drive bays). Ranuras de expansión: 7.",
     "foto": 2
    },
    {
@@ -46769,7 +46769,7 @@
    },
    {
     "titulo": "Compatibilidad",
-    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX. Bahías de 3,5\": 2. Bahías de 2,5\": 2+1 (converted from 3.5\" drive bays). Ranuras de expansión: 7.",
+    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX. Bahías de 3,5\": 2. Bahías de 2,5\": 2+1 (converted from 3,5\" drive bays). Ranuras de expansión: 7.",
     "foto": 2
    },
    {
@@ -46912,7 +46912,7 @@
    },
    {
     "titulo": "Compatibilidad",
-    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX / CEB. Bahías de 3,5\": 2. Bahías de 2,5\": 1+1(converted from 3.5\" drive bays). Ranuras de expansión: 7 (horizontal slots can be converted into vertical slots).",
+    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX / CEB. Bahías de 3,5\": 2. Bahías de 2,5\": 1+1(converted from 3,5\" drive bays). Ranuras de expansión: 7 (horizontal slots can be converted into vertical slots).",
     "foto": 3
    },
    {
@@ -47169,7 +47169,7 @@
    },
    {
     "titulo": "Compatibilidad",
-    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX / CEB / E-ATX. Bahías de 3,5\": 2. Bahías de 2,5\": 2+2 (converted from 3.5\" drive bays). Ranuras de expansión: 7 (horizontal slots can be converted into vertical slots).",
+    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX / CEB / E-ATX. Bahías de 3,5\": 2. Bahías de 2,5\": 2+2 (converted from 3,5\" drive bays). Ranuras de expansión: 7 (horizontal slots can be converted into vertical slots).",
     "foto": 3
    },
    {
@@ -47381,7 +47381,7 @@
    },
    {
     "titulo": "Funciones",
-    "texto": "2x 3.5″ + 1 adicional. 2x 2.5″ + 2 adicionales. Frontal: 3x 120 mm / 3x 140 mm. Superior: 3x 120 mm / 2x 140 mm.",
+    "texto": "2x 3,5″ + 1 adicional. 2x 2,5″ + 2 adicionales. Frontal: 3x 120 mm / 3x 140 mm. Superior: 3x 120 mm / 2x 140 mm.",
     "foto": 4
    }
   ]
@@ -47482,7 +47482,7 @@
   "destacados": [
    {
     "titulo": "Refrigeración",
-    "texto": "Velocidad del ventilador: 700-2500 RPM ±10%. Flujo de aire: 78.2 CFM. Presión de aire: 5.4 mmH2O. Ruido: 38.0 dB(A).",
+    "texto": "Velocidad del ventilador: 700-2500 RPM ±10%. Flujo de aire: 78.2 CFM. Presión de aire: 5.4 mmH2O. Ruido: 38,0 dB(A).",
     "foto": 1
    },
    {
@@ -47703,7 +47703,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Modelo del ventilador: Apolar 120 ARGB Reverse Blade (3 ventilador Pack). Velocidad del ventilador: 600-2200 RPM±200RPM. Flujo de aire: 75.38 CFM ± 10%. Presión de aire: 2.59 mm H2O±10%.",
+    "texto": "Modelo del ventilador: Apolar 120 ARGB Reverse Blade (3 ventilador Pack). Velocidad del ventilador: 600-2200 RPM±200RPM. Flujo de aire: 75.38 CFM ± 10%. Presión de aire: 2,59 mm H2O±10%.",
     "foto": 2
    },
    {
@@ -49697,7 +49697,7 @@
    },
    {
     "titulo": "Energía y protección",
-    "texto": "Voltaje: 110 Voltios, 115, 120. Regulador de Voltaje: (+/- 10%). Regulador de Frecuencia: (+/- 1Hz). Potencia Aparente Nominal: 800VA."
+    "texto": "Voltaje: 110 Voltios, 115, 120. Regulador de Voltaje: (+/- 10%). Regulador de Frecuencia: (+/- 1 Hz). Potencia Aparente Nominal: 800VA."
    }
   ]
  },
@@ -51662,7 +51662,7 @@
    },
    {
     "titulo": "Sonido",
-    "texto": "Drivers: 50 mm. Impedancia: 32 Ohms @ 1 kHz. Respuesta de frecuencia (audífonos): 20Hz-40kHz. Sensibilidad (audífonos): 116dB (+/-3dB).",
+    "texto": "Drivers: 50 mm. Impedancia: 32 Ohms @ 1 kHz. Respuesta de frecuencia (audífonos): 20 Hz-40kHz. Sensibilidad (audífonos): 116dB (+/-3dB).",
     "foto": 3
    },
    {
@@ -52413,7 +52413,7 @@
   "destacados": [
    {
     "titulo": "Sonido",
-    "texto": "Respuesta de frecuencia: 20~20.000Hz. Sensibilidad: 101dB±3dB. Direccionalidad del micrófono: Omnidireccional.",
+    "texto": "Respuesta de frecuencia: 20~20.000 Hz. Sensibilidad: 101dB±3dB. Direccionalidad del micrófono: Omnidireccional.",
     "foto": 1
    },
    {
@@ -52423,7 +52423,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Longitud: 216 mm / 8.5 pulgadas. Ancho: 192 mm / 7.5 pulgadas. Altura: 91 mm / 3.6 pulgadas. Peso: 300g.",
+    "texto": "Longitud: 216 mm / 8,5 pulgadas. Ancho: 192 mm / 7,5 pulgadas. Altura: 91 mm / 3,6 pulgadas. Peso: 300g.",
     "foto": 3
    }
   ]
@@ -52581,7 +52581,7 @@
    },
    {
     "titulo": "Batería",
-    "texto": "Capacidad de batería: 1000 mAh.",
+    "texto": "Capacidad de batería: 1.000 mAh.",
     "foto": 3
    },
    {
@@ -52879,7 +52879,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Altura: 46.6 mm. Anchura: 155.2 mm. Longitud: 330.2 mm. Peso: 850 g.",
+    "texto": "Altura: 46,6 mm. Anchura: 155,2 mm. Longitud: 330,2 mm. Peso: 850 g.",
     "foto": 2
    }
   ],
@@ -53052,7 +53052,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Profundidad: 151 mm. Altura: 34.68 mm. Largo de cable: 456 mm. Dimensiones del paquete: 482 × 198 × 45 mm.",
+    "texto": "Profundidad: 151 mm. Altura: 34,68 mm. Largo de cable: 456 mm. Dimensiones del paquete: 482 × 198 × 45 mm.",
     "foto": 4
    }
   ]
@@ -54858,7 +54858,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Altura: 38.2 mm. Anchura: 63.9 mm. Profundidad: 117.3 mm. Peso: 59 g."
+    "texto": "Altura: 38,2 mm. Anchura: 63,9 mm. Profundidad: 117,3 mm. Peso: 59 g."
    }
   ]
  },
@@ -55116,7 +55116,7 @@
    },
    {
     "titulo": "Conectividad",
-    "texto": "Cable: mallado de 1.8 m. Conexión: cableado USB.",
+    "texto": "Cable: mallado de 1,8 m. Conexión: cableado USB.",
     "foto": 2
    },
    {
@@ -55126,7 +55126,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Peso: 85gr. Peso total con sistema de pesas: 104.2gr. Dimensiones: 12x7x3.9 cm."
+    "texto": "Peso: 85gr. Peso total con sistema de pesas: 104.2gr. Dimensiones: 12x7x3,9 cm."
    }
   ]
  },
@@ -55415,7 +55415,7 @@
    },
    {
     "titulo": "Conexión inalámbrica",
-    "texto": "Conexión: inalámbrica 2.4 GHz con dongle USB-C, Bluetooth, cableada USB-C a USB-A. Cable: paracord de 1,8 m.",
+    "texto": "Conexión: inalámbrica 2,4 GHz con dongle USB-C, Bluetooth, cableada USB-C a USB-A. Cable: paracord de 1,8 m.",
     "foto": 4
    },
    {
@@ -55960,7 +55960,7 @@
    },
    {
     "titulo": "Sonido",
-    "texto": "Puerto de audio: Jack de 3.5 mm para auriculares. Micrófono incorporado: con botón de mute dedicado. Altavoz integrado: para efectos de sonido adicionales en juegos compatibles.",
+    "texto": "Puerto de audio: Jack de 3,5 mm para auriculares. Micrófono incorporado: con botón de mute dedicado. Altavoz integrado: para efectos de sonido adicionales en juegos compatibles.",
     "foto": 2
    },
    {
@@ -56110,7 +56110,7 @@
    },
    {
     "titulo": "Sonido",
-    "texto": "Puerto de audio: Jack de 3.5 mm para auriculares. Micrófono incorporado: con botón de mute dedicado. Altavoz integrado: para efectos de sonido adicionales en juegos compatibles.",
+    "texto": "Puerto de audio: Jack de 3,5 mm para auriculares. Micrófono incorporado: con botón de mute dedicado. Altavoz integrado: para efectos de sonido adicionales en juegos compatibles.",
     "foto": 2
    },
    {
@@ -57978,7 +57978,7 @@
   "destacados": [
    {
     "titulo": "Diseño y medidas",
-    "texto": "Altura (Signature M650): 108.2 mm. Anchura (Signature M650): 61 mm. Profundidad (Signature M650): 38.8 mm. Peso (Signature M650): 101.4 g.",
+    "texto": "Altura (Signature M650): 108,2 mm. Anchura (Signature M650): 61 mm. Profundidad (Signature M650): 38,8 mm. Peso (Signature M650): 101,4 g.",
     "foto": 1
    }
   ]
@@ -58366,7 +58366,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Peso: 27.1 kg ( 59.8 lb). Peso neto: 27.1(kg). Medidas sin empaque (ancho × alto × fondo): 700 x 590 x 1310 (mm).",
+    "texto": "Peso: 27,1 kg ( 59.8 lb). Peso neto: 27.1(kg). Medidas sin empaque (ancho × alto × fondo): 700 x 590 x 1310 (mm).",
     "foto": 4
    }
   ]
@@ -58527,7 +58527,7 @@
   "destacados": [
    {
     "titulo": "Puertos frontales",
-    "texto": "Panel de puertos: USB 3.0 x 1 / USB 2.0 x 1 / 3.5 mm Audio jack x 2 / RGB button.",
+    "texto": "Panel de puertos: USB 3.0 x 1 / USB 2.0 x 1 / 3,5 mm Audio jack x 2 / RGB button.",
     "foto": 1
    },
    {
@@ -59482,7 +59482,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Altura (BOTÓN RUEDA): 270 mm. Anchura (BOTÓN RUEDA): 260 mm. Profundidad (BOTÓN RUEDA): 278 mm. Peso (BOTÓN RUEDA): 2.25 kg.",
+    "texto": "Altura (BOTÓN RUEDA): 270 mm. Anchura (BOTÓN RUEDA): 260 mm. Profundidad (BOTÓN RUEDA): 278 mm. Peso (BOTÓN RUEDA): 2,25 kg.",
     "foto": 4
    }
   ]
@@ -59758,7 +59758,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Altura (BOTÓN RUEDA): 270 mm. Anchura (BOTÓN RUEDA): 260 mm. Profundidad (BOTÓN RUEDA): 278 mm. Peso (BOTÓN RUEDA): 2.25 kg.",
+    "texto": "Altura (BOTÓN RUEDA): 270 mm. Anchura (BOTÓN RUEDA): 260 mm. Profundidad (BOTÓN RUEDA): 278 mm. Peso (BOTÓN RUEDA): 2,25 kg.",
     "foto": 4
    }
   ]
@@ -61204,7 +61204,7 @@
   "destacados": [
    {
     "titulo": "Funciones",
-    "texto": "Estándares y Protocolos: IEEE 802.3i, IEEE 802.3u, IEEE 802.3ab , IEEE 802.3x. Interface: 16 10/100/1000 Mbps RJ45 Ports (Auto Negotiation/Auto MDI/MDIX). Consumo de Energía: Máximo: 13.3W (220V/50Hz). Consumo Máximo de energía: 9.95W(220V/50Hz).",
+    "texto": "Estándares y Protocolos: IEEE 802.3i, IEEE 802.3u, IEEE 802.3ab , IEEE 802.3x. Interface: 16 10/100/1000 Mbps RJ45 Ports (Auto Negotiation/Auto MDI/MDIX). Consumo de Energía: Máximo: 13,3 W (220V/50 Hz). Consumo Máximo de energía: 9,95 W(220V/50 Hz).",
     "foto": 1
    },
    {
@@ -61214,7 +61214,7 @@
    },
    {
     "titulo": "Batería y carga",
-    "texto": "Fuente de Alimentación: 100-240VAC, 50/60Hz.",
+    "texto": "Fuente de Alimentación: 100-240VAC, 50/60 Hz.",
     "foto": 5
    },
    {
@@ -62106,7 +62106,7 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,9\"",
-    "texto": "Pantalla Super Retina XDR. Pantalla OLED de 6.9 pulgadas (diagonal) sin marco. Resolución de 2868 x 1320 pixeles a 460 ppi.",
+    "texto": "Pantalla Super Retina XDR. Pantalla OLED de 6,9 pulgadas (diagonal) sin marco. Resolución de 2868 x 1320 pixeles a 460 ppi.",
     "foto": 1
    },
    {
@@ -62488,7 +62488,7 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,3\"",
-    "texto": "Pantalla Super Retina XDR. Pantalla OLED de 6.3 pulgadas (diagonal) sin marco. Resolución de 2622 x 1206 pixeles a 460 ppi.",
+    "texto": "Pantalla Super Retina XDR. Pantalla OLED de 6,3 pulgadas (diagonal) sin marco. Resolución de 2622 x 1206 pixeles a 460 ppi.",
     "foto": 1
    },
    {
@@ -65526,17 +65526,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,9\"",
-    "texto": "Pantalla LCD de 6.9\". Resolución: 1600×720 254ppi. Tasa de actualización: Hasta 120Hz.",
+    "texto": "Pantalla LCD de 6,9\". Resolución: 1600×720 254ppi. Tasa de actualización: Hasta 120 Hz.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 13 MP",
-    "texto": "Cámara principal de 13MP.",
+    "texto": "Cámara principal de 13 MP.",
     "foto": 2
    },
    {
     "titulo": "Batería de 6.000 mAh",
-    "texto": "6000 mAh (típ). Carga rápida de 15W.",
+    "texto": "6.000 mAh (típ). Carga rápida de 15W.",
     "foto": 3
    }
   ],
@@ -65820,17 +65820,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,67\"",
-    "texto": "Pantalla AMOLED de 6.67''. Resolución: 2400 × 1080. Frecuencia de actualización: hasta 120Hz.",
+    "texto": "Pantalla AMOLED de 6.67''. Resolución: 2400 × 1080. Frecuencia de actualización: hasta 120 Hz.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 200 MP",
-    "texto": "Cámara principal de 200MP (OIS, Apertura f/1.65). Cámara ultra gran angular de 8MP (Apertura f/2.2). Cámara macro de 2MP (Apertura f/2.4).",
+    "texto": "Cámara principal de 200 MP (OIS, Apertura f/1.65). Cámara ultra gran angular de 8 MP (Apertura f/2.2). Cámara macro de 2 MP (Apertura f/2.4).",
     "foto": 2
    },
    {
     "titulo": "Batería de 5.500 mAh",
-    "texto": "5500 mAh (típ). Carga turbo de 45W.",
+    "texto": "5.500 mAh (típ). Carga turbo de 45W.",
     "foto": 3
    }
   ],
@@ -66113,17 +66113,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,9\"",
-    "texto": "Pantalla Dot Drop de 6.9\". Resolución: 1600×720. Tasa de actualización: hasta 120Hz.",
+    "texto": "Pantalla Dot Drop de 6,9\". Resolución: 1600×720. Tasa de actualización: hasta 120 Hz.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 50 MP",
-    "texto": "Cámara principal de 50MP.",
+    "texto": "Cámara principal de 50 MP.",
     "foto": 2
    },
    {
     "titulo": "Batería de 6.000 mAh",
-    "texto": "6000 mAh (típ). Soporta carga rápida de 33W.",
+    "texto": "6.000 mAh (típ). Soporta carga rápida de 33W.",
     "foto": 3
    }
   ],
@@ -66403,17 +66403,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,9\"",
-    "texto": "Pantalla FHD+ inmersiva de 6.9\". Resolución: 2340 × 1080. 374ppi.",
+    "texto": "Pantalla FHD+ inmersiva de 6,9\". Resolución: 2340 × 1080. 374ppi.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 50 MP",
-    "texto": "Sistema de cámara dual de 50MP con AI.",
+    "texto": "Sistema de cámara dual de 50 MP con AI.",
     "foto": 2
    },
    {
     "titulo": "Batería de 7.000 mAh",
-    "texto": "Batería de 7000 mAh (típ). Carga rápida de 33W.",
+    "texto": "Batería de 7.000 mAh (típ). Carga rápida de 33W.",
     "foto": 3
    }
   ],
@@ -66694,17 +66694,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,9\"",
-    "texto": "Pantalla de 6.9\". Corning Gorilla Glass 7i. Resolución: 1600 × 720.",
+    "texto": "Pantalla de 6,9\". Corning Gorilla Glass 7i. Resolución: 1600 × 720.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 50 MP",
-    "texto": "Cámara principal de 50MP.",
+    "texto": "Cámara principal de 50 MP.",
     "foto": 2
    },
    {
     "titulo": "Batería de 7.500 mAh",
-    "texto": "7500 mAh (típ). Admite carga turbo de 45W.",
+    "texto": "7.500 mAh (típ). Admite carga turbo de 45W.",
     "foto": 3
    }
   ],
@@ -66993,17 +66993,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,99\"",
-    "texto": "Pantalla AMOLED FHD+ de 6.99\". Resolución: 2396 × 1080. Frecuencia de actualización: hasta 120Hz.",
+    "texto": "Pantalla AMOLED FHD+ de 6,99\". Resolución: 2396 × 1080. Frecuencia de actualización: hasta 120 Hz.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 50 MP",
-    "texto": "Cámara principal de 50MP.",
+    "texto": "Cámara principal de 50 MP.",
     "foto": 2
    },
    {
     "titulo": "Batería de 7.700 mAh",
-    "texto": "Batería de 7700 mAh (típ). Carga turbo de 45W.",
+    "texto": "Batería de 7.700 mAh (típ). Carga turbo de 45W.",
     "foto": 3
    }
   ],
@@ -67334,17 +67334,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,67\"",
-    "texto": "Pantalla CrystalRes AMOLED de 6.67\". Resolución: 2712 x 1220 (resolución de 1.5K). Frecuencia de actualización: hasta 120Hz.",
+    "texto": "Pantalla CrystalRes AMOLED de 6,67\". Resolución: 2712 x 1220 (resolución de 1.5K). Frecuencia de actualización: hasta 120 Hz.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 200 MP",
-    "texto": "Cámara principal de 200MP (OIS, f/1.65). Cámara ultra gran angular de 8MP (f/2.2). Cámara macro de 2MP (f/2.4).",
+    "texto": "Cámara principal de 200 MP (OIS, f/1.65). Cámara ultra gran angular de 8 MP (f/2.2). Cámara macro de 2 MP (f/2.4).",
     "foto": 2
    },
    {
     "titulo": "Batería de 5.110 mAh",
-    "texto": "5110 mAh (típ.). HyperCharge de 120W.",
+    "texto": "5.110 mAh (típ.). HyperCharge de 120W.",
     "foto": 3
    }
   ],
@@ -67657,17 +67657,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,83\"",
-    "texto": "Pantalla AMOLED de 6.83\". Resolución: 1.5K (2772 × 1280). Tasa de actualización: Hasta 120Hz.",
+    "texto": "Pantalla AMOLED de 6,83\". Resolución: 1.5K (2772 × 1280). Tasa de actualización: Hasta 120 Hz.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 50 MP",
-    "texto": "Cámara principal de 50MP. Cámara ultra gran angular de 8MP (1.12μm, f/2.2).",
+    "texto": "Cámara principal de 50 MP. Cámara ultra gran angular de 8 MP (1.12μm, f/2.2).",
     "foto": 2
    },
    {
     "titulo": "Batería de 8.340 mAh",
-    "texto": "Batería de silicio-carbono de 8340 mAh(típ). HyperCharge de 67W.",
+    "texto": "Batería de silicio-carbono de 8.340 mAh(típ). HyperCharge de 67W.",
     "foto": 3
    }
   ],
@@ -68029,17 +68029,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,83\"",
-    "texto": "Pantalla AMOLED de 6.83\" y 144Hz con cuidado ocular. Corning Gorilla Glass 7i. Resolución: 1.5K, 2772×1280, 447ppi.",
+    "texto": "Pantalla AMOLED de 6,83\" y 144 Hz con cuidado ocular. Corning Gorilla Glass 7i. Resolución: 1.5K, 2772×1280, 447ppi.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 50 MP",
-    "texto": "50MP (Light Fusion 950, 2.4μm Super Pixel 4 en 1, f/1.67, OIS). 50MP (f/3.0, OIS). 12MP (f/2.2). Modo 50MP (gran angular/telefoto) (Súper macro, Panorama).",
+    "texto": "50 MP (Light Fusion 950, 2.4μm Super Pixel 4 en 1, f/1.67, OIS). 50 MP (f/3.0, OIS). 12 MP (f/2.2). Modo 50 MP (gran angular/telefoto) (Súper macro, Panorama).",
     "foto": 2
    },
    {
     "titulo": "Batería de 7.000 mAh",
-    "texto": "Batería de 7000 mAh (típ) con silicio-carbono. HyperCharge de 100W con cable.",
+    "texto": "Batería de 7.000 mAh (típ) con silicio-carbono. HyperCharge de 100W con cable.",
     "foto": 3
    }
   ],
@@ -68370,17 +68370,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,83\"",
-    "texto": "Pantalla AMOLED ultra brillante de 6.83\" a 1.5K y 120Hz. Resolución: 2772 × 1280. Relación de contraste: 8,000,000:1.",
+    "texto": "Pantalla AMOLED ultra brillante de 6,83\" a 1.5K y 120 Hz. Resolución: 2772 × 1280. Relación de contraste: 8.000.000:1.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 50 MP",
-    "texto": "Cámara principal de 50MP. Cámara ultra gran angular de 8MP (f/2.2). Modo 50MP (Disparo de voz, HDR, Panorámica).",
+    "texto": "Cámara principal de 50 MP. Cámara ultra gran angular de 8 MP (f/2.2). Modo 50 MP (Disparo de voz, HDR, Panorámica).",
     "foto": 2
    },
    {
     "titulo": "Batería de 8.500 mAh",
-    "texto": "8500 mAh (típ). HyperCharge de 100W.",
+    "texto": "8.500 mAh (típ). HyperCharge de 100W.",
     "foto": 3
    }
   ],
@@ -68645,17 +68645,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,88\"",
-    "texto": "Pantalla grande de 6.88''. Resolución y densidad de píxeles: 1640×720, 260ppp. Frecuencia de actualización: Hasta 120Hz.",
+    "texto": "Pantalla grande de 6.88''. Resolución y densidad de píxeles: 1640×720, 260ppp. Frecuencia de actualización: Hasta 120 Hz.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 32 MP",
-    "texto": "Cámara principal de 32MP (4P, f/2.0).",
+    "texto": "Cámara principal de 32 MP (4P, f/2.0).",
     "foto": 2
    },
    {
     "titulo": "Batería de 5.200 mAh",
-    "texto": "5200 mAh (típ.). Admite la carga rápida de 15W.",
+    "texto": "5.200 mAh (típ.). Admite la carga rápida de 15W.",
     "foto": 3
    }
   ],
@@ -68669,7 +68669,7 @@
   ]
  },
  "pococ81p": {
-  "resumen": "POCO C81 Pro de 256 GB y 4 GB de RAM, con batería de 6000 mAh y pantalla HD+ a 120 Hz.",
+  "resumen": "POCO C81 Pro de 256 GB y 4 GB de RAM, con batería de 6.000 mAh y pantalla HD+ a 120 Hz.",
   "ficha": [
    [
     "Pantalla",
@@ -69097,17 +69097,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,83\"",
-    "texto": "Pantalla AMOLED CrystalRes de 6.83\". Resolución: 1.5K (2772 × 1280). 447ppi.",
+    "texto": "Pantalla AMOLED CrystalRes de 6,83\". Resolución: 1.5K (2772 × 1280). 447ppi.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 50 MP",
-    "texto": "Cámara principal de 50MP (Light Fusion 800, 1/1.55\", 2.0μm Super Pixel 4 en 1). Cámara ultra gran angular de 8MP (f/2.2).",
+    "texto": "Cámara principal de 50 MP (Light Fusion 800, 1/1.55\", 2.0μm Super Pixel 4 en 1). Cámara ultra gran angular de 8 MP (f/2.2).",
     "foto": 2
    },
    {
     "titulo": "Batería de 6.500 mAh",
-    "texto": "Batería de 6500 mAh (típ). HyperCharge de 100W.",
+    "texto": "Batería de 6.500 mAh (típ). HyperCharge de 100W.",
     "foto": 3
    }
   ],
@@ -69123,7 +69123,7 @@
   ]
  },
  "medge60f": {
-  "resumen": "Motorola Edge 60 Fusion en 128 GB (8 GB de RAM) o 256 GB, con pantalla pOLED curva de 6,7\", cámara de 50 MP, batería de 5200 mAh y conectividad 5G.",
+  "resumen": "Motorola Edge 60 Fusion en 128 GB (8 GB de RAM) o 256 GB, con pantalla pOLED curva de 6,7\", cámara de 50 MP, batería de 5.200 mAh y conectividad 5G.",
   "ficha": [
    [
     "Pantalla",
@@ -69415,7 +69415,7 @@
   ]
  },
  "mg67": {
-  "resumen": "Motorola Moto G67 de 256 GB con pantalla Extreme AMOLED y batería de 5200 mAh.",
+  "resumen": "Motorola Moto G67 de 256 GB con pantalla Extreme AMOLED y batería de 5.200 mAh.",
   "ficha": [
    [
     "Pantalla",
@@ -69548,7 +69548,7 @@
   ]
  },
  "mg06": {
-  "resumen": "Motorola Moto G06 con batería de 5200 mAh, resistencia IP64 y memoria ampliable hasta 1 TB. Disponible en 128 GB y 256 GB.",
+  "resumen": "Motorola Moto G06 con batería de 5.200 mAh, resistencia IP64 y memoria ampliable hasta 1 TB. Disponible en 128 GB y 256 GB.",
   "ficha": [
    [
     "Pantalla",
@@ -69882,8 +69882,8 @@
     "foto": 2
    },
    {
-    "titulo": "Batería de 5260 mAh",
-    "texto": "Batería: 5260 mAh.",
+    "titulo": "Batería de 5.260 mAh",
+    "texto": "Batería: 5.260 mAh.",
     "foto": 3
    }
   ]
@@ -70149,17 +70149,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,74\"",
-    "texto": "Tamaño: 6.74 pulgadas. Colores: 16.7 millones de colores. Tipo: TFTLCD.",
+    "texto": "Tamaño: 6,74 pulgadas. Colores: 16.7 millones de colores. Tipo: TFT LCD.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 13 MP",
-    "texto": "Cámara trasera: Cámara principal de 13MP (f/2.2) QVGA de 0,08MP. Grabación de videos: Soporta 1920x1080 píxeles.",
+    "texto": "Cámara trasera: Cámara principal de 13 MP (f/2.2) QVGA de 0,08 MP. Grabación de videos: Soporta 1920x1080 píxeles.",
     "foto": 2
    },
    {
     "titulo": "Batería de 5.130 mAh",
-    "texto": "Capacidad: 5130 mAh (valor nominal), 5260 mAh (valor típico). Tipo: Batería de polímero de iones de litio. Carga por cable: Compatible con 15W.",
+    "texto": "Capacidad: 5.130 mAh (valor nominal), 5.260 mAh (valor típico). Tipo: Batería de polímero de iones de litio. Carga por cable: Compatible con 15W.",
     "foto": 3
    }
   ],
@@ -70350,13 +70350,13 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 6.74\"",
-    "texto": "Tecnología: TFT LCD. Pantalla táctil: sí, capacitiva. Tamaño: 6.74 pulgadas. Área de la pantalla: 109.7 cm 2.",
+    "titulo": "Pantalla de 6,74\"",
+    "texto": "Tecnología: TFT LCD. Pantalla táctil: sí, capacitiva. Tamaño: 6,74 pulgadas. Área de la pantalla: 109,7 cm 2.",
     "foto": 1
    },
    {
     "titulo": "Mediatek Helio G81",
-    "texto": "Sistema Operativo (OS): Android 15, MagicOS 9. Chipset: Mediatek Helio G81 (12 nm). Procesador central (CPU): Octa-core (2x2.0 GHz Cortex-A75 & 6x1.7 GHz Cortex-A55). Procesador de gráficos (GPU): Mali-G52 MC2.",
+    "texto": "Sistema Operativo (OS): Android 15, MagicOS 9. Chipset: Mediatek Helio G81 (12 nm). Procesador central (CPU): Octa-core (2x2,0 GHz Cortex-A75 & 6x1,7 GHz Cortex-A55). Procesador de gráficos (GPU): Mali-G52 MC2.",
     "foto": 2
    },
    {
@@ -70618,17 +70618,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,74\"",
-    "texto": "Tamaño: 6.74 pulgadas. Colores: 16.7 millones de colores, 70% NTSC. Tipo: TFT-LCD.",
+    "texto": "Tamaño: 6,74 pulgadas. Colores: 16.7 millones de colores, 70% NTSC. Tipo: TFT-LCD.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 13 MP",
-    "texto": "Cámara trasera: 13MP Main Camera(f/2.2). Grabación de videos: Soporta grabación en video de hasta 1080P.",
+    "texto": "Cámara trasera: 13 MP Main Camera(f/2.2). Grabación de videos: Soporta grabación en video de hasta 1080P.",
     "foto": 2
    },
    {
     "titulo": "Batería de 5.000 mAh",
-    "texto": "Capacidad: 5000 mAh (valor típico). Tipo: Batería de polimero de iones de litio. Carga por cable: Soporta carga hasta 5V/2A.",
+    "texto": "Capacidad: 5.000 mAh (valor típico). Tipo: Batería de polimero de iones de litio. Carga por cable: Soporta carga hasta 5V/2A.",
     "foto": 3
    }
   ],
@@ -71063,7 +71063,7 @@
   ]
  },
  "tsparkgo3": {
-  "resumen": "Tecno Spark Go 3 con pantalla de 6,75\", cámara de 13 MP y batería de 5000 mAh. Disponible en 64 GB y 128 GB.",
+  "resumen": "Tecno Spark Go 3 con pantalla de 6,75\", cámara de 13 MP y batería de 5.000 mAh. Disponible en 64 GB y 128 GB.",
   "ficha": [
    [
     "Pantalla",
@@ -71540,13 +71540,13 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 6.75\"",
-    "texto": "Tecnología: IPS LCD. Pantalla táctil: sí, capacitiva. Tamaño: 6.75 pulgadas. Área de la pantalla: 110.0 cm 2.",
+    "titulo": "Pantalla de 6,75\"",
+    "texto": "Tecnología: IPS LCD. Pantalla táctil: sí, capacitiva. Tamaño: 6,75 pulgadas. Área de la pantalla: 110,0 cm 2.",
     "foto": 1
    },
    {
     "titulo": "Unisoc T7250",
-    "texto": "Sistema Operativo (OS): Android 15 (Go edition), itel OS 15. Chipset: Unisoc T7250 (12 nm). Procesador central (CPU): Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55). Procesador de gráficos (GPU): Mali-G57 MP1."
+    "texto": "Sistema Operativo (OS): Android 15 (Go edition), itel OS 15. Chipset: Unisoc T7250 (12 nm). Procesador central (CPU): Octa-core (2x1,8 GHz Cortex-A75 & 6x1,6 GHz Cortex-A55). Procesador de gráficos (GPU): Mali-G57 MP1."
    },
    {
     "titulo": "Cámara",
@@ -71730,12 +71730,12 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 6.75\"",
-    "texto": "Tecnología: IPS LCD. Pantalla táctil: sí, capacitiva. Tamaño: 6.75 pulgadas. Área de la pantalla: 110.0 cm 2."
+    "titulo": "Pantalla de 6,75\"",
+    "texto": "Tecnología: IPS LCD. Pantalla táctil: sí, capacitiva. Tamaño: 6,75 pulgadas. Área de la pantalla: 110,0 cm 2."
    },
    {
     "titulo": "Unisoc T7250",
-    "texto": "Sistema Operativo (OS): Android 15 (Go edition), itel OS 15.1. Chipset: Unisoc T7250 (12 nm). Procesador central (CPU): Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55). Procesador de gráficos (GPU): Mali-G57 MP1."
+    "texto": "Sistema Operativo (OS): Android 15 (Go edition), itel OS 15.1. Chipset: Unisoc T7250 (12 nm). Procesador central (CPU): Octa-core (2x1,8 GHz Cortex-A75 & 6x1,6 GHz Cortex-A55). Procesador de gráficos (GPU): Mali-G57 MP1."
    },
    {
     "titulo": "Cámara",
@@ -72596,7 +72596,7 @@
   ]
  },
  "ihot70": {
-  "resumen": "Infinix Hot 70 con batería de 5600 mAh, resistencia IP65 y Android 16. Disponible en 128 GB y 256 GB.",
+  "resumen": "Infinix Hot 70 con batería de 5.600 mAh, resistencia IP65 y Android 16. Disponible en 128 GB y 256 GB.",
   "ficha": [
    [
     "Batería",
@@ -72737,7 +72737,7 @@
   ]
  },
  "ismart20": {
-  "resumen": "Infinix Smart 20 de 128 GB y 4 GB de RAM, con batería de 5200 mAh, resistencia IP64 y Android 16.",
+  "resumen": "Infinix Smart 20 de 128 GB y 4 GB de RAM, con batería de 5.200 mAh, resistencia IP64 y Android 16.",
   "ficha": [
    [
     "Batería",
@@ -73312,7 +73312,7 @@
    },
    {
     "titulo": "Batería de 5.000 mAh",
-    "texto": "Batería de 5.000 mAh y procesador Unisoc T7250 Octa-Core 1.8 GHz, con Android 15.",
+    "texto": "Batería de 5.000 mAh y procesador Unisoc T7250 Octa-Core 1,8 GHz, con Android 15.",
     "foto": 4
    }
   ],
@@ -73701,8 +73701,8 @@
     "foto": 2
    },
    {
-    "titulo": "Batería de 5000 mAh",
-    "texto": "Batería: 5000 mAh.",
+    "titulo": "Batería de 5.000 mAh",
+    "texto": "Batería: 5.000 mAh.",
     "foto": 3
    }
   ]
@@ -73994,8 +73994,8 @@
   ],
   "destacados": [
    {
-    "titulo": "Batería de 5000 mAh",
-    "texto": "Batería: 5000 mAh. Carga rápida: 33 W.",
+    "titulo": "Batería de 5.000 mAh",
+    "texto": "Batería: 5.000 mAh. Carga rápida: 33 W.",
     "foto": 1
    },
    {
@@ -74198,7 +74198,7 @@
    },
    {
     "titulo": "Batería de 4.500 mAh",
-    "texto": "Batería de 4.500 mAh y procesador Unisoc T820 Octa-Core (6nm) hasta 2.7 GHz, con Android 13.",
+    "texto": "Batería de 4.500 mAh y procesador Unisoc T820 Octa-Core (6nm) hasta 2,7 GHz, con Android 13.",
     "foto": 4
    }
   ],
@@ -74399,7 +74399,7 @@
   ]
  },
  "rmnote70": {
-  "resumen": "Realme Note 70 de 256 GB con pantalla de 6,74\" a 90 Hz, procesador Unisoc T7250 y batería de 6300 mAh.",
+  "resumen": "Realme Note 70 de 256 GB con pantalla de 6,74\" a 90 Hz, procesador Unisoc T7250 y batería de 6.300 mAh.",
   "ficha": [
    [
     "Pantalla",
@@ -74670,7 +74670,7 @@
   ]
  },
  "rmc100": {
-  "resumen": "Realme C100 de 256 GB con batería de 8000 mAh y resistencia IP69K, Android 16.",
+  "resumen": "Realme C100 de 256 GB con batería de 8.000 mAh y resistencia IP69K, Android 16.",
   "ficha": [
    [
     "Pantalla",
@@ -74973,7 +74973,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 6.67\"",
+    "titulo": "Pantalla de 6,67\"",
     "texto": "Tamaño Pantalla: 6.67 Pulgadas. Tipo de Pantalla: TFT. Resolución Pantalla: 720 × 1600.",
     "foto": 1
    },
@@ -76364,13 +76364,13 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 10.4\"",
-    "texto": "Tamaño (Pantalla principal): 10.4\" (263.1 mm). Resolución (Pantalla principal): 2000 x 1200 (WUXGA+). Tecnología (Pantalla principal): TFT. Intensidad de color (Pantalla principal): 16M.",
+    "titulo": "Pantalla de 10,4\"",
+    "texto": "Tamaño (Pantalla principal): 10,4\" (263,1 mm). Resolución (Pantalla principal): 2000 x 1200 (WUXGA+). Tecnología (Pantalla principal): TFT. Intensidad de color (Pantalla principal): 16M.",
     "foto": 2
    },
    {
     "titulo": "Rendimiento",
-    "texto": "Velocidad de la CPU: 2.3 GHz, 1.8 GHz. Tipo CPU: Octa-Core.",
+    "texto": "Velocidad de la CPU: 2,3 GHz, 1,8 GHz. Tipo CPU: Octa-Core.",
     "foto": 4
    },
    {
@@ -76897,8 +76897,8 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 8.7\"",
-    "texto": "Tamaño (Pantalla Principal): 220.5 mm (8.7\" rectangulo completo) / 219.6 mm (8.6\" esquinas redondeadas). Resolución (Pantalla principal): 1340 x 800 (WXGA+). Tecnología (Pantalla principal): TFT. Intensidad de color (Pantalla principal): 16M.",
+    "titulo": "Pantalla de 8,7\"",
+    "texto": "Tamaño (Pantalla Principal): 220,5 mm (8,7\" rectangulo completo) / 219,6 mm (8,6\" esquinas redondeadas). Resolución (Pantalla principal): 1340 x 800 (WXGA+). Tecnología (Pantalla principal): TFT. Intensidad de color (Pantalla principal): 16M.",
     "foto": 1
    },
    {
@@ -77048,7 +77048,7 @@
   ]
  },
  "rpad2": {
-  "resumen": "Xiaomi Redmi Pad 2 con pantalla de 11\", batería de 9000 mAh y buen sonido, ideal para series, clases y lectura. Disponible en 64 GB, 128 GB y 256 GB; la de 128 GB también viene con funda.",
+  "resumen": "Xiaomi Redmi Pad 2 con pantalla de 11\", batería de 9.000 mAh y buen sonido, ideal para series, clases y lectura. Disponible en 64 GB, 128 GB y 256 GB; la de 128 GB también viene con funda.",
   "secciones": [
    [
     "Especificaciones",
@@ -77126,12 +77126,12 @@
   "destacados": [
    {
     "titulo": "Cámara",
-    "texto": "Cámara trasera: 8MP, sensor de 1/4\", tamaño de píxel de 1.12μm f/2.0. Cámara frontal: 5MP, sensor de 1/5\", tamaño de píxel de 1.12μm f/2.2, Video 1080P a 30fps Video 720P a 30fps. Transferencia de datos: USB 2.0.",
+    "texto": "Cámara trasera: 8 MP, sensor de 1/4\", tamaño de píxel de 1.12μm f/2.0. Cámara frontal: 5 MP, sensor de 1/5\", tamaño de píxel de 1.12μm f/2.2, Video 1080P a 30fps Video 720P a 30fps. Transferencia de datos: USB 2.0.",
     "foto": 3
    },
    {
     "titulo": "Rendimiento",
-    "texto": "Procesador: MediaTek Helio G100-Ultra Proceso de fabricación de 6nm CPU: A76+A55, 2×A76@2.2 GHz + 6×A55@2.0 GHz GPU: Mali-G57 MC2.",
+    "texto": "Procesador: MediaTek Helio G100-Ultra Proceso de fabricación de 6nm CPU: A76+A55, 2×A76@2,2 GHz + 6×A55@2,0 GHz GPU: Mali-G57 MC2.",
     "foto": 5
    },
    {
@@ -77139,8 +77139,8 @@
     "texto": "Almacenamiento y RAM: 4 GB + 128 GB, 6 GB + 128 GB, 8 GB + 256 GB, LPDDR4X + UFS 2.2, Soporta almacenamiento ampliable: hasta 2 TB."
    },
    {
-    "titulo": "Batería de 9000 mAh",
-    "texto": "Batería y carga: 9000 mAh (típ.), Carga rápida de 18W (incluye cargador de 15W), USB tipo C, PD2.0 / QC2.0."
+    "titulo": "Batería de 9.000 mAh",
+    "texto": "Batería y carga: 9.000 mAh (típ.), Carga rápida de 18W (incluye cargador de 15W), USB tipo C, PD2.0 / QC2.0."
    }
   ]
  },
@@ -78216,7 +78216,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 11.5\" QHD",
+    "titulo": "Pantalla de 11,5\" QHD",
     "texto": "Tamaño Pantalla: 11.5 Pulgadas. Resolucion Pantalla: 2K.",
     "foto": 1
    },
@@ -78958,7 +78958,7 @@
    },
    {
     "titulo": "Conectividad",
-    "texto": "Wi-Fi estándares: 802.11a, 802.11b, 802.11g, Wi-Fi 4 (802.11n). Bluetooth. Perfiles de Bluetooth: A2DP, AVRCP, HFP, HSP. Comunicación de Campo Cercano (NFC).",
+    "texto": "Wi-Fi estándares: 802.11a, 802.11b, 802,11 g, Wi-Fi 4 (802.11n). Bluetooth. Perfiles de Bluetooth: A2DP, AVRCP, HFP, HSP. Comunicación de Campo Cercano (NFC).",
     "foto": 5
    }
   ]
@@ -79095,7 +79095,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 1.96\"",
+    "titulo": "Pantalla de 1,96\"",
     "texto": "Pantalla: Pantalla AMOLED cuadrada de 1.96”, Resolución: 410 × 502, 332 PPP.",
     "foto": 1
    },
@@ -80843,7 +80843,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Peso de auriculares (g): 5.6 g. Dimensiones de los auriculares (HxWxD, mm): 19.2 x 17.1 x 22.2 mm. Dimensiones del estuche (HxWxD, mm): 50.0 x 50.0 x 27.7 mm. Peso del estuche (g): 40 g."
+    "texto": "Peso de auriculares (g): 5,6 g. Dimensiones de los auriculares (HxWxD, mm): 19.2 x 17.1 x 22,2 mm. Dimensiones del estuche (HxWxD, mm): 50.0 x 50.0 x 27,7 mm. Peso del estuche (g): 40 g."
    }
   ]
  },
@@ -81135,7 +81135,7 @@
    },
    {
     "titulo": "Sonido",
-    "texto": "Rango de respuesta de frecuencia: 20Hz a 20kHz. Impedancia del altavoz: 32Ω."
+    "texto": "Rango de respuesta de frecuencia: 20 Hz a 20kHz. Impedancia del altavoz: 32Ω."
    },
    {
     "titulo": "Conectividad",
@@ -81734,8 +81734,8 @@
   ],
   "destacados": [
    {
-    "titulo": "Batería de 5200 mAh",
-    "texto": "Batería: Iones de litio, 7.3V, 5200 mAh. Carga de batería: 5V 3A, 9V 2A, 12V 2A (12V 2A 4 horas).",
+    "titulo": "Batería de 5.200 mAh",
+    "texto": "Batería: Iones de litio, 7.3V, 5.200 mAh. Carga de batería: 5V 3A, 9V 2A, 12V 2A (12V 2A 4 horas).",
     "foto": 2
    },
    {
@@ -81803,8 +81803,8 @@
     "texto": "Diseño: Redondo, con correa para colgar."
    },
    {
-    "titulo": "Batería de 2000 mAh",
-    "texto": "Batería: 2000 mAh. Autonomía: Hasta 10 horas al 60 % de volumen. Carga: USB-C."
+    "titulo": "Batería de 2.000 mAh",
+    "texto": "Batería: 2.000 mAh. Autonomía: Hasta 10 horas al 60 % de volumen. Carga: USB-C."
    },
    {
     "titulo": "Conectividad",
@@ -83552,7 +83552,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Peso del producto: Aprox. 16.3kg ±3%. Altura del conductor: 140 cm a 200 cm.",
+    "texto": "Peso del producto: Aprox. 16,3 kg ±3%. Altura del conductor: 140 cm a 200 cm.",
     "foto": 4
    }
   ]
@@ -83700,7 +83700,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones (L/A/Al): 1140 × 512 × 1264 mm (desplegado) 1140 × 512 × 555 mm (plegado). Peso del producto: Aprox. 18.1kg ±3%. Altura del conductor: 140 a 200 cm.",
+    "texto": "Dimensiones (L/A/Al): 1140 × 512 × 1264 mm (desplegado) 1140 × 512 × 555 mm (plegado). Peso del producto: Aprox. 18,1 kg ±3%. Altura del conductor: 140 a 200 cm.",
     "foto": 4
    }
   ]
@@ -83846,7 +83846,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones (L/W/H): 1274 x 595 x 1292 mm (desplegado) 1274 x 595 x 619 mm (plegado). Peso del producto: Aprox. 26.3kg ±3%. Altura del conductor: 140 a 200 cm."
+    "texto": "Dimensiones (L/W/H): 1274 x 595 x 1292 mm (desplegado) 1274 x 595 x 619 mm (plegado). Peso del producto: Aprox. 26,3 kg ±3%. Altura del conductor: 140 a 200 cm."
    }
   ]
  },
@@ -84230,12 +84230,12 @@
   "destacados": [
    {
     "titulo": "Pantalla de 43\"",
-    "texto": "Tamaño de pantalla: 43\". Tasa de refresco: 60Hz. HDR (Alto rango dinámico): HDR. HDR 10: Support.",
+    "texto": "Tamaño de pantalla: 43\". Tasa de refresco: 60 Hz. HDR (Alto rango dinámico): HDR. HDR 10: Support.",
     "foto": 1
    },
    {
     "titulo": "Batería y carga",
-    "texto": "Fuente de alimentación: AC100-240V~ 50/60Hz. Cable de alimentación.",
+    "texto": "Fuente de alimentación: AC100-240V~ 50/60 Hz. Cable de alimentación.",
     "foto": 2
    },
    {
@@ -84245,7 +84245,7 @@
    },
    {
     "titulo": "Conectividad",
-    "texto": "Wi-Fi: Si (Wi-Fi 5). Bluetooth: Si(5.3). HDMI (alta frecuencia de imagen): 4K 60Hz (for HDMI 1/2/3). Anynet+ (HDMI-CEC).",
+    "texto": "Wi-Fi: Si (Wi-Fi 5). Bluetooth: Si(5.3). HDMI (alta frecuencia de imagen): 4K 60 Hz (for HDMI 1/2/3). Anynet+ (HDMI-CEC).",
     "foto": 4
    }
   ]
@@ -84441,8 +84441,8 @@
     "foto": 1
    },
    {
-    "titulo": "Batería de 3200 mAh",
-    "texto": "Batería: 3200 mAh.",
+    "titulo": "Batería de 3.200 mAh",
+    "texto": "Batería: 3.200 mAh.",
     "foto": 2
    }
   ]
@@ -84533,8 +84533,8 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 1.47\"",
-    "texto": "Pantalla: TFT de 1.47″ con resolución de 172 × 320 píxeles (247 PPI). Brillo máximo: 450 nits.",
+    "titulo": "Pantalla de 1,47\"",
+    "texto": "Pantalla: TFT de 1,47″ con resolución de 172 × 320 píxeles (247 PPI). Brillo máximo: 450 nits.",
     "foto": 2
    },
    {
@@ -84549,7 +84549,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones: 9 × 26.94 × 9.99 mm. Peso: 16.5 g (sin correa)."
+    "texto": "Dimensiones: 9 × 26.94 × 9,99 mm. Peso: 16,5 g (sin correa)."
    }
   ]
  },
@@ -84655,8 +84655,8 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 1.72\"",
-    "texto": "Tamaño y tipo de pantalla: Pantalla táctil AMOLED de 1.72\". Resolución de pantalla: 212 × 520 píxeles. Brillo de pantalla: 1500 nits HBM con ajuste automático de brillo.",
+    "titulo": "Pantalla de 1,72\"",
+    "texto": "Tamaño y tipo de pantalla: Pantalla táctil AMOLED de 1,72\". Resolución de pantalla: 212 × 520 píxeles. Brillo de pantalla: 1500 nits HBM con ajuste automático de brillo.",
     "foto": 1
    },
    {
@@ -84733,7 +84733,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 1.96\"",
+    "titulo": "Pantalla de 1,96\"",
     "texto": "Pantalla: Pantalla AMOLED cuadrada de 1.96”, Resolución: 410 × 502, 332 PPP.",
     "foto": 1
    },
@@ -84876,8 +84876,8 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 1.96\"",
-    "texto": "Pantalla: Resolución: 410 × 502 píxeles, 332ppi, Pantalla AMOLED cuadrada de 1.96\", Brillo: hasta 1500nits de brillo máximo.",
+    "titulo": "Pantalla de 1,96\"",
+    "texto": "Pantalla: Resolución: 410 × 502 píxeles, 332ppi, Pantalla AMOLED cuadrada de 1.96\", Brillo: hasta 1500 nits de brillo máximo.",
     "foto": 1
    },
    {
@@ -85238,7 +85238,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones de un solo audífono: 30.6 mm × 21.4 mm × 24.5 mm. Dimensiones del estuche de carga: 61.05 mm × 48.28 mm × 25.17 mm. Peso de un solo audífono: Aprox. 5.2g. Peso del estuche de carga: Aprox. 36.1g.",
+    "texto": "Dimensiones de un solo audífono: 30,6 mm × 21,4 mm × 24,5 mm. Dimensiones del estuche de carga: 61,05 mm × 48,28 mm × 25,17 mm. Peso de un solo audífono: Aprox. 5,2 g. Peso del estuche de carga: Aprox. 36,1 g.",
     "foto": 4
    }
   ]
@@ -85848,12 +85848,12 @@
   "destacados": [
    {
     "titulo": "Pantalla de 32\"",
-    "texto": "Tamaño de pantalla: 32\". Tasa de refresco: 60Hz. HDR (Alto rango dinámico): HDR. HDR 10: Soporte.",
+    "texto": "Tamaño de pantalla: 32\". Tasa de refresco: 60 Hz. HDR (Alto rango dinámico): HDR. HDR 10: Soporte.",
     "foto": 1
    },
    {
     "titulo": "Batería y carga",
-    "texto": "Fuente de alimentación: AC100-240V~ 50/60Hz. Cable de alimentación.",
+    "texto": "Fuente de alimentación: AC100-240V~ 50/60 Hz. Cable de alimentación.",
     "foto": 2
    },
    {
@@ -101226,7 +101226,7 @@
   "destacados": [
    {
     "titulo": "Pantalla de 7,6\"",
-    "texto": "Pantalla Super Retina XDR. Pantalla OLED plegable de 7.6 pulgadas (diagonal) sin marco. Resolución de 1878 x 2670 pixeles a 430 ppi.",
+    "texto": "Pantalla Super Retina XDR. Pantalla OLED plegable de 7,6 pulgadas (diagonal) sin marco. Resolución de 1878 x 2670 pixeles a 430 ppi.",
     "foto": 1
    },
    {
@@ -102281,17 +102281,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,88\"",
-    "texto": "Pantalla LCD de 6.88\". Resolución: 1640 × 720, 260PPI. Frecuencia de actualización: Hasta 120Hz.",
+    "texto": "Pantalla LCD de 6,88\". Resolución: 1640 × 720, 260PPI. Frecuencia de actualización: Hasta 120 Hz.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 13 MP",
-    "texto": "Cámara principal de 13MP.",
+    "texto": "Cámara principal de 13 MP.",
     "foto": 2
    },
    {
     "titulo": "Batería de 5.200 mAh",
-    "texto": "5200 mAh (típ). Carga rápida de 15W.",
+    "texto": "5.200 mAh (típ). Carga rápida de 15W.",
     "foto": 2
    }
   ],
@@ -102518,7 +102518,7 @@
   ]
  },
  "mg56": {
-  "resumen": "Moto G56 con pantalla Full HD+ de 6,7 pulgadas a 120 Hz con HDR10+, chip MediaTek Dimensity 7060, cámara principal Sony Lytia 600 de 50 MP y batería de 5200 mAh.",
+  "resumen": "Moto G56 con pantalla Full HD+ de 6,7 pulgadas a 120 Hz con HDR10+, chip MediaTek Dimensity 7060, cámara principal Sony Lytia 600 de 50 MP y batería de 5.200 mAh.",
   "ficha": [
    [
     "Seguridad",
@@ -102655,8 +102655,8 @@
     "foto": 3
    },
    {
-    "titulo": "Batería de 5200 mAh",
-    "texto": "Batería: 5200 mAh. Carga: USB-C.",
+    "titulo": "Batería de 5.200 mAh",
+    "texto": "Batería: 5.200 mAh. Carga: USB-C.",
     "foto": 4
    }
   ]
@@ -102938,17 +102938,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,61\"",
-    "texto": "Tamaño: 6.61 pulgadas. Colores: 16.7 millones de colores. Tipo: TFT LCD.",
+    "texto": "Tamaño: 6,61 pulgadas. Colores: 16.7 millones de colores. Tipo: TFT LCD.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 50 MP",
-    "texto": "Cámara trasera: Cámara principal de 50MP (F1.8) cámara auxiliar. Grabación de videos: Soporta grabación de video en 1080p.",
+    "texto": "Cámara trasera: Cámara principal de 50 MP (F1.8) cámara auxiliar. Grabación de videos: Soporta grabación de video en 1080p.",
     "foto": 2
    },
    {
     "titulo": "Batería de hasta 7.500 mAh",
-    "texto": "Capacidad: LBU-LX1: 7000 mAh (valor típico) LBU-LX2&LBU-LX3: 7500 mAh (valor típico) · LBU-LX1:. Tipo: Batería de polímero de iones de litio. Carga por cable: Soporta hasta 45W (11V/4.1A) de super carga.",
+    "texto": "Capacidad: LBU-LX1: 7.000 mAh (valor típico) LBU-LX2&LBU-LX3: 7.500 mAh (valor típico) · LBU-LX1:. Tipo: Batería de polímero de iones de litio. Carga por cable: Soporta hasta 45W (11V/4.1A) de super carga.",
     "foto": 3
    }
   ],
@@ -103607,7 +103607,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 6.88\"",
+    "titulo": "Pantalla de 6,88\"",
     "texto": "Tamaño Pantalla: 6.88 Pulgadas. Tipo de Pantalla: IPS. Resolución Pantalla: 720 x 1640.",
     "foto": 1
    },
@@ -103799,7 +103799,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 6.78\" Full HD",
+    "titulo": "Pantalla de 6,78\" Full HD",
     "texto": "Tamaño Pantalla: 6.78 Pulgadas. Tipo de Pantalla: LCD-IPS. Resolución Pantalla: FHD+.",
     "foto": 1
    },
@@ -104669,17 +104669,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,77\"",
-    "texto": "Pantalla AMOLED de 6.77\". Resolución: 2392×1080. Frecuencia de actualización: hasta 120Hz.",
+    "texto": "Pantalla AMOLED de 6,77\". Resolución: 2392×1080. Frecuencia de actualización: hasta 120 Hz.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 200 MP",
-    "texto": "Cámara de 200MP con máxima nitidez (OIS, f/1.7). Cámara ultra gran angular de 8MP (f/2.2).",
+    "texto": "Cámara de 200 MP con máxima nitidez (OIS, f/1.7). Cámara ultra gran angular de 8 MP (f/2.2).",
     "foto": 2
    },
    {
     "titulo": "Batería de 6.500 mAh",
-    "texto": "Batería de 6500 mAh(típ). Carga turbo de 45W.",
+    "texto": "Batería de 6.500 mAh(típ). Carga turbo de 45W.",
     "foto": 3
    }
   ],
@@ -105119,7 +105119,7 @@
    },
    {
     "titulo": "Conexión inalámbrica",
-    "texto": "Infra: Solo Wi-Fi, Solo Bluetooth. Tecnología de localización: GPS, Glonass, Beidou, Galileo. Wi-Fi: 802.11a/b/g/n 2.4 GHz+5 GHz. Perfiles Bluetooth: A2DP, AVRCP, HFP, HSP.",
+    "texto": "Infra: Solo Wi-Fi, Solo Bluetooth. Tecnología de localización: GPS, Glonass, Beidou, Galileo. Wi-Fi: 802.11a/b/g/n 2,4 GHz+5 GHz. Perfiles Bluetooth: A2DP, AVRCP, HFP, HSP.",
     "foto": 4
    }
   ]
@@ -105419,7 +105419,7 @@
    },
    {
     "titulo": "Conectividad",
-    "texto": "Wi-Fi estándares: 802.11a, 802.11b, 802.11g, Wi-Fi 4 (802.11n). Bluetooth. Perfiles de Bluetooth: A2DP, AVRCP, HFP, HSP. Comunicación de Campo Cercano (NFC).",
+    "texto": "Wi-Fi estándares: 802.11a, 802.11b, 802,11 g, Wi-Fi 4 (802.11n). Bluetooth. Perfiles de Bluetooth: A2DP, AVRCP, HFP, HSP. Comunicación de Campo Cercano (NFC).",
     "foto": 6
    }
   ]
@@ -105754,17 +105754,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,9\"",
-    "texto": "Pantalla OLED Xiaomi HyperRGB de 6.9\" (174.5 mm). Xiaomi Shield Glass 3.0. Resolución: 2608×1200 Xiaomi HyperRGB.",
+    "texto": "Pantalla OLED Xiaomi HyperRGB de 6,9\" (174,5 mm). Xiaomi Shield Glass 3.0. Resolución: 2608×1200 Xiaomi HyperRGB.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 50 MP",
-    "texto": "50MP. Telefoto Leica de 200MP de 75-100 mm. 200MP. 50MP. 50MP (Gran angular/Ultra gran angular/Telefoto). Modo 200MP (Telefoto).",
+    "texto": "50 MP. Telefoto Leica de 200 MP de 75-100 mm. 200 MP. 50 MP. 50 MP (Gran angular/Ultra gran angular/Telefoto). Modo 200 MP (Telefoto).",
     "foto": 2
    },
    {
     "titulo": "Batería de 6.000 mAh",
-    "texto": "6000 mAh (típ). HyperCharge con cable de 90W.",
+    "texto": "6.000 mAh (típ). HyperCharge con cable de 90W.",
     "foto": 3
    }
   ],
@@ -105950,7 +105950,7 @@
    },
    {
     "titulo": "Batería de 5.200 mAh",
-    "texto": "Batería de 5.200 mAh y procesador 2.5 GHz, con Android 16.",
+    "texto": "Batería de 5.200 mAh y procesador 2,5 GHz, con Android 16.",
     "foto": 4
    }
   ],
@@ -106173,8 +106173,8 @@
     "texto": "Cámaras: 13 MP trasera, 8 MP frontal."
    },
    {
-    "titulo": "Batería de 8000 mAh",
-    "texto": "Batería: 8000 mAh, carga de 18 W."
+    "titulo": "Batería de 8.000 mAh",
+    "texto": "Batería: 8.000 mAh, carga de 18 W."
    }
   ]
  },
@@ -107225,7 +107225,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 5.99\"",
+    "titulo": "Pantalla de 5,99\"",
     "texto": "Tamaño Pantalla: 5.99 Pulgadas. Tipo de Pantalla: IPS. Resolución Pantalla: 576x 1152.",
     "foto": 1
    },
@@ -107695,13 +107695,13 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 10.1\"",
-    "texto": "Tecnología: IPS LCD. Pantalla táctil: sí, capacitiva. Tamaño: 10.1 pulgadas. Área de la pantalla: 295.8 cm 2.",
+    "titulo": "Pantalla de 10,1\"",
+    "texto": "Tecnología: IPS LCD. Pantalla táctil: sí, capacitiva. Tamaño: 10,1 pulgadas. Área de la pantalla: 295,8 cm 2.",
     "foto": 1
    },
    {
     "titulo": "Mediatek Helio G85",
-    "texto": "Sistema Operativo (OS): Android 14. Chipset: Mediatek Helio G85 (12 nm). Procesador central (CPU): Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55). Procesador de gráficos (GPU): Mali-G52 MC2."
+    "texto": "Sistema Operativo (OS): Android 14. Chipset: Mediatek Helio G85 (12 nm). Procesador central (CPU): Octa-core (2x2,0 GHz Cortex-A75 & 6x1,8 GHz Cortex-A55). Procesador de gráficos (GPU): Mali-G52 MC2."
    },
    {
     "titulo": "Cámara",
@@ -108971,7 +108971,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones (L x W x H): 140 x 150 x 86 mm. Peso: Producto + Cables: 1450g+1350g, con Embalaje: 3.03kg.",
+    "texto": "Dimensiones (L x W x H): 140 x 150 x 86 mm. Peso: Producto + Cables: 1450g+1350g, con Embalaje: 3,03 kg.",
     "foto": 5
    }
   ]
@@ -110201,7 +110201,7 @@
   "destacados": [
    {
     "titulo": "Sonido",
-    "texto": "Respuesta de frecuencia: 20Hz-20khz. Impedancia: 36 ohmios. Sensibilidad: 87,5 db SPL/mw. Toma de audio de 3,5 mm: Plug and Play.",
+    "texto": "Respuesta de frecuencia: 20 Hz-20khz. Impedancia: 36 ohmios. Sensibilidad: 87,5 db SPL/mw. Toma de audio de 3,5 mm: Plug and Play.",
     "foto": 2
    },
    {
@@ -110771,8 +110771,8 @@
   ],
   "destacados": [
    {
-    "titulo": "Batería de 1500 mAh",
-    "texto": "Tipo de pilas/batería: Batería recargable de Li-Po (1500 mAh). Recargable por USB-C: Hasta 15 días o hasta 10 meses con la retroiluminación desactivada (La duración de las baterías depende del uso y de los dispositivos). Conmutador de encendido: Botón de encendido/apagado.",
+    "titulo": "Batería de 1.500 mAh",
+    "texto": "Tipo de pilas/batería: Batería recargable de Li-Po (1.500 mAh). Recargable por USB-C: Hasta 15 días o hasta 10 meses con la retroiluminación desactivada (La duración de las baterías depende del uso y de los dispositivos). Conmutador de encendido: Botón de encendido/apagado.",
     "foto": 1
    },
    {
@@ -111188,7 +111188,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Altura (Base del volante *incluyendo adaptador QR): 161 mm. Anchura (Base del volante *incluyendo adaptador QR): 185 mm. Profundidad (Base del volante *incluyendo adaptador QR): 180 mm. Peso (Base del volante *incluyendo adaptador QR): 4.4 kg.",
+    "texto": "Altura (Base del volante *incluyendo adaptador QR): 161 mm. Anchura (Base del volante *incluyendo adaptador QR): 185 mm. Profundidad (Base del volante *incluyendo adaptador QR): 180 mm. Peso (Base del volante *incluyendo adaptador QR): 4,4 kg.",
     "foto": 3
    }
   ]
@@ -112426,8 +112426,8 @@
     "foto": 1
    },
    {
-    "titulo": "Batería de 5800 mAh",
-    "texto": "Batería: 5800 mAh. Carga rápida: 45 W SUPERVOOC.",
+    "titulo": "Batería de 5.800 mAh",
+    "texto": "Batería: 5.800 mAh. Carga rápida: 45 W SUPERVOOC.",
     "foto": 3
    },
    {
@@ -112577,7 +112577,7 @@
    },
    {
     "titulo": "Batería de 5.000 mAh",
-    "texto": "Batería de 5.000 mAh y procesador Unisoc T820 5G Octa-Core 2.7 GHz Gaming Processor, con Android 15."
+    "texto": "Batería de 5.000 mAh y procesador Unisoc T820 5G Octa-Core 2,7 GHz Gaming Processor, con Android 15."
    }
   ],
   "distintas": [
@@ -112927,17 +112927,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,59\"",
-    "texto": "Pantalla AMOLED ultrabrillante de 6.59\" y 185Hz. Resolución: 2510 × 1156 POCO HyperRGB. Relación de contraste: 5,000,000:1.",
+    "texto": "Pantalla AMOLED ultrabrillante de 6,59\" y 185 Hz. Resolución: 2510 × 1156 POCO HyperRGB. Relación de contraste: 5.000.000:1.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 200 MP",
-    "texto": "cámara principal de 200MP (OIS). cámara telefoto flotante de 50MP. cámara ultra gran angular de 8MP (f/2.25). Modo 200MP (Modo ráfaga 2.0).",
+    "texto": "cámara principal de 200 MP (OIS). cámara telefoto flotante de 50 MP. cámara ultra gran angular de 8 MP (f/2.25). Modo 200 MP (Modo ráfaga 2.0).",
     "foto": 2
    },
    {
     "titulo": "Batería de 6.330 mAh",
-    "texto": "6330 mAh (típ). HyperCharge con cable de 100W.",
+    "texto": "6.330 mAh (típ). HyperCharge con cable de 100W.",
     "foto": 3
    }
   ],
@@ -113829,17 +113829,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,83\"",
-    "texto": "Pantalla AMOLED de 6.83\". Corning® Gorilla® Glass Victus® 2. Resolución: 1.5K (2772 x 1280).",
+    "texto": "Pantalla AMOLED de 6,83\". Corning® Gorilla® Glass Victus® 2. Resolución: 1.5K (2772 x 1280).",
     "foto": 1
    },
    {
     "titulo": "Cámara de 50 MP",
-    "texto": "Cámara principal de 50MP. Cámara de profundidad de 2MP (f/2.4).",
+    "texto": "Cámara principal de 50 MP. Cámara de profundidad de 2 MP (f/2.4).",
     "foto": 2
    },
    {
     "titulo": "Batería de 8.340 mAh",
-    "texto": "Batería de 8340 mAh (típ) con silicio-carbono. HyperCharge de 67W.",
+    "texto": "Batería de 8.340 mAh (típ) con silicio-carbono. HyperCharge de 67W.",
     "foto": 3
    }
   ],
@@ -114280,7 +114280,7 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,9\"",
-    "texto": "Tamaño: Pantalla principal: 6.9 pulgadas Pantalla secundaria: 2 pulgadas. Colores: Pantalla principal: 16.7 millones de colores Pantalla secundaria: 262.000 colores. Tipo: LCD.",
+    "texto": "Tamaño: Pantalla principal: 6,9 pulgadas Pantalla secundaria: 2 pulgadas. Colores: Pantalla principal: 16.7 millones de colores Pantalla secundaria: 262.000 colores. Tipo: LCD.",
     "foto": 1
    },
    {
@@ -114290,7 +114290,7 @@
    },
    {
     "titulo": "Batería de 5.850 mAh",
-    "texto": "Capacidad: 5850 mAh (valor nominal), 6000 mAh (valor típico). Tipo: Batería de polímero de iones de litio. Carga por cable: Compatible con carga de 15 W.",
+    "texto": "Capacidad: 5.850 mAh (valor nominal), 6.000 mAh (valor típico). Tipo: Batería de polímero de iones de litio. Carga por cable: Compatible con carga de 15 W.",
     "foto": 1
    }
   ],
@@ -114572,12 +114572,12 @@
    },
    {
     "titulo": "Cámara de 108 MP",
-    "texto": "Cámara trasera: Cámara principal de 108MP (f/1.75) Lente auxiliar (f/3.0). Grabación de videos: 1080P.",
+    "texto": "Cámara trasera: Cámara principal de 108 MP (f/1.75) Lente auxiliar (f/3.0). Grabación de videos: 1080P.",
     "foto": 2
    },
    {
     "titulo": "Batería de 7.900 mAh",
-    "texto": "Capacidad: 7900 mAh (valor nominal), 8100 mAh (valor típico). Tipo: Batería de polímero de iones de litio. Carga por cable: Admite 45 W.",
+    "texto": "Capacidad: 7.900 mAh (valor nominal), 8.100 mAh (valor típico). Tipo: Batería de polímero de iones de litio. Carga por cable: Admite 45 W.",
     "foto": 3
    }
   ],
@@ -117298,7 +117298,7 @@
   ]
  },
  "xpb33": {
-  "resumen": "Power bank Xiaomi de 20000 mAh y 33 W con cable USB-C integrado, más un puerto USB-C y uno USB-A para cargar varios equipos a la vez.",
+  "resumen": "Power bank Xiaomi de 20.000 mAh y 33 W con cable USB-C integrado, más un puerto USB-C y uno USB-A para cargar varios equipos a la vez.",
   "secciones": [
    [
     "Batería",
@@ -117472,7 +117472,7 @@
   ]
  },
  "mg77": {
-  "resumen": "El Moto G77 tiene cámara de 108 MP con zoom 3x sin pérdida, pantalla Extreme AMOLED de 6,8 pulgadas a 120 Hz, protección IP64 y batería de 5200 mAh con carga TurboPower de 30 W.",
+  "resumen": "El Moto G77 tiene cámara de 108 MP con zoom 3x sin pérdida, pantalla Extreme AMOLED de 6,8 pulgadas a 120 Hz, protección IP64 y batería de 5.200 mAh con carga TurboPower de 30 W.",
   "secciones": [
    [
     "Pantalla",
@@ -117591,7 +117591,7 @@
    },
    {
     "titulo": "Hecho para durar",
-    "texto": "Protección IP64 y grado militar, batería de 5200 mAh y carga TurboPower de 30 W.",
+    "texto": "Protección IP64 y grado militar, batería de 5.200 mAh y carga TurboPower de 30 W.",
     "foto": 4
    }
   ],
@@ -117604,7 +117604,7 @@
   ]
  },
  "mg17": {
-  "resumen": "El Moto G17 tiene cámara principal Sony LYTIA 600 de 50 MP, cámara frontal de 32 MP, procesador MediaTek Helio G81 Extreme, pantalla Full HD+ y batería de 5200 mAh con carga TurboPower.",
+  "resumen": "El Moto G17 tiene cámara principal Sony LYTIA 600 de 50 MP, cámara frontal de 32 MP, procesador MediaTek Helio G81 Extreme, pantalla Full HD+ y batería de 5.200 mAh con carga TurboPower.",
   "secciones": [
    [
     "Cámaras",
@@ -117714,7 +117714,7 @@
    },
    {
     "titulo": "Batería para todo el día",
-    "texto": "5200 mAh con carga TurboPower y procesador MediaTek Helio G81 Extreme.",
+    "texto": "5.200 mAh con carga TurboPower y procesador MediaTek Helio G81 Extreme.",
     "foto": 2
    },
    {
@@ -117733,7 +117733,7 @@
   ]
  },
  "tpova8p": {
-  "resumen": "El Tecno Pova 8 Pro 5G edición Tonino Lamborghini tiene el diseño de la marca italiana, pantalla AMOLED de 6,78 pulgadas a 144 Hz, procesador MediaTek Dimensity 7400 Ultimate y batería de 6500 mAh con carga de 45 W.",
+  "resumen": "El Tecno Pova 8 Pro 5G edición Tonino Lamborghini tiene el diseño de la marca italiana, pantalla AMOLED de 6,78 pulgadas a 144 Hz, procesador MediaTek Dimensity 7400 Ultimate y batería de 6.500 mAh con carga de 45 W.",
   "secciones": [
    [
     "Rendimiento",
@@ -117822,7 +117822,7 @@
    },
    {
     "titulo": "Batería grande",
-    "texto": "6500 mAh con carga rápida de 45 W.",
+    "texto": "6.500 mAh con carga rápida de 45 W.",
     "foto": 3
    }
   ],
@@ -118362,7 +118362,7 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "2 x 3.5″ / 2.5″ combinadas. 2 x 2.5″.",
+    "texto": "2 x 3,5″ / 2,5″ combinadas. 2 x 2,5″.",
     "foto": 2
    },
    {
@@ -118509,7 +118509,7 @@
    },
    {
     "titulo": "Compatibilidad",
-    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX / E-ATX. Bahías de 3,5\": 1. Bahías de 2,5\": 2+1 (converted from 3.5\" drive bays). Ranuras de expansión: 7.",
+    "texto": "Placas base compatibles: Mini ITX / Micro ATX / ATX / E-ATX. Bahías de 3,5\": 1. Bahías de 2,5\": 2+1 (converted from 3,5\" drive bays). Ranuras de expansión: 7.",
     "foto": 2
    },
    {
@@ -118969,7 +118969,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Altura Base 73 cm. Altura Max 105 cm. Largo1.60 cm. Ancho 60 cm.",
+    "texto": "Altura Base 73 cm. Altura Max 105 cm. Largo1,60 cm. Ancho 60 cm.",
     "foto": 1
    }
   ]
@@ -119060,7 +119060,7 @@
   "destacados": [
    {
     "titulo": "Diseño y medidas",
-    "texto": "Altura (Cámara web): 31.91 mm. Anchura (Cámara web): 72.91 mm. Profundidad (Cámara web): 66.64 mm. Peso (Cámara web): 75 g.",
+    "texto": "Altura (Cámara web): 31,91 mm. Anchura (Cámara web): 72,91 mm. Profundidad (Cámara web): 66,64 mm. Peso (Cámara web): 75 g.",
     "foto": 1
    }
   ]
@@ -121695,7 +121695,7 @@
   ]
  },
  "p19304": {
-  "resumen": "Mouse gamer Redragon King Ultra M999 inalámbrico con sensor de hasta 45.000 DPI, triple conexión (2.4 GHz, Bluetooth 5.1 y USB-C) y base de carga.",
+  "resumen": "Mouse gamer Redragon King Ultra M999 inalámbrico con sensor de hasta 45.000 DPI, triple conexión (2,4 GHz, Bluetooth 5.1 y USB-C) y base de carga.",
   "secciones": [
    [
     "Características",
@@ -135809,7 +135809,7 @@
   ]
  },
  "p19248": {
-  "resumen": "Mouse gamer Redragon King Pro 4K M916 en blanco, de 49 g, con sensor Pixart PAW3395 de hasta 26.000 DPI y conexión inalámbrica 2.4 GHz, Bluetooth o cable.",
+  "resumen": "Mouse gamer Redragon King Pro 4K M916 en blanco, de 49 g, con sensor Pixart PAW3395 de hasta 26.000 DPI y conexión inalámbrica 2,4 GHz, Bluetooth o cable.",
   "secciones": [
    [
     "Medidas y peso",
@@ -135869,7 +135869,7 @@
   ]
  },
  "p20285": {
-  "resumen": "Teclado mecánico Redragon Eisa Pro K686WB en blanco y azul, formato 65% en español latinoamericano, con switches Redragon Red intercambiables (hot-swap), iluminación RGB y triple conexión: cable USB-C, Bluetooth y receptor 2.4 GHz.",
+  "resumen": "Teclado mecánico Redragon Eisa Pro K686WB en blanco y azul, formato 65% en español latinoamericano, con switches Redragon Red intercambiables (hot-swap), iluminación RGB y triple conexión: cable USB-C, Bluetooth y receptor 2,4 GHz.",
   "secciones": [
    [
     "Más detalles",
@@ -135947,7 +135947,7 @@
   ]
  },
  "p19250": {
-  "resumen": "Mouse gamer Redragon King Pro M916 de 50 g, ambidiestro, con sensor Pixart PAW3395 de hasta 26.000 DPI y conexión inalámbrica 2.4 GHz, Bluetooth o cable.",
+  "resumen": "Mouse gamer Redragon King Pro M916 de 50 g, ambidiestro, con sensor Pixart PAW3395 de hasta 26.000 DPI y conexión inalámbrica 2,4 GHz, Bluetooth o cable.",
   "secciones": [
    [
     "Medidas y peso",
