@@ -7689,6 +7689,15 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Grosor",
+      "7 mm"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -7706,10 +7715,6 @@
      [
       "Memoria",
       "3D NAND"
-     ],
-     [
-      "Grosor",
-      "7 mm"
      ],
      [
       "Temperatura de funcionamiento",
@@ -7771,6 +7776,15 @@
     ]
    ],
    [
+    "Resistencia",
+    [
+     [
+      "Resistencia",
+      "240 TBW"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -7784,18 +7798,6 @@
      [
       "Interfaz",
       "SATA"
-     ],
-     [
-      "Lectura",
-      "Hasta 550 MB/s"
-     ],
-     [
-      "Escritura",
-      "Hasta 500 MB/s"
-     ],
-     [
-      "Resistencia",
-      "240 TBW"
      ]
     ]
    ]
@@ -8018,6 +8020,19 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "80 × 22 × 2,4 mm"
+     ],
+     [
+      "Peso",
+      "9 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -8027,14 +8042,6 @@
      [
       "Temperatura de funcionamiento",
       "0 °C – 70 °C"
-     ],
-     [
-      "Medidas",
-      "80 × 22 × 2,4 mm"
-     ],
-     [
-      "Peso",
-      "9 g"
      ]
     ]
    ]
@@ -9035,20 +9042,8 @@
     "Más detalles",
     [
      [
-      "Formato",
-      "Mini torre"
-     ],
-     [
-      "Material",
-      "Acero y plástico"
-     ],
-     [
       "Boards compatibles",
       "Mini-ITX y Micro-ATX"
-     ],
-     [
-      "Tarjeta gráfica",
-      "Hasta 275 mm"
      ],
      [
       "Puertos frontales",
@@ -11023,15 +11018,20 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "48,2 × 20,6 × 47 cm"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
       "Formato",
       "Torre media"
-     ],
-     [
-      "Medidas",
-      "48,2 × 20,6 × 47 cm"
      ],
      [
       "Boards compatibles",
@@ -13350,10 +13350,6 @@
      [
       "Presentación",
       "Jeringa de 2 g"
-     ],
-     [
-      "Temperatura de funcionamiento",
-      "-50 °C a 250 °C"
      ]
     ]
    ]
@@ -13496,10 +13492,6 @@
      [
       "Presentación",
       "Jeringa de 8 g"
-     ],
-     [
-      "Temperatura de funcionamiento",
-      "-50 °C a 250 °C"
      ]
     ]
    ]
@@ -14638,10 +14630,6 @@
      [
       "Referencia",
       "MS100"
-     ],
-     [
-      "Lectura",
-      "Hasta 100 MB/s"
      ],
      [
       "Escritura",
@@ -19921,10 +19909,6 @@
       "Sí, flexible"
      ],
      [
-      "Transductores",
-      "40 mm"
-     ],
-     [
       "Iluminación",
       "LED"
      ]
@@ -20007,10 +19991,6 @@
     "Más detalles",
     [
      [
-      "Transductores",
-      "50 mm"
-     ],
-     [
       "Formato",
       "Over-ear"
      ]
@@ -20086,10 +20066,6 @@
      [
       "Referencia",
       "H260-RGB"
-     ],
-     [
-      "Transductores",
-      "50 mm"
      ],
      [
       "Formato",
@@ -20993,10 +20969,6 @@
      [
       "Reposamuñecas",
       "Sí"
-     ],
-     [
-      "Largo del cable",
-      "1,8 m"
      ]
     ]
    ]
@@ -21083,6 +21055,15 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "650 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -21100,10 +21081,6 @@
      [
       "Conexión",
       "USB"
-     ],
-     [
-      "Peso",
-      "650 g"
      ],
      [
       "Largo del cable",
@@ -21182,6 +21159,15 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "1,1 kg"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -21195,10 +21181,6 @@
      [
       "Largo del cable",
       "1,8 m"
-     ],
-     [
-      "Peso",
-      "1,1 kg"
      ]
     ]
    ]
@@ -21293,10 +21275,6 @@
      [
       "Anti-ghosting",
       "Sí"
-     ],
-     [
-      "Peso",
-      "880 g"
      ]
     ]
    ]
@@ -21748,10 +21726,6 @@
       "K512"
      ],
      [
-      "Tipo",
-      "Membrana"
-     ],
-     [
       "Tamaño",
       "Completo, con teclado numérico"
      ],
@@ -21986,6 +21960,15 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "234 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -22003,10 +21986,6 @@
      [
       "Cable",
       "Removible"
-     ],
-     [
-      "Peso",
-      "234 g"
      ],
      [
       "Accesorios incluidos",
@@ -22850,6 +22829,19 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "29,6 × 17,3 × 2,6 cm"
+     ],
+     [
+      "Peso",
+      "419 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -22879,14 +22871,6 @@
      [
       "Anti-ghosting",
       "Sí"
-     ],
-     [
-      "Medidas",
-      "29,6 × 17,3 × 2,6 cm"
-     ],
-     [
-      "Peso",
-      "419 g"
      ]
     ]
    ]
@@ -23805,6 +23789,15 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "96 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -23822,10 +23815,6 @@
      [
       "Orientación",
       "Diestro"
-     ],
-     [
-      "Peso",
-      "96 g"
      ]
     ]
    ]
@@ -24794,12 +24783,17 @@
     ]
    ],
    [
-    "Más detalles",
+    "Sistema",
     [
      [
       "Compatible con",
       "PC, PS3 y Nintendo Switch"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
      [
       "Conexión",
       "USB, con cable"
@@ -24902,7 +24896,7 @@
     ]
    ],
    [
-    "Más detalles",
+    "Sistema",
     [
      [
       "Compatible con",
@@ -25315,12 +25309,17 @@
     ]
    ],
    [
-    "Más detalles",
+    "Conectividad",
     [
      [
       "Conectores",
       "USB-C y jack de 3,5 mm"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
      [
       "Vibración",
       "Sí"
@@ -27632,6 +27631,15 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "75,2 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -27649,10 +27657,6 @@
      [
       "Botones",
       "3"
-     ],
-     [
-      "Peso",
-      "75,2 g"
      ]
     ]
    ]
@@ -28328,6 +28332,27 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Altura total",
+      "110 a 130 cm"
+     ],
+     [
+      "Altura del asiento",
+      "40 a 50 cm"
+     ],
+     [
+      "Peso máximo",
+      "120 kg"
+     ],
+     [
+      "Peso de la silla",
+      "23 kg"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -28337,14 +28362,6 @@
      [
       "Respaldo",
       "70 cm de alto"
-     ],
-     [
-      "Altura total",
-      "110 a 130 cm"
-     ],
-     [
-      "Altura del asiento",
-      "40 a 50 cm"
      ],
      [
       "Apoyabrazos",
@@ -28357,14 +28374,6 @@
      [
       "Soporte lumbar",
       "Regulable"
-     ],
-     [
-      "Peso máximo",
-      "120 kg"
-     ],
-     [
-      "Peso de la silla",
-      "23 kg"
      ],
      [
       "Requiere armado",
@@ -28450,6 +28459,27 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Altura total",
+      "110 a 130 cm"
+     ],
+     [
+      "Altura del asiento",
+      "40 a 50 cm"
+     ],
+     [
+      "Peso máximo",
+      "120 kg"
+     ],
+     [
+      "Peso de la silla",
+      "23 kg"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -28459,14 +28489,6 @@
      [
       "Respaldo",
       "70 cm de alto"
-     ],
-     [
-      "Altura total",
-      "110 a 130 cm"
-     ],
-     [
-      "Altura del asiento",
-      "40 a 50 cm"
      ],
      [
       "Apoyabrazos",
@@ -28479,14 +28501,6 @@
      [
       "Soporte lumbar",
       "Regulable"
-     ],
-     [
-      "Peso máximo",
-      "120 kg"
-     ],
-     [
-      "Peso de la silla",
-      "23 kg"
      ],
      [
       "Requiere armado",
@@ -28572,6 +28586,23 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Altura del asiento",
+      "40 a 50 cm"
+     ],
+     [
+      "Peso máximo",
+      "120 kg"
+     ],
+     [
+      "Peso de la silla",
+      "20 kg"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -28583,20 +28614,8 @@
       "70 cm de alto, reclinable de 90° a 160°"
      ],
      [
-      "Altura del asiento",
-      "40 a 50 cm"
-     ],
-     [
       "Soporte lumbar",
       "Regulable"
-     ],
-     [
-      "Peso máximo",
-      "120 kg"
-     ],
-     [
-      "Peso de la silla",
-      "20 kg"
      ]
     ]
    ]
@@ -28980,6 +28999,18 @@
      [
       "Medidas sin empaque (largo × ancho × alto)",
       "680 x 675 x 1145 (mm)"
+     ],
+     [
+      "Altura del asiento",
+      "45 a 50 cm"
+     ],
+     [
+      "Altura total",
+      "114,5 a 131 cm"
+     ],
+     [
+      "Peso máximo",
+      "120 kg"
      ]
     ]
    ],
@@ -29001,22 +29032,6 @@
      [
       "Asiento",
       "51,5 cm de ancho y 48 cm de fondo"
-     ],
-     [
-      "Altura del asiento",
-      "45 a 50 cm"
-     ],
-     [
-      "Altura total",
-      "114,5 a 131 cm"
-     ],
-     [
-      "Peso máximo",
-      "120 kg"
-     ],
-     [
-      "Peso de la silla",
-      "19,9 kg"
      ]
     ]
    ]
@@ -29490,6 +29505,24 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "75 g"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Compatible con",
+      "Windows, macOS, Chrome OS y Android"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -29515,14 +29548,6 @@
      [
       "Cable",
       "1,5 m"
-     ],
-     [
-      "Peso",
-      "75 g"
-     ],
-     [
-      "Compatible con",
-      "Windows, macOS, Chrome OS y Android"
      ]
     ]
    ]
@@ -29715,6 +29740,24 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "162 g"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Compatible con",
+      "Windows, macOS y Chrome OS"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -29748,14 +29791,6 @@
      [
       "Accesorios incluidos",
       "Trípode y clip de montaje"
-     ],
-     [
-      "Peso",
-      "162 g"
-     ],
-     [
-      "Compatible con",
-      "Windows, macOS y Chrome OS"
      ]
     ]
    ]
@@ -30108,6 +30143,15 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "790 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -30117,10 +30161,6 @@
      [
       "Conexión",
       "USB, cable de 1,7 m"
-     ],
-     [
-      "Peso",
-      "790 g"
      ],
      [
       "Accesorios incluidos",
@@ -31095,12 +31135,17 @@
     ]
    ],
    [
-    "Más detalles",
+    "Sistema",
     [
      [
       "Compatible con",
       "PC, PS4, Xbox One y Xbox Series X|S"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
      [
       "Materiales del volante",
       "Metal, plástico y gamuza sintética"
@@ -32395,6 +32440,45 @@
     ]
    ],
    [
+    "Resistencia",
+    [
+     [
+      "Resistencia",
+      "IP54"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Alcance",
+      "10 m"
+     ],
+     [
+      "Conector de carga",
+      "USB-C"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.4"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Batería",
+      "Hasta 37 h con el estuche"
+     ],
+     [
+      "Batería del estuche",
+      "475 mAh"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -32412,30 +32496,6 @@
      [
       "Respuesta de frecuencia",
       "20 Hz – 20 kHz"
-     ],
-     [
-      "Resistencia",
-      "IP54"
-     ],
-     [
-      "Alcance",
-      "10 m"
-     ],
-     [
-      "Conector de carga",
-      "USB-C"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.4"
-     ],
-     [
-      "Batería",
-      "Hasta 37 h con el estuche"
-     ],
-     [
-      "Batería del estuche",
-      "475 mAh"
      ]
     ]
    ]
@@ -43187,18 +43247,6 @@
       "AX1000"
      ],
      [
-      "Formato",
-      "Torre media"
-     ],
-     [
-      "Material",
-      "Acero y plástico"
-     ],
-     [
-      "Boards compatibles",
-      "ATX, Micro-ATX y Mini-ITX"
-     ],
-     [
       "Ventiladores",
       "Hasta 6"
      ],
@@ -47303,10 +47351,6 @@
     "Más detalles",
     [
      [
-      "Puerto",
-      "USB-A 3.2 Gen 1"
-     ],
-     [
       "Cierre",
       "Tapa deslizante"
      ]
@@ -51324,6 +51368,19 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "29,17 × 10,17 × 3,6 cm"
+     ],
+     [
+      "Peso",
+      "570 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -51353,14 +51410,6 @@
      [
       "Cable",
       "1,8 m, removible"
-     ],
-     [
-      "Medidas",
-      "29,17 × 10,17 × 3,6 cm"
-     ],
-     [
-      "Peso",
-      "570 g"
      ]
     ]
    ]
@@ -52984,6 +53033,15 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "82 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -53001,10 +53059,6 @@
      [
       "Orientación",
       "Diestro"
-     ],
-     [
-      "Peso",
-      "82 g"
      ]
     ]
    ]
@@ -53388,7 +53442,7 @@
     ]
    ],
    [
-    "Más detalles",
+    "Medidas y peso",
     [
      [
       "Medidas",
@@ -53397,7 +53451,12 @@
      [
       "Grosor",
       "2 mm"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
      [
       "Material",
       "Poliéster"
@@ -54741,6 +54800,19 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Medidas de cada parlante",
+      "8,5 × 9,5 × 13,2 cm"
+     ],
+     [
+      "Peso",
+      "401 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -54754,14 +54826,6 @@
      [
       "Iluminación",
       "LED RGB"
-     ],
-     [
-      "Medidas de cada parlante",
-      "8,5 × 9,5 × 13,2 cm"
-     ],
-     [
-      "Peso",
-      "401 g"
      ]
     ]
    ]
@@ -54833,6 +54897,19 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso del teclado",
+      "550 g"
+     ],
+     [
+      "Peso del mouse",
+      "90 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -54850,14 +54927,6 @@
      [
       "Conexión",
       "USB"
-     ],
-     [
-      "Peso del teclado",
-      "550 g"
-     ],
-     [
-      "Peso del mouse",
-      "90 g"
      ]
     ]
    ]
@@ -57353,12 +57422,17 @@
     ]
    ],
    [
-    "Más detalles",
+    "Sistema",
     [
      [
       "Compatible con",
       "PC, PS5 y PS4"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
      [
       "Conexión",
       "USB"
@@ -57632,12 +57706,17 @@
     ]
    ],
    [
-    "Más detalles",
+    "Sistema",
     [
      [
       "Compatible con",
       "PC y Xbox"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
      [
       "Materiales del volante",
       "Cuero y metal"
@@ -71542,6 +71621,14 @@
      [
       "Tamaño de pantalla",
       "6.7\""
+     ],
+     [
+      "Tamaño",
+      "6,7 \""
+     ],
+     [
+      "Resolución",
+      "720 px x 1600 px"
      ]
     ]
    ],
@@ -71555,6 +71642,14 @@
      [
       "Tipo de Cámara Principal",
       "Triple"
+     ],
+     [
+      "Principal",
+      "108 Mpx"
+     ],
+     [
+      "Frontal",
+      "16 Mpx"
      ]
     ]
    ],
@@ -71564,90 +71659,82 @@
      [
       "Sistema operativo",
       "Android"
+     ],
+     [
+      "Versión",
+      "Android 15"
      ]
     ]
    ],
    [
-    "Más detalles",
+    "Conectividad",
     [
      [
-      "Red móvil",
-      "5G"
-     ],
-     [
-      "Tipo de conector de carga",
+      "Conector de carga",
       "USB-C"
      ],
      [
-      "Con conector jack 3.5 mm",
+      "Jack de 3,5 mm",
       "Sí"
      ],
      [
-      "Con Wi-Fi",
+      "Wi-Fi",
       "Sí"
      ],
      [
-      "Con GPS",
+      "GPS",
       "Sí"
      ],
      [
-      "Con NFC",
+      "NFC",
       "Sí"
      ],
      [
-      "Capacidad de la batería",
+      "Ranuras SIM",
+      "1"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad",
       "5.000 mAh"
      ],
      [
-      "Con carga rápida",
+      "Carga rápida",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Sensores",
+    [
+     [
+      "Huella",
       "Sí"
      ],
      [
-      "Con lector de huella digital",
+      "Reconocimiento facial",
       "Sí"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Procesador y memoria",
+    [
      [
-      "Con reconocimiento facial",
-      "Sí"
-     ],
-     [
-      "Cantidad de ranuras para tarjeta SIM",
-      "1"
-     ],
-     [
-      "Memoria interna",
-      "256 GB"
-     ],
-     [
-      "Nombre del sistema operativo",
-      "Android"
-     ],
-     [
-      "Versión original del sistema operativo",
-      "Android 15"
-     ],
-     [
-      "Cantidad de núcleos del procesador",
+      "Núcleos",
       "8"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Resistencia",
+    [
      [
-      "Tamaño de la pantalla",
-      "6,7 \""
-     ],
-     [
-      "Resolución de la pantalla",
-      "720 px x 1600 px"
-     ],
-     [
-      "Resolución de la cámara trasera principal",
-      "108 Mpx"
-     ],
-     [
-      "Resolución de la cámara frontal principal",
-      "16 Mpx"
-     ],
-     [
-      "Clasificación IP",
+      "Resistencia",
       "IP54"
      ]
     ]
@@ -71988,74 +72075,76 @@
      [
       "SIM",
       "Doble SIM"
+     ],
+     [
+      "Tipo de SIM",
+      "Nano-SIM, Micro-SIM"
+     ],
+     [
+      "Conector de carga",
+      "Micro-USB"
+     ],
+     [
+      "Jack de 3,5 mm",
+      "Sí"
      ]
     ]
    ],
    [
-    "Más detalles",
+    "Procesador y memoria",
     [
      [
-      "Memoria interna",
+      "Almacenamiento",
       "128 MB"
      ],
      [
-      "Memoria RAM",
+      "RAM",
       "64 MB"
      ],
      [
-      "Tipos de tarjeta de memoria",
+      "Tarjeta de memoria",
       "Micro-SDHC"
      ],
      [
-      "Capacidad máxima de la tarjeta de memoria",
+      "Tarjeta hasta",
       "32 GB"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
      [
-      "Tamaño de la pantalla",
+      "Tamaño",
       "2,4 \""
      ],
      [
-      "Resolución de la pantalla",
+      "Resolución",
       "240 px x 320 px"
      ],
      [
-      "Tecnología de la pantalla",
+      "Tecnología",
       "TFT"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
      [
-      "Capacidad de la batería",
+      "Capacidad",
       "1.450 mAh"
      ],
      [
-      "Duración de la batería en espera",
+      "En espera",
       "3 semanas"
      ],
      [
-      "Tiempo de conversación",
+      "Conversación",
       "16 h"
      ],
      [
-      "Con batería removible",
-      "Sí"
-     ],
-     [
-      "Es Dual SIM",
-      "Sí"
-     ],
-     [
-      "Tamaños de tarjeta SIM compatibles",
-      "Nano-SIM, Micro-SIM"
-     ],
-     [
-      "Red móvil",
-      "4G/LTE"
-     ],
-     [
-      "Tipo de conector de carga",
-      "Micro-USB"
-     ],
-     [
-      "Con conector jack 3.5 mm",
+      "Batería removible",
       "Sí"
      ]
     ]
@@ -72090,50 +72179,47 @@
      [
       "SIM",
       "Doble SIM"
+     ],
+     [
+      "Conector de carga",
+      "Micro-USB"
+     ],
+     [
+      "radio",
+      "Sí"
      ]
     ]
    ],
    [
-    "Más detalles",
+    "Procesador y memoria",
     [
      [
-      "Red móvil",
-      "4G/LTE"
-     ],
-     [
-      "Tipo de conector de carga",
-      "Micro-USB"
-     ],
-     [
-      "Con radio",
-      "Sí"
-     ],
-     [
-      "Es Dual SIM",
-      "Sí"
-     ],
-     [
-      "Memoria interna",
+      "Almacenamiento",
       "128 MB"
      ],
      [
-      "Memoria RAM",
+      "RAM",
       "48 MB"
      ],
      [
-      "Modelo del procesador",
+      "Procesador",
       "MediaTek MT6572M"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
      [
-      "Capacidad de la batería",
+      "Capacidad",
       "1.020 mAh"
      ],
      [
-      "Duración de la batería en espera",
+      "En espera",
       "8 días"
      ],
      [
-      "Tiempo de conversación",
+      "Conversación",
       "5 h"
      ]
     ]
@@ -76768,51 +76854,76 @@
     ]
    ],
    [
-    "Más detalles",
+    "Pantalla",
     [
      [
-      "Tamaño de la pantalla",
+      "Tamaño",
       "1,96 \""
      ],
      [
-      "Tipo de pantalla",
+      "Tipo",
       "AMOLED"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
      [
       "Tamaño de la caja",
       "48,1 mm"
      ],
      [
-      "Con GPS",
-      "Sí"
-     ],
+      "Peso",
+      "29,2 g"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
      [
-      "Profundidad máxima de resistencia al agua",
+      "GPS",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Resistencia",
+    [
+     [
+      "Sumergible hasta",
       "50 m"
      ],
+     [
+      "Resistencia",
+      "5 ATM"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad",
+      "470 mAh"
+     ],
+     [
+      "Duración",
+      "18 días"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
      [
       "Funciones del smartwatch",
       "Brújula, Cronómetro, Temporizador, Consumo de calorías"
      ],
      [
-      "Capacidad de la batería",
-      "470 mAh"
-     ],
-     [
-      "Duración de la batería",
-      "18 días"
-     ],
-     [
-      "Peso",
-      "29,2 g"
-     ],
-     [
       "Material de la malla",
       "TPU"
-     ],
-     [
-      "Clasificación de resistencia al agua y al polvo",
-      "5 ATM"
      ]
     ]
    ]
@@ -80220,12 +80331,17 @@
     ]
    ],
    [
-    "Más detalles",
+    "Conectividad",
     [
      [
       "Conector",
       "USB-C"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
      [
       "Tipo",
       "Cargador de pared con carga rápida"
@@ -82523,16 +82639,8 @@
     "Más detalles",
     [
      [
-      "Formato",
-      "In-ear"
-     ],
-     [
       "Micrófono",
       "Sí"
-     ],
-     [
-      "Conector",
-      "USB-C"
      ]
     ]
    ]
@@ -103206,6 +103314,22 @@
      [
       "Sistema operativo",
       "Android 16"
+     ],
+     [
+      "Almacenamiento",
+      "256 GB"
+     ],
+     [
+      "RAM",
+      "8 GB"
+     ],
+     [
+      "Tarjeta de memoria",
+      "Micro-SD"
+     ],
+     [
+      "Tarjeta hasta",
+      "1 TB"
      ]
     ]
    ],
@@ -103219,6 +103343,30 @@
      [
       "Cámara frontal",
       "32 MP"
+     ],
+     [
+      "Principal",
+      "50 Mpx"
+     ],
+     [
+      "Frontal",
+      "16 Mpx"
+     ],
+     [
+      "Traseras",
+      "50 Mpx/2 Mpx"
+     ],
+     [
+      "Apertura trasera",
+      "f 1.8/f 2.4"
+     ],
+     [
+      "Apertura frontal",
+      "f 2.4"
+     ],
+     [
+      "Cámaras traseras",
+      "2"
      ]
     ]
    ],
@@ -103237,6 +103385,30 @@
      [
       "Red",
       "5G"
+     ],
+     [
+      "Conector de carga",
+      "USB-C"
+     ],
+     [
+      "Jack de 3,5 mm",
+      "Sí"
+     ],
+     [
+      "Wi-Fi",
+      "Sí"
+     ],
+     [
+      "GPS",
+      "Sí"
+     ],
+     [
+      "NFC",
+      "Sí"
+     ],
+     [
+      "radio",
+      "Sí"
      ]
     ]
    ],
@@ -103246,79 +103418,6 @@
      [
       "Resistencia",
       "IP69 al agua y al polvo"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
-     [
-      "Memoria interna",
-      "256 GB"
-     ],
-     [
-      "Memoria RAM",
-      "8 GB"
-     ],
-     [
-      "Tipos de tarjeta de memoria",
-      "Micro-SD"
-     ],
-     [
-      "Capacidad máxima de la tarjeta de memoria",
-      "1 TB"
-     ],
-     [
-      "Red móvil",
-      "5G"
-     ],
-     [
-      "Tipo de conector de carga",
-      "USB-C"
-     ],
-     [
-      "Con conector jack 3.5 mm",
-      "Sí"
-     ],
-     [
-      "Con Wi-Fi",
-      "Sí"
-     ],
-     [
-      "Con GPS",
-      "Sí"
-     ],
-     [
-      "Con NFC",
-      "Sí"
-     ],
-     [
-      "Con radio",
-      "Sí"
-     ],
-     [
-      "Resolución de la cámara trasera principal",
-      "50 Mpx"
-     ],
-     [
-      "Resolución de la cámara frontal principal",
-      "16 Mpx"
-     ],
-     [
-      "Resolución de las cámaras traseras",
-      "50 Mpx/2 Mpx"
-     ],
-     [
-      "Apertura del diafragma de la cámara trasera",
-      "f 1.8/f 2.4"
-     ],
-     [
-      "Apertura del diafragma de la cámara frontal",
-      "f 2.4"
-     ],
-     [
-      "Cantidad de cámaras traseras",
-      "2"
      ]
     ]
    ]
@@ -103796,6 +103895,15 @@
     ]
    ],
    [
+    "Conectividad",
+    [
+     [
+      "Versión de Bluetooth",
+      "6"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -103817,10 +103925,6 @@
      [
       "Formato",
       "Over-ear"
-     ],
-     [
-      "Versión de Bluetooth",
-      "6"
      ]
     ]
    ]
@@ -108273,6 +108377,15 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "125 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -108294,10 +108407,6 @@
      [
       "Pilas",
       "Incluidas"
-     ],
-     [
-      "Peso",
-      "125 g"
      ]
     ]
    ]
@@ -109691,79 +109800,100 @@
     ]
    ],
    [
-    "Más detalles",
+    "Procesador y memoria",
     [
      [
-      "Memoria interna",
+      "Almacenamiento",
       "256 GB"
      ],
      [
-      "Memoria RAM",
+      "RAM",
       "12 GB"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
      [
-      "Nombre del sistema operativo",
+      "Sistema operativo",
       "Android"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
      [
-      "Tamaño de la pantalla",
+      "Tamaño",
       "6,7 \""
      ],
      [
-      "Tipo de resolución de la pantalla",
+      "Calidad",
       "Full HD+"
      ],
      [
-      "Resolución de la pantalla",
+      "Resolución",
       "1080 px x 2400 px"
      ],
      [
-      "Tecnología de la pantalla",
+      "Tecnología",
       "AMOLED"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Sensores",
+    [
      [
-      "Capacidad de la batería",
-      "5.800 mAh"
-     ],
-     [
-      "Con lector de huella digital",
+      "Huella",
       "Sí"
      ],
      [
-      "Con reconocimiento facial",
+      "Reconocimiento facial",
       "Sí"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Cámaras",
+    [
      [
-      "Resolución de la cámara gran angular",
+      "Gran angular",
       "8 Mpx"
      ],
      [
-      "Tamaños de tarjeta SIM compatibles",
-      "Nano-SIM"
-     ],
-     [
-      "Red móvil",
-      "5G"
-     ],
-     [
-      "Tipo de conector de carga",
-      "USB-C"
-     ],
-     [
-      "Resolución de la cámara trasera principal",
+      "Principal",
       "50 Mpx"
      ],
      [
-      "Resolución de la cámara frontal principal",
+      "Frontal",
       "32 Mpx"
      ],
      [
-      "Apertura del diafragma de la cámara trasera",
+      "Apertura trasera",
       "f 1.6/f 2.4"
      ],
      [
-      "Cantidad de cámaras traseras",
+      "Cámaras traseras",
       "3"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Tipo de SIM",
+      "Nano-SIM"
+     ],
+     [
+      "Red",
+      "5G"
+     ],
+     [
+      "Conector de carga",
+      "USB-C"
      ]
     ]
    ]
@@ -109826,6 +109956,14 @@
      [
       "Sistema operativo",
       "Android 15"
+     ],
+     [
+      "Almacenamiento",
+      "512 GB"
+     ],
+     [
+      "RAM",
+      "12 GB"
      ]
     ]
    ],
@@ -109865,27 +110003,11 @@
     ]
    ],
    [
-    "Más detalles",
+    "Sistema",
     [
      [
-      "Red móvil",
-      "5G"
-     ],
-     [
-      "Memoria interna",
-      "512 GB"
-     ],
-     [
-      "Memoria RAM",
-      "12 GB"
-     ],
-     [
-      "Nombre del sistema operativo",
+      "Sistema operativo",
       "Android"
-     ],
-     [
-      "Tamaño de la pantalla",
-      "6,8 \""
      ]
     ]
    ]
@@ -110449,15 +110571,20 @@
     ]
    ],
    [
+    "Batería",
+    [
+     [
+      "Autonomía",
+      "Hasta 12 h"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
       "Potencia",
       "7 W RMS"
-     ],
-     [
-      "Autonomía",
-      "Hasta 12 h"
      ]
     ]
    ]
@@ -111238,6 +111365,45 @@
   ],
   "secciones": [
    [
+    "Batería",
+    [
+     [
+      "Batería",
+      "Hasta 33 h con el estuche"
+     ],
+     [
+      "Batería del estuche",
+      "480 mAh"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Alcance",
+      "10 m"
+     ],
+     [
+      "Conector de carga",
+      "USB-C"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.4"
+     ]
+    ]
+   ],
+   [
+    "Resistencia",
+    [
+     [
+      "Resistencia",
+      "IP54"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -111257,32 +111423,8 @@
       "Sí"
      ],
      [
-      "Batería",
-      "Hasta 33 h con el estuche"
-     ],
-     [
-      "Batería del estuche",
-      "480 mAh"
-     ],
-     [
       "Formato",
       "In-ear"
-     ],
-     [
-      "Alcance",
-      "10 m"
-     ],
-     [
-      "Conector de carga",
-      "USB-C"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.4"
-     ],
-     [
-      "Resistencia",
-      "IP54"
      ],
      [
       "Controles",
@@ -111874,20 +112016,35 @@
   ],
   "secciones": [
    [
-    "Más detalles",
+    "Sistema",
     [
      [
       "Sistema operativo",
       "Android"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Procesador y memoria",
+    [
      [
       "Procesador",
       "Unisoc T8300 de 2,2 GHz"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
      [
       "SIM",
       "Dual SIM"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
      [
       "Memoria",
       "128 GB y 8 GB de RAM"
@@ -111932,7 +112089,7 @@
   ],
   "secciones": [
    [
-    "Más detalles",
+    "Batería",
     [
      [
       "Autonomía",
@@ -111941,11 +112098,34 @@
      [
       "Tiempo de carga",
       "3,5 h"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Resistencia",
+    [
      [
       "Resistencia",
       "IP67, apto para exteriores"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "29,85 × 13,4 × 13,6 cm"
      ],
+     [
+      "Peso",
+      "1,97 kg"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
      [
       "Potencia",
       "100 W RMS"
@@ -111961,14 +112141,6 @@
      [
       "Formato",
       "Cilíndrico, con manija"
-     ],
-     [
-      "Medidas",
-      "29,85 × 13,4 × 13,6 cm"
-     ],
-     [
-      "Peso",
-      "1,97 kg"
      ]
     ]
    ]
@@ -111987,16 +112159,17 @@
   ],
   "secciones": [
    [
-    "Más detalles",
+    "Conectividad",
     [
      [
       "Versión de Bluetooth",
       "5.4"
-     ],
-     [
-      "Accesorios incluidos",
-      "Cable de carga USB-C y manual"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
      [
       "Batería",
       "Hasta 44 h con el estuche"
@@ -112004,6 +112177,24 @@
      [
       "Batería del estuche",
       "475 mAh"
+     ]
+    ]
+   ],
+   [
+    "Resistencia",
+    [
+     [
+      "Resistencia",
+      "IP54"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Accesorios incluidos",
+      "Cable de carga USB-C y manual"
      ],
      [
       "Formato",
@@ -112016,10 +112207,6 @@
      [
       "Cancelación de ruido",
       "Sí"
-     ],
-     [
-      "Resistencia",
-      "IP54"
      ],
      [
       "Controles",
@@ -112067,6 +112254,10 @@
      [
       "Batería",
       "470mAh"
+     ],
+     [
+      "Duración",
+      "18 días"
      ]
     ]
    ],
@@ -112076,6 +112267,10 @@
      [
       "Sistema operativo compatible",
       "Android e iOS"
+     ],
+     [
+      "Compatible con",
+      "iOS y Android"
      ]
     ]
    ],
@@ -112085,6 +112280,28 @@
      [
       "Tipo de pantalla",
       "AMOLED"
+     ],
+     [
+      "Tamaño",
+      "1,85 \""
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Tamaño de la caja",
+      "48,1 mm"
+     ]
+    ]
+   ],
+   [
+    "Resistencia",
+    [
+     [
+      "Resistencia",
+      "IP68"
      ]
     ]
    ],
@@ -112092,32 +112309,8 @@
     "Más detalles",
     [
      [
-      "Compatible con",
-      "iOS y Android"
-     ],
-     [
-      "Capacidad de la batería",
-      "470 mAh"
-     ],
-     [
-      "Duración de la batería",
-      "18 días"
-     ],
-     [
-      "Tamaño de la pantalla",
-      "1,85 \""
-     ],
-     [
-      "Tamaño de la caja",
-      "48,1 mm"
-     ],
-     [
       "Material de la malla",
       "TPU"
-     ],
-     [
-      "Clasificación de resistencia al agua y al polvo",
-      "IP68"
      ]
     ]
    ]
@@ -112162,6 +112355,10 @@
      [
       "Batería",
       "470mAh"
+     ],
+     [
+      "Duración",
+      "18 días"
      ]
     ]
    ],
@@ -112180,6 +112377,10 @@
      [
       "Tipo de pantalla",
       "AMOLED"
+     ],
+     [
+      "Tamaño",
+      "1,96 \""
      ]
     ]
    ],
@@ -112193,6 +112394,15 @@
     ]
    ],
    [
+    "Resistencia",
+    [
+     [
+      "Sumergible hasta",
+      "50 m"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -112200,32 +112410,8 @@
       "Silicona"
      ],
      [
-      "Profundidad máxima de resistencia al agua",
-      "50 m"
-     ],
-     [
       "Funciones del smartwatch",
       "GPS, monitor de ritmo cardíaco, monitor de sueño, notificaciones y seguimiento de actividad física"
-     ],
-     [
-      "Capacidad de la batería",
-      "470 mAh"
-     ],
-     [
-      "Duración de la batería",
-      "18 días"
-     ],
-     [
-      "Tamaño de la pantalla",
-      "1,96 \""
-     ],
-     [
-      "Compatible con",
-      "Android e iOS"
-     ],
-     [
-      "Clasificación de resistencia al agua y al polvo",
-      "5 ATM"
      ]
     ]
    ]
@@ -112289,6 +112475,58 @@
      [
       "Tipo de pantalla",
       "AMOLED"
+     ],
+     [
+      "Tamaño",
+      "1,48 \""
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Tamaño de la caja",
+      "46 mm"
+     ],
+     [
+      "Peso",
+      "46 g"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Wi-Fi",
+      "Sí"
+     ],
+     [
+      "GPS",
+      "Sí"
+     ],
+     [
+      "NFC",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Procesador y memoria",
+    [
+     [
+      "Almacenamiento",
+      "2 GB"
+     ]
+    ]
+   ],
+   [
+    "Resistencia",
+    [
+     [
+      "Sumergible hasta",
+      "50 m"
      ]
     ]
    ],
@@ -112296,56 +112534,16 @@
     "Más detalles",
     [
      [
-      "Tamaño de la pantalla",
-      "1,48 \""
-     ],
-     [
-      "Tamaño de la caja",
-      "46 mm"
-     ],
-     [
       "Material de la caja",
       "Metálico"
-     ],
-     [
-      "Con Wi-Fi",
-      "Sí"
-     ],
-     [
-      "Con GPS",
-      "Sí"
-     ],
-     [
-      "Con NFC",
-      "Sí"
-     ],
-     [
-      "Memoria interna",
-      "2 GB"
-     ],
-     [
-      "Peso",
-      "46 g"
      ],
      [
       "Material de la malla",
       "Silicona"
      ],
      [
-      "Profundidad máxima de resistencia al agua",
-      "50 m"
-     ],
-     [
       "Funciones del smartwatch",
       "Acelerómetro, frecuencia cardiaca, giroscopio y oxígeno en sangre"
-     ],
-     [
-      "Capacidad de la batería",
-      "815 mAh"
-     ],
-     [
-      "Clasificación de resistencia al agua y al polvo",
-      "5 ATM"
      ]
     ]
    ]
@@ -112422,20 +112620,35 @@
   ],
   "secciones": [
    [
-    "Más detalles",
+    "Sistema",
     [
      [
       "Compatible con",
       "Android 14 o superior e iOS 13 o superior"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
      [
       "Alcance",
       "10 m"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
      [
       "Batería",
       "Incluida"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
      [
       "Peso",
       "6 g"
@@ -112476,6 +112689,18 @@
      [
       "Tipo",
       "AMOLED"
+     ],
+     [
+      "Tamaño",
+      "6,78 \""
+     ],
+     [
+      "Calidad",
+      "1.5K"
+     ],
+     [
+      "Resolución",
+      "1224 px x 2720 px"
      ]
     ]
    ],
@@ -112485,6 +112710,18 @@
      [
       "Procesador",
       "MediaTek Dimensity"
+     ],
+     [
+      "Almacenamiento",
+      "256 GB"
+     ],
+     [
+      "RAM",
+      "8 GB"
+     ],
+     [
+      "Velocidad",
+      "2,5 GHz"
      ]
     ]
    ],
@@ -112507,6 +112744,10 @@
      [
       "Capacidad",
       "5.160 mAh"
+     ],
+     [
+      "Carga rápida",
+      "Sí"
      ]
     ]
    ],
@@ -112516,66 +112757,17 @@
      [
       "Red",
       "5G"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
-     [
-      "Red móvil",
-      "5G"
      ],
      [
-      "Con Wi-Fi",
+      "Wi-Fi",
       "Sí"
      ],
      [
-      "Con GPS",
+      "GPS",
       "Sí"
      ],
      [
-      "Con NFC",
-      "Sí"
-     ],
-     [
-      "Tamaño de la pantalla",
-      "6,78 \""
-     ],
-     [
-      "Tipo de resolución de la pantalla",
-      "1.5K"
-     ],
-     [
-      "Resolución de la pantalla",
-      "1224 px x 2720 px"
-     ],
-     [
-      "Tecnología de la pantalla",
-      "AMOLED"
-     ],
-     [
-      "Capacidad de la batería",
-      "5.160 mAh"
-     ],
-     [
-      "Con carga rápida",
-      "Sí"
-     ],
-     [
-      "Con acelerómetro",
-      "Sí"
-     ],
-     [
-      "Con sensor de proximidad",
-      "Sí"
-     ],
-     [
-      "Con giroscopio",
-      "Sí"
-     ],
-     [
-      "Con brújula",
+      "NFC",
       "Sí"
      ],
      [
@@ -112583,32 +112775,42 @@
       "Sí"
      ],
      [
-      "Tamaños de tarjeta SIM compatibles",
+      "Tipo de SIM",
       "Nano-SIM"
+     ]
+    ]
+   ],
+   [
+    "Sensores",
+    [
+     [
+      "Acelerómetro",
+      "Sí"
      ],
      [
-      "Memoria interna",
-      "256 GB"
+      "Sensor de proximidad",
+      "Sí"
      ],
      [
-      "Memoria RAM",
-      "8 GB"
+      "Giroscopio",
+      "Sí"
      ],
      [
-      "Nombre del sistema operativo",
+      "Brújula",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo",
       "Android"
      ],
      [
-      "Versión original del sistema operativo",
+      "Versión",
       "Android 15"
-     ],
-     [
-      "Modelo del procesador",
-      "Mediatek Dimensity 6400"
-     ],
-     [
-      "Velocidad del procesador",
-      "2,5 GHz"
      ]
     ]
    ]
@@ -115994,6 +116196,14 @@
      [
       "Longitud (Cable)",
       "1.5 m"
+     ],
+     [
+      "Medidas",
+      "10,2 × 2,7 × 2,7 cm"
+     ],
+     [
+      "Peso",
+      "63 g"
      ]
     ]
    ],
@@ -116023,14 +116233,6 @@
      [
       "Tapa de privacidad",
       "Sí"
-     ],
-     [
-      "Medidas",
-      "10,2 × 2,7 × 2,7 cm"
-     ],
-     [
-      "Peso",
-      "63 g"
      ]
     ]
    ]
@@ -117805,16 +118007,17 @@
     ]
    ],
    [
-    "Más detalles",
+    "Medidas y peso",
     [
      [
       "Medidas",
       "34 × 28 cm"
-     ],
-     [
-      "Grosor",
-      "3 mm"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
      [
       "Base",
       "Antideslizante"
@@ -117898,6 +118101,15 @@
     ]
    ],
    [
+    "Sistema",
+    [
+     [
+      "Compatible con",
+      "Windows 10 o superior y Android 8 o superior"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -117907,10 +118119,6 @@
      [
       "Vibración",
       "Sí"
-     ],
-     [
-      "Compatible con",
-      "Windows 10 o superior y Android 8 o superior"
      ]
     ]
    ]
@@ -118954,6 +119162,19 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Altura total",
+      "126 a 133 cm"
+     ],
+     [
+      "Peso de la silla",
+      "20 kg"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -118971,14 +119192,6 @@
      [
       "Asiento",
       "55 cm de ancho y 49 cm de fondo"
-     ],
-     [
-      "Altura total",
-      "126 a 133 cm"
-     ],
-     [
-      "Peso de la silla",
-      "20 kg"
      ]
     ]
    ]
@@ -120941,20 +121154,8 @@
     ]
    ],
    [
-    "Más detalles",
+    "Medidas y peso",
     [
-     [
-      "Interfaz",
-      "SATA"
-     ],
-     [
-      "Velocidad de rotación",
-      "5.400 rpm"
-     ],
-     [
-      "Temperatura de funcionamiento",
-      "0 °C – 65 °C"
-     ],
      [
       "Medidas",
       "14,7 × 10,16 × 2,61 cm"
@@ -120962,6 +121163,19 @@
      [
       "Peso",
       "450 g"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Velocidad de rotación",
+      "5.400 rpm"
+     ],
+     [
+      "Temperatura de funcionamiento",
+      "0 °C – 65 °C"
      ]
     ]
    ]
@@ -121603,15 +121817,42 @@
     ]
    ],
    [
+    "Procesador y memoria",
+    [
+     [
+      "Núcleos CUDA",
+      "6144"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Conector de energía",
+      "16 pines"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "236 × 126 × 50 mm, 2,5 ranuras"
+     ],
+     [
+      "Peso",
+      "774 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
       "Memoria",
       "12 GB GDDR7, bus de 192 bits"
-     ],
-     [
-      "Núcleos CUDA",
-      "6144"
      ],
      [
       "Frecuencia",
@@ -121626,24 +121867,12 @@
       "650 W"
      ],
      [
-      "Conector de energía",
-      "16 pines"
-     ],
-     [
       "Salidas de video",
       "4 (DisplayPort y HDMI)"
      ],
      [
       "Trazado de rayos",
       "Sí"
-     ],
-     [
-      "Medidas",
-      "236 × 126 × 50 mm, 2,5 ranuras"
-     ],
-     [
-      "Peso",
-      "774 g"
      ]
     ]
    ]
@@ -122110,6 +122339,15 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "7 × 3,2 × 1,3 cm"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -122127,10 +122365,6 @@
      [
       "Memoria",
       "3D NAND"
-     ],
-     [
-      "Medidas",
-      "7 × 3,2 × 1,3 cm"
      ],
      [
       "Accesorios incluidos",
@@ -122390,6 +122624,32 @@
     ]
    ],
    [
+    "Batería",
+    [
+     [
+      "Autonomía",
+      "Hasta 15 h"
+     ],
+     [
+      "Tiempo de carga",
+      "3 h"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "37,49 × 40,49 × 36,2 cm"
+     ],
+     [
+      "Peso",
+      "6,2 kg"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -122405,28 +122665,12 @@
       "100 W RMS"
      ],
      [
-      "Autonomía",
-      "Hasta 15 h"
-     ],
-     [
-      "Tiempo de carga",
-      "3 h"
-     ],
-     [
       "Alimentación",
       "Batería recargable o corriente"
      ],
      [
       "Apto para exteriores",
       "Sí"
-     ],
-     [
-      "Medidas",
-      "37,49 × 40,49 × 36,2 cm"
-     ],
-     [
-      "Peso",
-      "6,2 kg"
      ]
     ]
    ]
@@ -122449,32 +122693,56 @@
     ]
    ],
    [
-    "Más detalles",
+    "Sistema",
     [
      [
       "Sistema operativo",
       "ThreadX"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Procesador y memoria",
+    [
      [
       "Procesador",
       "Unisoc T127 de 1 GHz"
      ],
      [
+      "Almacenamiento",
+      "128 MB, ampliable con micro SD hasta 128 GB"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
       "Pantalla",
       "LCD de 2,4\" (240 × 320 px)"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
      [
       "Duración en espera",
       "Hasta 280 h"
      ],
      [
-      "Tiempo de conversación",
+      "Conversación",
       "Hasta 40 h"
      ],
      [
       "Batería removible",
       "Sí"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
      [
       "Peso",
       "180 g"
@@ -122482,15 +122750,12 @@
      [
       "Medidas",
       "14,1 × 6,39 × 2,8 cm"
-     ],
-     [
-      "Memoria interna",
-      "128 MB, ampliable con micro SD hasta 128 GB"
-     ],
-     [
-      "Red",
-      "4G/LTE"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
      [
       "Conector de carga",
       "USB-C"
@@ -122506,10 +122771,24 @@
      [
       "Radio",
       "Sí"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Cámaras",
+    [
      [
       "Cámara trasera",
       "0,3 MP"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Red",
+      "4G/LTE"
      ]
     ]
    ]
@@ -122537,6 +122816,19 @@
   "resumen": "El sistema inalámbrico de 2,4 GHz del Storm Pro es de tan alta velocidad que virtualmente anula la latencia y proporciona una respuesta instantánea, absolutamente fiable. Además, incluye un cable extraíble de Paracord ultra liviano, el material óptimo para el juego cableado. En el juego competitivo, el sensor importa y mucho.",
   "secciones": [
    [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "12,7 × 6,6 × 4 cm"
+     ],
+     [
+      "Peso",
+      "96,5 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -122550,14 +122842,6 @@
      [
       "Resolución",
       "Hasta 16.000 DPI"
-     ],
-     [
-      "Medidas",
-      "12,7 × 6,6 × 4 cm"
-     ],
-     [
-      "Peso",
-      "96,5 g"
      ],
      [
       "Botones",
@@ -122583,6 +122867,15 @@
   "resumen": "Obtenga la mejor experiencia auditiva en juegos y música con los HS65 SURROUND con SoundID de Sonarworks. Integrado en el software CORSAIR iCUE, SoundID personaliza fácilmente el perfil de audio de los auriculares para juegos con el fin de adaptarse a sus preferencias auditivas únicas.",
   "secciones": [
    [
+    "Conectividad",
+    [
+     [
+      "Conector",
+      "3,5 mm"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -122600,10 +122893,6 @@
      [
       "Controles",
       "Volumen, llamadas y silenciar"
-     ],
-     [
-      "Conector",
-      "3,5 mm"
      ],
      [
       "Micrófono",
@@ -122992,10 +123281,6 @@
       "Hasta 2.070 RPM"
      ],
      [
-      "Flujo de aire",
-      "62,6 CFM"
-     ],
-     [
       "Pasta térmica",
       "Incluida"
      ]
@@ -123194,6 +123479,15 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Medidas con base",
+      "80,8 × 45,8 × 26,6 cm"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -123231,10 +123525,6 @@
      [
       "Montaje VESA",
       "Sí"
-     ],
-     [
-      "Medidas con base",
-      "80,8 × 45,8 × 26,6 cm"
      ]
     ]
    ]
@@ -125087,6 +125377,19 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "69 cm de ancho, 89 cm de alto y 107 cm de fondo"
+     ],
+     [
+      "Peso",
+      "29 kg"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -125104,14 +125407,6 @@
      [
       "Reposapiés",
       "Sí"
-     ],
-     [
-      "Medidas",
-      "69 cm de ancho, 89 cm de alto y 107 cm de fondo"
-     ],
-     [
-      "Peso",
-      "29 kg"
      ],
      [
       "Requiere armado",
@@ -125241,6 +125536,15 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "10,9 × 7,8 × 1,95 cm"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -125254,10 +125558,6 @@
      [
       "Velocidad de rotación",
       "5.400 rpm"
-     ],
-     [
-      "Medidas",
-      "10,9 × 7,8 × 1,95 cm"
      ],
      [
       "Accesorios incluidos",
@@ -125309,6 +125609,15 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "69 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -125326,10 +125635,6 @@
      [
       "Orientación",
       "Diestro"
-     ],
-     [
-      "Peso",
-      "69 g"
      ]
     ]
    ]
@@ -126086,6 +126391,24 @@
     ]
    ],
    [
+    "Batería",
+    [
+     [
+      "Tiempo de carga",
+      "2 h"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Versión de Bluetooth",
+      "6"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -126101,20 +126424,12 @@
       "20 Hz – 20 kHz"
      ],
      [
-      "Tiempo de carga",
-      "2 h"
-     ],
-     [
       "Controles",
       "Volumen, canciones y llamadas"
      ],
      [
       "Formato",
       "Over-ear"
-     ],
-     [
-      "Versión de Bluetooth",
-      "6"
      ],
      [
       "Asistentes de voz",
@@ -126221,15 +126536,20 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "35,9 × 21 × 46 cm"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
       "Formato",
       "Torre media"
-     ],
-     [
-      "Medidas",
-      "35,9 × 21 × 46 cm"
      ],
      [
       "Boards compatibles",
@@ -126500,6 +126820,19 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "33 × 14 × 4 cm"
+     ],
+     [
+      "Peso",
+      "740 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -126511,20 +126844,8 @@
       "75%"
      ],
      [
-      "Tecnología",
-      "Mecánico"
-     ],
-     [
       "Cable",
       "1,8 m, removible"
-     ],
-     [
-      "Medidas",
-      "33 × 14 × 4 cm"
-     ],
-     [
-      "Peso",
-      "740 g"
      ]
     ]
    ]
@@ -126559,6 +126880,15 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "340 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -126568,10 +126898,6 @@
      [
       "Cable",
       "1,6 m, removible"
-     ],
-     [
-      "Peso",
-      "340 g"
      ],
      [
       "Accesorios incluidos",
@@ -126618,6 +126944,19 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Altura máxima",
+      "134 cm"
+     ],
+     [
+      "Peso de la silla",
+      "22,4 kg"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -126637,16 +126976,8 @@
       "70 cm de alto, reclinable"
      ],
      [
-      "Altura máxima",
-      "134 cm"
-     ],
-     [
       "Apoyacabezas",
       "Sí"
-     ],
-     [
-      "Peso de la silla",
-      "22,4 kg"
      ],
      [
       "Requiere armado",
@@ -127854,6 +128185,18 @@
      [
       "Controles",
       "Táctiles"
+     ],
+     [
+      "Alcance",
+      "10 m"
+     ],
+     [
+      "Conector de carga",
+      "USB-C"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.4"
      ]
     ]
    ],
@@ -127867,6 +128210,18 @@
      [
       "Puerto de carga",
       "USB Tipo C"
+     ],
+     [
+      "Batería",
+      "Hasta 30 h con el estuche"
+     ],
+     [
+      "Batería de cada audífono",
+      "35 mAh"
+     ],
+     [
+      "Batería del estuche",
+      "475 mAh"
      ]
     ]
    ],
@@ -127903,32 +128258,8 @@
       "20 Hz – 20 kHz"
      ],
      [
-      "Batería",
-      "Hasta 30 h con el estuche"
-     ],
-     [
-      "Batería de cada audífono",
-      "35 mAh"
-     ],
-     [
-      "Batería del estuche",
-      "475 mAh"
-     ],
-     [
       "Formato",
       "In-ear"
-     ],
-     [
-      "Alcance",
-      "10 m"
-     ],
-     [
-      "Conector de carga",
-      "USB-C"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.4"
      ],
      [
       "Accesorios incluidos",
@@ -129377,6 +129708,28 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso del teclado",
+      "320 g"
+     ],
+     [
+      "Peso del mouse",
+      "112 g"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Alcance del mouse",
+      "10 m"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -129386,18 +129739,6 @@
      [
       "Distribución",
       "QWERTY"
-     ],
-     [
-      "Peso del teclado",
-      "320 g"
-     ],
-     [
-      "Alcance del mouse",
-      "10 m"
-     ],
-     [
-      "Peso del mouse",
-      "112 g"
      ],
      [
       "Botones del mouse",
@@ -129458,15 +129799,24 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "46 × 32 × 12 cm"
+     ],
+     [
+      "Peso",
+      "508 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
       "Capacidad",
       "20 L"
-     ],
-     [
-      "Medidas",
-      "46 × 32 × 12 cm"
      ],
      [
       "Material",
@@ -129475,10 +129825,6 @@
      [
       "Bolsillos",
       "3, uno para botella"
-     ],
-     [
-      "Peso",
-      "508 g"
      ]
     ]
    ]
@@ -129511,12 +129857,17 @@
     ]
    ],
    [
-    "Más detalles",
+    "Medidas y peso",
     [
      [
-      "Portátil",
-      "Hasta 15,6\""
-     ],
+      "Peso",
+      "400 g"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
      [
       "Capacidad",
       "27 L"
@@ -129528,10 +129879,6 @@
      [
       "Bolsillos",
       "5, uno para botella"
-     ],
-     [
-      "Peso",
-      "400 g"
      ]
     ]
    ]
@@ -129616,16 +129963,21 @@
     ]
    ],
    [
-    "Más detalles",
+    "Medidas y peso",
     [
-     [
-      "Portátil",
-      "Hasta 15,6\""
-     ],
      [
       "Medidas",
       "39 × 29 × 10 cm"
      ],
+     [
+      "Peso",
+      "380 g"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
      [
       "Material",
       "Poliéster y malla"
@@ -129633,10 +129985,6 @@
      [
       "Bolsillos",
       "5, uno para botella"
-     ],
-     [
-      "Peso",
-      "380 g"
      ]
     ]
    ]
@@ -129685,15 +130033,20 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "548 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
       "Referencia",
       "B210"
-     ],
-     [
-      "Portátil",
-      "Hasta 15,6\""
      ],
      [
       "Material",
@@ -129702,10 +130055,6 @@
      [
       "Bolsillos",
       "2"
-     ],
-     [
-      "Peso",
-      "548 g"
      ]
     ]
    ]
@@ -129750,6 +130099,15 @@
  "p19248": {
   "secciones": [
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "49 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -129763,10 +130121,6 @@
      [
       "Resolución",
       "Hasta 26.000 DPI"
-     ],
-     [
-      "Peso",
-      "49 g"
      ],
      [
       "Botones",
@@ -129840,6 +130194,19 @@
  "p19250": {
   "secciones": [
    [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "12,08 × 6,43 × 3,79 cm"
+     ],
+     [
+      "Peso",
+      "50 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -129853,14 +130220,6 @@
      [
       "Resolución",
       "Hasta 26.000 DPI"
-     ],
-     [
-      "Medidas",
-      "12,08 × 6,43 × 3,79 cm"
-     ],
-     [
-      "Peso",
-      "50 g"
      ],
      [
       "Botones",
