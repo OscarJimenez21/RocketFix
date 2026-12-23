@@ -15550,6 +15550,15 @@
     ]
    ],
    [
+    "Capacidad",
+    [
+     [
+      "128 GB",
+      "(también disponible en 32 GB, 64 GB y 256 GB)"
+     ]
+    ]
+   ],
+   [
     "Dimensiones y peso",
     [
      [
@@ -15558,7 +15567,7 @@
      ],
      [
       "Peso",
-      "0,2 g"
+      "0.2 g"
      ]
     ]
    ],
@@ -15588,7 +15597,7 @@
      ],
      [
       "Voltaje",
-      "3,3 V"
+      "3.3 V"
      ]
     ]
    ],
@@ -15661,6 +15670,15 @@
     ]
    ],
    [
+    "Capacidad",
+    [
+     [
+      "128 GB",
+      "(también disponible en 64 GB, 256 GB, 512 GB y 1 TB)"
+     ]
+    ]
+   ],
+   [
     "Dimensiones",
     [
      [
@@ -15669,7 +15687,7 @@
      ],
      [
       "Adaptador SD (opcional)",
-      "24 × 32 × 2,1 mm"
+      "24 × 32 × 2.1 mm"
      ]
     ]
    ],
@@ -15695,7 +15713,7 @@
      ],
      [
       "Voltaje",
-      "3,3 V"
+      "3.3 V"
      ]
     ]
    ],
@@ -15713,7 +15731,8 @@
    0,
    1,
    2,
-   4
+   4,
+   6
   ],
   "destacados": [
    {
@@ -16104,7 +16123,8 @@
    1,
    2,
    3,
-   5
+   5,
+   6
   ],
   "destacados": [
    {
@@ -20684,6 +20704,10 @@
      [
       "Largo del cable",
       "1,5 m"
+     ],
+     [
+      "Iluminación",
+      "RGB, alimentada por USB"
      ]
     ]
    ]
@@ -21109,6 +21133,18 @@
      [
       "Controles",
       "Volumen, llamadas y silenciar"
+     ],
+     [
+      "Impedancia",
+      "32 Ω ± 15 %"
+     ],
+     [
+      "Respuesta de frecuencia",
+      "20 Hz – 20 kHz"
+     ],
+     [
+      "Sensibilidad del micrófono",
+      "-38 ± 3 dB"
      ]
     ]
    ]
@@ -22588,12 +22624,49 @@
       "Sí"
      ],
      [
-      "Cable",
-      "Fijo"
-     ],
-     [
       "Medidas",
       "44 × 13,4 × 2,9 cm"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Cable",
+      "Fijo, de 1,8 m"
+     ],
+     [
+      "Teclas",
+      "Flotantes de perfil bajo"
+     ],
+     [
+      "Switch",
+      "Membrana silenciosa"
+     ],
+     [
+      "Rollover",
+      "25 teclas"
+     ],
+     [
+      "Teclas multimedia",
+      "11, con la tecla Fn"
+     ],
+     [
+      "Conexión",
+      "USB 2.0"
+     ],
+     [
+      "Iluminación",
+      "RGB en las teclas y en el borde"
+     ],
+     [
+      "Materiales",
+      "Aluminio y plástico ABS"
+     ],
+     [
+      "Altura ajustable",
+      "Sí"
      ]
     ]
    ]
@@ -22659,6 +22732,31 @@
       "932 g ± 20 g"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Distribución",
+      "Español (Latinoamérica)"
+     ],
+     [
+      "Teclas multimedia",
+      "Sí, dedicadas"
+     ],
+     [
+      "Cable",
+      "Mallado y reforzado"
+     ],
+     [
+      "Conector",
+      "USB enchapado en oro"
+     ],
+     [
+      "Resistencia del cable",
+      "Soporta 12 kg y 10.000 flexiones"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -22672,7 +22770,8 @@
    2,
    3,
    4,
-   5
+   5,
+   6
   ],
   "destacados": [
    {
@@ -23088,6 +23187,19 @@
      [
       "Compatibilidad",
       "Windows y macOS"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Tasa de sondeo",
+      "8000 Hz con cable"
+     ],
+     [
+      "Batería",
+      "No tiene; funciona con cable"
      ]
     ]
    ]
@@ -23670,6 +23782,39 @@
       "459 g ± 20 g"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Teclas",
+      "61, con rollover completo"
+     ],
+     [
+      "Autonomía",
+      "Hasta 14 días por carga"
+     ],
+     [
+      "Fuerza de actuación",
+      "45 g (switch Redragon Red lineal)"
+     ],
+     [
+      "Durabilidad",
+      "50 millones de pulsaciones"
+     ],
+     [
+      "Bluetooth",
+      "5.0"
+     ],
+     [
+      "Material",
+      "Plástico ABS reforzado"
+     ],
+     [
+      "Distribución",
+      "Inglés"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -23688,7 +23833,9 @@
    2,
    3,
    5,
-   6
+   6,
+   7,
+   8
   ],
   "destacados": [
    {
@@ -23766,6 +23913,15 @@
      [
       "Peso",
       "0,87 kg"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Retroiluminación",
+      "RGB"
      ]
     ]
    ]
@@ -23853,6 +24009,26 @@
      ],
      [
       "Anti-ghosting",
+      "Sí"
+     ],
+     [
+      "Teclas",
+      "87, de perfil bajo y flotantes"
+     ],
+     [
+      "Rollover",
+      "N-Key Rollover"
+     ],
+     [
+      "Cable",
+      "USB-C desmontable, de unos 1,5 m"
+     ],
+     [
+      "Teclas multimedia",
+      "Sí, controles de medios"
+     ],
+     [
+      "Bloqueo de la tecla Windows",
       "Sí"
      ]
     ]
@@ -23948,6 +24124,10 @@
      [
       "Anti-ghosting",
       "Sí"
+     ],
+     [
+      "Retroiluminación",
+      "RGB"
      ]
     ]
    ]
@@ -25123,12 +25303,20 @@
     "Más detalles",
     [
      [
-      "Resolución",
-      "Hasta 4.000 DPI"
-     ],
-     [
       "Orientación",
       "Diestro"
+     ],
+     [
+      "Niveles de DPI",
+      "5 (1000 / 1500 / 2000 / 2400 / 4000)"
+     ],
+     [
+      "Frecuencia",
+      "2,4 GHz con receptor nano USB"
+     ],
+     [
+      "Batería",
+      "No incluida"
      ]
     ]
    ]
@@ -25203,6 +25391,47 @@
      [
       "Compatibilidad",
       "PC con puerto USB · Windows XP, Vista, 7, 8 y 10"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Sensor",
+      "Óptico Pixart P3212"
+     ],
+     [
+      "Perfiles de DPI",
+      "5"
+     ],
+     [
+      "Tasa de sondeo",
+      "125 / 1000 Hz"
+     ],
+     [
+      "Peso",
+      "107 g"
+     ],
+     [
+      "Medidas",
+      "12,7 × 8,1 × 4,1 cm"
+     ],
+     [
+      "Agarre",
+      "Palma y garra"
+     ],
+     [
+      "Orientación",
+      "Para diestros"
+     ],
+     [
+      "Cable",
+      "Mallado de 1,8 m"
+     ],
+     [
+      "Conexión",
+      "USB por cable"
      ]
     ]
    ]
@@ -26891,6 +27120,18 @@
      [
       "Iluminación",
       "LED RGB"
+     ],
+     [
+      "Bluetooth",
+      "5.0"
+     ],
+     [
+      "Parlantes",
+      "2 pulgadas cada uno"
+     ],
+     [
+      "Controles",
+      "Volumen integrado y botón para la iluminación RGB"
      ]
     ]
    ]
@@ -30446,7 +30687,9 @@
   ],
   "distintas": [
    0,
-   2
+   2,
+   5,
+   6
   ],
   "destacados": [
    {
@@ -31843,36 +32086,48 @@
     "Características",
     [
      [
-      "Cantidad de botones",
-      "15 botones LCD para una personalización avanzada."
+      "Botones",
+      "15 con pantalla LCD, personalizables"
      ],
      [
-      "Cantidad de perfiles",
-      "Hasta 6 perfiles disponibles para adaptarse a diferentes escenarios y preferencias."
+      "Íconos",
+      "Personalizables, con plantillas o imágenes propias"
      ],
      [
-      "Interfaz",
-      "Conexión USB para una conexión rápida y estable."
+      "Perfiles",
+      "6"
      ],
      [
-      "Compatibilidad",
-      "Compatible con Windows y macOS, asegurando versatilidad en diferentes sistemas operativos."
+      "Programas",
+      "Funciones rápidas para OBS Studio, vMix y YouTube"
      ],
      [
-      "Soporte reclinable",
-      "Diseñado con soporte reclinable para ajustar el ángulo de visualización y acceso cómodo."
+      "Plugins",
+      "Photoshop, Premiere Pro, After Effects, Blender y Twitch"
      ],
      [
-      "Dimensiones y peso",
-      "Compacto con dimensiones de 134 x 92 x 15 mm y un peso de 186,5 g, ideal para portabilidad y uso sin efuerzo."
+      "Conexión",
+      "USB por cable"
      ],
      [
-      "Materiales duraderos",
-      "Fabricado en plástico ABS y metal para una construcción resistente y duradera."
+      "Sistema",
+      "Windows"
      ],
      [
-      "Conexiones",
-      "Para una respuesta más rapida cuenta con solo conexion cableada."
+      "Soporte",
+      "Reclinable"
+     ],
+     [
+      "Medidas",
+      "134 × 92 × 15 mm"
+     ],
+     [
+      "Peso",
+      "186,5 g"
+     ],
+     [
+      "Materiales",
+      "Plástico ABS y metal"
      ]
     ]
    ]
@@ -32072,6 +32327,22 @@
       "Pantallas de 32″ a 50″ (75×75; 100×100; 200×100; 200×200; 300×200; 400×200)"
      ],
      [
+      "Ángulo de inclinación",
+      "No aplica"
+     ],
+     [
+      "Ángulo de giro",
+      "No aplica"
+     ],
+     [
+      "Rotación de pantalla",
+      "No aplica"
+     ],
+     [
+      "Extensión completa del brazo",
+      "No aplica"
+     ],
+     [
       "RGB",
       "No"
      ],
@@ -32097,7 +32368,8 @@
    3,
    4,
    5,
-   6
+   6,
+   7
   ],
   "destacados": [
    {
@@ -52660,6 +52932,39 @@
       "Omnidireccional"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Drivers",
+      "53 mm, con imán de neodimio"
+     ],
+     [
+      "Sonido",
+      "Envolvente 7.1 virtual"
+     ],
+     [
+      "Iluminación",
+      "RGB"
+     ],
+     [
+      "Cable",
+      "Mallado de 2 m con control en el cable"
+     ],
+     [
+      "Peso",
+      "338 g"
+     ],
+     [
+      "Impedancia del micrófono",
+      "2,2 kΩ"
+     ],
+     [
+      "Sensibilidad del micrófono",
+      "-42 dB ± 3 dB"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -53840,6 +54145,31 @@
       "474 g"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Teclas",
+      "61, con rollover completo"
+     ],
+     [
+      "Autonomía",
+      "Hasta 14 días por carga"
+     ],
+     [
+      "Fuerza de actuación",
+      "45 g (switch Redragon Red lineal)"
+     ],
+     [
+      "Durabilidad",
+      "50 millones de pulsaciones"
+     ],
+     [
+      "Material",
+      "Plástico ABS reforzado"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -54367,6 +54697,34 @@
      [
       "Anti-ghosting",
       "Sí"
+     ],
+     [
+      "Conexión",
+      "Bluetooth 5.0, 2,4 GHz con receptor USB y cable USB-C desmontable"
+     ],
+     [
+      "Teclas de perfil",
+      "4, para cambiar de perfil"
+     ],
+     [
+      "Teclas multimedia",
+      "5, más rueda de volumen de aluminio"
+     ],
+     [
+      "Macros",
+      "Tecla de grabación directa"
+     ],
+     [
+      "Placa",
+      "Aluminio anodizado"
+     ],
+     [
+      "Teclas",
+      "Doble inyección"
+     ],
+     [
+      "Iluminación",
+      "RGB con varios efectos"
      ]
     ]
    ]
@@ -55556,6 +55914,22 @@
      [
       "Conexión",
       "Con cable"
+     ],
+     [
+      "Tasa de sondeo",
+      "125 / 1000 Hz"
+     ],
+     [
+      "Iluminación",
+      "No tiene"
+     ],
+     [
+      "Medidas",
+      "120,8 × 64,3 × 37,9 mm"
+     ],
+     [
+      "Conector",
+      "USB-C a USB-A"
      ]
     ]
    ],
@@ -55656,6 +56030,31 @@
      [
       "Cable",
       "1,8 m, trenzado"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Botones",
+      "7 programables"
+     ],
+     [
+      "Niveles de DPI",
+      "5 (500 / 1000 / 2000 / 3000 / 5000)"
+     ],
+     [
+      "Iluminación",
+      "RGB"
+     ],
+     [
+      "Conexión",
+      "USB por cable"
+     ],
+     [
+      "Software",
+      "Sí, para ajustar DPI y macros"
      ]
     ]
    ]
@@ -55896,6 +56295,22 @@
      [
       "Fondo (Grosor)",
       "3 mm"
+     ],
+     [
+      "Efecto de iluminación",
+      "No aplica"
+     ],
+     [
+      "Tipo de conector",
+      "No aplica"
+     ],
+     [
+      "Longitud del cable",
+      "No aplica"
+     ],
+     [
+      "Voltaje",
+      "No aplica"
      ]
     ]
    ]
@@ -60263,31 +60678,43 @@
   "resumen": "Timón PXN V10 Pro con pedales y retroalimentación de fuerza.",
   "secciones": [
    [
-    "Especificaciones",
+    "Características",
     [
      [
-      "Tipo",
-      "Volante con base de transmisión directa (direct drive) y pedales"
+      "Marca",
+      "PXN"
      ],
      [
-      "Fuerza",
-      "3,2 Nm"
+      "Modelo",
+      "V10 Pro"
+     ],
+     [
+      "Correa / tipo de conducción",
+      "Direct Drive con motor servo (hasta 3,2 Nm de par)."
+     ],
+     [
+      "Ángulo de giro ajustable",
+      "270° o 900°."
+     ],
+     [
+      "Pedales incluidos",
+      "acelerador, freno y embrague con sensores tipo Hall-effect magnéticos."
      ],
      [
       "Volante",
-      "Desmontable, 270 mm (11\")"
+      "diseño 270 mm (D-shape), paletas tipo F1, 17 botones programables."
      ],
      [
-      "Giro",
-      "Ajustable: 270° o 900°"
+      "Conectividad",
+      "USB cableado, soporte aplicación móvil para configuración."
      ],
      [
-      "Pedales",
-      "Con sensores magnéticos (efecto Hall)"
+      "Compatibilidad de plataformas",
+      "PC (Windows), PS4, Xbox One, Xbox Series X|S."
      ],
      [
-      "Compatible con",
-      "PC, Xbox y PS4 · PS5 con el adaptador PXN N5 (se vende aparte)"
+      "Peso del producto según fabricante",
+      "5,6 kg."
      ]
     ]
    ]
@@ -60296,7 +60723,13 @@
    0,
    1,
    2,
-   3
+   3,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10
   ],
   "destacados": [
    {
@@ -70498,6 +70931,37 @@
      [
       "Lector de huella",
       "Lateral"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "167 × 77 × 7,89 mm"
+     ],
+     [
+      "Peso",
+      "186 g"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Wi-Fi",
+      "802.11 a/b/g/n/ac, 2,4 y 5 GHz"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Carga",
+      "15 W por cable"
      ]
     ]
    ]
@@ -82358,6 +82822,43 @@
       "Aplicación JBL Portable"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Bluetooth",
+      "5.4 (A2DP 1.4, AVRCP 1.6)"
+     ],
+     [
+      "Resistencia",
+      "IP68 contra agua y polvo, resiste caídas"
+     ],
+     [
+      "Tipo de batería",
+      "Polímero de litio de 17,28 Wh (3,6 V / 4.800 mAh)"
+     ],
+     [
+      "Tiempo de carga",
+      "2,5 h (5 V / 3 A)"
+     ],
+     [
+      "Respuesta de frecuencia",
+      "60 Hz – 20 kHz"
+     ],
+     [
+      "Relación señal-ruido",
+      "Más de 80 dB"
+     ],
+     [
+      "Parlantes",
+      "Woofer de 45 × 80 mm y tweeter de 16 mm"
+     ],
+     [
+      "Peso",
+      "0,56 kg"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -82382,6 +82883,23 @@
     "titulo": "Sonido",
     "texto": "Tipo de Altavoz: Activo (lleva amplificador incorporado)."
    }
+  ],
+  "cifras": [
+   [
+    "35",
+    "W",
+    "De potencia RMS"
+   ],
+   [
+    "16",
+    "h",
+    "De batería con Playtime Boost"
+   ],
+   [
+    "IP68",
+    "",
+    "Contra agua y polvo"
+   ]
   ]
  },
  "xsparty": {
@@ -82781,6 +83299,35 @@
       "Puerto USB Tipo C"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Bluetooth",
+      "5.4"
+     ],
+     [
+      "Resistencia",
+      "IP67 contra polvo y agua"
+     ],
+     [
+      "Tipo de batería",
+      "Ion de litio de 2.600 mAh"
+     ],
+     [
+      "Tiempo de carga",
+      "2,5 h (5 V / 3 A)"
+     ],
+     [
+      "Parlantes",
+      "1 × 20 W + 1 × 10 W"
+     ],
+     [
+      "Peso",
+      "597 g"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -82809,6 +83356,23 @@
     "titulo": "Sonido",
     "texto": "Tipo de Altavoz: Pasivo (Necesita potencia de un amplificador)."
    }
+  ],
+  "cifras": [
+   [
+    "30",
+    "W",
+    "De potencia"
+   ],
+   [
+    "12",
+    "h",
+    "De batería"
+   ],
+   [
+    "IP67",
+    "",
+    "Contra polvo y agua"
+   ]
   ]
  },
  "acub40": {
@@ -85367,6 +85931,27 @@
      [
       "Medidas",
       "32 × 32 × 9,7 cm"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Depósito de polvo",
+      "2 L"
+     ],
+     [
+      "Autonomía",
+      "Hasta 150 min"
+     ],
+     [
+      "Trapeado",
+      "Flujo de agua con control electrónico, 3 niveles"
+     ],
+     [
+      "Peso",
+      "2,8 kg"
      ]
     ]
    ]
@@ -92635,10 +93220,6 @@
       "AMD Athlon Silver 7120U, 2 núcleos, hasta 3,5 GHz"
      ],
      [
-      "Memoria RAM",
-      "8 GB (1 ranura)"
-     ],
-     [
       "Almacenamiento",
       "SSD de 512 GB"
      ],
@@ -92679,6 +93260,23 @@
      [
       "Sistema",
       "FreeDOS (sin Windows)"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Memoria RAM",
+      "8 GB LPDDR5 5500 MHz"
+     ],
+     [
+      "Duración de la batería",
+      "Hasta 12 h"
+     ],
+     [
+      "Número de producto",
+      "D18T1LA"
      ]
     ]
    ]
@@ -105230,15 +105828,6 @@
   ],
   "secciones": [
    [
-    "Lo principal",
-    [
-     [
-      "Seguridad",
-      "Reconocimiento facial"
-     ]
-    ]
-   ],
-   [
     "Pantalla",
     [
      [
@@ -105281,6 +105870,31 @@
      [
       "Peso",
       "257 g"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Seguridad",
+      "Reconocimiento facial"
+     ],
+     [
+      "Cámara principal",
+      "13 MP, sensor Sony IMX214"
+     ],
+     [
+      "Cámara frontal",
+      "8 MP, sensor OV8856"
+     ],
+     [
+      "Bluetooth",
+      "5.0"
+     ],
+     [
+      "NFC",
+      "Sí, para pagos con Google Pay"
      ]
     ]
    ]
@@ -107695,10 +108309,6 @@
       "Hasta 76 horas"
      ],
      [
-      "Carga",
-      "Alrededor de 5 horas"
-     ],
-     [
       "Micrófonos",
       "2"
      ],
@@ -107713,21 +108323,8 @@
     ]
    ],
    [
-    "Conectividad",
-    [
-     [
-      "Versión de Bluetooth",
-      "6"
-     ]
-    ]
-   ],
-   [
     "Más detalles",
     [
-     [
-      "Micrófono",
-      "Sí, manos libres"
-     ],
      [
       "Impedancia",
       "32 Ω"
@@ -107735,6 +108332,38 @@
      [
       "Respuesta de frecuencia",
       "20 Hz – 20 kHz"
+     ],
+     [
+      "Drivers",
+      "Dinámicos de 40 mm"
+     ],
+     [
+      "Peso",
+      "218 g"
+     ],
+     [
+      "Tipo de batería",
+      "Ion de litio de 500 mAh"
+     ],
+     [
+      "Conversación",
+      "Hasta 45 h"
+     ],
+     [
+      "Tiempo de carga",
+      "Unas 2 h"
+     ],
+     [
+      "Carga rápida",
+      "5 min de carga dan 5 h de música"
+     ],
+     [
+      "Sensibilidad",
+      "97 dB SPL a 1 kHz"
+     ],
+     [
+      "Conexión",
+      "Multipunto"
      ]
     ]
    ]
@@ -107762,6 +108391,23 @@
     "texto": "Controles: Reproducción, volumen y llamadas.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "76",
+    "h",
+    "De batería"
+   ],
+   [
+    "40",
+    "mm",
+    "Drivers"
+   ],
+   [
+    "6.0",
+    "",
+    "Bluetooth multipunto"
+   ]
   ]
  },
  "sa07s": {
@@ -114167,6 +114813,39 @@
       "Aplicación JBL Portable"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Bluetooth",
+      "5.4 (A2DP 1.4, AVRCP 1.6)"
+     ],
+     [
+      "Resistencia",
+      "IP68 (1,5 m durante 30 min), resiste caídas de 1 m"
+     ],
+     [
+      "Tipo de batería",
+      "Polímero de litio de 34 Wh (7,2 V / 4.722 mAh)"
+     ],
+     [
+      "Tiempo de carga",
+      "Unas 3 h"
+     ],
+     [
+      "Carga rápida",
+      "10 min de carga dan hasta 150 min de música"
+     ],
+     [
+      "Power bank",
+      "Sí, carga otros equipos por USB-C"
+     ],
+     [
+      "Peso",
+      "0,99 kg con correa"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -114191,6 +114870,23 @@
     "titulo": "Sonido",
     "texto": "Tipo de Altavoz: Activo (lleva amplificador incorporado)."
    }
+  ],
+  "cifras": [
+   [
+    "45",
+    "W",
+    "De potencia RMS"
+   ],
+   [
+    "28",
+    "h",
+    "De batería"
+   ],
+   [
+    "IP68",
+    "",
+    "Contra agua y polvo"
+   ]
   ]
  },
  "jblclip5": {
@@ -116023,7 +116719,7 @@
   ]
  },
  "jblxtreme4": {
-  "resumen": "Parlante portátil JBL Xtreme 4, de la línea Xtreme de JBL, con correa para llevarlo al hombro.",
+  "resumen": "Parlante portátil JBL Xtreme 4 de 100 W RMS con corriente, hasta 24 horas de batería (más 6 con Playtime Boost), resistencia IP67 y correa para llevarlo al hombro.",
   "distintas": [
    0,
    3,
@@ -116036,12 +116732,16 @@
     "Batería",
     [
      [
-      "Autonomía",
-      "Hasta 15 h"
-     ],
-     [
       "Tiempo de carga",
       "3,5 h"
+     ],
+     [
+      "Autonomía",
+      "Hasta 24 h, más 6 h con Playtime Boost"
+     ],
+     [
+      "Tipo de batería",
+      "Polímero de litio de 68 Wh (7,2 V / 9.444 mAh)"
      ]
     ]
    ],
@@ -116055,36 +116755,54 @@
     ]
    ],
    [
-    "Medidas y peso",
-    [
-     [
-      "Medidas",
-      "29,85 × 13,4 × 13,6 cm"
-     ],
-     [
-      "Peso",
-      "1,97 kg"
-     ]
-    ]
-   ],
-   [
     "Más detalles",
     [
-     [
-      "Potencia",
-      "100 W RMS"
-     ],
      [
       "Parlantes",
       "Woofer y tweeter"
      ],
      [
-      "Respuesta de frecuencia",
-      "53,5 Hz – 20 kHz"
-     ],
-     [
       "Formato",
       "Cilíndrico, con manija"
+     ]
+    ]
+   ],
+   [
+    "Sonido",
+    [
+     [
+      "Potencia con batería",
+      "2 × 20 W RMS (woofer) + 2 × 15 W RMS (tweeter)"
+     ],
+     [
+      "Potencia con corriente",
+      "2 × 30 W RMS (woofer) + 2 × 20 W RMS (tweeter)"
+     ],
+     [
+      "Respuesta de frecuencia",
+      "45 Hz – 20 kHz"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Conexión",
+      "Bluetooth multipunto"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "297 × 149 × 141 mm"
+     ],
+     [
+      "Peso",
+      "2,1 kg"
      ]
     ]
    ]
@@ -116093,12 +116811,12 @@
    [
     "100",
     "W",
-    "De potencia"
+    "De potencia con corriente"
    ],
    [
-    "15",
+    "24",
     "h",
-    "De batería"
+    "De batería, más 6 h con Playtime Boost"
    ],
    [
     "IP67",
@@ -122365,6 +123083,10 @@
       "100V/110V/120VAC±10%"
      ],
      [
+      "Frecuencia",
+      "50/60Hz±10% (Autoajustable)"
+     ],
+     [
       "Tiempo de transferencia",
       "2-7 milisegundos normalmente, 10 milisegundos máximo"
      ],
@@ -122374,7 +123096,7 @@
      ],
      [
       "Configuración",
-      "2 × 12V/9Ah"
+      "2*12V/9Ah"
      ],
      [
       "Tiempo de recarga",
@@ -122573,14 +123295,31 @@
      [
       "Tipo de deslizamiento",
       "speed, optimizado para todos los sensores."
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Superficie",
+      "Tela entrelazada con fibras de seda"
      ],
      [
-      "Construcción",
-      "tela entrelazada con fibras de seda. Fondo de caucho antideslizante"
+      "Base",
+      "Caucho antideslizante"
      ],
      [
-      "Generalidades",
-      "resistente al agua y fácil de limpiar. Bordes cosidos con doble puntada."
+      "Resistente al agua",
+      "Sí"
+     ],
+     [
+      "Limpieza",
+      "Fácil de limpiar"
+     ],
+     [
+      "Bordes",
+      "Cosidos"
      ]
     ]
    ]
@@ -127916,11 +128655,35 @@
      ],
      [
       "Conexión",
-      "Inalámbrica"
+      "2,4 GHz con receptor USB o por cable"
      ],
      [
       "Iluminación",
+      "RGB"
+     ],
+     [
+      "Autonomía",
+      "Hasta 36 h continuas"
+     ],
+     [
+      "Ahorro de energía",
       "Sí"
+     ],
+     [
+      "Tasa de sondeo",
+      "125 / 1000 Hz"
+     ],
+     [
+      "Switches",
+      "Huano, 20 millones de clics"
+     ],
+     [
+      "Cable",
+      "Mallado de 1,8 m"
+     ],
+     [
+      "Software",
+      "Sí, también muestra el nivel de batería"
      ]
     ]
    ]
@@ -128785,14 +129548,30 @@
   "resumen": "Monitor profesional ASUS ProArt PA278QGV de 27\" IPS QHD a 120 Hz, con 100 % sRGB, ajuste de altura y pivote.",
   "secciones": [
    [
-    "Pantalla",
+    "Características",
     [
      [
-      "Tamaño",
-      "27\""
+      "Marca",
+      "ASUS"
      ],
      [
-      "Panel",
+      "Línea",
+      "ProArt"
+     ],
+     [
+      "Modelo",
+      "PA278QGV"
+     ],
+     [
+      "Generación",
+      "Segunda generación de PA278QV"
+     ],
+     [
+      "Tamaño de pantalla",
+      "27 pulgadas"
+     ],
+     [
+      "Tipo de panel",
       "IPS"
      ],
      [
@@ -128800,50 +129579,108 @@
       "2560 × 1440 (QHD)"
      ],
      [
-      "Frecuencia",
-      "120 Hz"
-     ],
-     [
-      "Color",
-      "100 % sRGB"
-     ],
-     [
-      "HDR",
-      "HDR 400"
-     ],
-     [
-      "Brillo",
-      "350 cd/m²"
-     ],
-     [
-      "Ángulo de visión",
+      "Ángulos de visión",
       "178°"
      ],
      [
-      "Sincronización",
-      "Adaptive Sync"
-     ]
-    ]
-   ],
-   [
-    "Conexiones",
-    [
-     [
-      "Entradas",
-      "HDMI, DisplayPort, USB-C"
-     ]
-    ]
-   ],
-   [
-    "Base",
-    [
-     [
-      "Ajustes",
-      "Altura, inclinación y pivote"
+      "Cobertura de color DCI-P3",
+      "95%"
      ],
      [
-      "VESA",
-      "Sí"
+      "Cobertura de color sRGB",
+      "100%"
+     ],
+     [
+      "Precisión de color",
+      "Delta E menor que 2"
+     ],
+     [
+      "Calibración",
+      "Calibrado de fábrica"
+     ],
+     [
+      "Certificación de color",
+      "Calman Verified"
+     ],
+     [
+      "Frecuencia de actualización",
+      "Hasta 120Hz"
+     ],
+     [
+      "Frecuencia de actualización variable (VRR)",
+      "48–120Hz"
+     ],
+     [
+      "HDR",
+      "HDR-10"
+     ],
+     [
+      "Sincronización",
+      "VESA MediaSync"
+     ],
+     [
+      "Tecnología de iluminación",
+      "ASUS Light Sync con sensor de luz ambiental"
+     ],
+     [
+      "Temperatura de color",
+      "M Model P3, diseñado para consistencia de color con MacBook"
+     ],
+     [
+      "Funciones de visualización",
+      "PIP/PBP"
+     ],
+     [
+      "Software de control",
+      "ASUS DisplayWidget Center"
+     ],
+     [
+      "Tecnologías de cuidado visual",
+      "Flicker-free y Ultra-low Blue Light, con certificación TÜV Eye Care"
+     ],
+     [
+      "Conectividad de video",
+      "HDMI 2.1 y DisplayPort 1.4"
+     ],
+     [
+      "Concentrador USB",
+      "USB 3.2 Hub con puertos USB Type-A"
+     ],
+     [
+      "Conexión de audio",
+      "Salida para auriculares"
+     ],
+     [
+      "Ajuste de altura",
+      "0–130 mm"
+     ],
+     [
+      "Inclinación",
+      "-5° a +23°"
+     ],
+     [
+      "Giro horizontal",
+      "-30° a +30°"
+     ],
+     [
+      "Pivote",
+      "-90° a +90°"
+     ],
+     [
+      "Montaje",
+      "Compatible con soporte VESA"
+     ],
+     [
+      "Diseño",
+      "Sin marco, perfil delgado y base compacta"
+     ],
+     [
+      "Navegación",
+      "Botón frontal con navegador de 5 direcciones"
+     ],
+     [
+      "Funciones adicionales",
+      "ASUS Power Sync y soporte para Mac mediante ASUS DisplayWidget Center"
      ]
     ]
    ]
@@ -129509,21 +130346,8 @@
       "53 mm"
      ],
      [
-      "Respuesta",
-      "20 Hz a 20 kHz"
-     ],
-     [
       "Controles",
       "Volumen, música, llamadas y silencio"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Conector",
-      "Jack de 3,5 mm"
      ]
     ]
    ],
@@ -129541,6 +130365,22 @@
      [
       "Accesorios incluidos",
       "Manual, cable de 3,5 mm y micrófono"
+     ],
+     [
+      "Impedancia",
+      "64 Ω ± 15 %"
+     ],
+     [
+      "Sensibilidad",
+      "110 ± 3 dB"
+     ],
+     [
+      "Potencia nominal",
+      "20 mW"
+     ],
+     [
+      "Peso",
+      "253 g aprox."
      ]
     ]
    ]
@@ -138791,6 +139631,30 @@
      [
       "Conexión",
       "Inalámbrica 2,4 GHz, Bluetooth y cable"
+     ],
+     [
+      "Tasa de sondeo",
+      "4000 Hz (receptor 4K incluido)"
+     ],
+     [
+      "Tiempo de respuesta",
+      "0,25 ms"
+     ],
+     [
+      "Niveles de DPI",
+      "5, personalizables"
+     ],
+     [
+      "Rango de DPI",
+      "1000 a 26.000"
+     ],
+     [
+      "Batería",
+      "Polímero de litio, recargable"
+     ],
+     [
+      "Puerto",
+      "USB-C"
      ]
     ]
    ]
@@ -138950,6 +139814,14 @@
      [
       "Frecuencia de sondeo",
       "1.000 Hz"
+     ],
+     [
+      "Batería",
+      "Polímero de litio de 400 mAh"
+     ],
+     [
+      "Switches",
+      "Huano Blue Shell Blue Dot, 50 millones de clics"
      ]
     ]
    ],
