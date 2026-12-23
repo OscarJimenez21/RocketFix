@@ -5605,7 +5605,7 @@
   ]
  },
  "p1106": {
-  "resumen": "Procesadores Intel® Core™ i7 de 12ᵃ Generación",
+  "resumen": "Procesador Intel Core i7-12700F de 12.ª generación, con 12 núcleos (8 de rendimiento y 4 de eficiencia), 20 hilos y hasta 4,9 GHz. Usa memoria DDR5 o DDR4 y necesita tarjeta de video, porque no trae gráficos integrados.",
   "secciones": [
    [
     "Características",
@@ -5625,10 +5625,6 @@
      [
       "Cantidad de subprocesos",
       "20"
-     ],
-     [
-      "Frecuencia turbo máxima",
-      "4.9 0 GHz"
      ],
      [
       "Frecuencia base de Performance-core",
@@ -5698,6 +5694,15 @@
      [
       "Más",
       "Revisión de la interfaz de medios directa (DMI): 4.0"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Frecuencia turbo máxima",
+      "4,9 GHz"
      ]
     ]
    ]
@@ -7981,7 +7986,7 @@
   ]
  },
  "p6103": {
-  "resumen": "Memoria RAM para portatil marca Kingston",
+  "resumen": "Memoria RAM Kingston de 16 GB DDR4 a 3200 MHz para portátil (SO-DIMM de 260 pines, 1,2 V).",
   "secciones": [
    [
     "Características",
@@ -9320,7 +9325,7 @@
   ]
  },
  "p14239": {
-  "resumen": "Una fuente de poder confiable y eficiente para tu PC.",
+  "resumen": "Fuente de poder XPG Probe de 600 W con certificación 80 Plus Bronze, ventilador de 120 mm y protecciones contra sobrevoltaje, sobrecarga, cortocircuito y sobrecalentamiento.",
   "secciones": [
    [
     "Especificaciones",
@@ -24423,7 +24428,7 @@
   ]
  },
  "p19253": {
-  "resumen": "G502 X es la última adición a la legendaria gama G502.",
+  "resumen": "Mouse gamer Logitech G502 X Hero en blanco, con sensor HERO 25K de hasta 25.600 dpi, 13 controles programables y 89 g de peso.",
   "secciones": [
    [
     "Características",
@@ -24466,14 +24471,6 @@
       "100 – 25.600 dpi"
      ],
      [
-      "Aceleración máx.",
-      ">40G2"
-     ],
-     [
-      "Velocidad máx.",
-      ">400 IPS2"
-     ],
-     [
       "Más",
       "Sin suavizado/aceleración/filtros"
      ]
@@ -24489,6 +24486,19 @@
      [
       "Orientación",
       "Diestro"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Aceleración máxima",
+      "Más de 40 G"
+     ],
+     [
+      "Velocidad máxima",
+      "Más de 400 IPS"
      ]
     ]
    ]
@@ -24799,7 +24809,7 @@
   ]
  },
  "p19226": {
-  "resumen": "G502 X PLUS es la última adición a la legendaria gama G502.",
+  "resumen": "Mouse gamer inalámbrico Logitech G502 X Plus con tecnología LIGHTSPEED, iluminación RGB, hasta 25.600 dpi, carga por USB-C y 106 g de peso.",
   "secciones": [
    [
     "Características",
@@ -24842,14 +24852,6 @@
       "100 – 25.600 dpi"
      ],
      [
-      "Aceleración máx.",
-      ">40G2"
-     ],
-     [
-      "Velocidad máx.",
-      ">400 IPS"
-     ],
-     [
       "Más",
       "Sin suavizado/aceleración/filtros"
      ]
@@ -24869,6 +24871,19 @@
      [
       "Accesorios incluidos",
       "Receptor Lightspeed USB-A, adaptador a USB-C y cable de carga"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Aceleración máxima",
+      "Más de 40 G"
+     ],
+     [
+      "Velocidad máxima",
+      "Más de 400 IPS"
      ]
     ]
    ]
@@ -32949,7 +32964,7 @@
   ]
  },
  "p45511": {
-  "resumen": "vCon pantalla LCD para seguimiento del tiempo..",
+  "resumen": "Presentador inalámbrico Logitech R800 con láser verde, pantalla LCD para controlar el tiempo de la presentación y alcance de unos 30 metros.",
   "secciones": [
    [
     "Láser",
@@ -82968,7 +82983,7 @@
   ]
  },
  "xbt30w": {
-  "resumen": "Parlante Bluetooth Xiaomi de 30 W, con sonido potente para reuniones.",
+  "resumen": "Parlante Bluetooth Xiaomi de 30 W, con hasta 12 horas de batería y carga por USB-C.",
   "secciones": [
    [
     "Características Técnicas",
@@ -82980,10 +82995,6 @@
      [
       "Forma de Conectividad",
       "Bluetooth"
-     ],
-     [
-      "Tipo de Altavoz",
-      "Pasivo (Necesita potencia de un amplificador)"
      ],
      [
       "Duracion de la Bateria",
@@ -107886,7 +107897,7 @@
   ]
  },
  "jbltune780": {
-  "resumen": "Audífonos inalámbricos JBL Tune 780, de la línea Tune de JBL.",
+  "resumen": "Audífonos de diadema inalámbricos JBL Tune 780 con cancelación de ruido, sonido JBL Pure Bass y hasta 76 horas de batería (50 horas con la cancelación activa). Se conectan a dos equipos a la vez por Bluetooth 6.0.",
   "secciones": [
    [
     "Especificaciones",
@@ -107974,7 +107985,7 @@
   ]
  },
  "jbltune730": {
-  "resumen": "Audífonos inalámbricos JBL Tune 730, de la línea Tune de JBL.",
+  "resumen": "Audífonos de diadema inalámbricos JBL Tune 730 con Bluetooth 6.0, micrófono para llamadas y hasta 76 horas de batería.",
   "secciones": [
    [
     "Especificaciones",
@@ -114632,7 +114643,7 @@
   ]
  },
  "jblcharge6": {
-  "resumen": "Parlante portátil JBL Charge 6, de la línea Charge de JBL.",
+  "resumen": "Parlante portátil JBL Charge 6 de 45 W RMS, con hasta 28 horas de batería y control desde la aplicación JBL Portable.",
   "secciones": [
    [
     "Características Técnicas",
@@ -114686,10 +114697,6 @@
      [
       "Fuentes de Alimentacion de Energia",
       "Batería Recargable Interna · Energía Eléctrica"
-     ],
-     [
-      "Tipos de Puertos Entradas y Salidas",
-      "No Tiene"
      ],
      [
       "Otras Tecnologias de Conectividad",
@@ -116634,7 +116641,7 @@
   ]
  },
  "rbuds8": {
-  "resumen": "Audífonos inalámbricos Redmi Buds 8 de Xiaomi.",
+  "resumen": "Audífonos inalámbricos Redmi Buds 8 de Xiaomi, con cancelación de ruido, Bluetooth 5.4 y hasta 44 horas de música con el estuche (28 horas con la cancelación activa). Cada audífono pesa 5 g.",
   "distintas": [
    0,
    1,
@@ -116778,7 +116785,7 @@
   ]
  },
  "rw6active": {
-  "resumen": "Reloj inteligente Redmi Watch 6 Active de Xiaomi.",
+  "resumen": "Reloj inteligente Redmi Watch 6 Active de Xiaomi con pantalla AMOLED de 1,85 pulgadas, llamadas por Bluetooth, resistencia IP68 y hasta 18 días de batería.",
   "distintas": [
    0,
    1,
@@ -116890,7 +116897,7 @@
   ]
  },
  "rw6lite": {
-  "resumen": "Reloj inteligente Redmi Watch 6 Lite de Xiaomi.",
+  "resumen": "Reloj inteligente Redmi Watch 6 Lite de Xiaomi con pantalla AMOLED de 1,96 pulgadas, GPS integrado, llamadas por Bluetooth, resistencia al agua 5 ATM y hasta 18 días de batería.",
   "distintas": [
    0,
    1,
@@ -117152,7 +117159,7 @@
   ]
  },
  "xband11a": {
-  "resumen": "Manilla inteligente Xiaomi Smart Band 11 Active.",
+  "resumen": "Manilla inteligente Xiaomi Smart Band 11 Active con pantalla de 1,47 pulgadas, 50 modos deportivos, resistencia al agua 5 ATM y hasta 21 días de batería.",
   "distintas": [
    0,
    1,
@@ -134742,7 +134749,7 @@
   ]
  },
  "p45660": {
-  "resumen": "Xiaomi Smart Band 10 Pro en negro.",
+  "resumen": "Manilla inteligente Xiaomi Smart Band 10 Pro en negro, con pantalla AMOLED, GPS integrado y resistencia al agua 5 ATM.",
   "secciones": [
    [
     "Lo principal",
