@@ -9862,6 +9862,10 @@
      [
       "Abajo",
       "120/240/360 mm"
+     ],
+     [
+      "Trasero",
+      "120 mm"
      ]
     ]
    ],
@@ -13152,6 +13156,10 @@
       "31 dB(A)"
      ],
      [
+      "Esperanza de vida",
+      "40.000 horas"
+     ],
+     [
       "Conector",
       "PH 2.0 de 7 pines (PWM+ARGB)"
      ],
@@ -13330,6 +13338,10 @@
      [
       "Nivel de ruido del ventilador",
       "31,24dB(A)"
+     ],
+     [
+      "Esperanza de vida",
+      "40.000 horas"
      ],
      [
       "Conector",
@@ -25544,6 +25556,10 @@
      [
       "Retroiluminación",
       "RGB"
+     ],
+     [
+      "Cable",
+      "Trenzado, 1,8 m"
      ],
      [
       "Peso",
@@ -48677,6 +48693,10 @@
       "Pasta térmica"
      ],
      [
+      "Conductividad térmica",
+      "8,5 W/m·K"
+     ],
+     [
       "Densidad",
       "2,5 g/cm³"
      ],
@@ -53225,6 +53245,10 @@
    [
     "generalspecifications",
     [
+     [
+      "Tipo de teclado",
+      "Mecánico"
+     ],
      [
       "Retroiluminación",
       "Iluminación RGB por tecla"
@@ -59524,6 +59548,10 @@
       "51,5 mm"
      ],
      [
+      "Ancho",
+      "110 mm"
+     ],
+     [
       "Profundidad",
       "45 mm, con clip de montaje"
      ]
@@ -63489,6 +63517,10 @@
       "No"
      ],
      [
+      "OIS",
+      "No"
+     ],
+     [
       "Flash",
       "No"
      ]
@@ -65010,6 +65042,10 @@
      [
       "Número F",
       "F2.2"
+     ],
+     [
+      "Auto Focus",
+      "Sí"
      ]
     ]
    ],
@@ -65596,6 +65632,10 @@
      [
       "F Número",
       "F2.2"
+     ],
+     [
+      "Enfoque Automático",
+      "Sí"
      ]
     ]
    ],
@@ -66203,6 +66243,10 @@
      [
       "Más",
       "Luz de relleno, Modo HDR, Time-lapse, Modo retrato, Modo nocturno · Conjunto de chips · Procesador UNISOC T7250 de 12nm, ocho núcleos · CPU: · 2×A75@1,8 GHz + 6×A55@1,6 GHz"
+     ],
+     [
+      "Video",
+      "1080p a 30fps · 720p a 30fps"
      ]
     ]
    ],
@@ -66239,12 +66283,36 @@
       "LTE TDD 38/40/41 (Full Band)"
      ],
      [
+      "2G",
+      "GSM 2/3/5/8"
+     ],
+     [
       "3G",
       "WCDMA 1/2/4/5/8"
      ],
      [
       "4G",
       "LTE FDD 1/2/3/4/5/7/8/13/18/19/26/28/66"
+     ],
+     [
+      "4G",
+      "LTE TDD 38/40/41 (Full Band)"
+     ],
+     [
+      "2G",
+      "GSM 2/3/5/8"
+     ],
+     [
+      "3G",
+      "WCDMA 1/5/8"
+     ],
+     [
+      "4G",
+      "LTE FDD 1/3/5/7/8/20/28"
+     ],
+     [
+      "4G",
+      "LTE TDD 38/40/41 (Full Band)"
      ],
      [
       "Protocolo Wi-Fi",
@@ -67374,6 +67442,10 @@
      [
       "Más",
       "Modo HDR, Anillo de luz suave, Modo retrato, Time-lapse, Modo nocturno, Grabación con cámara dual"
+     ],
+     [
+      "Video",
+      "Grabación de video HD 1080p (1920×1080) a 30fps · Grabación de video HD 720p (1280×720) a 30fps"
      ]
     ]
    ],
@@ -68306,6 +68378,10 @@
      [
       "Cámara",
       "Lente 5P"
+     ],
+     [
+      "Video",
+      "1080p a 30fps · 720p a 30fps"
      ]
     ]
    ],
@@ -69335,6 +69411,10 @@
      [
       "Más",
       "Modo HDR, Luz de relleno · Modo retrato, Time-lapse, Modo nocturno"
+     ],
+     [
+      "Video",
+      "Grabación de video en HD 1080p (1920×1080) a 30fps · Grabación de video en HD 720p (1280×720) a 30fps"
      ]
     ]
    ],
@@ -70836,8 +70916,16 @@
       "Soporta 2592x1936 píxeles"
      ],
      [
+      "Resolución de video",
+      "Soporta 1920x1080 píxeles"
+     ],
+     [
       "Vídeo",
       "Soporte para grabación de video en 1080P (1920x1080)"
+     ],
+     [
+      "Modo de captura",
+      "Retrato (incluye modo belleza y bokeh), foto, video"
      ],
      [
       "Reconocimiento facial",
@@ -71310,8 +71398,16 @@
       "Soporta hasta 1944 × 2592 pixeles"
      ],
      [
+      "Resolución de video",
+      "Soporta hasta 1080 × 1920 pixeles"
+     ],
+     [
       "Vídeo",
       "Soporta grabación de video hasta 1080P"
+     ],
+     [
+      "Modo de captura",
+      "Foto y video"
      ],
      [
       "Reconocimiento facial",
@@ -103560,12 +103656,20 @@
       "LTE TDD 38/40/41 (Full Band)"
      ],
      [
+      "2G",
+      "GSM 2/3/5/8"
+     ],
+     [
       "3G",
       "WCDMA 1/2/4/5/8"
      ],
      [
       "4G",
       "LTE FDD 1/2/3/4/5/7/8/13/18/19/26/28/66 (70M)"
+     ],
+     [
+      "4G",
+      "LTE TDD 38/40/41 (Full Band)"
      ],
      [
       "Protocolo Wi-Fi",
@@ -107951,6 +108055,10 @@
      ],
      [
       "Enfoque automático",
+      "No"
+     ],
+     [
+      "OIS",
       "No"
      ],
      [
@@ -115160,6 +115268,10 @@
      [
       "Más",
       "Grabación de vídeo de la cámara frontal"
+     ],
+     [
+      "Video",
+      "1080p a 30fps · 720p a 30fps"
      ]
     ]
    ],
@@ -115682,6 +115794,10 @@
      [
       "Vídeo",
       "Soporte para grabación de video en 1080p (1920 x 1080)"
+     ],
+     [
+      "Modo de captura",
+      "Foto, Video"
      ],
      [
       "Reconocimiento facial",
@@ -122668,6 +122784,10 @@
       "100V/110V/120VAC±10%"
      ],
      [
+      "Frecuencia",
+      "50/60Hz±10% (Autoajustable)"
+     ],
+     [
       "Tiempo de transferencia",
       "2-7 milisegundos normalmente, 10 milisegundos máximo"
      ],
@@ -125224,6 +125344,18 @@
    [
     "Almacenamiento",
     [
+     [
+      "Procesadores Ryzen ™ serie 9000",
+      "RAID 0/1/5/10 Procesadores"
+     ],
+     [
+      "Ryzen ™ serie 8000",
+      "RAID 0/1 Procesadores"
+     ],
+     [
+      "Ryzen ™ serie 7000",
+      "RAID 0/1/10"
+     ],
      [
       "Procesadores Ryzen ™ serie 9000",
       "RAID 0/1/5/10 Procesadores"
@@ -130857,6 +130989,10 @@
      [
       "Longitud máxima GPU",
       "450 mm"
+     ],
+     [
+      "Fuente de poder",
+      "ATX"
      ]
     ]
    ],
@@ -131337,6 +131473,10 @@
       "0,40 A | 5 V CC"
      ],
      [
+      "Longitud del cable",
+      "Cable divisor de 200 mm + 80 mm"
+     ],
+     [
       "Conector",
       "Conector A-RGB de 3 pines + enchufe de 3 pines"
      ]
@@ -131574,8 +131714,24 @@
       "Botón físico, pulsación prolongada para emparejamiento"
      ],
      [
+      "Tecnología inalámbrica",
+      "Bluetooth® Low Energy"
+     ],
+     [
+      "Alcance",
+      "10 m"
+     ],
+     [
       "Batería",
       "1 AA alcalina (incluida)"
+     ],
+     [
+      "Duración estimada",
+      "12 meses"
+     ],
+     [
+      "Indicadores LED",
+      "Conectividad"
      ]
     ]
    ]
@@ -132421,6 +132577,10 @@
      [
       "Número F",
       "F2.2"
+     ],
+     [
+      "Auto Focus",
+      "Sí"
      ]
     ]
    ],
@@ -132775,6 +132935,10 @@
      ],
      [
       "Auto Focus",
+      "No"
+     ],
+     [
+      "OIS",
       "No"
      ],
      [
