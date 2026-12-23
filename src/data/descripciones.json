@@ -31912,15 +31912,39 @@
   "resumen": "Streamplify Deck One es un panel de control versátil diseñado para streamers y creadores de contenido.",
   "secciones": [
    [
-    "Características",
+    "General",
     [
      [
-      "Características",
-      "15 teclas LCD personalizables para control en tiempo real de tu producción de streaming.\nIncluye 2 puertos USB 3.0 que también funciona como concentrador USB.\nSoporte plegable incorporado con 3 niveles de ángulo para un uso versátil.\nDiseño de icono giratorio para una configuración flexible del dispositivo.\nPatas de soporte antideslizantes para mayor estabilidad."
+      "Teclas",
+      "15 LCD personalizables, iconos que giran 90°"
      ],
      [
-      "Características",
-      "15 teclas LCD personalizables para control en tiempo real de tu producción de streaming.\nIncluye 2 puertos USB 3.0 que también funciona como concentrador USB.\nSoporte plegable incorporado con 3 niveles de ángulo para un uso versátil.\nDiseño de icono giratorio para una configuración flexible del dispositivo.\nPatas de soporte antideslizantes para mayor estabilidad.\nGuarde sus diseños de teclas como perfiles para acceso instantáneo.\nCable USB tipo C desmontable incluido.\nCompatible con Windows y Mac OS.\nAdmite complementos OBS y vMix para una fácil configuración."
+      "Concentrador USB",
+      "2 puertos USB 3.0 tipo A"
+     ],
+     [
+      "Conexión",
+      "USB-C 3.0, cable desmontable de 1 m incluido"
+     ],
+     [
+      "Base",
+      "Plegable, 3 ángulos, patas antideslizantes"
+     ],
+     [
+      "Perfiles",
+      "Guarda distribuciones de teclas como perfiles"
+     ],
+     [
+      "Compatible con",
+      "Windows y macOS; complementos para OBS y vMix, Streamlabs, Twitch y YouTube"
+     ],
+     [
+      "Medidas",
+      "133 × 94,5 × 19,7 mm"
+     ],
+     [
+      "Peso",
+      "212 g sin el cable"
      ]
     ]
    ]
@@ -128541,6 +128565,51 @@
       "Wi-Fi 7"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Procesadores",
+      "AMD Ryzen serie 9000, 8000 y 7000"
+     ],
+     [
+      "Memoria máxima",
+      "256 GB DDR5 (64 GB por módulo), doble canal"
+     ],
+     [
+      "Ranuras PCIe",
+      "PCIe 5.0 x16 (CPU), x16 a x8 (CPU) y x4 (chipset)"
+     ],
+     [
+      "M.2",
+      "4 (2 desde el procesador y 2 desde el chipset)"
+     ],
+     [
+      "SATA",
+      "4 × SATA 6 Gb/s"
+     ],
+     [
+      "Red cableada",
+      "2 × Realtek de 5 GbE"
+     ],
+     [
+      "Wi-Fi y Bluetooth",
+      "Wi-Fi 7 y Bluetooth 5.4"
+     ],
+     [
+      "Puertos traseros",
+      "2 USB4 tipo C (con DisplayPort), 5 USB 3.2 Gen 2 tipo A y 1 HDMI"
+     ],
+     [
+      "Audio",
+      "Realtek ALC1220"
+     ],
+     [
+      "Medidas",
+      "30,5 × 24,4 cm"
+     ]
+    ]
    ]
   ]
  },
@@ -128939,12 +129008,37 @@
     "Más detalles",
     [
      [
-      "Velocidad",
-      "Hasta 2.070 RPM"
-     ],
-     [
       "Pasta térmica",
       "Incluida"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Velocidad del ventilador",
+      "510 a 2070 rpm (PWM)"
+     ],
+     [
+      "Rodamiento",
+      "Rifle, 40.000 horas a 40 °C"
+     ],
+     [
+      "Tubos de calor",
+      "4 de 6 mm, con base de cobre de contacto directo"
+     ],
+     [
+      "Radiador",
+      "152 × 121 × 94,5 mm, 50 aletas"
+     ],
+     [
+      "Iluminación",
+      "ARGB (conector de 3 pines a 5 V), se controla con MSI Center"
+     ],
+     [
+      "Peso",
+      "670 g"
      ]
     ]
    ]
@@ -133265,6 +133359,43 @@
      [
       "Cables",
       "ROG Equalizer 12V-2x6 para tarjetas de video"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Potencia según voltaje",
+      "3000 W a 220–240 V · 1600 W a 115 V"
+     ],
+     [
+      "Componentes",
+      "MOSFET de GaN"
+     ],
+     [
+      "Conectores PCIe",
+      "4 de 16 pines (12V-2x6)"
+     ],
+     [
+      "Ventilador",
+      "Doble rodamiento de bolas, con modo 0 dB"
+     ],
+     [
+      "Medidas",
+      "190 × 150 × 86 mm"
+     ],
+     [
+      "Peso",
+      "2,5 kg"
+     ],
+     [
+      "Vida útil (MTBF)",
+      "Más de 120.000 horas a 25 °C"
+     ],
+     [
+      "Edición",
+      "20 aniversario de ROG, con insignia y tarjeta conmemorativa"
      ]
     ]
    ]
