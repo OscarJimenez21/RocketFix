@@ -114652,7 +114652,7 @@
   ]
  },
  "jblgo5": {
-  "resumen": "Parlante portátil JBL Go 5, el más compacto de JBL, con correa para llevarlo a todas partes.",
+  "resumen": "Parlante portátil JBL Go 5, el más compacto de JBL: cabe en la mano, resiste agua, polvo y caídas (IP68) y suena hasta 10 horas.",
   "distintas": [
    0,
    2,
@@ -114666,10 +114666,147 @@
     [
      [
       "Potencia",
-      "4.8 W RMS"
+      "4,8 W RMS"
+     ],
+     [
+      "Parlante",
+      "45 mm"
+     ],
+     [
+      "Respuesta de frecuencia",
+      "87 Hz a 20 kHz"
+     ],
+     [
+      "Relación señal/ruido",
+      "Más de 85 dB"
+     ],
+     [
+      "Audio sin pérdida",
+      "Por cable USB-C desde un portátil o tablet"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Batería",
+      "Litio de 3,85 Wh"
+     ],
+     [
+      "Autonomía",
+      "Hasta 8 h, más 2 h con Playtime Boost"
+     ],
+     [
+      "Tiempo de carga",
+      "3 h"
+     ],
+     [
+      "Carga",
+      "USB-C"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Bluetooth",
+      "6.0"
+     ],
+     [
+      "Códecs",
+      "SBC, AAC y LC3"
+     ],
+     [
+      "Varios parlantes",
+      "Auracast con otros parlantes JBL compatibles"
+     ],
+     [
+      "Estéreo",
+      "AirTouch: junta dos Go 5 para sonido estéreo"
+     ],
+     [
+      "App",
+      "JBL Portable"
+     ]
+    ]
+   ],
+   [
+    "Resistencia",
+    [
+     [
+      "Protección",
+      "IP68: resiste agua y polvo"
+     ],
+     [
+      "Caídas",
+      "Resistente a caídas"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Luz",
+      "Iluminación ambiental en el borde, con temas y avisos de batería y emparejamiento"
+     ],
+     [
+      "Medidas",
+      "10,1 × 7,74 × 4,3 cm"
+     ],
+     [
+      "Peso",
+      "230 g"
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "4,8",
+    "W",
+    "De potencia"
+   ],
+   [
+    "10",
+    "h",
+    "De batería con Playtime Boost"
+   ],
+   [
+    "IP68",
+    "",
+    "Agua y polvo"
+   ],
+   [
+    "230",
+    "g",
+    "De peso"
+   ]
+  ],
+  "caja": [
+   "Parlante JBL Go 5",
+   "Guía rápida",
+   "Tarjeta de garantía y hoja de seguridad",
+   "No incluye cable USB-C"
+  ],
+  "destacados": [
+   {
+    "titulo": "Sonido grande, tamaño de bolsillo",
+    "texto": "4,8 W RMS con un parlante de 45 mm y bajos más profundos que la generación anterior.",
+    "foto": 1
+   },
+   {
+    "titulo": "A prueba de todo",
+    "texto": "Certificación IP68 contra agua y polvo, y resistente a caídas.",
+    "foto": 2
+   },
+   {
+    "titulo": "Dos mejor que uno",
+    "texto": "Junta dos Go 5 con AirTouch para sonido estéreo, o conéctalo por Auracast con otros parlantes JBL.",
+    "foto": 3
+   }
   ]
  },
  "jblxtreme4": {
