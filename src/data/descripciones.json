@@ -83040,11 +83040,57 @@
   "resumen": "Apple Pencil Pro con gesto de apretar, giro de cilindro, respuesta háptica y búsqueda con la app Encontrar. Compatible con iPad Pro y iPad Air recientes.",
   "secciones": [
    [
+    "Funciones",
+    [
+     [
+      "Presión e inclinación",
+      "Sensible a la presión y a la inclinación, con precisión de píxel y baja latencia"
+     ],
+     [
+      "Apretar",
+      "Al apretarlo abre una paleta para cambiar herramienta, grosor y color"
+     ],
+     [
+      "Giro",
+      "Giroscopio para rotar pinceles y plumas con forma"
+     ],
+     [
+      "Respuesta háptica",
+      "Un pulso suave confirma cuando aprietas o tocas dos veces"
+     ],
+     [
+      "Doble toque",
+      "Cambia entre herramientas, como lápiz y borrador"
+     ],
+     [
+      "Vista previa",
+      "Muestra dónde va a tocar la pantalla antes de apoyarlo"
+     ],
+     [
+      "App Encontrar",
+      "Se puede localizar si se pierde"
+     ]
+    ]
+   ],
+   [
+    "Carga y conexión",
+    [
+     [
+      "Enlace y carga",
+      "Se adhiere, se enlaza y se carga magnéticamente en el costado del iPad"
+     ],
+     [
+      "Conexión",
+      "Bluetooth"
+     ]
+    ]
+   ],
+   [
     "Tamaño y peso",
     [
      [
       "Diámetro",
-      "8.9 mm"
+      "8,9 mm"
      ],
      [
       "Largo",
@@ -83052,25 +83098,7 @@
      ],
      [
       "Peso",
-      "19.15 g"
-     ]
-    ]
-   ],
-   [
-    "General",
-    [
-     [
-      "General",
-      "Se adhiere, se enlaza y se carga magnéticamente"
-     ]
-    ]
-   ],
-   [
-    "Conexiones",
-    [
-     [
-      "Conexiones",
-      "Bluetooth"
+      "19,15 g"
      ]
     ]
    ],
@@ -83141,11 +83169,49 @@
   "resumen": "Apple Pencil (USB-C), que se empareja y carga por USB-C y se adhiere magnéticamente al iPad. No tiene sensibilidad a la presión.",
   "secciones": [
    [
+    "Funciones",
+    [
+     [
+      "Precisión",
+      "Precisión de píxel, baja latencia y sensibilidad a la inclinación"
+     ],
+     [
+      "Vista previa",
+      "Muestra dónde va a tocar la pantalla antes de apoyarlo (en los iPad compatibles)"
+     ],
+     [
+      "Presión",
+      "No tiene sensibilidad a la presión"
+     ],
+     [
+      "Doble toque, apretar y giro",
+      "No los tiene (son del Apple Pencil Pro)"
+     ]
+    ]
+   ],
+   [
+    "Carga y conexión",
+    [
+     [
+      "Enlace y carga",
+      "Por cable USB-C"
+     ],
+     [
+      "Guardado",
+      "Se adhiere magnéticamente al costado del iPad"
+     ],
+     [
+      "Conexión",
+      "Bluetooth y conector USB-C"
+     ]
+    ]
+   ],
+   [
     "Tamaño y peso",
     [
      [
       "Diámetro",
-      "8.9 mm"
+      "8,9 mm"
      ],
      [
       "Largo",
@@ -83153,25 +83219,7 @@
      ],
      [
       "Peso",
-      "20.5 g"
-     ]
-    ]
-   ],
-   [
-    "General",
-    [
-     [
-      "General",
-      "Se adhiere magnéticamente"
-     ]
-    ]
-   ],
-   [
-    "Conexiones",
-    [
-     [
-      "Conexiones",
-      "Bluetooth, Conector USB-C"
+      "20,5 g"
      ]
     ]
    ],
@@ -83257,8 +83305,59 @@
       "31,9 mm de diámetro · 8 mm de grosor"
      ],
      [
+      "Peso",
+      "11,8 g cada uno"
+     ]
+    ]
+   ],
+   [
+    "Búsqueda",
+    [
+     [
+      "Búsqueda de precisión",
+      "Chip Ultra Wideband de 2.ª generación: el iPhone te muestra la distancia y la dirección exactas"
+     ],
+     [
+      "Red Encontrar",
+      "Se ubica con más de mil millones de iPhone, iPad y Mac cercanos, de forma anónima y cifrada"
+     ],
+     [
+      "Parlante",
+      "Integrado, 50% más fuerte que la generación anterior"
+     ],
+     [
+      "Modo perdido",
+      "Con NFC: quien lo encuentre puede ver tu contacto acercando su celular"
+     ],
+     [
+      "Compartir",
+      "Con hasta 5 personas"
+     ]
+    ]
+   ],
+   [
+    "Batería y resistencia",
+    [
+     [
+      "Batería",
+      "Pila CR2032 reemplazable, dura más de un año"
+     ],
+     [
+      "Resistencia",
+      "IP67 (hasta 1 m durante 30 minutos)"
+     ],
+     [
+      "Temperatura de uso",
+      "−20 a 60 °C"
+     ]
+    ]
+   ],
+   [
+    "Requisitos del sistema",
+    [
+     [
       "Requiere",
-      "iPhone con iOS 26.2.1 o posterior"
+      "iPhone con iOS 26 o posterior, o iPad con iPadOS 26 o posterior, y cuenta de Apple"
      ]
     ]
    ]
@@ -83270,14 +83369,14 @@
     "En el paquete"
    ],
    [
-    "31,9",
-    "mm",
-    "De diámetro"
+    "11,8",
+    "g",
+    "Cada uno"
    ],
    [
-    "8",
-    "mm",
-    "De grosor"
+    "IP67",
+    "",
+    "Resistente al agua y al polvo"
    ]
   ],
   "destacados": [
@@ -83302,6 +83401,10 @@
    1,
    2,
    3
+  ],
+  "caja": [
+   "4 AirTag con su pila CR2032 instalada",
+   "Documentación"
   ]
  },
  "xsc6e": {
