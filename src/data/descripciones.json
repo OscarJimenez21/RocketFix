@@ -126704,6 +126704,7 @@
   ]
  },
  "p19144": {
+  "resumen": "Mouse gamer Corsair Katar PRO de solo 69 g, con sensor óptico PAW3327 de hasta 12.400 DPI, 6 botones e iluminación RGB.",
   "secciones": [
    [
     "Características",
@@ -131486,6 +131487,7 @@
   ]
  },
  "p19248": {
+  "resumen": "Mouse gamer Redragon King Pro 4K M916 en blanco, de 49 g, con sensor Pixart PAW3395 de hasta 26.000 DPI y conexión inalámbrica 2.4 GHz, Bluetooth o cable.",
   "secciones": [
    [
     "Medidas y peso",
@@ -131528,6 +131530,7 @@
   ]
  },
  "p20285": {
+  "resumen": "Teclado mecánico Redragon Eisa Pro K686WB en blanco y azul, formato 65% en español latinoamericano, con switches Redragon Red intercambiables (hot-swap), iluminación RGB y triple conexión: cable USB-C, Bluetooth y receptor 2.4 GHz.",
   "secciones": [
    [
     "Más detalles",
@@ -131588,6 +131591,7 @@
   ]
  },
  "p19250": {
+  "resumen": "Mouse gamer Redragon King Pro M916 de 50 g, ambidiestro, con sensor Pixart PAW3395 de hasta 26.000 DPI y conexión inalámbrica 2.4 GHz, Bluetooth o cable.",
   "secciones": [
    [
     "Medidas y peso",
@@ -131636,5 +131640,14 @@
     ]
    ]
   ]
+ },
+ "p5357": {
+  "resumen": "Memoria RAM Patriot Viper Steel de 8 GB DDR4 a 3200 MHz para PC de escritorio."
+ },
+ "p6109": {
+  "resumen": "Memoria RAM Samsung de 8 GB DDR5 a 5600 MHz en formato SO-DIMM, para portátiles."
+ },
+ "p45397": {
+  "resumen": "Espuma limpiadora en presentación de 16 onzas."
  }
 }
