@@ -9095,10 +9095,6 @@
       "Activo"
      ],
      [
-      "Estándar ATX",
-      "NA"
-     ],
-     [
       "Dimensiones",
       "150 x 150 x 86 mm"
      ],
@@ -9121,10 +9117,6 @@
      [
       "Certificación ROHS",
       "Sí"
-     ],
-     [
-      "Certificación de ruido Cybenetics",
-      "NA"
      ],
      [
       "Tecnología 0dB",
@@ -25685,10 +25677,6 @@
      [
       "Peso",
       "0.432 kg"
-     ],
-     [
-      "Dimensiones",
-      "No especificadas"
      ]
     ]
    ],
@@ -25724,14 +25712,6 @@
       "Huano, con vida útil de 20 millones de clics"
      ],
      [
-      "Retroiluminación",
-      "No especificada"
-     ],
-     [
-      "DPI mínimo",
-      "No especificado"
-     ],
-     [
       "DPI máximo",
       "12400"
      ],
@@ -25742,10 +25722,6 @@
      [
       "Sistema de pesas",
       "No"
-     ],
-     [
-      "Peso",
-      "No especificado"
      ]
     ]
    ]
@@ -32065,22 +32041,6 @@
      [
       "Compatibilidad con interfaces de montaje VESA",
       "Pantallas de 32″ a 50″ (75×75; 100×100; 200×100; 200×200; 300×200; 400×200)"
-     ],
-     [
-      "Ángulo de inclinación",
-      "No aplica"
-     ],
-     [
-      "Ángulo de giro",
-      "No aplica"
-     ],
-     [
-      "Rotación de pantalla",
-      "No aplica"
-     ],
-     [
-      "Extensión completa del brazo",
-      "No aplica"
      ],
      [
       "RGB",
@@ -43966,10 +43926,6 @@
       "No"
      ],
      [
-      "Encriptación",
-      "No especificada"
-     ],
-     [
       "PS5",
       "y PCs con ranura M.2 NVMe Gen4"
      ],
@@ -43982,10 +43938,6 @@
    [
     "Consumo y temperatura",
     [
-     [
-      "Consumo energético",
-      "No especificado"
-     ],
      [
       "Temperatura de operación",
       "estándar para SSDs NVMe"
@@ -47680,10 +47632,6 @@
       "240 mm / 120 mm"
      ],
      [
-      "Inferior",
-      "-"
-     ],
-     [
       "Trasero",
       "140 mm / 120 mm"
      ],
@@ -51054,10 +51002,6 @@
      [
       "Cerradura Kensington",
       "Sí"
-     ],
-     [
-      "Tratamiento antibacteriano",
-      "N/A"
      ]
     ]
    ],
@@ -52181,10 +52125,6 @@
     "Especificaciones técnicas",
     [
      [
-      "Duración de la batería",
-      "N/A"
-     ],
-     [
       "Drivers",
       "50 mm"
      ],
@@ -52207,14 +52147,6 @@
      [
       "Compatibilidad de audio",
       "PC, Mac, Xbox Series X | S, Xbox One*, PS5, PS4, Nintendo Switch y mobile devices"
-     ],
-     [
-      "Alcance inalámbrico",
-      "N/A"
-     ],
-     [
-      "Funciona con batería",
-      "N/A"
      ],
      [
       "Color",
@@ -56195,22 +56127,6 @@
      [
       "Fondo (Grosor)",
       "3 mm"
-     ],
-     [
-      "Efecto de iluminación",
-      "No aplica"
-     ],
-     [
-      "Tipo de conector",
-      "No aplica"
-     ],
-     [
-      "Longitud del cable",
-      "No aplica"
-     ],
-     [
-      "Voltaje",
-      "No aplica"
      ]
     ]
    ]
@@ -80140,10 +80056,6 @@
    [
     "Procesador",
     [
-     [
-      "Procesador",
-      "No especificado"
-     ],
      [
       "Velocidad del procesador",
       "No disponible"
