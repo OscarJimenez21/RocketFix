@@ -2142,7 +2142,7 @@
   "tienda": "cel",
   "marca": "Kalley",
   "nombre": "Kalley Black 3",
-  "imagen": "fotos/kblack3.jpg",
+  "imagen": "fotos/galeria/kblack3-ml1.jpg",
   "specs": [
    "512 GB",
    "8 GB RAM"
@@ -4009,7 +4009,7 @@
    "Teclado y mouse 801 RGB",
    "Caja Power CL-X18"
   ],
-  "imagen": "fotos/p51254.jpg",
+  "imagen": "fotos/galeria/p51254-s1.jpg",
   "estado": "Nuevo",
   "opciones": [
    {
