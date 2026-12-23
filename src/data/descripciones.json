@@ -66283,36 +66283,12 @@
       "LTE TDD 38/40/41 (Full Band)"
      ],
      [
-      "2G",
-      "GSM 2/3/5/8"
-     ],
-     [
       "3G",
       "WCDMA 1/2/4/5/8"
      ],
      [
       "4G",
       "LTE FDD 1/2/3/4/5/7/8/13/18/19/26/28/66"
-     ],
-     [
-      "4G",
-      "LTE TDD 38/40/41 (Full Band)"
-     ],
-     [
-      "2G",
-      "GSM 2/3/5/8"
-     ],
-     [
-      "3G",
-      "WCDMA 1/5/8"
-     ],
-     [
-      "4G",
-      "LTE FDD 1/3/5/7/8/20/28"
-     ],
-     [
-      "4G",
-      "LTE TDD 38/40/41 (Full Band)"
      ],
      [
       "Protocolo Wi-Fi",
@@ -103656,20 +103632,12 @@
       "LTE TDD 38/40/41 (Full Band)"
      ],
      [
-      "2G",
-      "GSM 2/3/5/8"
-     ],
-     [
       "3G",
       "WCDMA 1/2/4/5/8"
      ],
      [
       "4G",
       "LTE FDD 1/2/3/4/5/7/8/13/18/19/26/28/66 (70M)"
-     ],
-     [
-      "4G",
-      "LTE TDD 38/40/41 (Full Band)"
      ],
      [
       "Protocolo Wi-Fi",
@@ -122784,10 +122752,6 @@
       "100V/110V/120VAC±10%"
      ],
      [
-      "Frecuencia",
-      "50/60Hz±10% (Autoajustable)"
-     ],
-     [
       "Tiempo de transferencia",
       "2-7 milisegundos normalmente, 10 milisegundos máximo"
      ],
@@ -125344,18 +125308,6 @@
    [
     "Almacenamiento",
     [
-     [
-      "Procesadores Ryzen ™ serie 9000",
-      "RAID 0/1/5/10 Procesadores"
-     ],
-     [
-      "Ryzen ™ serie 8000",
-      "RAID 0/1 Procesadores"
-     ],
-     [
-      "Ryzen ™ serie 7000",
-      "RAID 0/1/10"
-     ],
      [
       "Procesadores Ryzen ™ serie 9000",
       "RAID 0/1/5/10 Procesadores"
