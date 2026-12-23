@@ -126770,23 +126770,23 @@
     "Conectores",
     [
      [
-      "MB",
+      "Conector de placa (24 pines)",
       "1"
      ],
      [
-      "CPU",
+      "Conectores de CPU (4+4 pines)",
       "2"
      ],
      [
-      "P-ATA",
+      "Conectores Molex (periféricos)",
       "3"
      ],
      [
-      "S-ATA",
+      "Conectores SATA",
       "8"
      ],
      [
-      "PCI-E",
+      "Conectores PCIe 8 (6+2) pines",
       "4"
      ]
     ]
@@ -126809,6 +126809,27 @@
      [
       "Voltaje",
       "110 V"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Eficiencia",
+      "Hasta 87 %"
+     ],
+     [
+      "Riel de +12 V",
+      "Uno solo"
+     ],
+     [
+      "Protecciones",
+      "SCP, OCP, OVP, UVP, OPP y OTP"
+     ],
+     [
+      "Factor de potencia",
+      "Hasta 99 %"
      ]
     ]
    ]
@@ -128775,6 +128796,31 @@
      [
       "Formato",
       "ATX"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Procesadores",
+      "Intel Core Ultra (Serie 2)"
+     ],
+     [
+      "M.2",
+      "1 PCIe 5.0 x4 y 2 PCIe 4.0 x4"
+     ],
+     [
+      "Wi-Fi y Bluetooth",
+      "Wi-Fi 7 (Intel Killer BE1750x) y Bluetooth 5.4"
+     ],
+     [
+      "Memoria",
+      "DDR5 hasta 9200+ MT/s con overclock"
+     ],
+     [
+      "Puertos traseros destacados",
+      "Thunderbolt 4 y USB-C de 40 Gbps"
      ]
     ]
    ]
@@ -133639,10 +133685,31 @@
      [
       "Formato",
       "Torre media"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Largo máximo de tarjeta de video",
+      "330 mm"
      ],
      [
-      "Boards compatibles",
-      "ATX, Micro-ATX y Mini-ITX"
+      "Alto máximo del disipador",
+      "166 mm"
+     ],
+     [
+      "Largo máximo de la fuente",
+      "180 mm"
+     ],
+     [
+      "Radiadores",
+      "Arriba 240 mm · atrás 120 mm"
+     ],
+     [
+      "Ventiladores soportados",
+      "Atrás 1 × 120 mm · arriba 2 × 120 o 2 × 140 mm · cubierta de la fuente 2 × 120 mm"
      ]
     ]
    ]
