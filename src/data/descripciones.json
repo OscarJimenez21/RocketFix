@@ -7575,6 +7575,31 @@
       "1,35V"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Tipo",
+      "DDR4 DIMM, para computador de escritorio"
+     ],
+     [
+      "Disipador",
+      "Aluminio con pintura negra perlada y acabado antirrayones"
+     ],
+     [
+      "Iluminación",
+      "Barra RGB de 5 zonas"
+     ],
+     [
+      "Sincronización RGB",
+      "ASUS Aura Sync, GIGABYTE RGB Fusion 2.0, MSI Mystic Light Sync y ASRock Polychrome Sync"
+     ],
+     [
+      "Perfil de overclock",
+      "Intel XMP 2.0"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -8162,6 +8187,27 @@
      [
       "Temperatura de funcionamiento",
       "0 a 70 Centígrados"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Capacidad",
+      "256 GB"
+     ],
+     [
+      "Referencia",
+      "P210S256G25"
+     ],
+     [
+      "Altura",
+      "7 mm"
+     ],
+     [
+      "Comando TRIM",
+      "Compatible"
      ]
     ]
    ]
@@ -20217,14 +20263,6 @@
      [
       "Transductor",
       "40 mm"
-     ],
-     [
-      "Respuesta de frecuencia",
-      "20 Hz-20 kHz"
-     ],
-     [
-      "Impedancia",
-      "36 Ohms Sensibilidad: 87,5 dB SPL/mW"
      ]
     ]
    ],
@@ -20234,10 +20272,39 @@
      [
       "Patrón de captación de micrófono",
       "Cardioide (unidireccional)"
-     ],
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
      [
       "Respuesta de frecuencia",
+      "20 Hz – 20 kHz"
+     ],
+     [
+      "Impedancia",
+      "36 Ω"
+     ],
+     [
+      "Sensibilidad",
+      "87,5 dB SPL/mW"
+     ],
+     [
+      "Respuesta del micrófono",
       "100 Hz – 10 kHz"
+     ],
+     [
+      "Micrófono",
+      "6 mm, se silencia al levantarlo"
+     ],
+     [
+      "Controles",
+      "Volumen en la oreja"
+     ],
+     [
+      "Compatibilidad",
+      "PC, Xbox, PlayStation, Nintendo Switch y celulares con conector de 3,5 mm"
      ]
     ]
    ]
@@ -20275,9 +20342,9 @@
    ]
   ],
   "caja": [
-   "Audífonos G335 con micrófono y cable para juegos",
-   "Divisor para PC para micrófonos y tomas de audífonos (divisor en Y)",
-   "Documentación del usuario"
+   "Audífonos G335 con micrófono y cable",
+   "Divisor en Y para PC (micrófono y audífonos)",
+   "Documentación"
   ]
  },
  "p31335": {
@@ -26935,10 +27002,6 @@
      [
       "Toma de audífonos",
       "1"
-     ],
-     [
-      "Más",
-      "Confiable radio de acción de 20 metros con línea de visión directa\nEmparejamiento Bluetooth y controles de volumen situados en la parte frontal de la bocina derecha"
      ]
     ]
    ],
@@ -26952,6 +27015,27 @@
      [
       "Medidas",
       "Alto 241 mm · ancho 90 mm · fondo 124 mm"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Parlantes",
+      "Cada uno con driver activo de rango completo y radiador pasivo para los graves"
+     ],
+     [
+      "Alcance del Bluetooth",
+      "20 m en línea de vista"
+     ],
+     [
+      "Emparejamiento",
+      "Hasta 2 equipos por Bluetooth y 1 por la entrada de 3,5 mm"
+     ],
+     [
+      "Alimentación",
+      "Adaptador de corriente"
      ]
     ]
    ]
@@ -27017,6 +27101,35 @@
       "40,4 × 25,5 × 20,7 cm · 5,5 kg"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Respuesta de frecuencia",
+      "40 Hz – 18 kHz"
+     ],
+     [
+      "SPL máximo",
+      "97 dB"
+     ],
+     [
+      "Sensibilidad",
+      "84 dB a 1 m / 1 W"
+     ],
+     [
+      "Impedancia de entrada",
+      "Más de 10 kΩ"
+     ],
+     [
+      "Alcance del Bluetooth",
+      "25 m en línea de vista"
+     ],
+     [
+      "Toma de audífonos",
+      "1"
+     ]
+    ]
    ]
   ],
   "destacados": [
@@ -27064,6 +27177,12 @@
    2,
    4,
    5
+  ],
+  "caja": [
+   "Dos parlantes satélite",
+   "Subwoofer con cable de alimentación",
+   "Cable USB",
+   "Documentación"
   ]
  },
  "p30029": {
@@ -32230,10 +32349,6 @@
     "Características",
     [
      [
-      "Características",
-      "Diseñada para usar con volantes de carreras G29 y G920 Driving Force\nSeis velocidades con marcha atrás mediante presión hacia abajo\nComponentes de acero y cuero para confort y durabilidad\nMontaje seguro en un soporte para manejo"
-     ],
-     [
       "Altura",
       "206,5 mm"
      ],
@@ -32270,6 +32385,22 @@
      [
       "Materiales",
       "Acero y cuero"
+     ],
+     [
+      "Marchas",
+      "6 en patrón H, con reversa empujando hacia abajo"
+     ],
+     [
+      "Volantes compatibles",
+      "G923, G29 y G920"
+     ],
+     [
+      "Conexión",
+      "Cable al volante (conector DE-9)"
+     ],
+     [
+      "Montaje",
+      "Abrazaderas integradas para mesa o simulador"
      ]
     ]
    ]
@@ -43392,10 +43523,6 @@
       "3200 MHz"
      ],
      [
-      "Disipador",
-      "Sí"
-     ],
-     [
       "Referencia",
       "PVS416G320C6"
      ],
@@ -43406,6 +43533,23 @@
      [
       "Voltaje",
       "1,35 V"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Disipador",
+      "Aluminio de alto rendimiento"
+     ],
+     [
+      "Perfil de overclock",
+      "Intel XMP 2.0"
+     ],
+     [
+      "Formato",
+      "UDIMM, 1 módulo de 16 GB"
      ]
     ]
    ]
@@ -43589,6 +43733,27 @@
       "RGB"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Perfil base",
+      "4800 MT/s, 40-40-40-77, 1,1 V"
+     ],
+     [
+      "Probada hasta",
+      "7400 MT/s, 36-44-44-110, 1,45 V"
+     ],
+     [
+      "PMIC",
+      "Desbloqueado"
+     ],
+     [
+      "Circuitos",
+      "Seleccionados y examinados para overclock"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -43662,6 +43827,23 @@
      [
       "Compatible con",
       "Portátiles con ranura DDR4 SO-DIMM"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "PSD44G266681S"
+     ],
+     [
+      "Latencia",
+      "CL19"
+     ],
+     [
+      "Tipo de módulo",
+      "Sin ECC y sin búfer"
      ]
     ]
    ]
@@ -57453,6 +57635,18 @@
      [
       "Alimentación",
       "USB"
+     ],
+     [
+      "Respuesta de frecuencia",
+      "80 Hz – 20 kHz"
+     ],
+     [
+      "Peso",
+      "0,4 kg"
+     ],
+     [
+      "Conexión",
+      "USB-A, para energía y audio"
      ]
     ]
    ],
@@ -122398,6 +122592,27 @@
       "0,6 cm (largo) x 13,5 cm (ancho) x 4,4 cm (alto)"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Iluminación",
+      "Barra RGB personalizable"
+     ],
+     [
+      "Perfiles",
+      "Intel XMP 3.0 y AMD EXPO"
+     ],
+     [
+      "Disipador",
+      "Aluminio blanco"
+     ],
+     [
+      "Peso",
+      "46 g"
+     ]
+    ]
    ]
   ]
  },
@@ -122522,6 +122737,27 @@
       "0,6 cm (largo) x 13,5 cm (ancho) x 4,4 cm (alto)"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Iluminación",
+      "Barra RGB personalizable"
+     ],
+     [
+      "Perfiles",
+      "Intel XMP 3.0 y AMD EXPO"
+     ],
+     [
+      "Disipador",
+      "Aluminio blanco"
+     ],
+     [
+      "Peso",
+      "46 g"
+     ]
+    ]
    ]
   ]
  },
@@ -122570,6 +122806,23 @@
      [
       "Compatibilidad",
       "Intel y AMD (con soporte para XMP/EXPO según plataforma)"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Iluminación",
+      "Barra RGB personalizable"
+     ],
+     [
+      "AMD EXPO",
+      "Compatible"
+     ],
+     [
+      "Peso",
+      "46 g"
      ]
     ]
    ]
@@ -122632,6 +122885,27 @@
      [
       "Dimensiones (largo x ancho x alto)",
       "0,6 cm (largo) x 13,5 cm (ancho) x 4,4 cm (alto)"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Iluminación",
+      "Barra RGB personalizable"
+     ],
+     [
+      "Perfiles",
+      "Intel XMP 3.0 y AMD EXPO"
+     ],
+     [
+      "Disipador",
+      "Aluminio blanco"
+     ],
+     [
+      "Peso",
+      "46 g"
      ]
     ]
    ]
@@ -123267,8 +123541,16 @@
     "Más detalles",
     [
      [
+      "Tipo",
+      "Rígido"
+     ],
+     [
+      "Superficie",
+      "Polietileno de baja fricción"
+     ],
+     [
       "Base",
-      "Antideslizante"
+      "Caucho natural unido a un núcleo de poliestireno de alto impacto"
      ]
     ]
    ]
