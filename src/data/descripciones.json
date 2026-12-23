@@ -44852,27 +44852,102 @@
   "resumen": "Fuente de poder XPG Probe de 700 W con certificación 80 Plus Bronze, para PC gamer de gama media.",
   "secciones": [
    [
-    "Características Destacadas",
+    "General",
     [
      [
-      "Estabilidad de Potencia",
-      "Entrega una potencia continua y estable con salidas de +5V: 17A, +3.3V: 19A, +12V: 54A, -12V: 0.3A, y +5Vsb: 2.5A."
+      "Potencia",
+      "700 W"
      ],
      [
-      "Refrigeración Eficiente",
-      "Equipado con un ventilador de 120 mm de bajo ruido y curva inteligente, mantiene tu sistema fresco y silencioso, incluso durante sesiones intensas de juego."
+      "Certificación",
+      "80 PLUS Bronze"
      ],
      [
-      "Conexiones Versátiles",
-      "Cuenta con conectores ATX de 24 pines, EPS de 8 pines (2x), PCI-E de 6+2 pines (2x) y varios conectores SATA, adaptándose a una amplia gama de configuraciones."
+      "Estándar",
+      "ATX 2.52"
      ],
      [
-      "Protección Total",
-      "Múltiples protecciones (OVP, OPP, SCP, UVP, OTP, SIP) para salvaguardar tu equipo contra sobrevoltajes, sobrecargas, cortocircuitos, y más."
+      "Medidas",
+      "140 × 150 × 86 mm"
      ],
      [
-      "Dimensiones Compactas",
-      "Con medidas de 140 x 150 x 86 mm, se adapta fácilmente a la mayoría de los chasis de PC."
+      "Peso",
+      "1,53 kg"
+     ],
+     [
+      "Cableado",
+      "Fijo (no modular)"
+     ]
+    ]
+   ],
+   [
+    "Eléctrico",
+    [
+     [
+      "Entrada",
+      "100 – 240 V, 47 – 63 Hz, 9 – 10 A"
+     ],
+     [
+      "PFC",
+      "Mayor a 0,99 con carga típica"
+     ],
+     [
+      "Salida +12 V",
+      "54 A (648 W)"
+     ],
+     [
+      "Salida +5 V / +3,3 V",
+      "17 A / 19 A (110 W combinados)"
+     ],
+     [
+      "Protecciones",
+      "OVP, OPP, SCP, UVP, OTP y SIP"
+     ],
+     [
+      "Vida útil (MTBF)",
+      "Más de 100.000 horas a 25 °C"
+     ]
+    ]
+   ],
+   [
+    "Ventilador",
+    [
+     [
+      "Tamaño",
+      "120 mm, rodamiento de manguito"
+     ],
+     [
+      "Velocidad",
+      "2400 rpm ± 10 %"
+     ],
+     [
+      "Temperatura de uso",
+      "0 a 40 °C"
+     ]
+    ]
+   ],
+   [
+    "Conectores",
+    [
+     [
+      "ATX de 24 pines",
+      "1"
+     ],
+     [
+      "EPS de 8 pines (4+4)",
+      "2"
+     ],
+     [
+      "Molex de 4 pines",
+      "2"
+     ],
+     [
+      "PCI-E de 6+2 pines",
+      "2"
+     ],
+     [
+      "SATA",
+      "Varios"
      ]
     ]
    ]
@@ -127972,27 +128047,116 @@
   "resumen": "Tarjeta madre MSI Z890 Gaming Plus WiFi para procesadores Intel de socket LGA 1851.",
   "secciones": [
    [
-    "General",
+    "Procesador y memoria",
     [
-     [
-      "Chipset",
-      "Intel Z890"
-     ],
      [
       "Socket",
       "LGA 1851"
      ],
      [
-      "Memoria",
-      "DDR5, 4 ranuras"
+      "Procesadores",
+      "Intel Core Ultra (Serie 2)"
      ],
+     [
+      "Chipset",
+      "Intel Z890"
+     ],
+     [
+      "Memoria",
+      "4 ranuras DDR5 UDIMM, hasta 256 GB"
+     ],
+     [
+      "Velocidad de memoria",
+      "6400 – 4800 MT/s (JEDEC), hasta 9200+ MT/s con overclock"
+     ],
+     [
+      "Perfiles",
+      "Intel XMP 3.0, compatible con CUDIMM"
+     ]
+    ]
+   ],
+   [
+    "Expansión y almacenamiento",
+    [
+     [
+      "Ranuras PCIe x16",
+      "3 (una PCIe 5.0 x16 desde el procesador; dos PCIe 4.0 x4 desde el chipset)"
+     ],
+     [
+      "Ranuras PCIe x1",
+      "1 (PCIe 4.0)"
+     ],
+     [
+      "M.2",
+      "4: una PCIe 5.0 x4 y tres PCIe 4.0 x4"
+     ],
+     [
+      "SATA",
+      "4 × SATA 6 Gb/s"
+     ],
+     [
+      "RAID",
+      "0, 1, 5 y 10 (SATA y M.2 NVMe)"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Red cableada",
+      "Intel Killer E5000 de 5 Gb/s"
+     ],
+     [
+      "Wi-Fi y Bluetooth",
+      "Wi-Fi 6E (2,4/5/6 GHz) y Bluetooth 5.3, módulo preinstalado"
+     ],
+     [
+      "Video",
+      "1 HDMI 2.1 (4K a 60 Hz) y 1 DisplayPort (con procesador con gráficos)"
+     ],
+     [
+      "Audio",
+      "Realtek ALC897, 7.1 canales"
+     ]
+    ]
+   ],
+   [
+    "Puertos USB",
+    [
+     [
+      "Traseros",
+      "4 USB 2.0, 2 USB 5 Gb/s tipo A, 1 USB 10 Gb/s tipo A y 1 USB 10 Gb/s tipo C"
+     ],
+     [
+      "Frontales (por cabezales)",
+      "4 USB 2.0, 4 USB 5 Gb/s y 1 USB-C de 20 Gb/s"
+     ]
+    ]
+   ],
+   [
+    "Internos",
+    [
+     [
+      "Ventiladores",
+      "1 CPU, 1 bomba y 5 de sistema"
+     ],
+     [
+      "Iluminación",
+      "3 conectores ARGB V2 y 1 RGB"
+     ],
+     [
+      "TPM",
+      "Cabezal TPM 2.0"
+     ]
+    ]
+   ],
+   [
+    "Otros datos",
+    [
      [
       "PCI Express",
       "5.0"
-     ],
-     [
-      "Wi-Fi",
-      "Wi-Fi 6E"
      ]
     ]
    ]
@@ -129054,6 +129218,39 @@
      [
       "Iluminación",
       "RGB"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Teclas",
+      "83 (varía según el idioma)"
+     ],
+     [
+      "Switches",
+      "Mecánicos lineales, 50 millones de pulsaciones"
+     ],
+     [
+      "Anti-ghosting",
+      "N-key rollover completo"
+     ],
+     [
+      "Sistemas",
+      "Windows 10/11 y macOS 11 o posterior"
+     ],
+     [
+      "Medidas",
+      "348 × 140 × 45 mm"
+     ],
+     [
+      "Peso",
+      "943 g"
+     ],
+     [
+      "Cable",
+      "1,8 m"
      ]
     ]
    ]
@@ -132401,16 +132598,79 @@
   "resumen": "Disipador de torre doble XPG Maestro 62DA con 6 tubos de calor y 2 ventiladores ARGB de 120 mm.",
   "secciones": [
    [
-    "Lo principal",
+    "General",
     [
      [
       "Tipo",
-      "torre doble"
+      "Disipador por aire de doble torre"
      ],
      [
-      "Tubos de calor",
-      "6, de contacto directo"
+      "Color",
+      "Negro"
      ],
+     [
+      "Sockets compatibles",
+      "Intel LGA 1851, 1700, 1200 y 115x · AMD AM5 y AM4"
+     ],
+     [
+      "Medidas",
+      "120 × 117 × 155 mm"
+     ],
+     [
+      "Peso",
+      "1,2 kg"
+     ]
+    ]
+   ],
+   [
+    "Disipación",
+    [
+     [
+      "Tubos de calor",
+      "6, de cobre"
+     ],
+     [
+      "Aletas",
+      "Aluminio"
+     ]
+    ]
+   ],
+   [
+    "Ventiladores",
+    [
+     [
+      "Tamaño",
+      "120 × 120 × 25 mm"
+     ],
+     [
+      "Rodamiento",
+      "Dinámico de fluido (FDB)"
+     ],
+     [
+      "Velocidad",
+      "800 a 2100 rpm"
+     ],
+     [
+      "Flujo de aire máximo",
+      "75,49 CFM"
+     ],
+     [
+      "Presión estática máxima",
+      "0,68 mm H₂O"
+     ],
+     [
+      "Ruido promedio",
+      "21,44 dB(A)"
+     ],
+     [
+      "Conectores",
+      "PWM de 4 pines y ARGB de 3 pines a 5 V"
+     ]
+    ]
+   ],
+   [
+    "Otros datos",
+    [
      [
       "Ventiladores",
       "2 de 120 mm ARGB"
@@ -132418,10 +132678,6 @@
      [
       "Disipa",
       "hasta 230 W"
-     ],
-     [
-      "Sockets",
-      "Intel LGA 1851, 1700, 1200 y 115x; AMD AM5 y AM4"
      ],
      [
       "Incluye",
