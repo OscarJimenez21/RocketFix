@@ -20176,6 +20176,11 @@
     "Ω",
     "De impedancia"
    ]
+  ],
+  "caja": [
+   "Audífonos G335 con micrófono y cable para juegos",
+   "Divisor para PC para micrófonos y tomas de audífonos (divisor en Y)",
+   "Documentación del usuario"
   ]
  },
  "p31335": {
@@ -20414,6 +20419,14 @@
     "h",
     "De batería"
    ]
+  ],
+  "caja": [
+   "Audífonos inalámbricos con micrófono A50 X",
+   "Estación base HDMI A50 X",
+   "Cable USB-A a USB-C",
+   "Cable combinado USB-C / Alimentación",
+   "Adaptador de CA + cabezales de conexión",
+   "Tarjeta de activación de Dolby Atmos"
   ]
  },
  "p31317": {
@@ -22185,6 +22198,33 @@
     ]
    ],
    [
+    "Batería",
+    [
+     [
+      "Batería",
+      "Recargable, hasta 65 horas"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Alcance inalámbrico",
+      "Hasta 10 m"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "Alto 290 mm · ancho 103 mm · fondo 39 mm"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -22237,6 +22277,14 @@
     "m",
     "De cable"
    ]
+  ],
+  "caja": [
+   "Teclado PRO X 60 para juegos",
+   "Adaptador inalámbrico LIGHTSPEED USB",
+   "Cable de carga y datos USB-A a USB-C",
+   "Tecla Logitech G",
+   "Funda protectora",
+   "Documentación del usuario"
   ]
  },
  "p20256": {
@@ -24577,6 +24625,28 @@
       "95h"
      ]
     ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "80 g"
+     ],
+     [
+      "Medidas",
+      "Alto 40 mm · ancho 63,5 mm · largo 125 mm"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Sin suavizado/aceleración/filtros",
+      "Sí"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -24601,6 +24671,15 @@
     "texto": "Resolución: 100 – 44,000 DPI. Velocidad máx.: >888 IPS. Tasa máxima de informes: 1000 Hz (1 ms). 4-8 botones.",
     "foto": 4
    }
+  ],
+  "caja": [
+   "Mouse inalámbrico para juegos PRO 2 LIGHTSPEED",
+   "Receptor inalámbrico LIGHTSPEED",
+   "Cable de carga/datos USB-A a C",
+   "Adaptador de extensión del receptor",
+   "Botones laterales opcionales (2 izquierdos, 2 derechos)",
+   "Cubiertas de botones (2 izquierdas, 2 derechas)",
+   "Documentación del usuario"
   ]
  },
  "p19226": {
@@ -26397,11 +26476,36 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "480 g"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
       "Parlantes",
       "3 (sistema 2.1)"
+     ],
+     [
+      "Potencia RMS",
+      "25 W"
+     ],
+     [
+      "Entrada de 3,5 mm",
+      "1"
+     ],
+     [
+      "Salida para audífonos",
+      "1"
+     ],
+     [
+      "Controles",
+      "Encendido y volumen en un control con cable"
      ]
     ]
    ]
@@ -26429,6 +26533,11 @@
     "texto": "Dimensiones de bocina satelital (AxLxA): 81 x 89 x 146 mm. Dimensiones de subwoofer (AxLxA): 220 x 150 x 228 mm.",
     "foto": 5
    }
+  ],
+  "caja": [
+   "Two satellite speakers",
+   "Subwoofer",
+   "User documentation"
   ]
  },
  "p30034": {
@@ -26462,6 +26571,19 @@
       "Confiable radio de acción de 20 metros con línea de visión directa\nEmparejamiento Bluetooth y controles de volumen situados en la parte frontal de la bocina derecha"
      ]
     ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "1 kg"
+     ],
+     [
+      "Medidas",
+      "Alto 241 mm · ancho 90 mm · fondo 124 mm"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -26482,6 +26604,11 @@
     "texto": "Parlantes activos.",
     "foto": 4
    }
+  ],
+  "caja": [
+   "Dos altavoces",
+   "Cable de audio de 3,5 mm",
+   "Documentación del usuario"
   ]
  },
  "p30012": {
@@ -28203,6 +28330,28 @@
       "10 m"
      ]
     ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "390 g"
+     ],
+     [
+      "Medidas",
+      "Alto 139,9 mm · ancho 354,3 mm · fondo 23,5 mm"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Pilas",
+      "2 AAA (incluidas)"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -28234,6 +28383,12 @@
     "texto": "Ruido al escribir: Hasta 55 dBA para todas las teclas.",
     "foto": 4
    }
+  ],
+  "caja": [
+   "Teclado",
+   "Receptor Logitech Unifying",
+   "2 baterías AA (preinstaladas)",
+   "Documentación del usuario"
   ]
  },
  "p19246": {
@@ -31184,6 +31339,19 @@
       "Soporte incluido o cualquier pieza de montaje de rosca ¼”-20"
      ]
     ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "230 g"
+     ],
+     [
+      "Medidas",
+      "Alto 196 mm · ancho 115 mm · fondo 115 mm"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -31211,6 +31379,13 @@
     "titulo": "Refrigeración",
     "texto": "Relación señal/ruido: 72 dB."
    }
+  ],
+  "caja": [
+   "Micrófono USB Yeti Orb",
+   "Soporte de sobremesa extraíble",
+   "Cable USB-C a USB-A de 2 m",
+   "Documentación del usuario",
+   "Código de canje para Streamlabs Ultra"
   ]
  },
  "p45456": {
@@ -31688,6 +31863,10 @@
     "titulo": "Diseño y medidas",
     "texto": "Altura: 206,5 mm. Anchura: 176,4 mm. Profundidad: 146,4 mm. Peso sin cable: 0,72 kg."
    }
+  ],
+  "caja": [
+   "Palanca de cambio",
+   "Documentación del usuario"
   ]
  },
  "p45593": {
@@ -32663,6 +32842,19 @@
       "Aprox. 30 m"
      ]
     ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "71 g"
+     ],
+     [
+      "Medidas",
+      "Alto 134 mm · ancho 38 mm · fondo 28 mm"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -32688,6 +32880,13 @@
     "texto": "Distancia de funcionamiento: Aprox. 30 m.",
     "foto": 3
    }
+  ],
+  "caja": [
+   "Logitech® Professional Presenter R800",
+   "Mini receptor inalámbrico",
+   "Dos pilas AAA",
+   "Bolsa protectora",
+   "Guía de inicio rápido"
   ]
  },
  "p24057": {
@@ -55426,6 +55625,10 @@
      [
       "Grosor",
       "2 mm"
+     ],
+     [
+      "Peso",
+      "73 g"
      ]
     ]
    ],
@@ -55454,6 +55657,10 @@
     "texto": "100% POLIÉSTER RECICLADO. Superficie y capa interior. BASE ANTIDESLIZANTE. 72% caucho natural.",
     "foto": 1
    }
+  ],
+  "caja": [
+   "Alfombrilla de mouse",
+   "Documentación del usuario"
   ]
  },
  "p46107": {
@@ -56637,6 +56844,31 @@
       "Botones para subir y bajar el volumen ubicados en el altavoz derecho.\nBotón de silenciar / reactivar ubicado en el altavoz derecho."
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Potencia pico",
+      "2,4 W"
+     ],
+     [
+      "Potencia RMS",
+      "1,2 W"
+     ],
+     [
+      "Controles",
+      "Subir y bajar volumen y silencio en el parlante derecho"
+     ],
+     [
+      "Indicador",
+      "Luz LED ámbar de encendido en el parlante derecho"
+     ],
+     [
+      "Alimentación",
+      "USB"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -56656,6 +56888,10 @@
     "texto": "Alto x Ancho x Fondo: 6.22 pulg. (158 mm) x 2.68 pulg. (68 mm) x 2.52 pulg. (64 mm). Peso: 1,41 oz (0,4 kg). Longitud del cable: 3,93 pies (120 cm). Longitud del cable: 2,62 pies (80 cm).",
     "foto": 3
    }
+  ],
+  "caja": [
+   "2 speakers",
+   "User documentation"
   ]
  },
  "p30013": {
@@ -110193,6 +110429,10 @@
     "titulo": "Diseño y medidas",
     "texto": "Medidas: 34 × 28 cm. Grosor: 1 mm."
    }
+  ],
+  "caja": [
+   "Alfombrilla para ratón",
+   "Documentación del usuario"
   ]
  },
  "p30027": {
@@ -110713,6 +110953,36 @@
       "PC, PS5, PS4 y Xbox"
      ]
     ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "246 g"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Controlador",
+      "Neodimio de 32 mm"
+     ],
+     [
+      "Distorsión",
+      "<1% @1mW 20-10 kHz"
+     ],
+     [
+      "Formato",
+      "Sobre la oreja (over-ear)"
+     ],
+     [
+      "Presión de diadema",
+      "3,5 N"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -110739,6 +111009,11 @@
     "titulo": "Funciones",
     "texto": "Controles: Volumen."
    }
+  ],
+  "caja": [
+   "Audífonos con micrófono A10",
+   "Cable de volumen de A10",
+   "Cable divisor para PC"
   ]
  },
  "p20220": {
@@ -110796,6 +111071,37 @@
       "Diseño con doble impresión (Windows/Mac)\nTeclas Easy-Switch (se pueden conectar 3 dispositivos multisistema operativo)\nPatas ajustables (+4 grados)\nConmutador de encendido/apagado\nIndicadores luminosos de bloqueo de mayúsculas y carga de batería\nCompatible con mouse dotado de tecnología Logitech Flow"
      ]
     ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "750 g"
+     ],
+     [
+      "Medidas",
+      "Alto 30,53 mm · ancho 218,91 mm · largo 375,97 mm"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Alcance inalámbrico",
+      "Hasta 10 m"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Easy-Switch",
+      "Se conecta hasta con 3 dispositivos"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -110835,6 +111141,12 @@
     "texto": "Patas ajustables (+4 grados).",
     "foto": 6
    }
+  ],
+  "caja": [
+   "Teclado ergonómico inalámbrico Wave Keys",
+   "Receptor USB Logi Bolt",
+   "2 baterías AAA",
+   "Guía de inicio rápido"
   ]
  },
  "p20284": {
@@ -121422,6 +121734,10 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Mousepad",
+   "Documentación del usuario"
   ]
  },
  "p46105": {
@@ -121666,6 +121982,14 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Teclado",
+   "Dos baterías AAA (preinstaladas)",
+   "Mouse",
+   "Una batería AA (preinstalada)",
+   "Receptor USB",
+   "Documentación del usuario"
   ]
  },
  "p31168": {
@@ -121802,6 +122126,13 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Teclado G915 X LIGHTSPEED TKL para juegos",
+   "Receptor LIGHTSPEED USB",
+   "Extensor USB",
+   "Cable de carga/datos USB-C",
+   "Documentación del usuario"
   ]
  },
  "p20230": {
@@ -122112,6 +122443,19 @@
       "Fabricado con plásticos reciclados certificados postconsumo."
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Tecnología del sensor",
+      "Seguimiento óptico avanzado de Logitech"
+     ],
+     [
+      "Resolución nominal",
+      "1000 DPI"
+     ]
+    ]
    ]
   ],
   "cifras": [
@@ -122125,6 +122469,12 @@
     "botones",
     "En total"
    ]
+  ],
+  "caja": [
+   "Mouse ergonómico vertical Lift",
+   "Receptor USB Logi Bolt",
+   "1 batería AA",
+   "Guía de inicio rápido"
   ]
  },
  "p19163": {
@@ -129737,6 +130087,12 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "1 teclado con 2 baterías AAA (preinstaladas)",
+   "1 mouse con 1 batería AA (preinstalada)",
+   "Documentación del usuario",
+   "1 guía de inicio rápido impresa en el embalaje"
   ]
  },
  "p31324": {
@@ -131833,6 +132189,15 @@
     ]
    ],
    [
+    "Conectividad",
+    [
+     [
+      "Protocolo USB",
+      "USB 2.0"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -131846,6 +132211,34 @@
      [
       "Cable",
       "1,8 m, removible"
+     ],
+     [
+      "Teclas programables",
+      "Sí"
+     ],
+     [
+      "Conexión",
+      "Cable USB-C (incluye cable USB-C a USB-A)"
+     ],
+     [
+      "Indicadores luminosos (LED)",
+      "Sí"
+     ],
+     [
+      "Tipo de interruptor",
+      "Táctil"
+     ],
+     [
+      "Distancia de actuación del interruptor",
+      "2,2 mm"
+     ],
+     [
+      "Fuerza de actuación del interruptor",
+      "55 g"
+     ],
+     [
+      "Recorrido total del interruptor",
+      "3,3 mm"
      ]
     ]
    ]
@@ -131866,6 +132259,11 @@
     "m",
     "De cable"
    ]
+  ],
+  "caja": [
+   "Teclado mecánico de gaming G316 X",
+   "Cable USB-A a USB-C",
+   "Documentación para el usuario"
   ]
  },
  "p20261": {
@@ -132327,6 +132725,32 @@
     ]
    ],
    [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "356 g"
+     ],
+     [
+      "Medidas",
+      "Alto 176 mm · ancho 189 mm · fondo 95 mm"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Versión de Bluetooth",
+      "5.3"
+     ],
+     [
+      "Alcance inalámbrico",
+      "Hasta 30 m"
+     ]
+    ]
+   ],
+   [
     "Más detalles",
     [
      [
@@ -132344,6 +132768,14 @@
      [
       "Accesorios incluidos",
       "Adaptador en Y, cable auxiliar, funda y tarjeta de sonido USB"
+     ],
+     [
+      "Sensibilidad",
+      "87,8 dB @ 1 mW / 1 cm"
+     ],
+     [
+      "Entrada de 3,5 mm",
+      "Sí"
      ]
     ]
    ]
@@ -132403,7 +132835,70 @@
       "negro"
      ]
     ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Protocolo USB",
+      "USB 2.0"
+     ],
+     [
+      "Velocidad USB",
+      "8 kHz"
+     ],
+     [
+      "Puertos USB (integrados)",
+      "1"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "Alto 38 mm · ancho 363 mm · fondo 143 mm"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Iluminación",
+      "RGB LIGHTSYNC por tecla"
+     ],
+     [
+      "Teclas programables",
+      "100 % programables, con KEYCONTROL"
+     ],
+     [
+      "Indicadores luminosos (LED)",
+      "2"
+     ],
+     [
+      "Distancia de actuación",
+      "Ajustable en pasos de 0,05 mm"
+     ],
+     [
+      "Fuerza de actuación",
+      "30 g ± 10 g"
+     ],
+     [
+      "Recorrido total",
+      "4 mm ± 0,2 mm"
+     ]
+    ]
    ]
+  ],
+  "caja": [
+   "Teclado para gaming sin sección numérica PRO X2 RAPID",
+   "Reposamanos de silicona",
+   "Cable de carga/datos USB-A a USB-C",
+   "Teclas de repuesto Esc, Pausa/Interrupción, Re Pág, Av Pág",
+   "Extractor de interruptores y teclas",
+   "Documentación para el usuario"
   ]
  },
  "p46112": {
@@ -132429,7 +132924,29 @@
       "cosidos por debajo"
      ]
     ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "307 g"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Materiales",
+      "Superficie de tejido de punto, espuma SlimFlex y bordes cosidos"
+     ]
+    ]
    ]
+  ],
+  "caja": [
+   "Alfombrilla de mouse",
+   "Documentación para el usuario"
   ]
  },
  "p45662": {
