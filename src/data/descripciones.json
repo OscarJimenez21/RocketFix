@@ -16941,23 +16941,140 @@
   ]
  },
  "p15314": {
-  "resumen": "Como jugador invisible, a menudo se subestima al monitor. La verdad es que los monitores se forman como un efecto sinérgico y logran el mejor rendimiento de los componentes de la PC. Los monitores de juegos GIGABYTE ofrecen las mejores especificaciones y calidad, los usuarios realmente pueden disfrutar de un rendimiento superior sin necesidad de extravagancias.",
+  "resumen": "Monitor gamer Gigabyte GS32QC de 31,5\" curvo 1500R con panel VA QHD (2560 × 1440) a 165 Hz, hasta 170 Hz con overclock, 1 ms (MPRT) y contraste de 3500:1.",
   "secciones": [
    [
-    "Conectividad",
+    "Pantalla",
     [
      [
-      "Conectividad",
-      "2 x HDMI 2.0\n1 x Displayport 1.4\n1 x conector para auriculares"
+      "Tamaño",
+      "31,5\" VA curvo 1500R"
+     ],
+     [
+      "Resolución",
+      "2560 × 1440 (QHD)"
+     ],
+     [
+      "Frecuencia",
+      "165 Hz (170 Hz con overclock)"
+     ],
+     [
+      "Tiempo de respuesta",
+      "1 ms (MPRT)"
+     ],
+     [
+      "Brillo",
+      "300 cd/m²"
+     ],
+     [
+      "Contraste",
+      "3500:1"
+     ],
+     [
+      "Color",
+      "109% sRGB, 16,7 millones de colores"
+     ],
+     [
+      "HDR",
+      "HDR Ready"
+     ],
+     [
+      "Ángulo de visión",
+      "178° / 178°"
+     ],
+     [
+      "Superficie",
+      "Antirreflejo"
+     ],
+     [
+      "Sin parpadeo",
+      "Sí"
      ]
     ]
    ],
    [
-    "Características únicas",
+    "Conexiones",
     [
      [
-      "Características únicas",
-      "OSD Sidekick *\nEstabilizador de puntería\nEcualizador negro\nPunto de mira\nTemporizador"
+      "Video",
+      "2 HDMI 2.0 y 1 DisplayPort 1.4"
+     ],
+     [
+      "Audio",
+      "Salida de audífonos"
+     ]
+    ]
+   ],
+   [
+    "Funciones",
+    [
+     [
+      "Para juegos",
+      "OSD Sidekick, Aim Stabilizer, Black Equalizer, mira y temporizador en pantalla"
+     ]
+    ]
+   ],
+   [
+    "Base y montaje",
+    [
+     [
+      "Inclinación",
+      "-5° a +20°"
+     ],
+     [
+      "VESA",
+      "100 × 100 mm"
+     ],
+     [
+      "Candado Kensington",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Energía",
+    [
+     [
+      "Consumo",
+      "26 W"
+     ],
+     [
+      "En reposo",
+      "0,5 W"
+     ],
+     [
+      "Alimentación",
+      "Fuente interna, 100–240 V"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Con base",
+      "70,9 × 49,7 × 23,8 cm"
+     ],
+     [
+      "Sin base",
+      "70,9 × 41,9 × 9,4 cm"
+     ],
+     [
+      "Peso con base",
+      "5,86 kg"
+     ],
+     [
+      "Peso sin base",
+      "4,62 kg"
+     ]
+    ]
+   ],
+   [
+    "En la caja",
+    [
+     [
+      "Incluye",
+      "Cable de poder, cable DisplayPort, guía rápida y tarjeta de garantía"
      ]
     ]
    ]
@@ -16970,19 +17087,47 @@
   ],
   "destacados": [
    {
-    "titulo": "Conectividad",
-    "texto": "2 x HDMI 2.0. 1 x conector para auriculares.",
+    "titulo": "Curvo y envolvente",
+    "texto": "Panel VA de 31,5\" con curva 1500R y resolución QHD.",
     "foto": 1
    },
    {
-    "titulo": "Funciones",
-    "texto": "OSD Sidekick *. Estabilizador de puntería. Ecualizador negro. Punto de mira.",
+    "titulo": "Fluidez",
+    "texto": "165 Hz, hasta 170 Hz con overclock, y 1 ms de respuesta.",
+    "foto": 2
+   },
+   {
+    "titulo": "Para juegos",
+    "texto": "OSD Sidekick, Aim Stabilizer, Black Equalizer, mira y temporizador en pantalla.",
     "foto": 3
    },
    {
-    "titulo": "Pantalla",
-    "texto": "1 x Displayport 1.4."
+    "titulo": "Conexiones",
+    "texto": "Dos HDMI 2.0, un DisplayPort 1.4 y salida de audífonos.",
+    "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "31,5",
+    "\"",
+    "Curvo 1500R"
+   ],
+   [
+    "170",
+    "Hz",
+    "Con overclock (165 Hz nativos)"
+   ],
+   [
+    "1",
+    "ms",
+    "De respuesta (MPRT)"
+   ],
+   [
+    "3500",
+    ":1",
+    "De contraste"
+   ]
   ]
  },
  "p15445": {
@@ -123793,52 +123938,205 @@
   ]
  },
  "p15462": {
-  "resumen": "Monitor Gigabyte G27U de 27\" SS IPS 4K UHD a 160 Hz y 1 ms.",
+  "resumen": "Monitor gamer Gigabyte G27U de 27\" con panel SS IPS 4K (3840 × 2160) a 160 Hz, o 320 Hz en Full HD, 1 ms y HDR400. Trae HDMI 2.1, DisplayPort 1.4 y base ajustable en altura.",
   "secciones": [
    [
     "Pantalla",
     [
      [
       "Tamaño",
-      "27\""
-     ],
-     [
-      "Panel",
-      "SS IPS"
+      "27\" SS IPS"
      ],
      [
       "Resolución",
-      "4K UHD"
+      "3840 × 2160 (4K UHD)"
      ],
      [
       "Frecuencia",
-      "160 Hz"
+      "160 Hz en 4K / 320 Hz en Full HD"
      ],
      [
       "Tiempo de respuesta",
-      "1 ms"
+      "1 ms (GTG)"
+     ],
+     [
+      "Brillo",
+      "350 cd/m²"
+     ],
+     [
+      "Contraste",
+      "1000:1"
+     ],
+     [
+      "Color",
+      "95% DCI-P3 / 122% sRGB, 1.070 millones de colores"
+     ],
+     [
+      "HDR",
+      "VESA DisplayHDR 400"
+     ],
+     [
+      "Ángulo de visión",
+      "178° / 178°"
+     ],
+     [
+      "Superficie",
+      "Antirreflejo"
+     ],
+     [
+      "Sin parpadeo",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Conexiones",
+    [
+     [
+      "Video",
+      "2 HDMI 2.1 y 1 DisplayPort 1.4 (DSC)"
+     ],
+     [
+      "Otros",
+      "1 USB 2.0 (solo para actualizar firmware) y salida de audífonos"
+     ],
+     [
+      "Consolas",
+      "HDMI 2.1 compatible con PS5 y Xbox Series X a 4K 120 Hz"
+     ]
+    ]
+   ],
+   [
+    "Base y montaje",
+    [
+     [
+      "Inclinación",
+      "-5° a +21°"
+     ],
+     [
+      "Giro",
+      "±15°"
+     ],
+     [
+      "Pivote",
+      "0° a 90°"
+     ],
+     [
+      "Ajuste de altura",
+      "130 mm"
+     ],
+     [
+      "VESA",
+      "100 × 100 mm"
+     ],
+     [
+      "Candado Kensington",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Energía",
+    [
+     [
+      "Consumo",
+      "23,08 W"
+     ],
+     [
+      "Alimentación",
+      "Fuente interna, 100–240 V"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Con base",
+      "61,2 × 51,5 × 19,2 cm"
+     ],
+     [
+      "Sin base",
+      "61,2 × 37,1 × 5,9 cm"
+     ],
+     [
+      "Peso con base",
+      "6,96 kg"
+     ],
+     [
+      "Peso sin base",
+      "5,35 kg"
+     ]
+    ]
+   ],
+   [
+    "En la caja",
+    [
+     [
+      "Incluye",
+      "Cable de poder, cable DisplayPort, guía rápida y tarjeta de garantía"
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "27",
+    "\"",
+    "Panel SS IPS 4K"
+   ],
+   [
+    "160",
+    "Hz",
+    "En 4K (320 Hz en Full HD)"
+   ],
+   [
+    "1",
+    "ms",
+    "De respuesta (GTG)"
+   ],
+   [
+    "95",
+    "%",
+    "DCI-P3"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Doble modo",
+    "texto": "4K a 160 Hz para ver cada detalle, o Full HD a 320 Hz para los juegos más rápidos.",
+    "foto": 1
+   },
+   {
+    "titulo": "Para consolas",
+    "texto": "Dos HDMI 2.1: PS5 y Xbox Series X a 4K y 120 Hz.",
+    "foto": 2
+   },
+   {
+    "titulo": "Color y HDR",
+    "texto": "95% DCI-P3 y certificación VESA DisplayHDR 400.",
+    "foto": 3
+   },
+   {
+    "titulo": "Base ajustable",
+    "texto": "Sube 130 mm, se inclina, gira y pivota a vertical.",
+    "foto": 4
+   }
   ]
  },
  "p15463": {
-  "resumen": "Monitor Gigabyte MO32U24 de 32\" QD-OLED 4K UHD a 240 Hz y 0,03 ms.",
+  "resumen": "Monitor gamer Gigabyte MO32U24 de 31,5\" con panel QD-OLED 4K a 240 Hz y 0,03 ms, DisplayHDR True Black 500 y 99% DCI-P3. Trae HDMI 2.1, DisplayPort, USB-C con carga de 18 W y parlantes de 5 W.",
   "secciones": [
    [
     "Pantalla",
     [
      [
       "Tamaño",
-      "32\""
-     ],
-     [
-      "Panel",
-      "QD-OLED"
+      "31,5\" QD-OLED"
      ],
      [
       "Resolución",
-      "4K UHD"
+      "3840 × 2160 (4K UHD)"
      ],
      [
       "Frecuencia",
@@ -123846,14 +124144,180 @@
      ],
      [
       "Tiempo de respuesta",
-      "0,03 ms"
+      "0,03 ms (GTG)"
      ],
      [
-      "Relación de aspecto",
-      "16:9"
+      "Brillo",
+      "300 cd/m² (SDR) y 1.000 cd/m² (HDR, 3% APL)"
+     ],
+     [
+      "Contraste",
+      "1.500.000:1"
+     ],
+     [
+      "Color",
+      "99% DCI-P3, 10 bits (1.070 millones de colores)"
+     ],
+     [
+      "HDR",
+      "VESA DisplayHDR True Black 500"
+     ],
+     [
+      "Claridad de movimiento",
+      "VESA ClearMR 13000"
+     ],
+     [
+      "Ángulo de visión",
+      "178° / 178°"
+     ],
+     [
+      "Superficie",
+      "Antirreflejo"
+     ],
+     [
+      "Sin parpadeo",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Conexiones",
+    [
+     [
+      "Video",
+      "2 HDMI 2.1 de ancho completo y 1 DisplayPort 1.4"
+     ],
+     [
+      "USB-C",
+      "Modo alterno de video y carga hasta 18 W"
+     ],
+     [
+      "USB",
+      "2 puertos USB 3.2 de bajada y 1 de subida"
+     ],
+     [
+      "Audio",
+      "Salida de audífonos y 2 parlantes de 5 W"
+     ]
+    ]
+   ],
+   [
+    "Base y montaje",
+    [
+     [
+      "Inclinación",
+      "-5° a +21°"
+     ],
+     [
+      "Giro",
+      "±15°"
+     ],
+     [
+      "Pivote",
+      "0° a 90°"
+     ],
+     [
+      "Ajuste de altura",
+      "130 mm"
+     ],
+     [
+      "VESA",
+      "100 × 100 mm"
+     ],
+     [
+      "Candado Kensington",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Energía",
+    [
+     [
+      "Consumo",
+      "50 W"
+     ],
+     [
+      "En reposo",
+      "Menos de 0,5 W"
+     ],
+     [
+      "Alimentación",
+      "Fuente interna, 100–240 V"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Con base",
+      "71,9 × 61 × 24 cm"
+     ],
+     [
+      "Sin base",
+      "71,8 × 41,8 × 6,5 cm"
+     ],
+     [
+      "Peso con base",
+      "7,95 kg"
+     ],
+     [
+      "Peso sin base",
+      "6 kg"
+     ]
+    ]
+   ],
+   [
+    "En la caja",
+    [
+     [
+      "Incluye",
+      "Cable de poder, cable HDMI 2.1, cable DisplayPort, cable USB, guía rápida, tarjeta de garantía e informe de calibración de color"
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "31,5",
+    "\"",
+    "Panel QD-OLED 4K"
+   ],
+   [
+    "240",
+    "Hz",
+    "De frecuencia"
+   ],
+   [
+    "0,03",
+    "ms",
+    "De respuesta (GTG)"
+   ],
+   [
+    "99",
+    "%",
+    "DCI-P3"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "QD-OLED",
+    "texto": "Negros perfectos, contraste de 1.500.000:1 y DisplayHDR True Black 500.",
+    "foto": 1
+   },
+   {
+    "titulo": "Velocidad",
+    "texto": "4K a 240 Hz con 0,03 ms de respuesta y certificación ClearMR 13000."
+   },
+   {
+    "titulo": "Un solo cable",
+    "texto": "USB-C con video y carga de 18 W, más dos HDMI 2.1 de ancho completo."
+   },
+   {
+    "titulo": "Base ajustable",
+    "texto": "Sube 130 mm, se inclina, gira y pivota; trae parlantes de 5 W."
+   }
   ]
  },
  "p15443": {
@@ -123937,20 +124401,123 @@
   ]
  },
  "p3725": {
-  "resumen": "Tarjeta de video Gigabyte GeForce RTX 5070 WindForce OC SFF de 12 GB GDDR7, de tamaño compacto.",
+  "resumen": "Tarjeta de video Gigabyte GeForce RTX 5070 WindForce OC SFF de 12 GB GDDR7, con 6144 núcleos CUDA y reloj de 2542 MHz. Formato compacto SFF de 28,2 cm, salidas DisplayPort 2.1b y HDMI 2.1b.",
   "secciones": [
    [
-    "General",
+    "Procesador gráfico",
     [
      [
       "GPU",
       "NVIDIA GeForce RTX 5070"
      ],
      [
-      "Memoria",
-      "12 GB GDDR7"
+      "Reloj",
+      "2542 MHz (referencia: 2512 MHz)"
+     ],
+     [
+      "Núcleos CUDA",
+      "6144"
      ]
     ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Capacidad",
+      "12 GB GDDR7"
+     ],
+     [
+      "Velocidad",
+      "28 Gbps"
+     ],
+     [
+      "Bus",
+      "192 bits"
+     ]
+    ]
+   ],
+   [
+    "Conexiones",
+    [
+     [
+      "Interfaz",
+      "PCI Express 5.0"
+     ],
+     [
+      "Salidas de video",
+      "3 DisplayPort 2.1b y 1 HDMI 2.1b"
+     ],
+     [
+      "Pantallas a la vez",
+      "4"
+     ],
+     [
+      "Resolución máxima",
+      "7680 × 4320 (8K)"
+     ],
+     [
+      "DirectX / OpenGL",
+      "DirectX 12 / OpenGL 4.6"
+     ]
+    ]
+   ],
+   [
+    "Energía",
+    [
+     [
+      "Fuente recomendada",
+      "750 W"
+     ],
+     [
+      "Conector",
+      "1 de 16 pines"
+     ]
+    ]
+   ],
+   [
+    "Medidas",
+    [
+     [
+      "Tamaño",
+      "28,2 × 11 × 5 cm"
+     ],
+     [
+      "Formato",
+      "SFF (para cajas compactas)"
+     ]
+    ]
+   ],
+   [
+    "En la caja",
+    [
+     [
+      "Incluye",
+      "Guía rápida y adaptador de 12V-2x6 a 2 conectores PCIe de 8 pines"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "12",
+    "GB",
+    "GDDR7 de 192 bits"
+   ],
+   [
+    "6144",
+    "núcleos",
+    "CUDA"
+   ],
+   [
+    "2542",
+    "MHz",
+    "De reloj (OC)"
+   ],
+   [
+    "750",
+    "W",
+    "Fuente recomendada"
    ]
   ]
  },
@@ -127082,40 +127649,119 @@
   ]
  },
  "p3769": {
-  "resumen": "Tarjeta de video Gigabyte GeForce RTX 5060 Ti Eagle Max OC con 16 GB GDDR7 y ventiladores WINDFORCE.",
+  "resumen": "Tarjeta de video Gigabyte GeForce RTX 5060 Ti Eagle Max OC de 16 GB GDDR7, con 4608 núcleos CUDA y reloj de 2617 MHz. Salidas DisplayPort 2.1b y HDMI 2.1b, un conector de 8 pines.",
   "secciones": [
    [
-    "Lo principal",
+    "Procesador gráfico",
     [
      [
       "GPU",
       "NVIDIA GeForce RTX 5060 Ti"
      ],
      [
-      "Memoria",
-      "16 GB GDDR7, 128 bits"
+      "Reloj",
+      "2617 MHz (referencia: 2572 MHz)"
      ],
      [
       "Núcleos CUDA",
       "4608"
+     ]
+    ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Capacidad",
+      "16 GB GDDR7"
      ],
      [
-      "Reloj",
-      "2617 MHz"
+      "Velocidad",
+      "28 Gbps"
      ],
      [
-      "Salidas",
+      "Bus",
+      "128 bits"
+     ]
+    ]
+   ],
+   [
+    "Conexiones",
+    [
+     [
+      "Interfaz",
+      "PCI Express 5.0"
+     ],
+     [
+      "Salidas de video",
       "3 DisplayPort 2.1b y 1 HDMI 2.1b"
      ],
      [
-      "Alimentación",
-      "1 conector de 8 pines, fuente recomendada de 650 W"
+      "Pantallas a la vez",
+      "4"
      ],
      [
-      "Largo",
-      "281 mm"
+      "Resolución máxima",
+      "7680 × 4320 (8K)"
+     ],
+     [
+      "DirectX / OpenGL",
+      "DirectX 12 / OpenGL 4.6"
      ]
     ]
+   ],
+   [
+    "Energía",
+    [
+     [
+      "Fuente recomendada",
+      "650 W"
+     ],
+     [
+      "Conector",
+      "1 de 8 pines"
+     ]
+    ]
+   ],
+   [
+    "Medidas",
+    [
+     [
+      "Tamaño",
+      "28,1 × 11,5 × 4 cm"
+     ]
+    ]
+   ],
+   [
+    "En la caja",
+    [
+     [
+      "Incluye",
+      "Guía rápida"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "GDDR7 de 128 bits"
+   ],
+   [
+    "4608",
+    "núcleos",
+    "CUDA"
+   ],
+   [
+    "2617",
+    "MHz",
+    "De reloj (OC)"
+   ],
+   [
+    "650",
+    "W",
+    "Fuente recomendada"
    ]
   ]
  },
@@ -127759,14 +128405,14 @@
   ]
  },
  "p15468": {
-  "resumen": "Monitor gamer Gigabyte de 27\" QHD con panel IPS a 275 Hz y base que gira a vertical.",
+  "resumen": "Monitor gamer Gigabyte G27Q26 de 27\" con panel SuperSpeed IPS QHD (2560 × 1440) a 260 Hz, hasta 275 Hz con overclock, 1 ms y 95% DCI-P3. Compatible con G-Sync y FreeSync Premium, con base ajustable.",
   "secciones": [
    [
-    "Lo principal",
+    "Pantalla",
     [
      [
-      "Pantalla",
-      "27\" IPS"
+      "Tamaño",
+      "27\" SuperSpeed IPS, 16:9"
      ],
      [
       "Resolución",
@@ -127774,26 +128420,175 @@
      ],
      [
       "Frecuencia",
-      "hasta 275 Hz"
+      "260 Hz (275 Hz con overclock)"
      ],
      [
       "Tiempo de respuesta",
-      "1 ms"
+      "1 ms (GTG)"
+     ],
+     [
+      "Brillo",
+      "400 cd/m²"
+     ],
+     [
+      "Contraste",
+      "1300:1"
      ],
      [
       "Color",
-      "95 % DCI-P3"
+      "95% DCI-P3 / 125% sRGB, Delta E menor a 2"
      ],
      [
-      "Puertos",
-      "2 HDMI 2.1 y DisplayPort 1.4"
+      "HDR",
+      "HDR10"
      ],
      [
-      "Base",
-      "altura 130 mm y giro vertical"
+      "Ángulo de visión",
+      "178° / 178°"
+     ],
+     [
+      "Superficie",
+      "Antirreflejo"
+     ],
+     [
+      "Certificaciones",
+      "G-Sync Compatible, FreeSync Premium, TÜV sin parpadeo y TÜV luz azul baja"
+     ]
+    ]
+   ],
+   [
+    "Conexiones",
+    [
+     [
+      "Video",
+      "2 HDMI 2.1 (TMDS) y 1 DisplayPort 1.4"
+     ],
+     [
+      "Otros",
+      "1 USB 2.0 (solo para actualizar firmware) y salida de audífonos"
+     ]
+    ]
+   ],
+   [
+    "Base y montaje",
+    [
+     [
+      "Inclinación",
+      "-5° a +20°"
+     ],
+     [
+      "Giro",
+      "±160°"
+     ],
+     [
+      "Pivote",
+      "±90°"
+     ],
+     [
+      "Ajuste de altura",
+      "130 mm"
+     ],
+     [
+      "VESA",
+      "100 × 100 mm"
+     ],
+     [
+      "Candado Kensington",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Energía",
+    [
+     [
+      "Consumo",
+      "27 W"
+     ],
+     [
+      "En reposo",
+      "Menos de 0,5 W"
+     ],
+     [
+      "Alimentación",
+      "Fuente interna, 100–240 V"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Con base",
+      "61,4 × 49,7 × 19,6 cm"
+     ],
+     [
+      "Sin base",
+      "61,4 × 36,6 × 6 cm"
+     ],
+     [
+      "Peso con base",
+      "5,8 kg"
+     ],
+     [
+      "Peso sin base",
+      "4,3 kg"
+     ]
+    ]
+   ],
+   [
+    "En la caja",
+    [
+     [
+      "Incluye",
+      "Cable de poder, cable DisplayPort, guía rápida y tarjeta de garantía"
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "27",
+    "\"",
+    "Panel SuperSpeed IPS QHD"
+   ],
+   [
+    "275",
+    "Hz",
+    "Con overclock (260 Hz nativos)"
+   ],
+   [
+    "1",
+    "ms",
+    "De respuesta (GTG)"
+   ],
+   [
+    "95",
+    "%",
+    "DCI-P3"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "QHD rápido",
+    "texto": "2560 × 1440 a 260 Hz, hasta 275 Hz con overclock, y 1 ms de respuesta.",
+    "foto": 1
+   },
+   {
+    "titulo": "Sin cortes",
+    "texto": "Compatible con G-Sync y FreeSync Premium.",
+    "foto": 2
+   },
+   {
+    "titulo": "Color preciso",
+    "texto": "95% DCI-P3 con Delta E menor a 2 y certificaciones TÜV de cuidado visual.",
+    "foto": 3
+   },
+   {
+    "titulo": "Base ajustable",
+    "texto": "Sube 130 mm, gira ±160° y pivota ±90°.",
+    "foto": 4
+   }
   ]
  },
  "p34335": {
