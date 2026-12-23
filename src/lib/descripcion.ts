@@ -6,6 +6,21 @@ import type { Descripcion, Producto } from "../types";
 import { incluyeSegunEstado } from "./estados";
 import { lista, norm, recurso } from "./formato";
 
+/** 22/12/2026: «Tipo» de la ficha en singular y claro. Los nombres de categoría sirven para el menú («Android»,
+    «Bluetooth», «Con cable»…), pero en la ficha decían «Tipo: Android» o «Tipo: Teclados» */
+const TIPO: Record<string, string> = {
+  portatiles: "Portátil", "portatiles-gamer": "Portátil gamer", escritorio: "PC de escritorio", "escritorio-gamer": "PC gamer",
+  procesadores: "Procesador", madre: "Tarjeta madre", ram: "Memoria RAM", video: "Tarjeta de video", almacenamiento: "Almacenamiento interno",
+  fuentes: "Fuente de poder", cajas: "Caja para PC", refrigeracion: "Refrigeración", monitores: "Monitor", teclados: "Teclado", mouse: "Mouse",
+  diademas: "Diadema gamer", combos: "Combo de teclado y mouse", pads: "Pad de mouse", sillas: "Mobiliario gamer", "camaras-web": "Cámara web",
+  streaming: "Streaming", soportes: "Soporte", memorias: "Almacenamiento externo", "portatil-acc": "Accesorio para portátil", energia: "Protección eléctrica",
+  redes: "Redes", cables: "Cable o adaptador", impresoras: "Impresora", varios: "Accesorio", consolas: "Consola", controles: "Control",
+  vr: "Realidad virtual", simuladores: "Simulador de conducción", televisores: "Televisor", hogar: "Hogar", ipad: "Tablet", tablets: "Tablet",
+  relojes: "Reloj inteligente", manillas: "Manilla inteligente", audio: "Audífonos inalámbricos", "audio-diadema": "Audífonos de diadema",
+  "audio-cable": "Audífonos con cable", parlantes: "Parlante Bluetooth", "parlantes-pc": "Parlantes para computador", cargadores: "Cargador",
+  "cables-carga": "Cable de carga", powerbank: "Power bank", lapices: "Accesorio para tablet", movilidad: "Patineta eléctrica"
+};
+
 /** Solo lo que tiene la forma de una descripción: resumen de texto y ficha de pares [característica, valor] */
 export function leerDescripcion(dato: unknown): Descripcion {
   if (!dato || typeof dato !== "object") return {};
@@ -109,7 +124,7 @@ export function armarDescripcion(p: Producto, d: Descripcion = {}): DescripcionA
 
   const filas: [string, string | undefined][] = [
     ["Marca", p.marca],
-    ["Tipo", p.tienda === "cel" ? "Celular" : p.categoria ? nombreCat[p.categoria] : undefined],
+    ["Tipo", p.tienda === "cel" ? "Celular" : p.categoria ? TIPO[p.categoria] ?? nombreCat[p.categoria] : undefined],
     ["Estado", cond]
   ];
   const primera = p.opciones[0];
