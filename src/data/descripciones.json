@@ -3058,23 +3058,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "Conector de audio en panel frontal. Salidas para auriculares: 3.",
+    "titulo": "Plataforma",
+    "texto": "Socket AM4 con chipset AMD A520, para AMD Ryzen 3, AMD Ryzen 5 y AMD Ryzen 7.",
     "foto": 1
    },
    {
-    "titulo": "Zócalo AM4",
-    "texto": "Socket de procesador: Zócalo AM4. Procesador compatible: AMD Ryzen™ 3, AMD Ryzen™ 5, AMD Ryzen™ 7. Sockets de procesador soportados: Zócalo AM4. Velocidades de reloj de memoria soportadas: 2133,2400,2666,2800,2933,3000,3200,3333,3400,3466,3600,3733,3866,4000,4133,4200,4266,4333,4400,4466,4600,4866 MHz.",
+    "titulo": "Memoria",
+    "texto": "2 ranuras DDR4 en doble canal, hasta 64 GB.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria compatibles: DDR4-SDRAM. Número de ranuras de memoria: 2. Tipo de ranuras de memoria: DIMM. Canales de memoria: Doble canal.",
+    "titulo": "Conectividad",
+    "texto": "Red Gigabit Ethernet.",
     "foto": 3
    },
    {
-    "titulo": "Energía y protección",
-    "texto": "Niveles RAID: 0, 1, 10. Conector de potencia ATX (24 pines)."
+    "titulo": "Almacenamiento",
+    "texto": "Soporta M.2 y SATA III, con 4 conectores SATA III.",
+    "foto": 4
    }
   ]
  },
@@ -3405,23 +3406,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "Conector de audio en panel frontal. Cantidad de DisplayPorts: 1. Versión de DisplayPort: 1.4. Salidas para auriculares: 1.",
+    "titulo": "Plataforma",
+    "texto": "Socket AM5 con chipset AMD B650, para AMD Ryzen 7000.",
     "foto": 1
    },
    {
-    "titulo": "Zócalo AM5",
-    "texto": "Socket de procesador: Zócalo AM5. Procesador compatible: AMD Ryzen 7000 Series. Sockets de procesador soportados: Zócalo AM5. Velocidades de reloj de memoria soportadas: 4800,5000,5200,5400,5600,5800,6000,6200,6400 MHz.",
+    "titulo": "Memoria",
+    "texto": "4 ranuras DDR5 en doble canal, hasta 128 GB.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria compatibles: DDR5-SDRAM. Número de ranuras de memoria: 4. Tipo de ranuras de memoria: DIMM. Canales de memoria: Doble canal.",
+    "titulo": "Conectividad",
+    "texto": "Red 2.5 Gigabit Ethernet y Wi-Fi 6E (802.11ax).",
     "foto": 3
    },
    {
-    "titulo": "Energía y protección",
-    "texto": "Niveles RAID: 0, 1, 10. Conector de potencia ATX (24 pines)."
+    "titulo": "Almacenamiento",
+    "texto": "Soporta M.2 y SATA III, con 4 conectores SATA III.",
+    "foto": 4
    }
   ]
  },
@@ -3934,24 +3936,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "Conector de audio en panel frontal. Conector de panel delantero. Cantidad de DisplayPorts: 2.",
+    "titulo": "Plataforma",
+    "texto": "Socket AM5 con chipset AMD B840, para AMD Ryzen 7000, AMD Ryzen 8000 y AMD Ryzen 9000.",
+    "foto": 1
+   },
+   {
+    "titulo": "Memoria",
+    "texto": "4 ranuras DDR5 en doble canal, hasta 256 GB.",
     "foto": 2
    },
    {
-    "titulo": "Zócalo AM5",
-    "texto": "Socket de procesador: Zócalo AM5. Procesador compatible: AMD Ryzen 7000 Series, AMD Ryzen 8000 Series, AMD Ryzen 9000 Series. Sockets de procesador soportados: Zócalo AM5. Soporte para proceso paralelo: No compatible.",
+    "titulo": "Conectividad",
+    "texto": "Red 2.5 Gigabit Ethernet.",
     "foto": 3
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria compatibles: DDR5-SDRAM. Número de ranuras de memoria: 4. Tipo de ranuras de memoria: DIMM. Canales de memoria: Doble canal.",
-    "foto": 5
-   },
-   {
-    "titulo": "Energía y protección",
-    "texto": "Niveles RAID: 0, 1, 5, 10. Conector de potencia ATX (24 pines).",
-    "foto": 6
+    "titulo": "Almacenamiento",
+    "texto": "Soporta M.2 y SATA III, con 4 conectores SATA III.",
+    "foto": 4
    }
   ]
  },
@@ -4246,23 +4248,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "Conector de audio en panel frontal. Conector de panel delantero. Cantidad de DisplayPorts: 1. Entrada de línea.",
+    "titulo": "Plataforma",
+    "texto": "Socket AM5 con chipset AMD B850, para AMD Ryzen 7000, AMD Ryzen 8000 y AMD Ryzen 9000.",
+    "foto": 1
+   },
+   {
+    "titulo": "Memoria",
+    "texto": "2 ranuras DDR5 en doble canal, hasta 128 GB.",
     "foto": 2
    },
    {
-    "titulo": "Zócalo AM5",
-    "texto": "Socket de procesador: Zócalo AM5. Procesador compatible: AMD Ryzen 7000 Series, AMD Ryzen 8000 Series, AMD Ryzen 9000 Series. Sockets de procesador soportados: Zócalo AM5. Soporte para proceso paralelo: No compatible.",
+    "titulo": "Conectividad",
+    "texto": "Red 2.5 Gigabit Ethernet.",
     "foto": 3
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria compatibles: DDR5-SDRAM. Número de ranuras de memoria: 2. Tipo de ranuras de memoria: DIMM. Canales de memoria: Doble canal.",
+    "titulo": "Almacenamiento",
+    "texto": "Soporta M.2 y SATA III, con 4 conectores SATA III.",
     "foto": 4
-   },
-   {
-    "titulo": "Energía y protección",
-    "texto": "Niveles RAID: 0, 1, 5, 10. Conector de potencia ATX (24 pines)."
    }
   ]
  },
@@ -5170,24 +5173,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "Conector de audio en panel frontal. Conector de panel delantero. Cantidad de DisplayPorts: 1. Versión de DisplayPort: 1.4.",
+    "titulo": "Plataforma",
+    "texto": "Socket AM5 con chipset AMD B650, para AMD Ryzen 7000 y AMD Ryzen 8000.",
     "foto": 1
    },
    {
-    "titulo": "Zócalo AM5",
-    "texto": "Socket de procesador: Zócalo AM5. Procesador compatible: AMD Ryzen 7000 Series, AMD Ryzen 8000 Series. Sockets de procesador soportados: Zócalo AM5. Memoria interna máxima que admite el procesador: 128 GB.",
+    "titulo": "Memoria",
+    "texto": "2 ranuras DDR5 en doble canal, hasta 128 GB.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria compatibles: DDR5-SDRAM. Número de ranuras de memoria: 2. Canales de memoria: Doble canal. Memoria interna máxima: 128 GB.",
-    "foto": 4
+    "titulo": "Conectividad",
+    "texto": "Red 2.5 Gigabit Ethernet y Wi-Fi 6E (802.11ax).",
+    "foto": 3
    },
    {
-    "titulo": "Conectividad",
-    "texto": "Ethernet. Tipo de interfaz ethernet: 2.5 Gigabit Ethernet. Wifi. Estándar Wi-Fi: Wi-Fi 6E (802.11ax).",
-    "foto": 6
+    "titulo": "Almacenamiento",
+    "texto": "Soporta M.2 y PCI Express, con 4 conectores SATA III.",
+    "foto": 4
    }
   ]
  },
@@ -6525,24 +6528,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "Número de pantallas soportadas: 2. Conector de audio en panel frontal. Salidas para auriculares: 1.",
+    "titulo": "Plataforma",
+    "texto": "Socket LGA 1700 con chipset Intel H610.",
+    "foto": 1
+   },
+   {
+    "titulo": "Memoria",
+    "texto": "2 ranuras DDR4 en doble canal, hasta 64 GB.",
     "foto": 2
    },
    {
-    "titulo": "LGA 1700",
-    "texto": "Socket de procesador: LGA 1700. Procesador compatible: Intel® Celeron®, Intel® Core™ i3, Intel® Core™ i5, Intel® Core™ i7, Intel® Core™ i9, Intel® Pentium®, Intel® Pentium® Gold. Máx.número de procesador SMP: 1. Velocidades de reloj de memoria soportadas: 2133,2400,2666,2800,2933,3000,3200 MHz.",
+    "titulo": "Conectividad",
+    "texto": "Red Gigabit Ethernet.",
     "foto": 3
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria compatibles: DDR4-SDRAM. Número de ranuras de memoria: 2. Tipo de ranuras de memoria: DIMM. Canales de memoria: Doble canal.",
+    "titulo": "Almacenamiento",
+    "texto": "Soporta M.2 y SATA, con 4 conectores SATA III.",
     "foto": 4
-   },
-   {
-    "titulo": "Energía y protección",
-    "texto": "Niveles RAID: 0, 1, 5, 10. Conector de potencia ATX (24 pines).",
-    "foto": 6
    }
   ]
  },
@@ -7074,24 +7077,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "Conector de audio en panel frontal. Cantidad de DisplayPorts: 1. Versión de DisplayPort: 1.4. Salidas para auriculares: 1.",
+    "titulo": "Plataforma",
+    "texto": "Socket LGA 1700 con chipset Intel B760.",
+    "foto": 1
+   },
+   {
+    "titulo": "Memoria",
+    "texto": "4 ranuras DDR5 en doble canal, hasta 192 GB.",
+    "foto": 2
+   },
+   {
+    "titulo": "Conectividad",
+    "texto": "Red 2.5 Gigabit Ethernet y Wi-Fi 6E (802.11ax).",
     "foto": 3
    },
    {
-    "titulo": "LGA 1700",
-    "texto": "Socket de procesador: LGA 1700. Procesador compatible: Intel® Celeron®, Intel® Core™ i3, Intel® Core™ i5, Intel® Core™ i7, Intel® Core™ i9, Intel® Pentium® Gold. Sockets de procesador soportados: LGA 1700. Velocidades de reloj de memoria soportadas: 4800,5000,5200,5400,5600,5800,6000,6200,6400,6600,6800,7000,7800 MHz.",
+    "titulo": "Almacenamiento",
+    "texto": "Soporta M.2 y SATA III, con 4 conectores SATA III.",
     "foto": 4
-   },
-   {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria compatibles: DDR5-SDRAM. Número de ranuras de memoria: 4. Tipo de ranuras de memoria: DIMM. Canales de memoria: Doble canal.",
-    "foto": 5
-   },
-   {
-    "titulo": "Energía y protección",
-    "texto": "Niveles RAID: 0, 1, 5, 10. Conector de potencia ATX (24 pines).",
-    "foto": 6
    }
   ]
  },
@@ -39360,24 +39363,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "Conector de audio en panel frontal. Cantidad de DisplayPorts: 1. Versión de DisplayPort: 1.2. Salidas para auriculares: 3.",
+    "titulo": "Plataforma",
+    "texto": "Socket AM4 con chipset AMD A520, para AMD Ryzen 3000 y AMD Ryzen 5000.",
     "foto": 1
    },
    {
-    "titulo": "Zócalo AM4",
-    "texto": "Socket de procesador: Zócalo AM4. Procesador compatible: AMD Ryzen 3000 Series, AMD Ryzen 5000 Series. Sockets de procesador soportados: Zócalo AM4. Velocidades de reloj de memoria soportadas: 2133,2400,2666,2800,3000,3200,3333,3466,3600,3733,3866,4000,4133,4266,4400,4466,4600,4800 MHz.",
+    "titulo": "Memoria",
+    "texto": "4 ranuras DDR4 en doble canal, hasta 128 GB.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria compatibles: DDR4-SDRAM. Número de ranuras de memoria: 4. Tipo de ranuras de memoria: DIMM. Canales de memoria: Doble canal.",
-    "foto": 4
+    "titulo": "Conectividad",
+    "texto": "Red Gigabit Ethernet.",
+    "foto": 3
    },
    {
-    "titulo": "Energía y protección",
-    "texto": "Niveles RAID: 0, 1, 10. Conector de potencia ATX (24 pines).",
-    "foto": 5
+    "titulo": "Almacenamiento",
+    "texto": "Soporta M.2, PCI Express 3.0 y SATA III, con 4 conectores SATA III.",
+    "foto": 4
    }
   ]
  },
@@ -40287,24 +40290,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "Conector de audio en panel frontal. Conector de panel delantero. Cantidad de DisplayPorts: 2.",
+    "titulo": "Plataforma",
+    "texto": "Socket AM5 con chipset AMD B840, para AMD Ryzen 7000, AMD Ryzen 8000 y AMD Ryzen 9000.",
     "foto": 1
    },
    {
-    "titulo": "Zócalo AM5",
-    "texto": "Socket de procesador: Zócalo AM5. Procesador compatible: AMD Ryzen 7000 Series, AMD Ryzen 8000 Series, AMD Ryzen 9000 Series. Sockets de procesador soportados: Zócalo AM5. Soporte para proceso paralelo: No compatible.",
+    "titulo": "Memoria",
+    "texto": "4 ranuras DDR5 en doble canal, hasta 192 GB.",
+    "foto": 2
+   },
+   {
+    "titulo": "Conectividad",
+    "texto": "Red 2.5 Gigabit Ethernet y Wi-Fi 6E (802.11ax).",
     "foto": 3
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria compatibles: DDR5-SDRAM. Número de ranuras de memoria: 4. Tipo de ranuras de memoria: DIMM. Canales de memoria: Doble canal.",
+    "titulo": "Almacenamiento",
+    "texto": "Soporta M.2 y SATA III, con 4 conectores SATA III.",
     "foto": 4
-   },
-   {
-    "titulo": "Energía y protección",
-    "texto": "Niveles RAID: 0, 1, 5, 10. Conector de potencia ATX (24 pines).",
-    "foto": 6
    }
   ]
  },
@@ -40624,24 +40627,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "Conector de audio en panel frontal. Cantidad de DisplayPorts: 1.",
+    "titulo": "Plataforma",
+    "texto": "Socket AM5 con chipset AMD B840, para AMD Ryzen 7000, AMD Ryzen 8000 y AMD Ryzen 9000.",
     "foto": 1
    },
    {
-    "titulo": "Zócalo AM5",
-    "texto": "Socket de procesador: Zócalo AM5. Procesador compatible: AMD Ryzen 7000 Series, AMD Ryzen 8000 Series, AMD Ryzen 9000 Series. Sockets de procesador soportados: Zócalo AM5. Soporte para proceso paralelo: No compatible.",
+    "titulo": "Memoria",
+    "texto": "4 ranuras DDR5 en doble canal, hasta 192 GB.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria compatibles: DDR5-SDRAM. Número de ranuras de memoria: 4. Tipo de ranuras de memoria: DIMM. Canales de memoria: Doble canal.",
-    "foto": 5
+    "titulo": "Conectividad",
+    "texto": "Red 2.5 Gigabit Ethernet y Wi-Fi 6E (802.11ax).",
+    "foto": 3
    },
    {
-    "titulo": "Energía y protección",
-    "texto": "Niveles RAID: 0, 1, 5, 10. Conector de potencia ATX (24 pines).",
-    "foto": 6
+    "titulo": "Almacenamiento",
+    "texto": "Soporta M.2 y SATA III, con 4 conectores SATA III.",
+    "foto": 4
    }
   ]
  },
@@ -41002,23 +41005,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "Conector de audio en panel frontal. Conector de panel delantero. Cantidad de DisplayPorts: 1. Versión de DisplayPort: 1.4.",
+    "titulo": "Plataforma",
+    "texto": "Socket AM5 con chipset AMD B850, para AMD Ryzen 7000, AMD Ryzen 8000 y AMD Ryzen 9000.",
     "foto": 1
    },
    {
-    "titulo": "Zócalo AM5",
-    "texto": "Socket de procesador: Zócalo AM5. Procesador compatible: AMD Ryzen 7000 Series, AMD Ryzen 8000 Series, AMD Ryzen 9000 Series. Sockets de procesador soportados: Zócalo AM5. Velocidad del reloj de memoria máxima admitida: 8000 MHz.",
+    "titulo": "Memoria",
+    "texto": "4 ranuras DDR5 en doble canal, hasta 192 GB.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria compatibles: DDR5-SDRAM. Número de ranuras de memoria: 4. Tipo de ranuras de memoria: DIMM. Canales de memoria: Doble canal.",
+    "titulo": "Conectividad",
+    "texto": "Red 2.5 Gigabit Ethernet y Wi-Fi 7 (802.11be).",
     "foto": 3
    },
    {
-    "titulo": "Batería y carga",
-    "texto": "Alimentación: ATX. Número de conectores de alimentación EPS (8 pines): 2.",
+    "titulo": "Almacenamiento",
+    "texto": "Soporta M.2 y SATA III, con 2 conectores SATA III.",
     "foto": 4
    }
   ]
@@ -41290,24 +41293,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "Conector de audio en panel frontal. Conector de panel delantero. Salidas para auriculares: 1.",
+    "titulo": "Plataforma",
+    "texto": "Socket AM5 con chipset AMD X870E, para AMD Ryzen 7000, AMD Ryzen 8000 y AMD Ryzen 9000.",
     "foto": 1
    },
    {
-    "titulo": "Zócalo AM5",
-    "texto": "Socket de procesador: Zócalo AM5. Procesador compatible: AMD Ryzen 7000 Series, AMD Ryzen 8000 Series, AMD Ryzen 9000 Series. Sockets de procesador soportados: Zócalo AM5. Soporte para proceso paralelo: No compatible.",
+    "titulo": "Memoria",
+    "texto": "4 ranuras DDR5 en doble canal, hasta 256 GB.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria compatibles: DDR5-SDRAM. Número de ranuras de memoria: 4. Tipo de ranuras de memoria: DIMM. Canales de memoria: Doble canal.",
-    "foto": 4
-   },
-   {
-    "titulo": "Energía y protección",
-    "texto": "Niveles RAID: 0, 1, 5, 10. Conector de potencia ATX (24 pines).",
-    "foto": 6
+    "titulo": "Conectividad",
+    "texto": "Red 5 Gigabit Ethernet y Wi-Fi 7 (802.11be).",
+    "foto": 3
    }
   ]
  },
@@ -41500,24 +41498,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
-    "texto": "Cantidad de DisplayPorts: 1. Versión de DisplayPort: 1.4.",
+    "titulo": "Plataforma",
+    "texto": "Socket LGA 1700 con chipset Intel B760.",
     "foto": 1
    },
    {
-    "titulo": "LGA 1700",
-    "texto": "Socket de procesador: LGA 1700. Procesador compatible: Intel® Pentium® Gold. Memoria interna máxima que admite el procesador: 128 GB. Velocidades de reloj de memoria soportadas: 2133,2400,2666,2933,3200,3333,3400,3466,3600,3733,4000,4200,4266,4400,4600,4800 MHz.",
+    "titulo": "Memoria",
+    "texto": "4 ranuras DDR4 en doble canal, hasta 128 GB.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria compatibles: DDR4-SDRAM. Número de ranuras de memoria: 4. Canales de memoria: Doble canal. Memoria interna máxima: 128 GB.",
+    "titulo": "Almacenamiento",
+    "texto": "Soporta M.2 y SATA.",
     "foto": 3
-   },
-   {
-    "titulo": "Sonido",
-    "texto": "Canales de salida de audio: 7.1 canales. Controlador LAN: Realtek RTL8111H.",
-    "foto": 5
    }
   ]
  },
