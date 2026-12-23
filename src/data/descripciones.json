@@ -102,6 +102,28 @@
     "titulo": "Refrigeración",
     "texto": "Sistema de refrigeración: FAN A400C ARGB."
    }
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "27",
+    "\"",
+    "Monitor incluido"
+   ],
+   [
+    "600",
+    "W",
+    "De fuente de poder"
+   ]
   ]
  },
  "p51265": {
@@ -215,6 +237,28 @@
     "texto": "Ventilador adicional: FAN AA13.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "24,5",
+    "\"",
+    "Monitor incluido"
+   ],
+   [
+    "750",
+    "W",
+    "De fuente de poder"
+   ]
   ]
  },
  "p51286": {
@@ -393,6 +437,28 @@
     "texto": "Chasis: COUGAR Airface Pure V.T.+ 4RGB Fijo.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "24",
+    "\"",
+    "Monitor incluido"
+   ],
+   [
+    "750",
+    "W",
+    "De fuente de poder"
+   ]
   ]
  },
  "p52264": {
@@ -35088,6 +35154,28 @@
     "titulo": "Materiales y resistencia",
     "texto": "Chasis: Caja Power CL-X18 V.T.+4 ARGB."
    }
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "24",
+    "\"",
+    "Monitor incluido"
+   ],
+   [
+    "600",
+    "W",
+    "De fuente de poder"
+   ]
   ]
  },
  "p51291": {
@@ -35165,6 +35253,28 @@
     "titulo": "Materiales y resistencia",
     "texto": "Chasis: COUGAR FV150+4ARGB."
    }
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "24",
+    "\"",
+    "Monitor incluido"
+   ],
+   [
+    "750",
+    "W",
+    "De fuente de poder"
+   ]
   ]
  },
  "p51292": {
@@ -73684,6 +73794,28 @@
     "texto": "Almacenamiento: 256 GB. Memoria RAM: 8 + 12 GB.",
     "foto": 1
    }
+  ],
+  "cifras": [
+   [
+    "6,7",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "108",
+    "MP",
+    "Cámara principal"
+   ],
+   [
+    "5.000",
+    "mAh",
+    "De batería"
+   ],
+   [
+    "256",
+    "GB",
+    "De almacenamiento"
+   ]
   ]
  },
  "nairslim": {
@@ -74094,6 +74226,18 @@
     "texto": "Red: 4G. SIM: Doble SIM.",
     "foto": 1
    }
+  ],
+  "cifras": [
+   [
+    "2,4",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "1.450",
+    "mAh",
+    "De batería"
+   ]
   ]
  },
  "nk105": {
@@ -112034,6 +112178,23 @@
     "texto": "Pantalla: 6,67 pulgadas AMOLED, 120 Hz, 1080 × 2400.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "6,67",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "50",
+    "MP",
+    "Cámara principal"
+   ],
+   [
+    "5.800",
+    "mAh",
+    "De batería"
+   ]
   ]
  },
  "nneo5gt": {
@@ -118555,6 +118716,28 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM"
+   ],
+   [
+    "500",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "24,5",
+    "\"",
+    "Monitor incluido"
+   ],
+   [
+    "650",
+    "W",
+    "De fuente de poder"
+   ]
   ]
  },
  "p51299": {
@@ -118596,6 +118779,28 @@
       "EVC GKM301"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM"
+   ],
+   [
+    "500",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "24,5",
+    "\"",
+    "Monitor incluido"
+   ],
+   [
+    "650",
+    "W",
+    "De fuente de poder"
    ]
   ]
  },
@@ -118639,6 +118844,28 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM"
+   ],
+   [
+    "500",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "24,5",
+    "\"",
+    "Monitor incluido"
+   ],
+   [
+    "650",
+    "W",
+    "De fuente de poder"
+   ]
   ]
  },
  "p51298": {
@@ -118681,6 +118908,28 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM"
+   ],
+   [
+    "500",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "24,5",
+    "\"",
+    "Monitor incluido"
+   ],
+   [
+    "750",
+    "W",
+    "De fuente de poder"
+   ]
   ]
  },
  "p51297": {
@@ -118722,6 +118971,28 @@
       "EVC GKM301"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM"
+   ],
+   [
+    "500",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "24,5",
+    "\"",
+    "Monitor incluido"
+   ],
+   [
+    "650",
+    "W",
+    "De fuente de poder"
    ]
   ]
  },
@@ -125547,6 +125818,18 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "2,4",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "0,3",
+    "MP",
+    "Cámara principal"
+   ]
   ]
  },
  "acombo20": {
@@ -127212,6 +127495,23 @@
   "caja": [
    "Teclado",
    "Mouse 801 RGB"
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM"
+   ],
+   [
+    "24",
+    "\"",
+    "Monitor incluido"
+   ],
+   [
+    "600",
+    "W",
+    "De fuente de poder"
+   ]
   ]
  },
  "p5382": {
@@ -129964,6 +130264,18 @@
       "Android"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "6,72",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "5.000",
+    "mAh",
+    "De batería"
    ]
   ]
  },
