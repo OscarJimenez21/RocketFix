@@ -10,7 +10,8 @@
  "acal1543pr6gw": [
   "fotos/galeria/acal1543pr6gw-2.jpg",
   "fotos/galeria/acal1543pr6gw-3.jpg",
-  "fotos/galeria/acal1543pr6gw-4.jpg"
+  "fotos/galeria/acal1543pr6gw-4.jpg",
+  "fotos/galeria/acal1543pr6gw-m4.jpg"
  ],
  "acal1572p71th": [
   "fotos/galeria/acal1572p71th-2.jpg",
@@ -2080,7 +2081,12 @@
  ],
  "p18039": [
   "fotos/galeria/p18039-2.jpg",
-  "fotos/galeria/p18039-3.jpg"
+  "fotos/galeria/p18039-3.jpg",
+  "fotos/galeria/p18039-m3.jpg",
+  "fotos/galeria/p18039-m4.jpg",
+  "fotos/galeria/p18039-m5.jpg",
+  "fotos/galeria/p18039-m6.jpg",
+  "fotos/galeria/p18039-m7.jpg"
  ],
  "p18043": [
   "fotos/galeria/p18043-2.jpg",
@@ -6134,7 +6140,9 @@
  "lnv14g4abp": [
   "fotos/galeria/lnv14g4abp-z1.jpg",
   "fotos/galeria/lnv14g4abp-z2.jpg",
-  "fotos/galeria/lnv14g4abp-z3.jpg"
+  "fotos/galeria/lnv14g4abp-z3.jpg",
+  "fotos/galeria/lnv14g4abp-m4.jpg",
+  "fotos/galeria/lnv14g4abp-m5.jpg"
  ],
  "hp200g2ar7": [
   "fotos/galeria/hp200g2ar7-z1.jpg",
@@ -6172,7 +6180,9 @@
  "hp15fc0371la": [
   "fotos/galeria/hp15fc0371la-z1.jpg",
   "fotos/galeria/hp15fc0371la-z2.jpg",
-  "fotos/galeria/hp15fc0371la-z3.jpg"
+  "fotos/galeria/hp15fc0371la-z3.jpg",
+  "fotos/galeria/hp15fc0371la-m4.jpg",
+  "fotos/galeria/hp15fc0371la-m5.jpg"
  ],
  "acanv155251mb": [
   "fotos/galeria/acanv155251mb-z1.jpg",
@@ -6207,7 +6217,9 @@
  "hp255rg10a7120": [
   "fotos/galeria/hp255rg10a7120-z1.jpg",
   "fotos/galeria/hp255rg10a7120-z2.jpg",
-  "fotos/galeria/hp255rg10a7120-z3.jpg"
+  "fotos/galeria/hp255rg10a7120-z3.jpg",
+  "fotos/galeria/hp255rg10a7120-m4.jpg",
+  "fotos/galeria/hp255rg10a7120-m5.jpg"
  ],
  "lnv15g5i5": [
   "fotos/galeria/lnv15g5i5-z1.jpg",
@@ -6220,7 +6232,8 @@
  "lnlegion515ahp10": [
   "fotos/galeria/lnlegion515ahp10-z1.jpg",
   "fotos/galeria/lnlegion515ahp10-z2.jpg",
-  "fotos/galeria/lnlegion515ahp10-z3.jpg"
+  "fotos/galeria/lnlegion515ahp10-z3.jpg",
+  "fotos/galeria/lnlegion515ahp10-m4.jpg"
  ],
  "tgsafireplus": [
   "fotos/galeria/tgsafireplus-z1.jpg",
@@ -6302,5 +6315,23 @@
   "fotos/galeria/tgintellectess-m2.jpg",
   "fotos/galeria/tgintellectess-m3.jpg",
   "fotos/galeria/tgintellectess-m4.jpg"
+ ],
+ "p52410": [
+  "fotos/galeria/p52410-m1.jpg",
+  "fotos/galeria/p52410-m2.jpg",
+  "fotos/galeria/p52410-m3.jpg",
+  "fotos/galeria/p52410-m4.jpg",
+  "fotos/galeria/p52410-m5.jpg",
+  "fotos/galeria/p52410-m6.jpg"
+ ],
+ "tvfly43": [
+  "fotos/galeria/tvfly43-m1.jpg"
+ ],
+ "p45658": [
+  "fotos/galeria/p45658-m1.jpg",
+  "fotos/galeria/p45658-m2.jpg",
+  "fotos/galeria/p45658-m3.jpg",
+  "fotos/galeria/p45658-m4.jpg",
+  "fotos/galeria/p45658-m5.jpg"
  ]
 }
