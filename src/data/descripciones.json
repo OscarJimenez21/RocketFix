@@ -127884,18 +127884,18 @@
   ]
  },
  "p15461": {
-  "resumen": "Monitor LG UltraFine de 32\" 4K UHD con panel VA, ideal para trabajar y ver contenido.",
+  "resumen": "Monitor LG UltraFine 32U700B de 31,5\" con panel VA 4K UHD (3840 × 2160), 99% sRGB, HDR10 y contraste de 3000:1. Trae HDMI 2.0 y DisplayPort 1.4, y su base se ajusta en altura e inclinación.",
   "secciones": [
    [
-    "Lo principal",
+    "Pantalla",
     [
      [
-      "Pantalla",
+      "Tamaño",
       "31,5\" VA"
      ],
      [
       "Resolución",
-      "3840 × 2160 (4K UHD)"
+      "3840 × 2160 (4K UHD), 140 ppp"
      ],
      [
       "Frecuencia",
@@ -127903,13 +127903,137 @@
      ],
      [
       "Tiempo de respuesta",
-      "5 ms"
+      "5 ms (GtG en modo rápido)"
      ],
      [
-      "Puertos",
-      "HDMI 2.0, DisplayPort 1.4 y audio de 3,5 mm"
+      "Brillo",
+      "250 cd/m² (típico)"
+     ],
+     [
+      "Contraste",
+      "3000:1"
+     ],
+     [
+      "Color",
+      "99% sRGB, 1.070 millones de colores"
+     ],
+     [
+      "HDR",
+      "HDR10 y efecto HDR"
+     ],
+     [
+      "Ángulo de visión",
+      "178° / 178°"
      ]
     ]
+   ],
+   [
+    "Funciones",
+    [
+     [
+      "Cuidado visual",
+      "Flicker Safe, modo lectura y modo para debilidad de color"
+     ],
+     [
+      "Para juegos",
+      "Black Stabilizer y Dynamic Action Sync"
+     ],
+     [
+      "Otras",
+      "Super Resolution+, Dual Controller y ahorro inteligente de energía"
+     ]
+    ]
+   ],
+   [
+    "Conexiones",
+    [
+     [
+      "Video",
+      "1 HDMI 2.0 y 1 DisplayPort 1.4"
+     ],
+     [
+      "Audio",
+      "Salida de audífonos"
+     ]
+    ]
+   ],
+   [
+    "Base y montaje",
+    [
+     [
+      "Ajuste de altura",
+      "Sí"
+     ],
+     [
+      "Inclinación",
+      "Sí"
+     ],
+     [
+      "Pivote y giro",
+      "No"
+     ],
+     [
+      "VESA",
+      "100 × 100 mm"
+     ]
+    ]
+   ],
+   [
+    "Energía",
+    [
+     [
+      "Alimentación",
+      "Adaptador externo, 100–240 V"
+     ],
+     [
+      "En reposo",
+      "Menos de 0,5 W"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Peso con base",
+      "5,8 kg"
+     ],
+     [
+      "Peso sin base",
+      "4,6 kg"
+     ]
+    ]
+   ],
+   [
+    "En la caja",
+    [
+     [
+      "Incluye",
+      "Cable HDMI"
+     ]
+    ]
+   ]
+  ],
+  "cifras": [
+   [
+    "31,5",
+    "\"",
+    "Panel VA 4K UHD"
+   ],
+   [
+    "99",
+    "%",
+    "sRGB"
+   ],
+   [
+    "3000",
+    ":1",
+    "De contraste"
+   ],
+   [
+    "HDR10",
+    "",
+    "Compatible"
    ]
   ]
  },
