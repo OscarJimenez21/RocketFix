@@ -36519,12 +36519,29 @@
       "RTX 5070 8 GB"
      ],
      [
-      "Pantalla",
-      "16″ WUXGA"
-     ],
-     [
       "Color",
       "Negro"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Pantalla",
+      "16\" WUXGA 1920 × 1200 (16:10), 144 Hz, 300 nits"
+     ],
+     [
+      "Puertos",
+      "USB-C 3.2 con imagen y carga · 2 × USB-A 3.2 · HDMI 2.1 · audio 3,5 mm"
+     ],
+     [
+      "Batería",
+      "63 Wh, 3 celdas · cargador de 150 W"
+     ],
+     [
+      "Peso",
+      "1,95 kg"
      ]
     ]
    ]
@@ -87724,6 +87741,39 @@
       "Gris"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Núcleos",
+      "4 núcleos y 8 hilos, 2,8 GHz"
+     ],
+     [
+      "SSD",
+      "NVMe PCIe 4.0 M.2"
+     ],
+     [
+      "Puertos",
+      "HDMI · USB-C 3.2 Gen 2 · USB-A 3.2 Gen 1 · USB 2.0 · red RJ-45"
+     ],
+     [
+      "Batería",
+      "Hasta 8 h · cargador de 51 W"
+     ],
+     [
+      "Cuerpo",
+      "Tapa y base de aleación de metal"
+     ],
+     [
+      "Medidas",
+      "36,1 × 23,5 × 1,7 cm"
+     ],
+     [
+      "Peso",
+      "1,45 kg"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -87789,6 +87839,43 @@
      [
       "Pantalla",
       "15,6\" FHD"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Gráfica",
+      "AMD Radeon integrada"
+     ],
+     [
+      "Memoria",
+      "DDR4-3200, 2 ranuras (una libre)"
+     ],
+     [
+      "Pantalla exacta",
+      "15,6\" IPS 1920 × 1080, mate"
+     ],
+     [
+      "Puertos",
+      "USB-C 3.2 con carga e imagen · 3 × USB-A 3.2 · HDMI · lector microSD · audio"
+     ],
+     [
+      "Conexión",
+      "Wi-Fi 6 y Bluetooth 5.2"
+     ],
+     [
+      "Batería",
+      "45 Wh, hasta 8 h · cargador USB-C de 65 W"
+     ],
+     [
+      "Medidas",
+      "35,9 × 23,3 × 1,9 cm"
+     ],
+     [
+      "Peso",
+      "1,7 kg"
      ]
     ]
    ]
@@ -88168,6 +88255,39 @@
      [
       "Color",
       "Gris"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Núcleos",
+      "10 núcleos, 1,8 a 5,4 GHz"
+     ],
+     [
+      "Ranuras de RAM",
+      "2"
+     ],
+     [
+      "SSD",
+      "NVMe PCIe 4.0"
+     ],
+     [
+      "Puertos",
+      "HDMI · 3 × USB-A 3.2 · 2 × USB-C · audio"
+     ],
+     [
+      "Cámara",
+      "2 MP"
+     ],
+     [
+      "Batería",
+      "Hasta 8 h"
+     ],
+     [
+      "Peso",
+      "1,6 kg"
      ]
     ]
    ]
@@ -95009,6 +95129,27 @@
      [
       "Pantalla",
       "14\" HD"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Núcleos",
+      "8 núcleos y 16 hilos, 2,0 a 4,5 GHz, 16 MB de caché"
+     ],
+     [
+      "Puertos",
+      "HDMI · USB-C 5 Gb/s · 2 × USB-A 5 Gb/s · audio combinado"
+     ],
+     [
+      "Batería",
+      "41 Wh, 3 celdas, carga rápida (50 % en 45 min)"
+     ],
+     [
+      "Peso",
+      "Desde 1,36 kg"
      ]
     ]
    ]
@@ -128497,16 +128638,33 @@
       "NVIDIA GeForce RTX 3050 de 4 GB"
      ],
      [
-      "Pantalla",
-      "15,6\""
-     ],
-     [
       "Color",
       "Gris"
      ],
      [
       "Incluye",
       "Morral"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Pantalla",
+      "15,6\" Full HD IPS, 144 Hz"
+     ],
+     [
+      "Puertos",
+      "HDMI 2.1 · USB-C con DisplayPort y carga · 3 × USB-A 3.2 Gen 1 · red Gigabit · micrófono y audífonos"
+     ],
+     [
+      "Batería",
+      "52,4 Wh, 3 celdas · cargador de 120 W"
+     ],
+     [
+      "Peso",
+      "1,86 kg"
      ]
     ]
    ]
@@ -133384,6 +133542,27 @@
      [
       "Color",
       "negro"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Núcleos",
+      "8 núcleos y 16 hilos, 3,2 a 4,75 GHz"
+     ],
+     [
+      "Batería",
+      "76 Wh · cargador de 135 W"
+     ],
+     [
+      "Medidas",
+      "36,2 × 24 × 2,35 cm"
+     ],
+     [
+      "Peso",
+      "2,1 kg"
      ]
     ]
    ]
