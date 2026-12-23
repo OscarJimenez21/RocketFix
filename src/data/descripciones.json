@@ -85318,6 +85318,38 @@
   "resumen": "Televisor Fly de 43\" Smart TV con Android, para ver tus apps de streaming.",
   "distintas": [
    0
+  ],
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño",
+      "43\""
+     ],
+     [
+      "Resolución",
+      "Full HD"
+     ],
+     [
+      "Panel",
+      "LED"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Tipo",
+      "Smart TV"
+     ],
+     [
+      "Sistema operativo",
+      "Android TV"
+     ]
+    ]
+   ]
   ]
  },
  "tvcorn32": {
