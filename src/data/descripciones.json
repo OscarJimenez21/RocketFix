@@ -26755,39 +26755,15 @@
     ]
    ],
    [
-    "Características",
+    "Medidas y peso",
     [
      [
-      "Altura",
-      "148 mm"
+      "Parlantes (cada uno)",
+      "14,8 × 16,6 × 11,8 cm · 1,79 kg el par"
      ],
      [
-      "Anchura",
-      "166 mm"
-     ],
-     [
-      "Profundidad",
-      "118 mm"
-     ],
-     [
-      "Peso (par)",
-      "1,79 kg."
-     ],
-     [
-      "Altura",
-      "404 mm"
-     ],
-     [
-      "Anchura",
-      "255 mm"
-     ],
-     [
-      "Profundidad",
-      "207 mm"
-     ],
-     [
-      "Peso",
-      "5,5 kg."
+      "Subwoofer",
+      "40,4 × 25,5 × 20,7 cm · 5,5 kg"
      ]
     ]
    ]
@@ -32231,38 +32207,6 @@
     "Características",
     [
      [
-      "Altura",
-      "270 mm"
-     ],
-     [
-      "Anchura",
-      "260 mm"
-     ],
-     [
-      "Profundidad",
-      "278 mm"
-     ],
-     [
-      "Peso sin cables",
-      "2,25 kg"
-     ],
-     [
-      "Altura",
-      "167 mm"
-     ],
-     [
-      "Anchura",
-      "428,5 mm"
-     ],
-     [
-      "Profundidad",
-      "311 mm"
-     ],
-     [
-      "Peso sin cables",
-      "3,1 kg"
-     ],
-     [
       "Giro",
       "900 grados de giro de bloqueo a bloqueo"
      ],
@@ -32301,6 +32245,19 @@
      [
       "Fundas de pistones de pedales",
       "Termoplástico polioximetileno (POM)"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Volante",
+      "27 × 26 × 27,8 cm · 2,25 kg sin cables"
+     ],
+     [
+      "Pedales",
+      "16,7 × 42,85 × 31,1 cm · 3,1 kg sin cables"
      ]
     ]
    ]
@@ -57360,35 +57317,6 @@
   "resumen": "Parlantes para computador Logitech S150 de 2 W, que se conectan y alimentan por USB: sencillos y compactos.",
   "secciones": [
    [
-    "Características",
-    [
-     [
-      "Alto x Ancho x Fondo",
-      "6.22 pulg. (158 mm) x 2.68 pulg. (68 mm) x 2.52 pulg. (64 mm)."
-     ],
-     [
-      "Peso",
-      "1,41 oz (0,4 kg)."
-     ],
-     [
-      "Longitud del cable",
-      "3,93 pies (120 cm)"
-     ],
-     [
-      "Longitud del cable",
-      "2,62 pies (80 cm)."
-     ],
-     [
-      "Luz indicadora de encendido",
-      "Luz LED ámbar en la parte delantera del altavoz derecho."
-     ],
-     [
-      "Más",
-      "Botones para subir y bajar el volumen ubicados en el altavoz derecho.\nBotón de silenciar / reactivar ubicado en el altavoz derecho."
-     ]
-    ]
-   ],
-   [
     "Más detalles",
     [
      [
@@ -57410,6 +57338,23 @@
      [
       "Alimentación",
       "USB"
+     ]
+    ]
+   ],
+   [
+    "Medidas y cables",
+    [
+     [
+      "Medidas de cada parlante",
+      "15,8 × 6,8 × 6,4 cm (alto × ancho × fondo)"
+     ],
+     [
+      "Cable USB",
+      "120 cm"
+     ],
+     [
+      "Cable entre parlantes",
+      "80 cm"
      ]
     ]
    ]
