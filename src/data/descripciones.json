@@ -133051,7 +133051,74 @@
   "resumen": "Silla gamer ASUS ROG Destrier Core con espaldar de malla respirable y modo para jugar en el celular.",
   "secciones": [
    [
-    "Lo principal",
+    "General",
+    [
+     [
+      "Tipo",
+      "Silla gamer ergonómica"
+     ],
+     [
+      "Medidas de la silla",
+      "70,7 × 61,3 cm, alto de 115 a 135 cm"
+     ],
+     [
+      "Asiento",
+      "51 × 49 cm"
+     ],
+     [
+      "Peso",
+      "19,66 kg (24,7 kg con empaque)"
+     ],
+     [
+      "Carga máxima",
+      "136 kg"
+     ],
+     [
+      "Estatura recomendada",
+      "165 a 185 cm"
+     ],
+     [
+      "Almohada para la cabeza",
+      "En tela (versión negra)"
+     ]
+    ]
+   ],
+   [
+    "Ajustes",
+    [
+     [
+      "Mecanismo",
+      "Inclinación sincronizada"
+     ],
+     [
+      "Reclinación",
+      "3 posiciones: 90°, 112° y 125°, con bloqueo"
+     ],
+     [
+      "Brazos",
+      "3D, con giro de 360° (14 cm de alto y 5 cm de profundidad)"
+     ]
+    ]
+   ],
+   [
+    "Base",
+    [
+     [
+      "Base",
+      "Metálica"
+     ],
+     [
+      "Ruedas",
+      "PU silenciosas de 75 mm"
+     ],
+     [
+      "Pistón de gas",
+      "Clase 4"
+     ]
+    ]
+   ],
+   [
+    "Otros datos",
     [
      [
       "Espaldar",
@@ -133064,22 +133131,6 @@
      [
       "Ajustes",
       "altura y profundidad del asiento, reclinación en 3 niveles"
-     ],
-     [
-      "Apoyabrazos",
-      "giran 360° y suben hasta 14 cm"
-     ],
-     [
-      "Medidas",
-      "70,7 × 61,3 × 115–135 cm"
-     ],
-     [
-      "Estatura recomendada",
-      "165 a 185 cm"
-     ],
-     [
-      "Peso máximo",
-      "136 kg"
      ]
     ]
    ]
@@ -134251,15 +134302,73 @@
   "resumen": "Silla gamer ASUS ROG Courser Core negra con apoyabrazos 4D.",
   "secciones": [
    [
-    "Lo principal",
+    "General",
     [
      [
-      "Apoyabrazos",
-      "4D"
+      "Tipo",
+      "Silla gamer estilo carreras"
      ],
      [
-      "Color",
-      "negro"
+      "Tapizado",
+      "Cuero sintético (PU) premium, negro"
+     ],
+     [
+      "Medidas",
+      "70 × 67 × 140 cm (largo × ancho × alto)"
+     ],
+     [
+      "Peso",
+      "28,1 kg"
+     ],
+     [
+      "Carga máxima",
+      "136 kg (norma BIFMA)"
+     ],
+     [
+      "Estatura recomendada",
+      "160 a 200 cm"
+     ]
+    ]
+   ],
+   [
+    "Ajustes",
+    [
+     [
+      "Reclinación",
+      "Sincronizada dinámica, de 90° a 155° (20 posiciones)"
+     ],
+     [
+      "Bloqueo de reclinación",
+      "Sí"
+     ],
+     [
+      "Brazos",
+      "4D, con giro de 360°"
+     ],
+     [
+      "Se ajusta",
+      "Brazos, soporte lumbar, cabecera, altura e inclinación"
+     ],
+     [
+      "Almohada para la cabeza",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Base",
+    [
+     [
+      "Base",
+      "Metálica"
+     ],
+     [
+      "Ruedas",
+      "60 mm"
+     ],
+     [
+      "Pistón de gas",
+      "Clase 4"
      ]
     ]
    ]
