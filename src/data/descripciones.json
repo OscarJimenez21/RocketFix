@@ -31306,6 +31306,24 @@
       "0,76 kg"
      ]
     ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Compatible con",
+      "Volantes Logitech G en PC con Windows 10 u 11, Xbox Series X|S, Xbox One, PlayStation 4 y PlayStation 5"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Materiales",
+      "Acero y cuero"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -54731,6 +54749,40 @@
      [
       "RINDE",
       "Sensor óptico Pixart 3327. Un sensor competitivo para gaming y esports.\nSwitches principales Huano, preparados para resistir 20 millones de clics."
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Peso",
+      "42 g"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Sensor",
+      "Óptico PixArt PAW3327"
+     ],
+     [
+      "Resolución",
+      "Hasta 10.000 DPI"
+     ],
+     [
+      "Botones",
+      "5"
+     ],
+     [
+      "Orientación",
+      "Diestro"
+     ],
+     [
+      "Conexión",
+      "Con cable"
      ]
     ]
    ]
@@ -112339,6 +112391,30 @@
   "distintas": [
    0,
    1
+  ],
+  "secciones": [
+   [
+    "Conectividad",
+    [
+     [
+      "Wi-Fi",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Conexiones",
+      "HDMI (con la base), USB y jack de 3,5 mm"
+     ],
+     [
+      "Tipo",
+      "Consola portátil que también se conecta al televisor"
+     ]
+    ]
+   ]
   ]
  },
  "sa27": {
@@ -123545,6 +123621,27 @@
       "4"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Potencia",
+      "750 W"
+     ],
+     [
+      "Certificación",
+      "80 Plus Bronze"
+     ],
+     [
+      "Ventilador",
+      "120 mm"
+     ],
+     [
+      "Voltaje",
+      "110 V"
+     ]
+    ]
    ]
   ]
  },
@@ -126425,7 +126522,38 @@
       "Volumen, música, llamadas y silencio"
      ]
     ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Conector",
+      "Jack de 3,5 mm"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Respuesta de frecuencia",
+      "20 Hz – 20 kHz"
+     ],
+     [
+      "Cable",
+      "1,8 m, desmontable"
+     ],
+     [
+      "Accesorios incluidos",
+      "Manual, cable de 3,5 mm y micrófono"
+     ]
+    ]
    ]
+  ],
+  "caja": [
+   "Manual",
+   "Cable de 3,5 mm",
+   "Micrófono"
   ]
  },
  "p20289": {
@@ -126473,6 +126601,31 @@
       "Sí"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Sensor de movimiento",
+      "Sí"
+     ],
+     [
+      "Vibración",
+      "Sí"
+     ],
+     [
+      "Touchpad",
+      "Sí"
+     ],
+     [
+      "Altavoz",
+      "Sí"
+     ],
+     [
+      "Botón compartir",
+      "Sí"
+     ]
+    ]
    ]
   ]
  },
@@ -126489,6 +126642,40 @@
      [
       "Conexión",
       "Inalámbrico"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Jack de 3,5 mm",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Sensor de movimiento",
+      "Sí"
+     ],
+     [
+      "Vibración",
+      "Sí"
+     ],
+     [
+      "Touchpad",
+      "Sí"
+     ],
+     [
+      "Altavoz",
+      "Sí"
+     ],
+     [
+      "Barra de luz",
+      "Sí"
      ]
     ]
    ]
@@ -129848,6 +130035,9 @@
     "",
     "Compatible"
    ]
+  ],
+  "caja": [
+   "Cable HDMI"
   ]
  },
  "p3769": {
@@ -130598,7 +130788,34 @@
       "magenta"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Transductores",
+      "50 mm"
+     ],
+     [
+      "Impedancia",
+      "38 Ω"
+     ],
+     [
+      "Respuesta de frecuencia",
+      "20 Hz – 20 kHz"
+     ],
+     [
+      "Accesorios incluidos",
+      "Adaptador en Y, cable auxiliar, funda y tarjeta de sonido USB"
+     ]
+    ]
    ]
+  ],
+  "caja": [
+   "Adaptador en Y",
+   "Cable auxiliar",
+   "Funda",
+   "Tarjeta de sonido USB"
   ]
  },
  "p20288": {
