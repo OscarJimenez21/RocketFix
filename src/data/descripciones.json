@@ -128123,6 +128123,19 @@
       "hasta 11.800 MB/s"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Disipador",
+      "No incluye; se recomienda usar uno"
+     ],
+     [
+      "Compatibilidad",
+      "Optimizado para placas Intel Z690/Z790 y AMD serie 600; en ranuras PCIe 4.0 funciona con menor velocidad"
+     ]
+    ]
    ]
   ],
   "cifras": [
@@ -131402,6 +131415,31 @@
       "Diestro"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Cable",
+      "Goma antienredos de 1,8 m, fijo"
+     ],
+     [
+      "Frecuencia de sondeo",
+      "1000, 500, 250 o 125 Hz"
+     ],
+     [
+      "Memoria integrada",
+      "1 perfil"
+     ],
+     [
+      "Compatible con",
+      "PC con Windows 10 u 11 y puerto USB-A"
+     ],
+     [
+      "Software",
+      "Corsair iCUE"
+     ]
+    ]
    ]
   ],
   "cifras": [
@@ -131420,6 +131458,12 @@
     "botones",
     "En total"
    ]
+  ],
+  "caja": [
+   "Mouse Corsair KATAR PRO",
+   "Guía de inicio rápido",
+   "Folleto de seguridad",
+   "Tarjeta de garantía"
   ]
  },
  "ss26": {
@@ -132934,6 +132978,47 @@
      [
       "Idioma",
       "español"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Formato",
+      "Tamaño completo, 104 teclas"
+     ],
+     [
+      "Anti-ghosting",
+      "N-key rollover completo"
+     ],
+     [
+      "Memoria integrada",
+      "8 MB, hasta 50 perfiles"
+     ],
+     [
+      "Controles multimedia",
+      "Teclas dedicadas y rueda de volumen"
+     ],
+     [
+      "Cable",
+      "Trenzado, a USB 3.0/3.1 tipo A"
+     ],
+     [
+      "Altura ajustable",
+      "Sí"
+     ],
+     [
+      "Peso",
+      "1,13 kg"
+     ],
+     [
+      "Compatible con",
+      "PC, Mac y Xbox One"
+     ],
+     [
+      "Software",
+      "Corsair iCUE"
      ]
     ]
    ]
