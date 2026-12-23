@@ -1539,11 +1539,11 @@
      ],
      [
       "Frecuencia base",
-      "4.1 GHz"
+      "4,1 GHz"
      ],
      [
       "Frecuencia turbo máxima",
-      "Hasta 4.7 GHz"
+      "Hasta 4,7 GHz"
      ],
      [
       "Tecnología de aumento de frecuencia",
@@ -1977,7 +1977,7 @@
      ],
      [
       "Reloj de aumento máx.",
-      "Hasta 5.0 GHz"
+      "Hasta 5,0 GHz"
      ],
      [
       "Reloj base",
@@ -2120,7 +2120,7 @@
      ],
      [
       "Reloj de aumento máx.",
-      "Hasta 5.0 GHz"
+      "Hasta 5,0 GHz"
      ],
      [
       "Reloj base",
@@ -2280,7 +2280,7 @@
      ],
      [
       "Reloj de aumento máx",
-      "Hasta 5.1 GHz"
+      "Hasta 5,1 GHz"
      ],
      [
       "Reloj base",
@@ -2467,11 +2467,11 @@
      ],
      [
       "Reloj turbo máximo",
-      "Hasta 5.5 GHz"
+      "Hasta 5,5 GHz"
      ],
      [
       "Reloj base",
-      "3.8 GHz"
+      "3,8 GHz"
      ],
      [
       "Caché L1",
@@ -2694,11 +2694,11 @@
      ],
      [
       "Reloj turbo máximo",
-      "Hasta 5.7 GHz"
+      "Hasta 5,7 GHz"
      ],
      [
       "Reloj base",
-      "4.3 GHz"
+      "4,3 GHz"
      ],
      [
       "Caché L1",
@@ -2935,7 +2935,7 @@
      ],
      [
       "Reloj turbo máximo",
-      "Hasta 5.7 GHz"
+      "Hasta 5,7 GHz"
      ],
      [
       "Reloj base",
@@ -3943,7 +3943,7 @@
     [
      [
       "Factor de forma",
-      "Micro-ATX (24.4 cm x 22.1 cm)\nCompatibilidad con Windows® 11 / 10 (64 bits)"
+      "Micro-ATX (24,4 cm x 22,1 cm)\nCompatibilidad con Windows® 11 / 10 (64 bits)"
      ]
     ]
    ]
@@ -4799,7 +4799,7 @@
     [
      [
       "Formato",
-      "micro-ATX\n24.4 cm x 22.1 cm"
+      "micro-ATX\n24,4 cm x 22,1 cm"
      ]
     ]
    ]
@@ -5036,7 +5036,7 @@
     [
      [
       "Formato",
-      "mATX (24.4 cm x 24.4 cm)"
+      "mATX (24,4 cm x 24,4 cm)"
      ]
     ]
    ]
@@ -5608,11 +5608,11 @@
      ],
      [
       "Frecuencia base de Performance-core",
-      "2.10 GHz"
+      "2,10 GHz"
      ],
      [
       "Frecuencia base de Efficient-core",
-      "1.60 GHz"
+      "1,60 GHz"
      ],
      [
       "Caché",
@@ -5628,7 +5628,7 @@
      ],
      [
       "Más",
-      "Frecuencia de la Tecnología Intel® Turbo Boost Max 3.0: 4.90 GHz\nFrecuencia turbo máxima del Performance-core 4.80 GHz\nFrecuencia turbo máxima de Efficient-core: 3.60 GHz\nPotencia turbo máxima 180 W"
+      "Frecuencia de la Tecnología Intel® Turbo Boost Max 3.0: 4,90 GHz\nFrecuencia turbo máxima del Performance-core 4,80 GHz\nFrecuencia turbo máxima de Efficient-core: 3,60 GHz\nPotencia turbo máxima 180 W"
      ],
      [
       "Tipos de memoria",
@@ -5640,7 +5640,7 @@
      ],
      [
       "Máximo de ancho de banda de memoria",
-      "76.8 GB/s"
+      "76,8 GB/s"
      ],
      [
       "Más",
@@ -5689,11 +5689,6 @@
     "12",
     "núcleos",
     "De procesador"
-   ],
-   [
-    "0",
-    "GHz",
-    "De frecuencia máxima"
    ],
    [
     "65",
@@ -5908,15 +5903,15 @@
      ],
      [
       "Frecuencia turbo máxima",
-      "5.2 GHz"
+      "5,2 GHz"
      ],
      [
       "Frecuencia base de Performance-core",
-      "4.2 GHz"
+      "4,2 GHz"
      ],
      [
       "Frecuencia base de Efficient-core",
-      "3.6 GHz"
+      "3,6 GHz"
      ],
      [
       "Caché 24 MB Intel®",
@@ -5944,7 +5939,7 @@
      ],
      [
       "Más",
-      "Frecuencia turbo máxima del Performance-core: 5.2 GHz\nFrecuencia turbo máxima de Efficient-core: 4.6 GHz\nIntel® Deep Learning Boost (Intel® DL Boost) SI"
+      "Frecuencia turbo máxima del Performance-core: 5,2 GHz\nFrecuencia turbo máxima de Efficient-core: 4,6 GHz\nIntel® Deep Learning Boost (Intel® DL Boost) SI"
      ],
      [
       "Tipos de memoria Hasta DDR5",
@@ -6239,19 +6234,19 @@
      ],
      [
       "Frecuencia base",
-      "3.4 GHz"
+      "3,4 GHz"
      ],
      [
       "Frecuencia turbo máxima",
-      "5.0 GHz"
+      "5,0 GHz"
      ],
      [
       "P‑Cores",
-      "hasta 4.8 GHz"
+      "hasta 4,8 GHz"
      ],
      [
       "E‑Cores",
-      "hasta 4.4 GHz"
+      "hasta 4,4 GHz"
      ],
      [
       "Bus base",
@@ -6300,7 +6295,7 @@
      ],
      [
       "Ancho de banda",
-      "102.4 GB/s"
+      "102,4 GB/s"
      ],
      [
       "ECC",
@@ -6408,15 +6403,15 @@
      ],
      [
       "Frecuencia turbo máxima",
-      "5.6 GHz"
+      "5,6 GHz"
      ],
      [
       "Frecuencia base de Performance-core",
-      "2.5 GHz"
+      "2,5 GHz"
      ],
      [
       "Frecuencia base de Efficient-core",
-      "1.9 GHz"
+      "1,9 GHz"
      ],
      [
       "Caché",
@@ -6444,7 +6439,7 @@
      ],
      [
       "Más",
-      "Frecuencia de Intel® Thermal Velocity Boost: 5.6 GHz\nFrecuencia de la Tecnología Intel® Turbo Boost Max 3.0: 5 GHz\nFrecuencia turbo máxima del Performance-core: 5.4 GHz\nFrecuencia turbo máxima de Efficient-core: 4.6 GHz\nIntel® Deep Learning Boost (Intel® DL Boost): Si"
+      "Frecuencia de Intel® Thermal Velocity Boost: 5,6 GHz\nFrecuencia de la Tecnología Intel® Turbo Boost Max 3.0: 5 GHz\nFrecuencia turbo máxima del Performance-core: 5,4 GHz\nFrecuencia turbo máxima de Efficient-core: 4,6 GHz\nIntel® Deep Learning Boost (Intel® DL Boost): Si"
      ]
     ]
    ],
@@ -7119,7 +7114,7 @@
      ],
      [
       "Dimensiones",
-      "24.4 × 24.4 cm"
+      "24.4 × 24,4 cm"
      ]
     ]
    ],
@@ -7690,11 +7685,6 @@
     "3600",
     "MHz",
     "De velocidad de memoria"
-   ],
-   [
-    "0",
-    "kg",
-    "De peso"
    ]
   ],
   "destacados": [
@@ -8034,7 +8024,7 @@
      ],
      [
       "Voltaje de funcionamiento",
-      "1.2 V (DDR4 estándar)"
+      "1,2 V (DDR4 estándar)"
      ],
      [
       "Temperatura de operación",
@@ -8956,7 +8946,7 @@
      ],
      [
       "+3.3V / +5V",
-      "110W\n+12V: 648W\n-12V: 3.6W\n+5Vsb: 12.5W"
+      "110W\n+12V: 648W\n-12V: 3,6 W\n+5Vsb: 12,5 W"
      ],
      [
       "Potencia total de salida",
@@ -8984,7 +8974,7 @@
      ],
      [
       "Fuente individual",
-      "2.2 kg\nProducto con empaque: 3.067 kg"
+      "2,2 kg\nProducto con empaque: 3.067 kg"
      ],
      [
       "Certificación de ruido Cybenetics",
@@ -9047,7 +9037,7 @@
      ],
      [
       "Peso unidad",
-      "2.2 kg"
+      "2,2 kg"
      ],
      [
       "Peso con empaque",
@@ -9096,7 +9086,7 @@
      ],
      [
       "Carga combinada",
-      "+3.3V: 120W\n+5V: 120W\n+12V: 750W\n-12V: 3.6W\n+5Vsb: 12.5W"
+      "+3.3V: 120W\n+5V: 120W\n+12V: 750W\n-12V: 3,6 W\n+5Vsb: 12,5 W"
      ],
      [
       "Salida total",
@@ -9315,7 +9305,7 @@
      ],
      [
       "Excursión de potencia",
-      "+5V/+3.3V:110W, +12V:552W, -12V:3.6W, +5Vsb:12.5W"
+      "+5V/+3.3V:110W, +12V:552W, -12V:3,6 W, +5Vsb:12,5 W"
      ],
      [
       "Temperatura de operación",
@@ -9474,11 +9464,11 @@
      ],
      [
       "Peso neto",
-      "3.2 kg"
+      "3,2 kg"
      ],
      [
       "Peso bruto",
-      "3.8 kg"
+      "3,8 kg"
      ]
     ]
    ]
@@ -10268,7 +10258,7 @@
     [
      [
       "Placas base",
-      "EATX (12″ × 10.9″), ATX, Micro-ATX, Mini-ITX"
+      "EATX (12″ × 10,9″), ATX, Micro-ATX, Mini-ITX"
      ],
      [
       "Altura máxima del disipador CPU",
@@ -10289,7 +10279,7 @@
     [
      [
       "Bahías internas",
-      "4 × 2.5″\n2 × combinadas 2.5″/3.5″"
+      "4 × 2,5″\n2 × combinadas 2,5″/3,5″"
      ]
     ]
    ],
@@ -10395,7 +10385,7 @@
      ],
      [
       "Bahías internas",
-      "1x 3.5″ / 1x 2.5″ (máx. 2)"
+      "1x 3,5″ / 1x 2,5″ (máx. 2)"
      ],
      [
       "Fuente de poder soportada",
@@ -10403,7 +10393,7 @@
      ],
      [
       "Panel I/O",
-      "1x USB 3.2 Gen 1 Type‑A\n1x USB 3.2 Gen 1 Type‑C\n1x Jack combo de audio 3.5 mm"
+      "1x USB 3.2 Gen 1 Type‑A\n1x USB 3.2 Gen 1 Type‑C\n1x Jack combo de audio 3,5 mm"
      ],
      [
       "Ventiladores preinstalados",
@@ -10419,7 +10409,7 @@
      ],
      [
       "Espacios libres internos",
-      "Cooler de CPU: hasta 163.5 mm\nGPU: hasta 365 mm (sin ventiladores ni radiador frontal)\nPSU: hasta 160 mm\nGestión de cables: 18.5 mm"
+      "Cooler de CPU: hasta 163,5 mm\nGPU: hasta 365 mm (sin ventiladores ni radiador frontal)\nPSU: hasta 160 mm\nGestión de cables: 18,5 mm"
      ],
      [
       "Filtros de polvo",
@@ -10487,7 +10477,7 @@
      ],
      [
       "Peso",
-      "12.36 kg"
+      "12,36 kg"
      ]
     ]
    ],
@@ -10730,7 +10720,7 @@
      ],
      [
       "Bahías de 2,5\"",
-      "2+1 (converted from 3.5\" drive bays)"
+      "2+1 (converted from 3,5\" drive bays)"
      ],
      [
       "Ranuras de expansión",
@@ -10872,7 +10862,7 @@
      ],
      [
       "Bahías de 2,5\"",
-      "1+1(converted from 3.5\" drive bays)"
+      "1+1(converted from 3,5\" drive bays)"
      ],
      [
       "Ranuras de expansión",
@@ -10933,7 +10923,7 @@
     [
      [
       "Peso neto",
-      "5.8 kg"
+      "5,8 kg"
      ],
      [
       "Medidas sin empaque (ancho × alto × fondo)",
@@ -11181,7 +11171,7 @@
      ],
      [
       "Bahías 2.5″",
-      "2 + 2 (convertibles desde bahías 3.5″)"
+      "2 + 2 (convertibles desde bahías 3,5″)"
      ]
     ]
    ],
@@ -11369,7 +11359,7 @@
      ],
      [
       "Bahías 2.5″",
-      "2 + 2 (convertibles desde bahías 3.5″)"
+      "2 + 2 (convertibles desde bahías 3,5″)"
      ]
     ]
    ],
@@ -11626,7 +11616,7 @@
      ],
      [
       "Peso",
-      "6.1 kg (VALORAIRPLUSMTA)"
+      "6,1 kg (VALORAIRPLUSMTA)"
      ]
     ]
    ],
@@ -11774,7 +11764,7 @@
      ],
      [
       "Distancia de seguridad",
-      "Tarjeta gráfica: · 400 mm (Montaje GPU vertical / horizontal sin radiador lateral) · 270 mm (montaje horizontal de GPU con radiador lateral) · instalación vertical de la tarjeta gráfica: 30.5 mm · Altura del enfriador de la CPU: hasta 175 mm · Longitud de la fuente de alimentación (PSU): hasta 240 mm"
+      "Tarjeta gráfica: · 400 mm (Montaje GPU vertical / horizontal sin radiador lateral) · 270 mm (montaje horizontal de GPU con radiador lateral) · instalación vertical de la tarjeta gráfica: 30,5 mm · Altura del enfriador de la CPU: hasta 175 mm · Longitud de la fuente de alimentación (PSU): hasta 240 mm"
      ],
      [
       "Bandeja para unidades de disco duro y de estado sólido de 3.5\"",
@@ -11874,11 +11864,11 @@
      ],
      [
       "Voltaje de operación",
-      "FAN DC 10.5–13 V | LED DC 4.5–5.5 V"
+      "FAN DC 10.5–13 V | LED DC 4.5–5,5 V"
      ],
      [
       "Corriente nominal",
-      "FAN 0.2 A | LED 0.55 A"
+      "FAN 0,2 A | LED 0,55 A"
      ]
     ]
    ]
@@ -12022,7 +12012,7 @@
      ],
      [
       "Presión estática máxima",
-      "1.65 mm H2O ±10%"
+      "1,65 mm H2O ±10%"
      ],
      [
       "Flujo de aire máximo",
@@ -12058,7 +12048,7 @@
      ],
      [
       "Disipación de potencia",
-      "2.4W"
+      "2,4 W"
      ],
      [
       "Protección del ventilador",
@@ -12152,7 +12142,7 @@
      ],
      [
       "Nivel de ruido",
-      "19.7 ~ 32.8 dB"
+      "19.7 ~ 32,8 dB"
      ],
      [
       "Vida útil",
@@ -12177,11 +12167,11 @@
      ],
      [
       "Voltaje de operación",
-      "FAN DC 10.5–13 V | LED DC 4.5–5.5 V"
+      "FAN DC 10.5–13 V | LED DC 4.5–5,5 V"
      ],
      [
       "Corriente nominal",
-      "FAN 0.5 A | LED 1.4 A"
+      "FAN 0,5 A | LED 1,4 A"
      ]
     ]
    ]
@@ -12375,11 +12365,11 @@
      ],
      [
       "Voltaje de operación",
-      "FAN DC 6.0 – 13.2 V / LED DC 3.7 – 5.5 V"
+      "FAN DC 6.0 – 13,2 V / LED DC 3.7 – 5,5 V"
      ],
      [
       "Corriente nominal",
-      "FAN 0.35 A / LED 1 A"
+      "FAN 0,35 A / LED 1 A"
      ]
     ]
    ]
@@ -12434,7 +12424,7 @@
      ],
      [
       "Presión estática máxima",
-      "Estándar · 2.74 mm-H2O · Reversa · 3.29 mm-H2O"
+      "Estándar · 2,74 mm-H2O · Reversa · 3,29 mm-H2O"
      ],
      [
       "Flujo de aire máximo",
@@ -12470,7 +12460,7 @@
      ],
      [
       "Disipación de potencia",
-      "1.56-2.4W"
+      "1.56-2,4 W"
      ],
      [
       "Protección del ventilador",
@@ -13329,7 +13319,7 @@
      ],
      [
       "Ruido",
-      "28.6 dB(A)"
+      "28,6 dB(A)"
      ],
      [
       "Vida útil",
@@ -13389,7 +13379,7 @@
     [
      [
       "Neto",
-      "1.79 kg"
+      "1,79 kg"
      ]
     ]
    ]
@@ -13620,7 +13610,7 @@
      ],
      [
       "Grosor",
-      "0.5 mm"
+      "0,5 mm"
      ],
      [
       "Cantidad",
@@ -13649,7 +13639,7 @@
      ],
      [
       "Compresibilidad",
-      "Puede comprimirse de 0.5 mm a 0.3 mm, compensando diferencias de altura de hasta 0.2 mm"
+      "Puede comprimirse de 0,5 mm a 0,3 mm, compensando diferencias de altura de hasta 0,2 mm"
      ],
      [
       "Clasificación de inflamabilidad",
@@ -13724,7 +13714,7 @@
      ],
      [
       "Grosor",
-      "1.0 mm"
+      "1,0 mm"
      ],
      [
       "Cantidad",
@@ -15229,7 +15219,7 @@
      ],
      [
       "Peso",
-      "0.2 g"
+      "0,2 g"
      ]
     ]
    ],
@@ -15333,7 +15323,7 @@
      ],
      [
       "Adaptador SD (opcional)",
-      "24 × 32 × 2.1 mm"
+      "24 × 32 × 2,1 mm"
      ]
     ]
    ],
@@ -15359,7 +15349,7 @@
      ],
      [
       "Voltaje",
-      "3.3 V"
+      "3,3 V"
      ]
     ]
    ],
@@ -15453,7 +15443,7 @@
      ],
      [
       "Peso",
-      "0.2 g"
+      "0,2 g"
      ]
     ]
    ],
@@ -15483,7 +15473,7 @@
      ],
      [
       "Voltaje",
-      "3.3 V"
+      "3,3 V"
      ]
     ]
    ],
@@ -15573,7 +15563,7 @@
      ],
      [
       "Adaptador SD (opcional)",
-      "24 × 32 × 2.1 mm"
+      "24 × 32 × 2,1 mm"
      ]
     ]
    ],
@@ -15599,7 +15589,7 @@
      ],
      [
       "Voltaje",
-      "3.3 V"
+      "3,3 V"
      ]
     ]
    ],
@@ -15816,7 +15806,7 @@
      ],
      [
       "Peso",
-      "0.2 g"
+      "0,2 g"
      ]
     ]
    ],
@@ -15846,7 +15836,7 @@
      ],
      [
       "Voltaje",
-      "3.3 V"
+      "3,3 V"
      ]
     ]
    ],
@@ -16144,7 +16134,7 @@
     [
      [
       "Tamaño máximo de portátil",
-      "15.6″"
+      "15,6″"
      ],
      [
       "Peso máximo soportado",
@@ -18149,7 +18139,7 @@
     [
      [
       "Tamaño",
-      "27 pulgadas (68.4 cm)"
+      "27 pulgadas (68,4 cm)"
      ],
      [
       "Resolución",
@@ -18270,7 +18260,7 @@
      ],
      [
       "Sin peana",
-      "614.1 × 358.8 × 49.1 mm"
+      "614.1 × 358.8 × 49,1 mm"
      ],
      [
       "Empaque",
@@ -18278,15 +18268,15 @@
      ],
      [
       "Peso con peana",
-      "4.2 kg"
+      "4,2 kg"
      ],
      [
       "Peso sin peana",
-      "3.1 kg"
+      "3,1 kg"
      ],
      [
       "Peso empaquetado",
-      "5.5 kg"
+      "5,5 kg"
      ]
     ]
    ]
@@ -18844,11 +18834,11 @@
      ],
      [
       "Consumo de potencia (Modo suspensión)",
-      "Less than 0.5W (HDMI/DP input condition)"
+      "Less than 0,5 W (HDMI/DP input condition)"
      ],
      [
       "Consumo de potencia (DC apagado)",
-      "Less than 0.3W"
+      "Less than 0,3 W"
      ],
      [
       "Salida CC",
@@ -18856,7 +18846,7 @@
      ],
      [
       "Tamaño",
-      "68.4 cm"
+      "68,4 cm"
      ],
      [
       "Tamaño del píxel",
@@ -19114,11 +19104,11 @@
      ],
      [
       "Modo suspensión",
-      "< 0.5W"
+      "< 0,5 W"
      ],
      [
       "DC apagado",
-      "< 0.3W"
+      "< 0,3 W"
      ],
      [
       "Salida CC",
@@ -19697,11 +19687,11 @@
     [
      [
       "Dimensiones con base",
-      "811.3 × 277.3 × 521.5 mm"
+      "811.3 × 277.3 × 521,5 mm"
      ],
      [
       "Peso neto con base",
-      "6.5 kg"
+      "6,5 kg"
      ],
      [
       "Montaje en pared",
@@ -20426,7 +20416,7 @@
      ],
      [
       "Sensibilidad",
-      "92.5 dB SPL/mW @ 1 kHz"
+      "92,5 dB SPL/mW @ 1 kHz"
      ],
      [
       "Diseño de copa",
@@ -20546,7 +20536,7 @@
      ],
      [
       "Conexión",
-      "Doble P2 de 3.5 mm (audio y micrófono) + USB para iluminación LED"
+      "Doble P2 de 3,5 mm (audio y micrófono) + USB para iluminación LED"
      ],
      [
       "Peso neto",
@@ -20914,7 +20904,7 @@
     [
      [
       "Entrada",
-      "Jack 3.5 mm"
+      "Jack 3,5 mm"
      ],
      [
       "Cable",
@@ -21561,7 +21551,7 @@
      ],
      [
       "Peso",
-      "0.58 kg"
+      "0,58 kg"
      ],
      [
       "Cable",
@@ -22067,7 +22057,7 @@
      ],
      [
       "Longitud del cable",
-      "1.8 m"
+      "1,8 m"
      ]
     ]
    ],
@@ -22633,7 +22623,7 @@
      ],
      [
       "Conectividad",
-      "Bluetooth 3.0/5.0, RF 2.4 GHz, USB‑C cableado"
+      "Bluetooth 3.0/5.0, RF 2,4 GHz, USB‑C cableado"
      ],
      [
       "Batería",
@@ -22669,7 +22659,7 @@
      ],
      [
       "Contenido de la caja",
-      "teclado, receptor 2.4 GHz, cable USB‑C, manual"
+      "teclado, receptor 2,4 GHz, cable USB‑C, manual"
      ]
     ]
    ]
@@ -22757,7 +22747,7 @@
     [
      [
       "Modos de conexión",
-      "Triple (2.4 GHz, Bluetooth 5.0/3.0, USB‑C)"
+      "Triple (2,4 GHz, Bluetooth 5.0/3.0, USB‑C)"
      ]
     ]
    ],
@@ -22797,7 +22787,7 @@
     [
      [
       "Medidas",
-      "16.5 × 9.8 × 3.8 cm"
+      "16.5 × 9.8 × 3,8 cm"
      ]
     ]
    ],
@@ -22878,7 +22868,7 @@
      ],
      [
       "Switches",
-      "Magnéticos Hall Effect ajustables (0.1 mm – 4.0 mm)"
+      "Magnéticos Hall Effect ajustables (0,1 mm – 4,0 mm)"
      ],
      [
       "Formato",
@@ -23006,7 +22996,7 @@
      ],
      [
       "Dimensiones",
-      "5×15.5×4.3 cm"
+      "5×15.5×4,3 cm"
      ],
      [
       "Extras",
@@ -23847,7 +23837,7 @@
      ],
      [
       "Espuma interna",
-      "3.5 mm para absorción de sonido"
+      "3,5 mm para absorción de sonido"
      ],
      [
       "Cable",
@@ -24129,11 +24119,11 @@
      ],
      [
       "Alto",
-      "38.7 mm"
+      "38,7 mm"
      ],
      [
       "Longitud de cable",
-      "125.3 mm"
+      "125,3 mm"
      ],
      [
       "Dimensiones del paquete",
@@ -25006,7 +24996,7 @@
     [
      [
       "Modos de conexión",
-      "Triple (inalámbrica 2.4 GHz, Bluetooth 5.0 y cableada USB‑C)"
+      "Triple (inalámbrica 2,4 GHz, Bluetooth 5.0 y cableada USB‑C)"
      ],
      [
       "Cable",
@@ -25157,7 +25147,7 @@
      ],
      [
       "Cable",
-      "Ultraflex USB de 1.0 m"
+      "Ultraflex USB de 1,0 m"
      ],
      [
       "Conexión",
@@ -25323,7 +25313,7 @@
      ],
      [
       "Cable",
-      "Trenzado, 1.8 m"
+      "Trenzado, 1,8 m"
      ]
     ]
    ],
@@ -25344,7 +25334,7 @@
      ],
      [
       "Cable",
-      "Trenzado, 1.8 m"
+      "Trenzado, 1,8 m"
      ],
      [
       "Peso",
@@ -25433,7 +25423,7 @@
      ],
      [
       "Conexión",
-      "Cable Paracord de 1.8 m"
+      "Cable Paracord de 1,8 m"
      ],
      [
       "Matriz",
@@ -25466,7 +25456,7 @@
     [
      [
       "Dimensiones",
-      "29.7 x 10.6 x 3.5 cm"
+      "29.7 x 10.6 x 3,5 cm"
      ],
      [
       "Botones programables",
@@ -25864,7 +25854,7 @@
      ],
      [
       "Tamaño",
-      "5 x 10.0 x 16.0 cm."
+      "5 x 10.0 x 16,0 cm."
      ],
      [
       "Peso",
@@ -25926,7 +25916,7 @@
      ],
      [
       "Peso",
-      "229.4 g"
+      "229,4 g"
      ]
     ]
    ],
@@ -25987,7 +25977,7 @@
     [
      [
       "Audio",
-      "Altavoz integrado\nJack de 3.5 mm"
+      "Altavoz integrado\nJack de 3,5 mm"
      ]
     ]
    ],
@@ -27099,7 +27089,7 @@
      ],
      [
       "Frecuencia de banda",
-      "2.4 GHz"
+      "2,4 GHz"
      ],
      [
       "Distancia de actuación",
@@ -27327,7 +27317,7 @@
      ],
      [
       "Frecuencia de banda",
-      "2.4 GHz"
+      "2,4 GHz"
      ],
      [
       "Resistencia a derrames y salpicaduras de hasta",
@@ -27535,7 +27525,7 @@
      ],
      [
       "Frecuencia de banda",
-      "2.4 GHz"
+      "2,4 GHz"
      ],
      [
       "Resistencia a derrames y salpicaduras de hasta",
@@ -28380,7 +28370,7 @@
      ],
      [
       "Frecuencia de banda",
-      "2.4 GHz"
+      "2,4 GHz"
      ]
     ]
    ],
@@ -28624,7 +28614,7 @@
     [
      [
       "Tipo de conexión",
-      "Conexión inalámbrica de 2.4 GHz"
+      "Conexión inalámbrica de 2,4 GHz"
      ],
      [
       "Radio de acción inalámbrico",
@@ -28715,7 +28705,7 @@
     [
      [
       "Características",
-      "Tecnología inalambrica 2.4 GHz\nReceptor micro USB\nResolución 1200 DPI\nCuenta con botón de encendido y apagado\nTecnología Smart link para conexión automática."
+      "Tecnología inalambrica 2,4 GHz\nReceptor micro USB\nResolución 1200 DPI\nCuenta con botón de encendido y apagado\nTecnología Smart link para conexión automática."
      ]
     ]
    ]
@@ -29163,7 +29153,7 @@
     [
      [
       "Tecnología inalámbrica",
-      "RF 2.4 GHz y Bluetooth"
+      "RF 2,4 GHz y Bluetooth"
      ],
      [
       "Alcance inalámbrico",
@@ -30083,7 +30073,7 @@
      ],
      [
       "Peso",
-      "19.9 kg (43.87 lb)"
+      "19,9 kg (43.87 lb)"
      ]
     ]
    ],
@@ -30584,7 +30574,7 @@
      ],
      [
       "Peso",
-      "24.6 kg (54.2 lb)"
+      "24,6 kg (54.2 lb)"
      ],
      [
       "Peso neto",
@@ -30798,7 +30788,7 @@
     [
      [
       "Radio de acción del micrófono",
-      "hasta 1.22 m"
+      "hasta 1,22 m"
      ],
      [
       "Más",
@@ -31519,7 +31509,7 @@
      ],
      [
       "Dimensiones y peso",
-      "Compacto con dimensiones de 134 x 92 x 15 mm y un peso de 186.5 g, ideal para portabilidad y uso sin efuerzo."
+      "Compacto con dimensiones de 134 x 92 x 15 mm y un peso de 186,5 g, ideal para portabilidad y uso sin efuerzo."
      ],
      [
       "Materiales duraderos",
@@ -31956,7 +31946,7 @@
      ],
      [
       "Peso (volante)",
-      "2.25 kg"
+      "2,25 kg"
      ],
      [
       "Altura (Pedales)",
@@ -31964,7 +31954,7 @@
      ],
      [
       "Anchura (Pedales)",
-      "428.5 mm"
+      "428,5 mm"
      ],
      [
       "Profundidad (Pedales)",
@@ -31972,7 +31962,7 @@
      ],
      [
       "Peso (Pedales)",
-      "3.1 kg"
+      "3,1 kg"
      ]
     ]
    ],
@@ -32146,7 +32136,7 @@
      ],
      [
       "Peso (VOLANTE SIN CABLES)",
-      "2.25 kg"
+      "2,25 kg"
      ],
      [
       "Altura (ESPECIFICACIONES FÍSICAS DE LOS PEDALES)",
@@ -32154,7 +32144,7 @@
      ],
      [
       "Anchura (ESPECIFICACIONES FÍSICAS DE LOS PEDALES)",
-      "428.5 mm"
+      "428,5 mm"
      ],
      [
       "Profundidad (ESPECIFICACIONES FÍSICAS DE LOS PEDALES)",
@@ -32162,7 +32152,7 @@
      ],
      [
       "Peso (PEDALES SIN CABLES)",
-      "3.1 kg"
+      "3,1 kg"
      ]
     ]
    ]
@@ -32277,7 +32267,7 @@
     [
      [
       "Peso aproximado",
-      "4.26 kg"
+      "4,26 kg"
      ]
     ]
    ]
@@ -32358,7 +32348,7 @@
      ],
      [
       "Peso del set",
-      "2.94 kg aproximadamente"
+      "2,94 kg aproximadamente"
      ],
      [
       "Color",
@@ -32743,7 +32733,7 @@
      ],
      [
       "Dimensiones",
-      "40.5 × 19.72 × 10.29 mm"
+      "40.5 × 19.72 × 10,29 mm"
      ],
      [
       "Antenas",
@@ -32760,15 +32750,15 @@
      ],
      [
       "Frecuencias",
-      "2.4 GHz y 5 GHz"
+      "2,4 GHz y 5 GHz"
      ],
      [
       "Velocidades máximas",
-      "5 GHz: hasta 867 Mbps (11ac), 300 Mbps (11n), 54 Mbps (11a)\n2.4 GHz: hasta 400 Mbps (11n), 54 Mbps (11g), 11 Mbps (11b)"
+      "5 GHz: hasta 867 Mbps (11ac), 300 Mbps (11n), 54 Mbps (11a)\n2,4 GHz: hasta 400 Mbps (11n), 54 Mbps (11g), 11 Mbps (11b)"
      ],
      [
       "Sensibilidad de recepción",
-      "5 GHz: hasta -91 dBm (11a 6 Mbps)\n2.4 GHz: hasta -86 dBm (11b 11 Mbps)"
+      "5 GHz: hasta -91 dBm (11a 6 Mbps)\n2,4 GHz: hasta -86 dBm (11b 11 Mbps)"
      ],
      [
       "Modos",
@@ -32884,7 +32874,7 @@
     [
      [
       "Wi‑Fi",
-      "2.4 GHz / 5 GHz"
+      "2,4 GHz / 5 GHz"
      ],
      [
       "Bluetooth",
@@ -32990,7 +32980,7 @@
      ],
      [
       "Peso",
-      "16.2 kg"
+      "16,2 kg"
      ],
      [
       "Inclinación máxima",
@@ -33074,15 +33064,15 @@
     [
      [
       "Potencia de salida máxima",
-      "36.3 W"
+      "36,3 W"
      ],
      [
       "Corriente de entrada",
-      "1.0 A"
+      "1,0 A"
      ],
      [
       "Corriente de salida",
-      "1.5 A"
+      "1,5 A"
      ],
      [
       "Voltaje de entrada",
@@ -33090,7 +33080,7 @@
      ],
      [
       "Voltaje de salida máximo",
-      "25.2 V"
+      "25,2 V"
      ]
     ]
    ]
@@ -33298,7 +33288,7 @@
      ],
      [
       "Más",
-      "9.9 mm\n26 g"
+      "9,9 mm\n26 g"
      ]
     ]
    ],
@@ -33408,11 +33398,11 @@
     [
      [
       "Dimensiones del reloj",
-      "47.5 × 41.1 × 11.3 mm (sin incluir correa ni protuberancias)"
+      "47.5 × 41.1 × 11,3 mm (sin incluir correa ni protuberancias)"
      ],
      [
       "Peso",
-      "33.5 g aprox. (sin correa)"
+      "33,5 g aprox. (sin correa)"
      ],
      [
       "Tamaño de correa",
@@ -33818,7 +33808,7 @@
      ],
      [
       "Dimensiones del estuche de carga",
-      "56.43 mm × 55.99 mm × 26.24 mm"
+      "56,43 mm × 55,99 mm × 26,24 mm"
      ],
      [
       "Peso total",
@@ -33945,19 +33935,7 @@
     [
      [
       "Dimensiones de un solo audífono",
-      "13 mm × 21.34 mm × 23.5 mm"
-     ],
-     [
-      "Dimensiones del estuche de carga",
-      "01 mm × 51.71 mm × 24.80 mm"
-     ],
-     [
-      "Peso de un solo audífono",
-      "0g"
-     ],
-     [
-      "Peso total",
-      "2g"
+      "13 mm × 21,34 mm × 23,5 mm"
      ]
     ]
    ],
@@ -33999,18 +33977,6 @@
    3,
    4
   ],
-  "cifras": [
-   [
-    "54",
-    "mAh",
-    "De batería"
-   ],
-   [
-    "0",
-    "g",
-    "De peso"
-   ]
-  ],
   "destacados": [
    {
     "titulo": "Conectividad",
@@ -34026,11 +33992,6 @@
     "titulo": "Batería de 475 mAh",
     "texto": "Estuche de carga: 475 mAh.",
     "foto": 3
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Dimensiones de un solo audífono: 13 mm × 21,34 mm × 23,5 mm. Dimensiones del estuche de carga: 01 mm × 51,71 mm × 24,80 mm. Peso de un solo audífono: 0g. Peso total: 2g.",
-    "foto": 4
    }
   ]
  },
@@ -34046,15 +34007,15 @@
      ],
      [
       "Dimensiones de un auricular",
-      "30.59 × 21.33 × 23.2 mm (almohadilla M)"
+      "30.59 × 21.33 × 23,2 mm (almohadilla M)"
      ],
      [
       "Peso de un auricular",
-      "5.0 g (±0.1 g)"
+      "5,0 g (±0,1 g)"
      ],
      [
       "Peso total",
-      "44.5 g (±1 g)"
+      "44,5 g (±1 g)"
      ]
     ]
    ],
@@ -34091,7 +34052,7 @@
      ],
      [
       "Autonomía (ANC activado)",
-      "Auriculares: hasta 6.5 horas\nCon estuche: hasta 28 horas"
+      "Auriculares: hasta 6,5 horas\nCon estuche: hasta 28 horas"
      ]
     ]
    ],
@@ -34186,11 +34147,11 @@
     [
      [
       "Dimensiones de un solo audífono",
-      "30.6 mm × 21.4 mm × 24.5 mm"
+      "30,6 mm × 21,4 mm × 24,5 mm"
      ],
      [
       "Dimensiones del estuche de carga",
-      "61.05 mm × 48.28 mm × 25.17 mm"
+      "61,05 mm × 48,28 mm × 25,17 mm"
      ],
      [
       "Peso de un solo audífono",
@@ -34311,14 +34272,6 @@
     "Dimensiones y peso",
     [
      [
-      "Dimensiones de un solo audífono",
-      "6 mm × 21.4 mm × 24.5 mm"
-     ],
-     [
-      "Dimensiones del estuche de carga",
-      "05 mm × 48.28 mm × 25.17 mm"
-     ],
-     [
       "Peso de un solo audífono",
       "5.2g"
      ],
@@ -34406,11 +34359,6 @@
     "titulo": "Funciones",
     "texto": "Más: Capacidad de la batería.",
     "foto": 3
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Dimensiones de un solo audífono: 6 mm × 21,4 mm × 24,5 mm. Dimensiones del estuche de carga: 05 mm × 48,28 mm × 25,17 mm. Peso de un solo audífono: 5,2 g. Peso del estuche de carga: 36,1 g.",
-    "foto": 4
    }
   ]
  },
@@ -35410,7 +35358,7 @@
      ],
      [
       "Reloj de aumento máx",
-      "Hasta 5.1 GHz"
+      "Hasta 5,1 GHz"
      ],
      [
       "Reloj base",
@@ -35598,7 +35546,7 @@
      ],
      [
       "Pantalla",
-      "15.6″ FHD"
+      "15,6″ FHD"
      ],
      [
       "Color",
@@ -36617,11 +36565,11 @@
      ],
      [
       "Frecuencia base",
-      "3.6 GHz"
+      "3,6 GHz"
      ],
      [
       "Frecuencia máxima (boost)",
-      "Hasta 4.6 GHz"
+      "Hasta 4,6 GHz"
      ],
      [
       "Desbloqueado para overclock",
@@ -36779,11 +36727,11 @@
      ],
      [
       "Frecuencia base",
-      "3.4 GHz"
+      "3,4 GHz"
      ],
      [
       "Frecuencia máxima (boost)",
-      "Hasta 4.6 GHz"
+      "Hasta 4,6 GHz"
      ],
      [
       "Desbloqueado para overclock",
@@ -36933,11 +36881,11 @@
      ],
      [
       "Frecuencia base",
-      "3.8 GHz"
+      "3,8 GHz"
      ],
      [
       "Frecuencia máxima (boost)",
-      "Hasta 4.6 GHz"
+      "Hasta 4,6 GHz"
      ],
      [
       "Desbloqueado para overclock",
@@ -37093,11 +37041,11 @@
      ],
      [
       "Frecuencia base",
-      "4.7 GHz"
+      "4,7 GHz"
      ],
      [
       "Frecuencia máxima (boost)",
-      "Hasta 5.3 GHz"
+      "Hasta 5,3 GHz"
      ],
      [
       "Desbloqueado para overclock",
@@ -37253,11 +37201,11 @@
      ],
      [
       "Frecuencia base",
-      "4.7 GHz"
+      "4,7 GHz"
      ],
      [
       "Frecuencia máxima (boost)",
-      "Hasta 5.6 GHz"
+      "Hasta 5,6 GHz"
      ],
      [
       "Desbloqueado para overclock",
@@ -37409,7 +37357,7 @@
      ],
      [
       "Frecuencia base",
-      "4.1 GHz"
+      "4,1 GHz"
      ],
      [
       "Frecuencia máxima (boost)",
@@ -37588,11 +37536,11 @@
      ],
      [
       "Reloj turbo máximo",
-      "Hasta 5.4 GHz"
+      "Hasta 5,4 GHz"
      ],
      [
       "Reloj base",
-      "3.9 GHz"
+      "3,9 GHz"
      ],
      [
       "Caché L1",
@@ -37777,11 +37725,11 @@
      ],
      [
       "Frecuencia base",
-      "4.7 GHz"
+      "4,7 GHz"
      ],
      [
       "Frecuencia máxima (boost)",
-      "Hasta 5.2 GHz"
+      "Hasta 5,2 GHz"
      ],
      [
       "Desbloqueado para overclock",
@@ -37978,11 +37926,11 @@
      ],
      [
       "Frecuencia base",
-      "4.7 GHz"
+      "4,7 GHz"
      ],
      [
       "Frecuencia turbo máxima",
-      "5.6 GHz"
+      "5,6 GHz"
      ],
      [
       "Caché L1",
@@ -38023,7 +37971,7 @@
      ],
      [
       "Ancho de banda máximo",
-      "89.6 GB/s"
+      "89,6 GB/s"
      ],
      [
       "Soporte ECC",
@@ -38196,7 +38144,7 @@
      ],
      [
       "Reloj turbo máximo",
-      "Hasta 5.5 GHz"
+      "Hasta 5,5 GHz"
      ],
      [
       "Reloj base",
@@ -38426,15 +38374,15 @@
      ],
      [
       "Frecuencia turbo máxima",
-      "4.40 GHz"
+      "4,40 GHz"
      ],
      [
       "Frecuencia turbo máxima del Performance-core",
-      "4.40 GHz"
+      "4,40 GHz"
      ],
      [
       "Frecuencia base de Performance-core",
-      "2.50 GHz"
+      "2,50 GHz"
      ],
      [
       "Caché",
@@ -38484,7 +38432,7 @@
      ],
      [
       "Máximo de ancho de banda de memoria",
-      "76.8 GB/s"
+      "76,8 GB/s"
      ]
     ]
    ],
@@ -38526,7 +38474,7 @@
      ],
      [
       "Tamaño de paquete",
-      "45.0 mm x 37.5 mm"
+      "45,0 mm x 37,5 mm"
      ],
      [
       "Temperatura máxima de funcionamiento",
@@ -38819,11 +38767,11 @@
      ],
      [
       "Frecuencia turbo máxima",
-      "5.3 GHz"
+      "5,3 GHz"
      ],
      [
       "Frecuencia turbo máxima del Performance-core",
-      "5.3 GHz"
+      "5,3 GHz"
      ],
      [
       "Frecuencia turbo máxima de Efficient-core",
@@ -38831,11 +38779,11 @@
      ],
      [
       "Frecuencia base de Performance-core",
-      "3.5 GHz"
+      "3,5 GHz"
      ],
      [
       "Frecuencia base de Efficient-core",
-      "2.6 GHz"
+      "2,6 GHz"
      ],
      [
       "Caché",
@@ -38885,7 +38833,7 @@
      ],
      [
       "Máximo de ancho de banda de memoria",
-      "89.6 GB/s"
+      "89,6 GB/s"
      ],
      [
       "Compatible con memoria ECC ‡",
@@ -38906,7 +38854,7 @@
      ],
      [
       "Frecuencia dinámica máxima de gráficos",
-      "1.55 GHz"
+      "1,55 GHz"
      ],
      [
       "Salida de gráficos",
@@ -39000,7 +38948,7 @@
      ],
      [
       "Tamaño de paquete",
-      "45.0 mm x 37.5 mm"
+      "45,0 mm x 37,5 mm"
      ],
      [
       "Temperatura máxima de funcionamiento",
@@ -39235,27 +39183,27 @@
      ],
      [
       "Frecuencia turbo máxima",
-      "5.6 GHz"
+      "5,6 GHz"
      ],
      [
       "Frecuencia de la Tecnología Intel® Turbo Boost Max 3.0 ‡",
-      "5.6 GHz"
+      "5,6 GHz"
      ],
      [
       "Frecuencia turbo máxima del Performance-core",
-      "5.5 GHz"
+      "5,5 GHz"
      ],
      [
       "Frecuencia turbo máxima de Efficient-core",
-      "4.3 GHz"
+      "4,3 GHz"
      ],
      [
       "Frecuencia base de Performance-core",
-      "3.4 GHz"
+      "3,4 GHz"
      ],
      [
       "Frecuencia base de Efficient-core",
-      "2.5 GHz"
+      "2,5 GHz"
      ],
      [
       "Caché",
@@ -39305,7 +39253,7 @@
      ],
      [
       "Máximo de ancho de banda de memoria",
-      "89.6 GB/s"
+      "89,6 GB/s"
      ],
      [
       "Compatible con memoria ECC ‡",
@@ -39326,7 +39274,7 @@
      ],
      [
       "Frecuencia dinámica máxima de gráficos",
-      "1.6 GHz"
+      "1,6 GHz"
      ],
      [
       "Salida de gráficos",
@@ -39420,7 +39368,7 @@
      ],
      [
       "Tamaño de paquete",
-      "45.0 mm x 37.5 mm"
+      "45,0 mm x 37,5 mm"
      ],
      [
       "Temperatura máxima de funcionamiento",
@@ -43331,7 +43279,7 @@
      ],
      [
       "Dimensiones (largo × ancho × alto)",
-      "3.96 × 2.75 × 0.28 pulgadas"
+      "3.96 × 2.75 × 0,28 pulgadas"
      ],
      [
       "Peso",
@@ -44263,7 +44211,7 @@
      ],
      [
       "Corriente de entrada",
-      "13 A – 6.5 A"
+      "13 A – 6,5 A"
      ],
      [
       "Frecuencia de entrada",
@@ -44426,7 +44374,7 @@
      ],
      [
       "Peso neto",
-      "3.66kg"
+      "3,66 kg"
      ]
     ]
    ]
@@ -44738,7 +44686,7 @@
      ],
      [
       "Peso",
-      "1.8 kg"
+      "1,8 kg"
      ]
     ]
    ]
@@ -44879,7 +44827,7 @@
      ],
      [
       "Peso",
-      "Producto + cables：2.5kg + 1.84kg (5.51lb+4.06lb) ±5%"
+      "Producto + cables：2,5 kg + 1,84 kg (5.51lb+4.06lb) ±5%"
      ]
     ]
    ]
@@ -45946,7 +45894,7 @@
     [
      [
       "Compatibilidad de placa base",
-      "EATX (12″x10.9″)\nATX\nMicro-ATX\nMini-ITX"
+      "EATX (12″x10,9″)\nATX\nMicro-ATX\nMini-ITX"
      ]
     ]
    ],
@@ -45955,7 +45903,7 @@
     [
      [
       "Bahías de disco",
-      "5 x 2.5″ Bay\nBahía combinada de 2 x 2.5 «/3.5»"
+      "5 x 2,5″ Bay\nBahía combinada de 2 x 2.5 «/3.5»"
      ]
     ]
    ],
@@ -46111,7 +46059,7 @@
      ],
      [
       "Compatibilidad de placa base",
-      "EATX (12″ × 10.9″), ATX, Micro-ATX y Mini-ITX"
+      "EATX (12″ × 10,9″), ATX, Micro-ATX y Mini-ITX"
      ],
      [
       "Puertos de E/S frontales",
@@ -46131,7 +46079,7 @@
      ],
      [
       "Peso",
-      "9.3 kg"
+      "9,3 kg"
      ],
      [
       "Más",
@@ -46220,7 +46168,7 @@
      ],
      [
       "Peso",
-      "10.38 kg"
+      "10,38 kg"
      ],
      [
       "Materiales",
@@ -46409,7 +46357,7 @@
      ],
      [
       "Bahías de 2,5\"",
-      "2+2 (converted from 3.5\" drive bays)"
+      "2+2 (converted from 3,5\" drive bays)"
      ],
      [
       "Ranuras de expansión",
@@ -46526,7 +46474,7 @@
      ],
      [
       "Bahías de 2,5\"",
-      "2+1 (converted from 3.5\" drive bays)"
+      "2+1 (converted from 3,5\" drive bays)"
      ],
      [
       "Ranuras de expansión",
@@ -46667,7 +46615,7 @@
      ],
      [
       "Bahías de 2,5\"",
-      "2+1 (converted from 3.5\" drive bays)"
+      "2+1 (converted from 3,5\" drive bays)"
      ],
      [
       "Ranuras de expansión",
@@ -46812,7 +46760,7 @@
      ],
      [
       "Bahías de 2,5\"",
-      "1+1(converted from 3.5\" drive bays)"
+      "1+1(converted from 3,5\" drive bays)"
      ],
      [
       "Ranuras de expansión",
@@ -47057,7 +47005,7 @@
      ],
      [
       "Bahías de 2,5\"",
-      "2+2 (converted from 3.5\" drive bays)"
+      "2+2 (converted from 3,5\" drive bays)"
      ],
      [
       "Ranuras de expansión",
@@ -47287,7 +47235,7 @@
      ],
      [
       "Peso",
-      "8.75 kg"
+      "8,75 kg"
      ],
      [
       "Color",
@@ -47311,7 +47259,7 @@
      ],
      [
       "Bahías de almacenamiento",
-      "2x 3.5″ + 1 adicional\n2x 2.5″ + 2 adicionales"
+      "2x 3,5″ + 1 adicional\n2x 2,5″ + 2 adicionales"
      ],
      [
       "Puertos frontales",
@@ -47545,7 +47493,7 @@
      ],
      [
       "Voltaje de operación",
-      "Ventilador: DC 6.0-13.2 V | LED: DC 4.5-5.2 V"
+      "Ventilador: DC 6.0-13,2 V | LED: DC 4.5-5,2 V"
      ],
      [
       "Corriente nominal",
@@ -47616,11 +47564,11 @@
      ],
      [
       "Presión de aire",
-      "2.59 mm H2O±10%"
+      "2,59 mm H2O±10%"
      ],
      [
       "Ruido",
-      "37.1 dB(A) (Max.)"
+      "37,1 dB(A) (Max.)"
      ],
      [
       "Voltaje nominal",
@@ -47628,11 +47576,11 @@
      ],
      [
       "Corriente nominal",
-      "0.2 A (ventilador) / 1.1 A (LED)"
+      "0,2 A (ventilador) / 1,1 A (LED)"
      ],
      [
       "Consumo",
-      "2.4 W (ventilador) / 5.6 W (LED)"
+      "2,4 W (ventilador) / 5,6 W (LED)"
      ],
      [
       "Tipo de rodamiento",
@@ -47856,7 +47804,7 @@
      ],
      [
       "Medidas (ancho × fondo × alto)",
-      "82.9 x 73.3 x 50.7 mm"
+      "82.9 x 73.3 x 50,7 mm"
      ],
      [
       "Material de la placa fría",
@@ -47872,11 +47820,11 @@
      ],
      [
       "Corriente nominal",
-      "0.35 A"
+      "0,35 A"
      ],
      [
       "Consumo",
-      "4.2 W"
+      "4,2 W"
      ],
      [
       "Conector",
@@ -47916,15 +47864,15 @@
      ],
      [
       "Ruido",
-      "33.5 dB(A)"
+      "33,5 dB(A)"
      ],
      [
       "Consumo",
-      "3.6 W (ventilador) / 3 W (LED)"
+      "3,6 W (ventilador) / 3 W (LED)"
      ],
      [
       "Corriente nominal",
-      "0.3 A (ventilador) / 0.6 A (LED)"
+      "0,3 A (ventilador) / 0,6 A (LED)"
      ],
      [
       "Voltaje nominal",
@@ -48860,7 +48808,7 @@
      ],
      [
       "Dimensiones",
-      "57 mm x 19 mm x 11.8 mm"
+      "57 mm x 19 mm x 11,8 mm"
      ],
      [
       "Peso",
@@ -50045,7 +49993,7 @@
      ],
      [
       "Tiempo de respuesta",
-      "1 ms GtG / 0.3 ms MPRT"
+      "1 ms GtG / 0,3 ms MPRT"
      ],
      [
       "HDR",
@@ -50083,11 +50031,11 @@
      ],
      [
       "Standby",
-      "0.5 W"
+      "0,5 W"
      ],
      [
       "Apagado",
-      "0.3 W"
+      "0,3 W"
      ],
      [
       "Indicador LED",
@@ -50100,11 +50048,11 @@
     [
      [
       "Con base",
-      "540 x 424.3 x 193.9 mm"
+      "540 x 424.3 x 193,9 mm"
      ],
      [
       "Sin base",
-      "540 x 324.8 x 50.6 mm"
+      "540 x 324.8 x 50,6 mm"
      ],
      [
       "Embalaje",
@@ -50112,15 +50060,15 @@
      ],
      [
       "Peso neto con soporte",
-      "2.92 kg"
+      "2,92 kg"
      ],
      [
       "Peso sin soporte",
-      "2.49 kg"
+      "2,49 kg"
      ],
      [
       "Peso bruto con embalaje",
-      "4.93 kg"
+      "4,93 kg"
      ]
     ]
    ]
@@ -50192,7 +50140,7 @@
      ],
      [
       "Área de visualización de la pantalla (H x V)",
-      "596.73 x 335.66 mm"
+      "596.73 x 335,66 mm"
      ],
      [
       "Superficie de visualización",
@@ -50389,11 +50337,11 @@
     [
      [
       "El consumo de energía",
-      "26.14 W"
+      "26,14 W"
      ],
      [
       "Modo de ahorro de energía",
-      "<0.5W"
+      "<0,5 W"
      ],
      [
       "Modo apagado",
@@ -50443,15 +50391,15 @@
     [
      [
       "Dimensión física (An x Al x Pr)",
-      "61.22 x 53.81 x 21.50 cm (24.10\" x 21.19\" x 8.46\")"
+      "61.22 x 53.81 x 21,50 cm (24,10\" x 21,19\" x 8,46\")"
      ],
      [
       "Phys. Dimension without Stand (W x H x D)",
-      "61.22 x 36.29 x 4.41 cm (24.10\" x 14.29\" x 1.74\")"
+      "61.22 x 36.29 x 4,41 cm (24,10\" x 14,29\" x 1,74\")"
      ],
      [
       "Dimensiones de la caja (An x Al x Pr)",
-      "69.10 x 42.70 x 13.80 cm (27.20\" x 16.81\" x 5.43\")"
+      "69.10 x 42.70 x 13,80 cm (27,20\" x 16,81\" x 5,43\")"
      ]
     ]
    ],
@@ -50460,15 +50408,15 @@
     [
      [
       "Peso neto",
-      "5.78 kg (12.74 lbs)"
+      "5,78 kg (12.74 lbs)"
      ],
      [
       "Net Weight without Stand",
-      "4.07 kg (8.97 lbs)"
+      "4,07 kg (8.97 lbs)"
      ],
      [
       "Peso bruto",
-      "8.69 kg (19.16 lbs)"
+      "8,69 kg (19.16 lbs)"
      ]
     ]
    ],
@@ -51082,7 +51030,7 @@
      ],
      [
       "Tiempo de respuesta",
-      "0.5ms (GtG, Min)"
+      "0,5 ms (GtG, Min)"
      ],
      [
       "Admite HDR",
@@ -51138,15 +51086,15 @@
      ],
      [
       "Peso",
-      "4.2 kg (9.26 lbs) / 6.25 kg (13.78 lbs)"
+      "4,2 kg (9.26 lbs) / 6,25 kg (13.78 lbs)"
      ],
      [
       "Medidas con base (An × Pr × Al)",
-      "613.5 x 249.7 x 438.5 mm · (24.15 x 9.83 x 17.26 inch)"
+      "613.5 x 249.7 x 438,5 mm · (24.15 x 9.83 x 17.26 inch)"
      ],
      [
       "Medidas sin base (An × Pr × Al)",
-      "613.5 x 62.1 x 362.5 mm · (24.15 x 2.44 x 14.27 inch)"
+      "613.5 x 62.1 x 362,5 mm · (24.15 x 2.44 x 14.27 inch)"
      ],
      [
       "Accesorios",
@@ -52362,15 +52310,15 @@
     [
      [
       "Longitud",
-      "216 mm / 8.5 pulgadas"
+      "216 mm / 8,5 pulgadas"
      ],
      [
       "Ancho",
-      "192 mm / 7.5 pulgadas"
+      "192 mm / 7,5 pulgadas"
      ],
      [
       "Altura",
-      "91 mm / 3.6 pulgadas"
+      "91 mm / 3,6 pulgadas"
      ],
      [
       "Peso",
@@ -52398,7 +52346,7 @@
      ],
      [
       "DAC",
-      "Tamaño: 50 mm x 27 mm x 13 mm · Chip DAC: Chip ESS · Formato de audio: Hasta 32bits/96kHz · Entrada: USB-Tipo-C · Salida: Puerto de audio de 4.4 mm · Puerto de micrófono de 3.5 mm"
+      "Tamaño: 50 mm x 27 mm x 13 mm · Chip DAC: Chip ESS · Formato de audio: Hasta 32bits/96kHz · Entrada: USB-Tipo-C · Salida: Puerto de audio de 4,4 mm · Puerto de micrófono de 3,5 mm"
      ]
     ]
    ]
@@ -52623,7 +52571,7 @@
      ],
      [
       "Longitud (Cable)",
-      "1.8 m"
+      "1,8 m"
      ]
     ]
    ],
@@ -52769,15 +52717,15 @@
      ],
      [
       "Altura",
-      "46.6 mm"
+      "46,6 mm"
      ],
      [
       "Anchura",
-      "155.2 mm"
+      "155,2 mm"
      ],
      [
       "Longitud",
-      "330.2 mm"
+      "330,2 mm"
      ],
      [
       "Peso",
@@ -52798,7 +52746,7 @@
      ],
      [
       "Retroiluminación",
-      "Retroiluminación con teclas LIGHTSYNC RGB de 16.8 m de colores y barra de luz"
+      "Retroiluminación con teclas LIGHTSYNC RGB de 16,8 m de colores y barra de luz"
      ],
      [
       "Teclas programables",
@@ -52810,7 +52758,7 @@
      ],
      [
       "Cable",
-      "1.8 m USB-C a USB-A"
+      "1,8 m USB-C a USB-A"
      ],
      [
       "Interruptor 1",
@@ -52957,7 +52905,7 @@
      ],
      [
       "Altura",
-      "34.68 mm"
+      "34,68 mm"
      ],
      [
       "Largo de cable",
@@ -52982,7 +52930,7 @@
     [
      [
       "Longitud",
-      "1.8 m"
+      "1,8 m"
      ],
      [
       "Tipo",
@@ -53627,7 +53575,7 @@
      ],
      [
       "Dimensiones",
-      "5×15.5×4.3 cm"
+      "5×15.5×4,3 cm"
      ],
      [
       "Extras",
@@ -54470,7 +54418,7 @@
      ],
      [
       "Profundidad",
-      "131.2 mm"
+      "131,2 mm"
      ],
      [
       "Peso",
@@ -54499,7 +54447,7 @@
      ],
      [
       "Pesa opcional adicional",
-      "hasta 18 g (5x 3.6 g)"
+      "hasta 18 g (5x 3,6 g)"
      ]
     ]
    ],
@@ -54701,15 +54649,15 @@
     [
      [
       "Altura",
-      "38.2 mm"
+      "38,2 mm"
      ],
      [
       "Anchura",
-      "63.9 mm"
+      "63,9 mm"
      ],
      [
       "Profundidad",
-      "117.3 mm"
+      "117,3 mm"
      ],
      [
       "Peso",
@@ -55049,7 +54997,7 @@
      ],
      [
       "Cable",
-      "mallado de 1.8 m"
+      "mallado de 1,8 m"
      ],
      [
       "Conexión",
@@ -55089,7 +55037,7 @@
      ],
      [
       "Dimensiones",
-      "12x7x3.9 cm"
+      "12x7x3,9 cm"
      ],
      [
       "Sistema de Pesas",
@@ -55364,7 +55312,7 @@
     [
      [
       "Conexión",
-      "inalámbrica 2.4 GHz con dongle USB-C, Bluetooth, cableada USB-C a USB-A"
+      "inalámbrica 2,4 GHz con dongle USB-C, Bluetooth, cableada USB-C a USB-A"
      ],
      [
       "Cable",
@@ -55547,15 +55495,15 @@
      ],
      [
       "Altura (Teclado (con batería) - receptor no incluido.)",
-      "211.74 mm"
+      "211,74 mm"
      ],
      [
       "Anchura (Teclado (con batería) - receptor no incluido.)",
-      "444.15 mm"
+      "444,15 mm"
      ],
      [
       "Profundidad (Teclado (con batería) - receptor no incluido.)",
-      "29.88 mm"
+      "29,88 mm"
      ],
      [
       "Peso (Teclado (con batería) - receptor no incluido.)",
@@ -55563,51 +55511,51 @@
      ],
      [
       "Altura (Teclado (sin batería) - receptor no incluido.)",
-      "211.74 mm"
+      "211,74 mm"
      ],
      [
       "Anchura (Teclado (sin batería) - receptor no incluido.)",
-      "444.15 mm"
+      "444,15 mm"
      ],
      [
       "Profundidad (Teclado (sin batería) - receptor no incluido.)",
-      "29.88 mm"
+      "29,88 mm"
      ],
      [
       "Peso (Teclado (sin batería) - receptor no incluido.)",
-      "662.6 g"
+      "662,6 g"
      ],
      [
       "Altura (Mouse (con batería) - receptor no incluido.)",
-      "121.8 mm"
+      "121,8 mm"
      ],
      [
       "Anchura (Mouse (con batería) - receptor no incluido.)",
-      "74.3 mm"
+      "74,3 mm"
      ],
      [
       "Profundidad (Mouse (con batería) - receptor no incluido.)",
-      "44.2 mm"
+      "44,2 mm"
      ],
      [
       "Peso (Mouse (con batería) - receptor no incluido.)",
-      "107.9 g"
+      "107,9 g"
      ],
      [
       "Altura (Mouse (sin batería) - receptor no incluido.)",
-      "121.8 mm"
+      "121,8 mm"
      ],
      [
       "Anchura (Mouse (sin batería) - receptor no incluido.)",
-      "74.3 mm"
+      "74,3 mm"
      ],
      [
       "Profundidad (Mouse (sin batería) - receptor no incluido.)",
-      "44.2 mm"
+      "44,2 mm"
      ],
      [
       "Peso (Mouse (sin batería) - receptor no incluido.)",
-      "82.9 g"
+      "82,9 g"
      ]
     ]
    ],
@@ -55866,7 +55814,7 @@
      ],
      [
       "Puerto de audio",
-      "Jack de 3.5 mm para auriculares"
+      "Jack de 3,5 mm para auriculares"
      ],
      [
       "Puerto de expansión",
@@ -56015,7 +55963,7 @@
      ],
      [
       "Puerto de audio",
-      "Jack de 3.5 mm para auriculares"
+      "Jack de 3,5 mm para auriculares"
      ],
      [
       "Puerto de expansión",
@@ -57432,7 +57380,7 @@
      ],
      [
       "Frecuencia de banda",
-      "2.4 GHz"
+      "2,4 GHz"
      ],
      [
       "Respuesta de frecuencia (modo música)",
@@ -57637,7 +57585,7 @@
      ],
      [
       "Peso (con pila)",
-      "73.8 g"
+      "73,8 g"
      ]
     ]
    ],
@@ -58311,7 +58259,7 @@
      ],
      [
       "Peso",
-      "27.1 kg ( 59.8 lb)"
+      "27,1 kg ( 59.8 lb)"
      ],
      [
       "Peso neto",
@@ -58474,7 +58422,7 @@
     [
      [
       "Panel de puertos",
-      "USB 3.0 x 1 / USB 2.0 x 1 / 3.5 mm Audio jack x 2 / RGB button"
+      "USB 3.0 x 1 / USB 2.0 x 1 / 3,5 mm Audio jack x 2 / RGB button"
      ],
      [
       "Medidas del escritorio (ancho × alto × fondo)",
@@ -59338,7 +59286,7 @@
      ],
      [
       "Peso (BOTÓN RUEDA)",
-      "2.25 kg"
+      "2,25 kg"
      ],
      [
       "Altura (Pedales)",
@@ -59346,7 +59294,7 @@
      ],
      [
       "Anchura (Pedales)",
-      "428.5 mm"
+      "428,5 mm"
      ],
      [
       "Profundidad (Pedales)",
@@ -59354,7 +59302,7 @@
      ],
      [
       "Peso (Pedales)",
-      "3.1 kg"
+      "3,1 kg"
      ]
     ]
    ],
@@ -59614,7 +59562,7 @@
      ],
      [
       "Peso (BOTÓN RUEDA)",
-      "2.25 kg"
+      "2,25 kg"
      ],
      [
       "Altura (Pedales)",
@@ -59622,7 +59570,7 @@
      ],
      [
       "Anchura (Pedales)",
-      "428.5 mm"
+      "428,5 mm"
      ],
      [
       "Profundidad (Pedales)",
@@ -59630,7 +59578,7 @@
      ],
      [
       "Peso (Pedales)",
-      "3.1 kg"
+      "3,1 kg"
      ]
     ]
    ],
@@ -61128,15 +61076,15 @@
      ],
      [
       "Consumo de Energía",
-      "Máximo: 13.3W (220V/50Hz)"
+      "Máximo: 13,3 W (220V/50Hz)"
      ],
      [
       "Dimensiones (W X D X H)",
-      "11.6 × 7.1 × 1.7 pulgadas (294 × 180 × 44 mm)"
+      "11.6 × 7.1 × 1,7 pulgadas (294 × 180 × 44 mm)"
      ],
      [
       "Consumo Máximo de energía",
-      "9.95W(220V/50Hz)"
+      "9,95 W(220V/50Hz)"
      ],
      [
       "Disipación Máxima de Calor",
@@ -61252,7 +61200,7 @@
     [
      [
       "Dimensiones",
-      "(120.8 × 78.5 × 20.9 mm)"
+      "(120.8 × 78.5 × 20,9 mm)"
      ],
      [
       "Tipo de Antena",
@@ -61269,7 +61217,7 @@
     [
      [
       "Estándares Inalámbricos",
-      "IEEE 802.11ax/ac/n/a 5 GHz IEEE 802.11ax/n/g/b 2.4 GHz Bluetooth 5.2"
+      "IEEE 802.11ax/ac/n/a 5 GHz IEEE 802.11ax/n/g/b 2,4 GHz Bluetooth 5.2"
      ],
      [
       "Tasa de señal WLAN 5 GHz",
@@ -61591,7 +61539,7 @@
     [
      [
       "Batería y energía",
-      "Hasta 16 horas de reproducción de video en streaming · Hasta 11 horas de navegación web inalámbrica · Batería de iones de litio integrada de 36.5 Wh · Adaptador de corriente USB-C de 20 W · Cable de carga USB-C (1.5 m)"
+      "Hasta 16 horas de reproducción de video en streaming · Hasta 11 horas de navegación web inalámbrica · Batería de iones de litio integrada de 36,5 Wh · Adaptador de corriente USB-C de 20 W · Cable de carga USB-C (1,5 m)"
      ]
     ]
    ],
@@ -61600,7 +61548,7 @@
     [
      [
       "Carga y expansión",
-      "Un puerto USB 3 (USB-C) compatible con: · Carga · DisplayPort · USB 3 (hasta 10 Gb/s) · Un puerto USB 2 (USB-C) compatible con: · Carga · USB 2 (hasta 480 Mb/s) · Entrada de 3.5 mm para audífonos"
+      "Un puerto USB 3 (USB-C) compatible con: · Carga · DisplayPort · USB 3 (hasta 10 Gb/s) · Un puerto USB 2 (USB-C) compatible con: · Carga · USB 2 (hasta 480 Mb/s) · Entrada de 3,5 mm para audífonos"
      ]
     ]
    ],
@@ -61667,7 +61615,7 @@
     [
      [
       "Audio",
-      "Sistema de sonido de dos bocinas · Compatible con Audio Espacial al reproducir música o video con Dolby Atmos en las bocinas integradas · Sistema de dos micrófonos con tecnología beamforming direccional · Modos de micrófono: Aislamiento de Voz y Espectro Amplio para una mayor claridad de la voz en llamadas de audio y video · Entrada de 3.5 mm para audífonos"
+      "Sistema de sonido de dos bocinas · Compatible con Audio Espacial al reproducir música o video con Dolby Atmos en las bocinas integradas · Sistema de dos micrófonos con tecnología beamforming direccional · Modos de micrófono: Aislamiento de Voz y Espectro Amplio para una mayor claridad de la voz en llamadas de audio y video · Entrada de 3,5 mm para audífonos"
      ]
     ]
    ],
@@ -61676,19 +61624,19 @@
     [
      [
       "Grosor",
-      "1.27 cm"
+      "1,27 cm"
      ],
      [
       "Ancho",
-      "29.75 cm"
+      "29,75 cm"
      ],
      [
       "Profundidad",
-      "20.64 cm"
+      "20,64 cm"
      ],
      [
       "Peso",
-      "1.23 kg"
+      "1,23 kg"
      ]
     ]
    ]
@@ -61763,7 +61711,7 @@
      ],
      [
       "Pantalla",
-      "Pantalla OLED de 6.9 pulgadas (diagonal) sin marco"
+      "Pantalla OLED de 6,9 pulgadas (diagonal) sin marco"
      ],
      [
       "Resolución",
@@ -62145,7 +62093,7 @@
      ],
      [
       "Pantalla",
-      "Pantalla OLED de 6.3 pulgadas (diagonal) sin marco"
+      "Pantalla OLED de 6,3 pulgadas (diagonal) sin marco"
      ],
      [
       "Resolución",
@@ -62522,7 +62470,7 @@
     [
      [
       "Tamaño",
-      "171.3 mm (6.7\" rectángulo completo) / 167.3 mm (6.6\" esquinas redondeadas)"
+      "171,3 mm (6,7\" rectángulo completo) / 167,3 mm (6,6\" esquinas redondeadas)"
      ],
      [
       "Resolución",
@@ -62543,7 +62491,7 @@
     [
      [
       "Velocidad de la CPU",
-      "2.2 GHz, 2 GHz"
+      "2,2 GHz, 2 GHz"
      ],
      [
       "Tipo CPU",
@@ -62683,11 +62631,11 @@
      ],
      [
       "Conector de audífonos",
-      "3.5 mm estéreo"
+      "3,5 mm estéreo"
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac 2.4 GHz+5 GHz, VHT80"
+      "802.11a/b/g/n/ac 2,4 GHz+5 GHz, VHT80"
      ],
      [
       "Wi-Fi Directo",
@@ -62809,7 +62757,7 @@
     [
      [
       "Tamaño",
-      "169.1 mm (6.7\" rectángulo completo) / 164.5 mm (6.5\" bordes redondeados)"
+      "169,1 mm (6,7\" rectángulo completo) / 164,5 mm (6,5\" bordes redondeados)"
      ],
      [
       "Resolución",
@@ -62834,7 +62782,7 @@
     [
      [
       "Velocidad de la CPU",
-      "2.2 GHz, 2 GHz (4G) · 2.4 GHz, 2 GHz (5G)"
+      "2,2 GHz, 2 GHz (4G) · 2,4 GHz, 2 GHz (5G)"
      ],
      [
       "Tipo CPU",
@@ -62994,7 +62942,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac 2.4 GHz+5 GHz, VHT80"
+      "802.11a/b/g/n/ac 2,4 GHz+5 GHz, VHT80"
      ],
      [
       "Wi-Fi Directo",
@@ -63123,7 +63071,7 @@
     [
      [
       "Tamaño",
-      "170.1 mm (rectángulo completo de 6.7\") / 165.5 mm (esquinas redondeadas de 6.5\")"
+      "170,1 mm (rectángulo completo de 6,7\") / 165,5 mm (esquinas redondeadas de 6,5\")"
      ],
      [
       "Resolución",
@@ -63148,7 +63096,7 @@
     [
      [
       "Velocidad de la CPU",
-      "2.75 GHz, 2 GHz"
+      "2,75 GHz, 2 GHz"
      ],
      [
       "Tipo CPU",
@@ -63300,7 +63248,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax 2.4 GHz+5 GHz, HE80, MIMO, 1024-QAM"
+      "802.11a/b/g/n/ac/ax 2,4 GHz+5 GHz, HE80, MIMO, 1024-QAM"
      ],
      [
       "Wi-Fi Directo",
@@ -63456,7 +63404,7 @@
     [
      [
       "Velocidad de la CPU",
-      "2.9 GHz, 2.6 GHz, 1.9 GHz"
+      "2,9 GHz, 2,6 GHz, 1,9 GHz"
      ],
      [
       "Tipo CPU",
@@ -63608,7 +63556,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax 2.4 GHz+5 GHz+6 GHz, HE80, MIMO, 1024-QAM"
+      "802.11a/b/g/n/ac/ax 2,4 GHz+5 GHz+6 GHz, HE80, MIMO, 1024-QAM"
      ],
      [
       "Wi-Fi Directo",
@@ -63740,7 +63688,7 @@
     [
      [
       "Tamaño",
-      "171.1 mm (6.7\" rectángulo completo) / 166.4 mm (6.6\" esquinas redondeadas)"
+      "171,1 mm (6,7\" rectángulo completo) / 166,4 mm (6,6\" esquinas redondeadas)"
      ],
      [
       "Resolución",
@@ -63765,7 +63713,7 @@
     [
      [
       "Velocidad CPU",
-      "3.2 GHz, 2.9 GHz, 2.6 GHz, 1.95 GHz"
+      "3,2 GHz, 2,9 GHz, 2,6 GHz, 1,95 GHz"
      ],
      [
       "Tipo CPU",
@@ -63925,7 +63873,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax 2.4 GHz+5 GHz+6 GHz, HE160, MIMO, 1024-QAM"
+      "802.11a/b/g/n/ac/ax 2,4 GHz+5 GHz+6 GHz, HE160, MIMO, 1024-QAM"
      ],
      [
       "Wi-Fi Direct",
@@ -64049,7 +63997,7 @@
     [
      [
       "Tamaño",
-      "174.2 mm (6.9\" rectángulo completo) / 172.2 mm (6.8\" esquinas redondeadas)"
+      "174,2 mm (6,9\" rectángulo completo) / 172,2 mm (6,8\" esquinas redondeadas)"
      ],
      [
       "Resolución",
@@ -64078,7 +64026,7 @@
     [
      [
       "Velocidad de la CPU",
-      "4.47 GHz, 3.5 GHz"
+      "4,47 GHz, 3,5 GHz"
      ],
      [
       "Tipo CPU",
@@ -64222,7 +64170,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax/be 2.4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
+      "802.11a/b/g/n/ac/ax/be 2,4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
      ],
      [
       "Wi-Fi Directo",
@@ -64360,7 +64308,7 @@
     [
      [
       "Velocidad de la CPU",
-      "3.3 GHz, 2.74 GHz, 2.36 GHz, 1.8 GHz"
+      "3,3 GHz, 2,74 GHz, 2,36 GHz, 1,8 GHz"
      ],
      [
       "Tipo CPU",
@@ -64508,7 +64456,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax 2.4 GHz+5 GHz+6 GHz, HE160, MIMO, 1024-QAM"
+      "802.11a/b/g/n/ac/ax 2,4 GHz+5 GHz+6 GHz, HE160, MIMO, 1024-QAM"
      ],
      [
       "Wi-Fi Directo",
@@ -64639,7 +64587,7 @@
     [
      [
       "Tamaño",
-      "174.9 mm (rectángulo completo de 6.9\") / 171.4 mm (esquinas redondeadas de 6.7\")"
+      "174,9 mm (rectángulo completo de 6,9\") / 171,4 mm (esquinas redondeadas de 6,7\")"
      ],
      [
       "Resolución",
@@ -64668,7 +64616,7 @@
     [
      [
       "Velocidad CPU",
-      "4.74 GHz, 3.6 GHz"
+      "4,74 GHz, 3,6 GHz"
      ],
      [
       "Tipo de CPU",
@@ -64812,7 +64760,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax/be 2.4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
+      "802.11a/b/g/n/ac/ax/be 2,4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
      ],
      [
       "Wi-Fi Directo",
@@ -64947,7 +64895,7 @@
     [
      [
       "Tamaño",
-      "174.1 mm (6.9\", rectángulo completo) / 171.5 mm (6.8\", esquinas redondeadas)"
+      "174,1 mm (6.9\", rectángulo completo) / 171,5 mm (6.8\", esquinas redondeadas)"
      ],
      [
       "Resolución",
@@ -64967,7 +64915,7 @@
      ],
      [
       "Tamaño (pantalla secundaria)",
-      "104.8 mm (4.1\", rectángulo completo) / 102.3 mm (4.0\", contemplando esquinas redondeadas)"
+      "104,8 mm (4.1\", rectángulo completo) / 102,3 mm (4.0\", contemplando esquinas redondeadas)"
      ],
      [
       "Resolución (pantalla secundaria)",
@@ -64988,7 +64936,7 @@
     [
      [
       "Velocidad de la CPU",
-      "3.8 GHz, 3.26 GHz, 2.76 GHz"
+      "3,8 GHz, 3,26 GHz, 2,76 GHz"
      ],
      [
       "Tipo de CPU",
@@ -65132,7 +65080,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax/be 2.4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
+      "802.11a/b/g/n/ac/ax/be 2,4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
      ],
      [
       "Wi-Fi Direct",
@@ -65270,7 +65218,7 @@
      ],
      [
       "Pantalla",
-      "Pantalla LCD de 6.9\""
+      "Pantalla LCD de 6,9\""
      ],
      [
       "Más",
@@ -65312,7 +65260,7 @@
      ],
      [
       "Más",
-      "Tamaño de sensor de 1/3.06\" · f/2.2 · Lente auxiliar · Modo cámara de película, Modo HDR, Time-lapse, Modo retrato, Modo nocturno, Modo documento"
+      "Tamaño de sensor de 1/3,06\" · f/2.2 · Lente auxiliar · Modo cámara de película, Modo HDR, Time-lapse, Modo retrato, Modo nocturno, Modo documento"
      ],
      [
       "Video",
@@ -65329,7 +65277,7 @@
      ],
      [
       "Frecuencia máxima de CPU",
-      "1.8 GHz"
+      "1,8 GHz"
      ],
      [
       "GPU",
@@ -65337,7 +65285,7 @@
      ],
      [
       "Más",
-      "Luz de relleno, Modo HDR, Time-lapse, Modo retrato, Modo nocturno · Conjunto de chips · Procesador UNISOC T7250 de 12nm, ocho núcleos · CPU: · 2×A75@1.8 GHz + 6×A55@1.6 GHz"
+      "Luz de relleno, Modo HDR, Time-lapse, Modo retrato, Modo nocturno · Conjunto de chips · Procesador UNISOC T7250 de 12nm, ocho núcleos · CPU: · 2×A75@1,8 GHz + 6×A55@1,6 GHz"
      ],
      [
       "Video",
@@ -65431,7 +65379,7 @@
      ],
      [
       "Wi-Fi",
-      "Soporta Wi-Fi de 2.4 GHz, Wi-Fi de 5 GHz"
+      "Soporta Wi-Fi de 2,4 GHz, Wi-Fi de 5 GHz"
      ]
     ]
    ],
@@ -65440,7 +65388,7 @@
     [
      [
       "Conector de audífonos",
-      "Entrada de auriculares de 3.5 mm"
+      "Entrada de auriculares de 3,5 mm"
      ],
      [
       "Parlantes",
@@ -65457,7 +65405,7 @@
     [
      [
       "Dimensiones",
-      "171.56 mm × 79.47 mm × 8.15 mm"
+      "171,56 mm × 79,47 mm × 8,15 mm"
      ],
      [
       "Peso",
@@ -65576,7 +65524,7 @@
      ],
      [
       "Relación de contraste",
-      "5,000,000:1"
+      "5.000.000:1"
      ],
      [
       "Pantalla",
@@ -65597,7 +65545,7 @@
     [
      [
       "CPU",
-      "Procesador de ocho núcleos, hasta 2.2 GHz"
+      "Procesador de ocho núcleos, hasta 2,2 GHz"
      ],
      [
       "GPU",
@@ -65638,7 +65586,7 @@
      ],
      [
       "Más",
-      "Agrupamiento 16 en 1 en un gran píxel de 2.24μm · Tamaño del sensor de 1/1.4\" · Lente de 7 elementos"
+      "Agrupamiento 16 en 1 en un gran píxel de 2.24μm · Tamaño del sensor de 1/1,4\" · Lente de 7 elementos"
      ],
      [
       "Video",
@@ -65746,7 +65694,7 @@
      ],
      [
       "Conector de audífonos",
-      "Conector para auriculares de 3.5 mm"
+      "Conector para auriculares de 3,5 mm"
      ]
     ]
    ],
@@ -65759,7 +65707,7 @@
      ],
      [
       "Medidas",
-      "162.16 × 74.92 × 8.24 mm · 180g"
+      "162.16 × 74.92 × 8,24 mm · 180g"
      ],
      [
       "Colores de la marca",
@@ -65878,7 +65826,7 @@
      ],
      [
       "Pantalla",
-      "Pantalla Dot Drop de 6.9\""
+      "Pantalla Dot Drop de 6,9\""
      ],
      [
       "Más",
@@ -65895,7 +65843,7 @@
     [
      [
       "Frecuencia máxima de CPU",
-      "2.0 GHz"
+      "2,0 GHz"
      ],
      [
       "Soporta almacenamiento expandible",
@@ -65999,7 +65947,7 @@
      ],
      [
       "Wi-Fi",
-      "2.4 GHz | 5 GHz"
+      "2,4 GHz | 5 GHz"
      ],
      [
       "SIM",
@@ -66020,7 +65968,7 @@
     [
      [
       "Conector de audífonos",
-      "Conector de 3.5 mm para audífonos"
+      "Conector de 3,5 mm para audífonos"
      ],
      [
       "Más",
@@ -66033,15 +65981,15 @@
     [
      [
       "Altura",
-      "171.56 mm"
+      "171,56 mm"
      ],
      [
       "Ancho",
-      "79.47 mm"
+      "79,47 mm"
      ],
      [
       "Grosor",
-      "7.99 mm"
+      "7,99 mm"
      ],
      [
       "Peso",
@@ -66168,7 +66116,7 @@
      ],
      [
       "Pantalla",
-      "Pantalla FHD+ inmersiva de 6.9\""
+      "Pantalla FHD+ inmersiva de 6,9\""
      ],
      [
       "Más",
@@ -66185,7 +66133,7 @@
     [
      [
       "CPU",
-      "Qualcomm® Kryo™, hasta 2.8 GHz"
+      "Qualcomm® Kryo™, hasta 2,8 GHz"
      ],
      [
       "GPU",
@@ -66285,7 +66233,7 @@
      ],
      [
       "Wi-Fi",
-      "2.4 GHz | 5 GHz"
+      "2,4 GHz | 5 GHz"
      ],
      [
       "NFC",
@@ -66323,15 +66271,15 @@
     [
      [
       "Alto",
-      "169.48 mm"
+      "169,48 mm"
      ],
      [
       "Ancho",
-      "80.45 mm"
+      "80,45 mm"
      ],
      [
       "Grosor",
-      "8.40 mm"
+      "8,40 mm"
      ],
      [
       "Peso",
@@ -66465,7 +66413,7 @@
      ],
      [
       "Pantalla",
-      "Pantalla de 6.9\""
+      "Pantalla de 6,9\""
      ],
      [
       "Protección",
@@ -66486,7 +66434,7 @@
     [
      [
       "Frecuencia máxima de CPU",
-      "2.0 GHz"
+      "2,0 GHz"
      ],
      [
       "Admite almacenamiento expandible",
@@ -66557,7 +66505,7 @@
      ],
      [
       "Carga inversa",
-      "Carga inversa por cable de 22.5W"
+      "Carga inversa por cable de 22,5 W"
      ],
      [
       "Puerto",
@@ -66586,7 +66534,7 @@
      ],
      [
       "Wi-Fi",
-      "2.4 GHz | 5 GHz"
+      "2,4 GHz | 5 GHz"
      ],
      [
       "Reproducción de audio",
@@ -66602,7 +66550,7 @@
      ],
      [
       "Más",
-      "Admite radio FM (con conector de auriculares) · Admite AAC / SBC / LDAC · GPS, GLONASS, Galileo, BeiDou · Reproducción de video y audio · Entrada de auriculares de 3.5 mm · High Efficiency Video Coding (HEVC) · Sensor"
+      "Admite radio FM (con conector de auriculares) · Admite AAC / SBC / LDAC · GPS, GLONASS, Galileo, BeiDou · Reproducción de video y audio · Entrada de auriculares de 3,5 mm · High Efficiency Video Coding (HEVC) · Sensor"
      ],
      [
       "Más (cont.)",
@@ -66619,15 +66567,15 @@
     [
      [
       "Altura",
-      "170.12 mm"
+      "170,12 mm"
      ],
      [
       "Ancho",
-      "78.42 mm"
+      "78,42 mm"
      ],
      [
       "Grosor",
-      "8.8 mm"
+      "8,8 mm"
      ],
      [
       "Peso",
@@ -66745,11 +66693,11 @@
      ],
      [
       "Relación de contraste",
-      "5,000,000:1"
+      "5.000.000:1"
      ],
      [
       "Pantalla",
-      "Pantalla AMOLED FHD+ de 6.99\""
+      "Pantalla AMOLED FHD+ de 6,99\""
      ],
      [
       "Más",
@@ -66766,7 +66714,7 @@
     [
      [
       "CPU",
-      "procesador de ocho núcleos, hasta 2.9 GHz"
+      "procesador de ocho núcleos, hasta 2,9 GHz"
      ],
      [
       "GPU",
@@ -66882,7 +66830,7 @@
      ],
      [
       "Wi-Fi",
-      "Compatible con Wi-Fi de 2.4 GHz, Wi-Fi de 5 GHz · Compatible con Wi-Fi Direct"
+      "Compatible con Wi-Fi de 2,4 GHz, Wi-Fi de 5 GHz · Compatible con Wi-Fi Direct"
      ],
      [
       "Bluetooth",
@@ -66912,15 +66860,15 @@
     [
      [
       "Altura",
-      "169.70 mm"
+      "169,70 mm"
      ],
      [
       "Ancho",
-      "79.14 mm"
+      "79,14 mm"
      ],
      [
       "Grosor",
-      "8.45 mm"
+      "8,45 mm"
      ],
      [
       "Peso",
@@ -67045,11 +66993,11 @@
      ],
      [
       "Relación de contraste",
-      "5,000,000:1"
+      "5.000.000:1"
      ],
      [
       "Pantalla",
-      "Pantalla CrystalRes AMOLED de 6.67\""
+      "Pantalla CrystalRes AMOLED de 6,67\""
      ],
      [
       "Más",
@@ -67070,7 +67018,7 @@
     [
      [
       "CPU",
-      "Procesador de ocho núcleos, hasta 2.5 GHz"
+      "Procesador de ocho núcleos, hasta 2,5 GHz"
      ],
      [
       "GPU",
@@ -67119,7 +67067,7 @@
      ],
      [
       "Más",
-      "Agrupamiento 16 en 1 en un gran píxel de 2.24μm · Tamaño del sensor de 1/1.4\" · Lente de 7 elementos"
+      "Agrupamiento 16 en 1 en un gran píxel de 2.24μm · Tamaño del sensor de 1/1,4\" · Lente de 7 elementos"
      ],
      [
       "Video",
@@ -67214,7 +67162,7 @@
      ],
      [
       "Wi-Fi",
-      "Compatible con Wi-Fi de 2.4 GHz y 5 GHz · Compatible con MIMO 2x2, Wi-Fi Direct"
+      "Compatible con Wi-Fi de 2,4 GHz y 5 GHz · Compatible con MIMO 2x2, Wi-Fi Direct"
      ],
      [
       "Más",
@@ -67240,19 +67188,19 @@
     [
      [
       "Altura",
-      "162.53 mm"
+      "162,53 mm"
      ],
      [
       "Anchura",
-      "74.67 mm"
+      "74,67 mm"
      ],
      [
       "Negro Ocaso y Azul Escarcha",
-      "8.75 mm"
+      "8,75 mm"
      ],
      [
       "Violeta Lavanda",
-      "8.85 mm"
+      "8,85 mm"
      ],
      [
       "Negro Ocaso y Azul Escarcha",
@@ -67389,7 +67337,7 @@
      ],
      [
       "Pantalla",
-      "Pantalla AMOLED de 6.83\""
+      "Pantalla AMOLED de 6,83\""
      ],
      [
       "Más",
@@ -67414,7 +67362,7 @@
     [
      [
       "CPU",
-      "Procesador de ocho núcleos, hasta 2.4 GHz"
+      "Procesador de ocho núcleos, hasta 2,4 GHz"
      ],
      [
       "GPU",
@@ -67493,7 +67441,7 @@
      ],
      [
       "Carga inversa",
-      "Admite carga inversa por cable de 22.5W"
+      "Admite carga inversa por cable de 22,5 W"
      ],
      [
       "Más",
@@ -67546,7 +67494,7 @@
      ],
      [
       "Wi-Fi",
-      "Admite Wi-Fi de 2.4 GHz, Wi-Fi de 5 GHz · Admite Wi-Fi Direct"
+      "Admite Wi-Fi de 2,4 GHz, Wi-Fi de 5 GHz · Admite Wi-Fi Direct"
      ],
      [
       "Bluetooth",
@@ -67576,15 +67524,15 @@
     [
      [
       "Altura",
-      "163.45 mm"
+      "163,45 mm"
      ],
      [
       "Ancho",
-      "78.27 mm"
+      "78,27 mm"
      ],
      [
       "Grosor",
-      "8.6 mm"
+      "8,6 mm"
      ],
      [
       "Peso",
@@ -67719,7 +67667,7 @@
      ],
      [
       "Pantalla",
-      "Pantalla AMOLED de 6.83\" y 144Hz con cuidado ocular"
+      "Pantalla AMOLED de 6,83\" y 144Hz con cuidado ocular"
      ],
      [
       "Protección",
@@ -67760,7 +67708,7 @@
      ],
      [
       "Más",
-      "12+512 GB, 12+1 TB · Proceso de 3nm · CPU: · 1 × C1-Ultra, hasta 4.21 GHz · 3 × C1-Premium, hasta 3.5 GHz · 4 × C1-Pro, hasta 2.7 GHz"
+      "12+512 GB, 12+1 TB · Proceso de 3nm · CPU: · 1 × C1-Ultra, hasta 4,21 GHz · 3 × C1-Premium, hasta 3,5 GHz · 4 × C1-Pro, hasta 2,7 GHz"
      ],
      [
       "Procesador",
@@ -67879,7 +67827,7 @@
      ],
      [
       "Carga inversa",
-      "Admite carga inversa con cable de 22.5W"
+      "Admite carga inversa con cable de 22,5 W"
      ]
     ]
    ],
@@ -67953,15 +67901,15 @@
     [
      [
       "Altura",
-      "162.2 mm"
+      "162,2 mm"
      ],
      [
       "Ancho",
-      "77.5 mm"
+      "77,5 mm"
      ],
      [
       "Grosor",
-      "8.25 mm"
+      "8,25 mm"
      ],
      [
       "Peso",
@@ -68063,7 +68011,7 @@
      ],
      [
       "Relación de contraste",
-      "8,000,000:1"
+      "8.000.000:1"
      ],
      [
       "Frecuencia de actualización",
@@ -68091,7 +68039,7 @@
      ],
      [
       "Pantalla",
-      "Pantalla AMOLED ultra brillante de 6.83\" a 1.5K y 120Hz"
+      "Pantalla AMOLED ultra brillante de 6,83\" a 1.5K y 120Hz"
      ],
      [
       "Más",
@@ -68254,15 +68202,15 @@
     [
      [
       "Altura",
-      "162.9 mm"
+      "162,9 mm"
      ],
      [
       "Ancho",
-      "77.9 mm"
+      "77,9 mm"
      ],
      [
       "Grosor",
-      "8.2 mm"
+      "8,2 mm"
      ],
      [
       "Peso",
@@ -68274,7 +68222,7 @@
      ],
      [
       "Más",
-      "Conjunto de chips · MediaTek Dimensity 9500s · Proceso de fabricación de 3nm · 1 × Cortex-X925, hasta 3.73 GHz · 3 × Cortex-X4, hasta 3.3 GHz · 4 × Cortex-A720, hasta 2.4 GHz · NPU 890"
+      "Conjunto de chips · MediaTek Dimensity 9500s · Proceso de fabricación de 3nm · 1 × Cortex-X925, hasta 3,73 GHz · 3 × Cortex-X4, hasta 3,3 GHz · 4 × Cortex-A720, hasta 2,4 GHz · NPU 890"
      ],
      [
       "Medidas",
@@ -68447,7 +68395,7 @@
     [
      [
       "Frecuencia máxima de CPU",
-      "1.8 GHz"
+      "1,8 GHz"
      ],
      [
       "GPU",
@@ -68467,7 +68415,7 @@
      ],
      [
       "Más",
-      "Procesamiento de 12nm y ocho núcleos · CPU: · 2×A75 a 1.8 GHz + 6×A55 a 1.6 GHz"
+      "Procesamiento de 12nm y ocho núcleos · CPU: · 2×A75 a 1,8 GHz + 6×A55 a 1,6 GHz"
      ],
      [
       "Tipo de memoria",
@@ -68547,7 +68495,7 @@
      ],
      [
       "Wi-Fi",
-      "2.4 GHz | 5 GHz"
+      "2,4 GHz | 5 GHz"
      ],
      [
       "SIM",
@@ -68568,7 +68516,7 @@
     [
      [
       "Conector de audífonos",
-      "Entrada de auriculares de 3.5 mm"
+      "Entrada de auriculares de 3,5 mm"
      ]
     ]
    ],
@@ -68577,15 +68525,15 @@
     [
      [
       "Altura",
-      "171.79 mm"
+      "171,79 mm"
      ],
      [
       "Ancho",
-      "77.8 mm"
+      "77,8 mm"
      ],
      [
       "Grosor",
-      "8.26 mm"
+      "8,26 mm"
      ],
      [
       "Peso",
@@ -68841,11 +68789,11 @@
      ],
      [
       "Relación de contraste",
-      "8,000,000:1"
+      "8.000.000:1"
      ],
      [
       "Pantalla",
-      "Pantalla AMOLED CrystalRes de 6.83\""
+      "Pantalla AMOLED CrystalRes de 6,83\""
      ],
      [
       "Más",
@@ -68870,7 +68818,7 @@
     [
      [
       "CPU",
-      "Procesador de ocho núcleos, hasta 2.7 GHz"
+      "Procesador de ocho núcleos, hasta 2,7 GHz"
      ],
      [
       "GPU",
@@ -68945,7 +68893,7 @@
      ],
      [
       "Carga inversa",
-      "Hasta 22.5W de carga inversa"
+      "Hasta 22,5 W de carga inversa"
      ]
     ]
    ],
@@ -68994,7 +68942,7 @@
      ],
      [
       "Wi-Fi",
-      "Admite Wi-Fi de 2.4 GHz, Wi-Fi de 5 GHz · Admite 2×2 MIMO, Wi-Fi Direct"
+      "Admite Wi-Fi de 2,4 GHz, Wi-Fi de 5 GHz · Admite 2×2 MIMO, Wi-Fi Direct"
      ]
     ]
    ],
@@ -69016,15 +68964,15 @@
     [
      [
       "Altura",
-      "163.34 mm"
+      "163,34 mm"
      ],
      [
       "Ancho",
-      "78.31 mm"
+      "78,31 mm"
      ],
      [
       "Grosor",
-      "8.31 mm"
+      "8,31 mm"
      ],
      [
       "Peso",
@@ -69896,7 +69844,7 @@
     [
      [
       "Tamaño",
-      "6.74 pulgadas"
+      "6,74 pulgadas"
      ],
      [
       "Colores",
@@ -70037,7 +69985,7 @@
      ],
      [
       "Wi-Fi",
-      "Soporte para 802.11 a/b/g/n/ac 2.4 GHz y 5 GHz, Zona Wi-Fi/Wi-Fi Direct"
+      "Soporte para 802.11 a/b/g/n/ac 2,4 GHz y 5 GHz, Zona Wi-Fi/Wi-Fi Direct"
      ],
      [
       "Bluetooth",
@@ -70075,15 +70023,15 @@
     [
      [
       "Altura",
-      "167.00 mm"
+      "167,00 mm"
      ],
      [
       "Base",
-      "77.00 mm"
+      "77,00 mm"
      ],
      [
       "Profundidad",
-      "7.89 mm"
+      "7,89 mm"
      ],
      [
       "Peso",
@@ -70183,7 +70131,7 @@
      ],
      [
       "Dimensiones (AlxAnxProf)",
-      "167 × 77 × 7.9 mm"
+      "167 × 77 × 7,9 mm"
      ],
      [
       "Batería",
@@ -70208,11 +70156,11 @@
      ],
      [
       "Tamaño",
-      "6.74 pulgadas"
+      "6,74 pulgadas"
      ],
      [
       "Área de la pantalla",
-      "109.7 cm 2"
+      "109,7 cm 2"
      ],
      [
       "Proporción (Altura:Ancho)",
@@ -70258,7 +70206,7 @@
      ],
      [
       "Procesador central (CPU)",
-      "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.7 GHz Cortex-A55)"
+      "Octa-core (2x2,0 GHz Cortex-A75 & 6x1,7 GHz Cortex-A55)"
      ],
      [
       "Procesador de gráficos (GPU)",
@@ -70378,7 +70326,7 @@
     [
      [
       "Tamaño",
-      "6.74 pulgadas"
+      "6,74 pulgadas"
      ],
      [
       "Colores",
@@ -70411,7 +70359,7 @@
      ],
      [
       "Frecuencia dominante de CPU",
-      "2xA75@2.0 GHz + 6xA55@1.7 GHz"
+      "2xA75@2,0 GHz + 6xA55@1,7 GHz"
      ],
      [
       "GPU",
@@ -70519,7 +70467,7 @@
      ],
      [
       "Wi-Fi",
-      "Soporta 802.11 a/b/g/n/ac Soporta 2.4 GHz y 5 GHz Soporta Wi-Fi Hotspot Soporta Wi-Fi Direct"
+      "Soporta 802.11 a/b/g/n/ac Soporta 2,4 GHz y 5 GHz Soporta Wi-Fi Hotspot Soporta Wi-Fi Direct"
      ],
      [
       "Bluetooth",
@@ -70527,7 +70475,7 @@
      ],
      [
       "Otros",
-      "Soporta OTG USB: USB Tipo C, USB 2.0 Entrada de audio: 3.5 mm Soporta llamadas en video (operadores y software de terceros)"
+      "Soporta OTG USB: USB Tipo C, USB 2.0 Entrada de audio: 3,5 mm Soporta llamadas en video (operadores y software de terceros)"
      ],
      [
       "Posicionamiento",
@@ -70540,15 +70488,15 @@
     [
      [
       "Altura",
-      "167.69 mm"
+      "167,69 mm"
      ],
      [
       "Base",
-      "77.69 mm"
+      "77,69 mm"
      ],
      [
       "Profundidad",
-      "8.55 mm"
+      "8,55 mm"
      ],
      [
       "Peso",
@@ -71404,11 +71352,11 @@
      ],
      [
       "Tamaño",
-      "6.75 pulgadas"
+      "6,75 pulgadas"
      ],
      [
       "Área de la pantalla",
-      "110.0 cm 2"
+      "110,0 cm 2"
      ],
      [
       "Proporción (Altura:Ancho)",
@@ -71454,7 +71402,7 @@
      ],
      [
       "Procesador central (CPU)",
-      "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)"
+      "Octa-core (2x1,8 GHz Cortex-A75 & 6x1,6 GHz Cortex-A55)"
      ],
      [
       "Procesador de gráficos (GPU)",
@@ -71595,11 +71543,11 @@
      ],
      [
       "Tamaño",
-      "6.75 pulgadas"
+      "6,75 pulgadas"
      ],
      [
       "Área de la pantalla",
-      "110.0 cm 2"
+      "110,0 cm 2"
      ],
      [
       "Proporción (Altura:Ancho)",
@@ -71645,7 +71593,7 @@
      ],
      [
       "Procesador central (CPU)",
-      "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)"
+      "Octa-core (2x1,8 GHz Cortex-A75 & 6x1,6 GHz Cortex-A55)"
      ],
      [
       "Procesador de gráficos (GPU)",
@@ -73220,7 +73168,7 @@
     [
      [
       "Procesador",
-      "Unisoc T7250 Octa-Core 1.8 GHz"
+      "Unisoc T7250 Octa-Core 1,8 GHz"
      ],
      [
       "Núcleos",
@@ -73736,7 +73684,7 @@
      ],
      [
       "Velocidad del procesador",
-      "2.2 GHz"
+      "2,2 GHz"
      ]
     ]
    ],
@@ -73745,7 +73693,7 @@
     [
      [
       "Tamaño de pantalla",
-      "6.7\""
+      "6,7\""
      ],
      [
       "Tamaño",
@@ -73948,7 +73896,7 @@
     [
      [
       "Velocidad del procesador",
-      "Unisoc T8300 (tecnología de proceso de 6 nm), CPU de ocho núcleos (2x2.2 GHz Cortex-A78 + 6x2.0 GHz Cortex-A55) y GPU Mali-G57 MP2."
+      "Unisoc T8300 (tecnología de proceso de 6 nm), CPU de ocho núcleos (2x2,2 GHz Cortex-A78 + 6x2,0 GHz Cortex-A55) y GPU Mali-G57 MP2."
      ]
     ]
    ],
@@ -73957,7 +73905,7 @@
     [
      [
       "Tamaño de pantalla",
-      "6.7\""
+      "6,7\""
      ]
     ]
    ],
@@ -74044,7 +73992,7 @@
      ],
      [
       "Velocidad del procesador",
-      "2.0 GHz."
+      "2,0 GHz."
      ]
     ]
    ],
@@ -74111,7 +74059,7 @@
     [
      [
       "Procesador",
-      "Unisoc T820 Octa-Core (6nm) hasta 2.7 GHz"
+      "Unisoc T820 Octa-Core (6nm) hasta 2,7 GHz"
      ],
      [
       "Núcleos",
@@ -74843,7 +74791,7 @@
      ],
      [
       "Velocidad del Procesador",
-      "2*ARM Cortex-A75 @ 2.0 GHz + 6*ARM Cortex-A55 @ 1.7 GHz"
+      "2*ARM Cortex-A75 @ 2,0 GHz + 6*ARM Cortex-A55 @ 1,7 GHz"
      ]
     ]
    ],
@@ -76162,7 +76110,7 @@
     [
      [
       "Velocidad de la CPU",
-      "2.3 GHz, 1.8 GHz"
+      "2,3 GHz, 1,8 GHz"
      ],
      [
       "Tipo CPU",
@@ -76175,7 +76123,7 @@
     [
      [
       "Tamaño (Pantalla principal)",
-      "10.4\" (263.1 mm)"
+      "10,4\" (263,1 mm)"
      ],
      [
       "Resolución (Pantalla principal)",
@@ -76246,7 +76194,7 @@
      ],
      [
       "Audífono",
-      "3.5 mm estéreo"
+      "3,5 mm estéreo"
      ],
      [
       "MHL",
@@ -76707,7 +76655,7 @@
     [
      [
       "Tamaño (Pantalla Principal)",
-      "220.5 mm (8.7\" rectangulo completo) / 219.6 mm (8.6\" esquinas redondeadas)"
+      "220,5 mm (8,7\" rectangulo completo) / 219,6 mm (8,6\" esquinas redondeadas)"
      ],
      [
       "Resolución (Pantalla principal)",
@@ -76778,7 +76726,7 @@
      ],
      [
       "Audífono",
-      "3.5 mm estéreo"
+      "3,5 mm estéreo"
      ],
      [
       "MHL",
@@ -76786,7 +76734,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac 2.4 GHz+5 GHz, VHT80"
+      "802.11a/b/g/n/ac 2,4 GHz+5 GHz, VHT80"
      ],
      [
       "Wi-Fi Directo",
@@ -76946,7 +76894,7 @@
      ],
      [
       "Velocidad del Procesador",
-      "Hasta 2.7 GHz"
+      "Hasta 2,7 GHz"
      ]
     ]
    ],
@@ -77055,11 +77003,11 @@
     [
      [
       "Dimensiones",
-      "Alto: 254.58 mm · Ancho: 166.04 mm · Grosor: 7.36 mm · Peso: 510g"
+      "Alto: 254,58 mm · Ancho: 166,04 mm · Grosor: 7,36 mm · Peso: 510g"
      ],
      [
       "Procesador",
-      "MediaTek Helio G100-Ultra Proceso de fabricación de 6nm CPU: A76+A55, 2×A76@2.2 GHz + 6×A55@2.0 GHz GPU: Mali-G57 MC2"
+      "MediaTek Helio G100-Ultra Proceso de fabricación de 6nm CPU: A76+A55, 2×A76@2,2 GHz + 6×A55@2,0 GHz GPU: Mali-G57 MC2"
      ],
      [
       "Almacenamiento y RAM",
@@ -78449,7 +78397,7 @@
      ],
      [
       "Grosor (aluminio, titanio) (46 mm)",
-      "9.7 mm"
+      "9,7 mm"
      ],
      [
       "Tamaño y peso (46 mm)",
@@ -78457,11 +78405,11 @@
      ],
      [
       "Peso (aluminio, GPS) (46 mm)",
-      "39.5 g"
+      "39,5 g"
      ],
      [
       "Peso (aluminio, GPS + Cellular) (46 mm)",
-      "38.6 g"
+      "38,6 g"
      ],
      [
       "Tamaño y peso (46 mm)",
@@ -78477,7 +78425,7 @@
      ],
      [
       "Grosor (aluminio, titanio) (42 mm)",
-      "9.7 mm"
+      "9,7 mm"
      ],
      [
       "Tamaño y peso (42 mm)",
@@ -78485,11 +78433,11 @@
      ],
      [
       "Peso (aluminio, GPS) (42 mm)",
-      "32.2 g"
+      "32,2 g"
      ],
      [
       "Peso (aluminio, GPS + Cellular) (42 mm)",
-      "31.5 g"
+      "31,5 g"
      ],
      [
       "Tamaño y peso (42 mm)",
@@ -78574,7 +78522,7 @@
     [
      [
       "Conectividad",
-      "Explora los modelos · Compatible con redes Wi‑Fi de 2.4 GHz y 5 GHz · Wi‑Fi 4 (802.11n) · Bluetooth 5.3 · GPS de precisión L1 (GPS, GLONASS, Galileo, QZSS y BeiDou) · Chip de banda ultraancha de segunda generación · Apple Pay · GymKit"
+      "Explora los modelos · Compatible con redes Wi‑Fi de 2,4 GHz y 5 GHz · Wi‑Fi 4 (802.11n) · Bluetooth 5.3 · GPS de precisión L1 (GPS, GLONASS, Galileo, QZSS y BeiDou) · Chip de banda ultraancha de segunda generación · Apple Pay · GymKit"
      ]
     ]
    ],
@@ -78971,7 +78919,7 @@
     [
      [
       "Dimensiones",
-      "48.1 mm x 39.2 mm x 10.6 mm · 29,2 g (sin la correa)"
+      "48,1 mm x 39,2 mm x 10,6 mm · 29,2 g (sin la correa)"
      ],
      [
       "Marco",
@@ -79140,7 +79088,7 @@
     [
      [
       "Dimensiones",
-      "49.1 mm x 40.4 mm x 11.4 mm · 30,6 g (sin la correa)"
+      "49,1 mm x 40,4 mm x 11,4 mm · 30,6 g (sin la correa)"
      ],
      [
       "Marco",
@@ -80701,7 +80649,7 @@
     [
      [
       "Peso de auriculares (g)",
-      "5.6 g"
+      "5,6 g"
      ],
      [
       "Versión de Bluetooth",
@@ -80756,11 +80704,11 @@
     [
      [
       "Dimensiones de los auriculares (HxWxD, mm)",
-      "19.2 x 17.1 x 22.2 mm"
+      "19.2 x 17.1 x 22,2 mm"
      ],
      [
       "Dimensiones del estuche (HxWxD, mm)",
-      "50.0 x 50.0 x 27.7 mm"
+      "50.0 x 50.0 x 27,7 mm"
      ],
      [
       "Peso del estuche (g)",
@@ -81022,7 +80970,7 @@
      ],
      [
       "Dimensiones de un audífono",
-      "31 mm x 21.4 mm x 23.45 mm"
+      "31 mm x 21,4 mm x 23,45 mm"
      ],
      [
       "Peso del estuche de carga",
@@ -81030,7 +80978,7 @@
      ],
      [
       "Dimensiones del estuche de carga",
-      "57 mm x 55.95 mm x 26.85 mm"
+      "57 mm x 55,95 mm x 26,85 mm"
      ],
      [
       "Peso total",
@@ -81299,7 +81247,7 @@
      ],
      [
       "Dimensiones de un audífono",
-      "Largo: 20.6 mm; Ancho: 14.5 mm; Alto: 22 mm"
+      "Largo: 20,6 mm; Ancho: 14,5 mm; Alto: 22 mm"
      ],
      [
       "Peso del estuche de carga",
@@ -81307,7 +81255,7 @@
      ],
      [
       "Dimensiones del estuche de carga",
-      "Largo: 53.9 mm; Ancho: 53.9 mm; Alto: 27.4 mm"
+      "Largo: 53,9 mm; Ancho: 53,9 mm; Alto: 27,4 mm"
      ],
      [
       "Peso total",
@@ -81340,7 +81288,7 @@
      ],
      [
       "5V ⎓ 340mA",
-      "Duración de la batería con una sola carga · 7.5 horas · Duración de la batería con el estuche de carga · 36 horas"
+      "Duración de la batería con una sola carga · 7,5 horas · Duración de la batería con el estuche de carga · 36 horas"
      ]
     ]
    ],
@@ -81908,7 +81856,7 @@
      ],
      [
       "Dimensiones",
-      "10 X 6 X 5.5 cm"
+      "10 X 6 X 5,5 cm"
      ],
      [
       "Conectividad/conexión",
@@ -82201,11 +82149,11 @@
     [
      [
       "Dimensión (anch. x alt. x prof.)",
-      "46.0 x 64.2 x 28.0 mm"
+      "46.0 x 64.2 x 28,0 mm"
      ],
      [
       "Peso",
-      "104.2 g"
+      "104,2 g"
      ]
     ]
    ],
@@ -82284,7 +82232,7 @@
     [
      [
       "Longitud del cable",
-      "1.8 m"
+      "1,8 m"
      ],
      [
       "Dimensión (anch. x alt. x prof.)",
@@ -82292,7 +82240,7 @@
      ],
      [
       "Peso",
-      "82.57 g"
+      "82,57 g"
      ]
     ]
    ],
@@ -82309,7 +82257,7 @@
      ],
      [
       "Voltaje de salida (máx., carga rápida)",
-      "PDO: 9 V, 15 V, 20 V / PPS: 5.0-20.0 V"
+      "PDO: 9 V, 15 V, 20 V / PPS: 5.0-20,0 V"
      ],
      [
       "Corriente de salida (máx., carga normal)",
@@ -82317,7 +82265,7 @@
      ],
      [
       "Corriente de salida (máx., carga rápida)",
-      "PDO: 3 A(9 V, 15 V), 2.25 A(20 V) / PPS: 2.25 A(5.0-20.0 V)"
+      "PDO: 3 A(9 V, 15 V), 2,25 A(20 V) / PPS: 2,25 A(5.0-20,0 V)"
      ]
     ]
    ]
@@ -82387,11 +82335,11 @@
     [
      [
       "Dimensión (anch. x alt. x prof.)",
-      "38.9 x 24.2 x 55.8 mm"
+      "38.9 x 24.2 x 55,8 mm"
      ],
      [
       "Peso",
-      "58.9 g"
+      "58,9 g"
      ]
     ]
    ],
@@ -82408,7 +82356,7 @@
      ],
      [
       "Voltaje de salida (máx., carga rápida)",
-      "PDO: 9 V / PPS: 3.3-5.9 V or 3.3-11.0 V"
+      "PDO: 9 V / PPS: 3.3-5,9 V or 3.3-11,0 V"
      ],
      [
       "Corriente de salida (máx., carga normal)",
@@ -82416,7 +82364,7 @@
      ],
      [
       "Corriente de salida (máx., carga rápida)",
-      "PDO: 2.77 A(9 V) / PPS: 3.0 A(3.3-5.9 V) or 2.25 A(3.3-11.0 V)"
+      "PDO: 2,77 A(9 V) / PPS: 3,0 A(3.3-5,9 V) or 2,25 A(3.3-11,0 V)"
      ]
     ]
    ]
@@ -82939,15 +82887,15 @@
     [
      [
       "Alto",
-      "2.16 cm"
+      "2,16 cm"
      ],
      [
       "Ancho",
-      "5.71 cm"
+      "5,71 cm"
      ],
      [
       "Grosor",
-      "11.35 cm"
+      "11,35 cm"
      ],
      [
       "Peso",
@@ -82987,7 +82935,7 @@
     [
      [
       "Funciona con",
-      "iPad Pro de 13 pulgadas (M5) · iPad Pro de 13 pulgadas (M4) · iPad Pro de 12.9 pulgadas (6.ª generación) · iPad Pro de 12.9 pulgadas (5.ª generación) · iPad Pro de 12.9 pulgadas (4.ª generación) · iPad Pro de 12.9 pulgadas (3.ª generación) · iPad Pro de 12.9 pulgadas (2.ª generación) · iPad Pro de 12.9 pulgadas (1.ª generación) · iPad Pro de 11 pulgadas (M5) · iPad Pro de 11 pulgadas (M4) · iPad Pro de 11 pulgadas (4.ª generación) · iPad Pro de 11 pulgadas (3.ª generación) · iPad Pro de 11 pulgadas (2.ª generación) · iPad Pro de 11 pulgadas (1.ª generación) · y 66 modelos más"
+      "iPad Pro de 13 pulgadas (M5) · iPad Pro de 13 pulgadas (M4) · iPad Pro de 12,9 pulgadas (6.ª generación) · iPad Pro de 12,9 pulgadas (5.ª generación) · iPad Pro de 12,9 pulgadas (4.ª generación) · iPad Pro de 12,9 pulgadas (3.ª generación) · iPad Pro de 12,9 pulgadas (2.ª generación) · iPad Pro de 12,9 pulgadas (1.ª generación) · iPad Pro de 11 pulgadas (M5) · iPad Pro de 11 pulgadas (M4) · iPad Pro de 11 pulgadas (4.ª generación) · iPad Pro de 11 pulgadas (3.ª generación) · iPad Pro de 11 pulgadas (2.ª generación) · iPad Pro de 11 pulgadas (1.ª generación) · y 66 modelos más"
      ]
     ]
    ]
@@ -83240,7 +83188,7 @@
     [
      [
       "Funciona con",
-      "iPhone Duo · iPad Pro de 13 pulgadas (M5) · iPad Pro de 13 pulgadas (M4) · iPad Pro de 12.9 pulgadas (6.ª generación) · iPad Pro de 12.9 pulgadas (5.ª generación) · iPad Pro de 12.9 pulgadas (4.ª generación) · iPad Pro de 12.9 pulgadas (3.ª generación) · iPad Pro de 11 pulgadas (M5) · iPad Pro de 11 pulgadas (M4) · iPad Pro de 11 pulgadas (4.ª generación) · iPad Pro de 11 pulgadas (3.ª generación) · iPad Pro de 11 pulgadas (2.ª generación) · iPad Pro de 11 pulgadas (1.ª generación) · iPad Air de 13 pulgadas (M4) · y 12 modelos más"
+      "iPhone Duo · iPad Pro de 13 pulgadas (M5) · iPad Pro de 13 pulgadas (M4) · iPad Pro de 12,9 pulgadas (6.ª generación) · iPad Pro de 12,9 pulgadas (5.ª generación) · iPad Pro de 12,9 pulgadas (4.ª generación) · iPad Pro de 12,9 pulgadas (3.ª generación) · iPad Pro de 11 pulgadas (M5) · iPad Pro de 11 pulgadas (M4) · iPad Pro de 11 pulgadas (4.ª generación) · iPad Pro de 11 pulgadas (3.ª generación) · iPad Pro de 11 pulgadas (2.ª generación) · iPad Pro de 11 pulgadas (1.ª generación) · iPad Air de 13 pulgadas (M4) · y 12 modelos más"
      ]
     ]
    ]
@@ -83430,7 +83378,7 @@
      ],
      [
       "Peso del producto",
-      "Aprox. 16.3kg ±3%"
+      "Aprox. 16,3 kg ±3%"
      ],
      [
       "Inclinación máxima",
@@ -83581,7 +83529,7 @@
      ],
      [
       "Peso del producto",
-      "Aprox. 18.1kg ±3%"
+      "Aprox. 18,1 kg ±3%"
      ],
      [
       "Inclinación máxima",
@@ -83729,7 +83677,7 @@
      ],
      [
       "Peso del producto",
-      "Aprox. 26.3kg ±3%"
+      "Aprox. 26,3 kg ±3%"
      ],
      [
       "Inclinación máxima",
@@ -84165,7 +84113,7 @@
      ],
      [
       "Equipo sin base (A x Al x P)",
-      "957.8 x 558.8 x 76.3 mm"
+      "957.8 x 558.8 x 76,3 mm"
      ],
      [
       "Base (básica) [A x P]",
@@ -84455,15 +84403,15 @@
     [
      [
       "Dimensiones",
-      "9 × 26.94 × 9.99 mm"
+      "9 × 26.94 × 9,99 mm"
      ],
      [
       "Peso",
-      "16.5 g (sin correa)"
+      "16,5 g (sin correa)"
      ],
      [
       "Pantalla",
-      "TFT de 1.47″ con resolución de 172 × 320 píxeles (247 PPI)"
+      "TFT de 1,47″ con resolución de 172 × 320 píxeles (247 PPI)"
      ],
      [
       "Brillo máximo",
@@ -84561,7 +84509,7 @@
     [
      [
       "Tamaño y tipo de pantalla",
-      "Pantalla táctil AMOLED de 1.72\""
+      "Pantalla táctil AMOLED de 1,72\""
      ],
      [
       "Resolución de pantalla",
@@ -84683,7 +84631,7 @@
     [
      [
       "Dimensiones",
-      "48.1 mm x 39.2 mm x 10.6 mm · 29,2 g (sin la correa)"
+      "48,1 mm x 39,2 mm x 10,6 mm · 29,2 g (sin la correa)"
      ],
      [
       "Marco",
@@ -84775,7 +84723,7 @@
     [
      [
       "Dimensiones",
-      "47.1 mm × 39.6 mm × 9.9 mm"
+      "47,1 mm × 39,6 mm × 9,9 mm"
      ]
     ]
    ],
@@ -84809,7 +84757,7 @@
      ],
      [
       "Pantalla",
-      "Resolución: 410 × 502 píxeles, 332ppi · Pantalla AMOLED cuadrada de 1.96\" · Brillo: hasta 1500nits de brillo máximo"
+      "Resolución: 410 × 502 píxeles, 332ppi · Pantalla AMOLED cuadrada de 1,96\" · Brillo: hasta 1500nits de brillo máximo"
      ],
      [
       "Especificaciones",
@@ -84929,7 +84877,7 @@
      ],
      [
       "Largo del cable",
-      "1.25 m"
+      "1,25 m"
      ],
      [
       "Auricular",
@@ -85008,7 +84956,7 @@
      ],
      [
       "Dimensiones de un audífono",
-      "Largo: 20.6 mm; Ancho: 14.5 mm; Alto: 22 mm"
+      "Largo: 20,6 mm; Ancho: 14,5 mm; Alto: 22 mm"
      ],
      [
       "Peso del estuche de carga",
@@ -85016,7 +84964,7 @@
      ],
      [
       "Dimensiones del estuche de carga",
-      "Largo: 53.9 mm; Ancho: 53.9 mm; Alto: 27.4 mm"
+      "Largo: 53,9 mm; Ancho: 53,9 mm; Alto: 27,4 mm"
      ],
      [
       "Peso total",
@@ -85049,7 +84997,7 @@
      ],
      [
       "5V ⎓ 340mA",
-      "Duración de la batería con una sola carga · 7.5 horas · Duración de la batería con el estuche de carga · 36 horas"
+      "Duración de la batería con una sola carga · 7,5 horas · Duración de la batería con el estuche de carga · 36 horas"
      ]
     ]
    ],
@@ -85137,11 +85085,11 @@
     [
      [
       "Dimensiones de un solo audífono",
-      "30.6 mm × 21.4 mm × 24.5 mm"
+      "30,6 mm × 21,4 mm × 24,5 mm"
      ],
      [
       "Dimensiones del estuche de carga",
-      "61.05 mm × 48.28 mm × 25.17 mm"
+      "61,05 mm × 48,28 mm × 25,17 mm"
      ],
      [
       "Peso de un solo audífono",
@@ -85788,15 +85736,15 @@
      ],
      [
       "Equipo con base (A x Al x P)",
-      "733.2 x 451.8 x 117.3 mm"
+      "733.2 x 451.8 x 117,3 mm"
      ],
      [
       "Equipo sin base (A x Al x P)",
-      "733.2 x 438.9 x 72.2 mm"
+      "733.2 x 438.9 x 72,2 mm"
      ],
      [
       "Base (básica) [A x P]",
-      "601.7 x 117.3 mm"
+      "601.7 x 117,3 mm"
      ],
      [
       "Especificaciones de VESA",
@@ -86448,7 +86396,7 @@
      ],
      [
       "Pantalla",
-      "15.6″ FHD IPS"
+      "15,6″ FHD IPS"
      ],
      [
       "Color",
@@ -86894,7 +86842,7 @@
      ],
      [
       "Pantalla",
-      "15.6″ FHD IPS"
+      "15,6″ FHD IPS"
      ],
      [
       "Color",
@@ -100588,7 +100536,7 @@
      ],
      [
       "Conector cilíndrico del adaptador de CA",
-      "4.5 mm"
+      "4,5 mm"
      ]
     ]
    ],
@@ -100851,7 +100799,7 @@
      ],
      [
       "Pantalla interior: Pantalla",
-      "Pantalla OLED plegable de 7.6 pulgadas (diagonal) sin marco"
+      "Pantalla OLED plegable de 7,6 pulgadas (diagonal) sin marco"
      ],
      [
       "Pantalla interior: Resolución",
@@ -100863,7 +100811,7 @@
      ],
      [
       "Pantalla exterior: Pantalla",
-      "Pantalla OLED de 5.4 pulgadas (diagonal) sin marco"
+      "Pantalla OLED de 5,4 pulgadas (diagonal) sin marco"
      ],
      [
       "Pantalla exterior: Resolución",
@@ -100879,7 +100827,7 @@
      ],
      [
       "Pantalla exterior: Contraste",
-      "Relación de contraste 2,000,000:1 (normal)"
+      "Relación de contraste 2.000.000:1 (normal)"
      ],
      [
       "Pantalla exterior: Brillo",
@@ -102041,7 +101989,7 @@
      ],
      [
       "Pantalla",
-      "Pantalla LCD de 6.88\""
+      "Pantalla LCD de 6,88\""
      ],
      [
       "Más",
@@ -102058,7 +102006,7 @@
     [
      [
       "Frecuencia máxima de CPU",
-      "1.8 GHz"
+      "1,8 GHz"
      ],
      [
       "GPU",
@@ -102074,7 +102022,7 @@
      ],
      [
       "Más",
-      "Proceso de 12nm, ocho núcleos · CPU: · 2A75@1.8 GHz+6A55@1.6 GHz · 3+64 GB · diferentes modelos. · sistema operativo y el software preinstalado en el dispositivo."
+      "Proceso de 12nm, ocho núcleos · CPU: · 2A75@1,8 GHz+6A55@1,6 GHz · 3+64 GB · diferentes modelos. · sistema operativo y el software preinstalado en el dispositivo."
      ],
      [
       "Tipo de memoria",
@@ -102095,7 +102043,7 @@
      ],
      [
       "Más",
-      "Tamaño del sensor de 1/3.06\" · f/2.2 · filmCamera, modo HDR, Time-lapse, Modo retrato, Modo nocturno"
+      "Tamaño del sensor de 1/3,06\" · f/2.2 · filmCamera, modo HDR, Time-lapse, Modo retrato, Modo nocturno"
      ],
      [
       "Video",
@@ -102194,7 +102142,7 @@
      ],
      [
       "Wi-Fi",
-      "Compatible con Wi-Fi de 2.4 GHz, Wi-Fi de 5 GHz"
+      "Compatible con Wi-Fi de 2,4 GHz, Wi-Fi de 5 GHz"
      ]
     ]
    ],
@@ -102203,7 +102151,7 @@
     [
      [
       "Conector de audífonos",
-      "Entrada para audífonos de 3.5 mm"
+      "Entrada para audífonos de 3,5 mm"
      ],
      [
       "Más",
@@ -102216,7 +102164,7 @@
     [
      [
       "Dimensiones",
-      "171.79 mm × 77.8 mm × 8.26 mm"
+      "171,79 mm × 77,8 mm × 8,26 mm"
      ],
      [
       "Peso",
@@ -102669,7 +102617,7 @@
     [
      [
       "Tamaño",
-      "6.61 pulgadas"
+      "6,61 pulgadas"
      ],
      [
       "Colores",
@@ -102710,7 +102658,7 @@
      ],
      [
       "Frecuencia dominante de CPU",
-      "2xA75 × 2,0 GHz + 6xA55 × 1.7 GHz"
+      "2xA75 × 2,0 GHz + 6xA55 × 1,7 GHz"
      ],
      [
       "GPU",
@@ -102826,7 +102774,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11 a/b/g/n/ac 2.4 GHz y 5 GHz Zona Wi-Fi Wi-Fi Direct"
+      "802.11 a/b/g/n/ac 2,4 GHz y 5 GHz Zona Wi-Fi Wi-Fi Direct"
      ],
      [
       "Bluetooth",
@@ -102834,7 +102782,7 @@
      ],
      [
       "Otros",
-      "Sincronización de datos con PC (Requiere instalar HonorSuite en el computador) OTG (La corriente de salida máxima es de 0,5A/5V) USB: Tipo C, USB 2.0 Conector de audio: 3.5 mm Videollamada (operador y software de terceros)"
+      "Sincronización de datos con PC (Requiere instalar HonorSuite en el computador) OTG (La corriente de salida máxima es de 0,5A/5V) USB: Tipo C, USB 2.0 Conector de audio: 3,5 mm Videollamada (operador y software de terceros)"
      ],
      [
       "Posicionamiento",
@@ -102856,15 +102804,15 @@
     [
      [
       "Altura",
-      "163.9 mm"
+      "163,9 mm"
      ],
      [
       "Base",
-      "75.9 mm"
+      "75,9 mm"
      ],
      [
       "Profundidad",
-      "8.29 mm"
+      "8,29 mm"
      ],
      [
       "Peso",
@@ -103162,7 +103110,7 @@
     [
      [
       "Velocidad del procesador",
-      "(1x 3.2 GHz/3 x 3.0 GHz/4 x 2.1 GHz)"
+      "(1x 3.2 GHz/3 x 3.0 GHz/4 x 2,1 GHz)"
      ]
     ]
    ],
@@ -104418,11 +104366,11 @@
      ],
      [
       "Relación de contraste",
-      "8,000,000:1"
+      "8.000.000:1"
      ],
      [
       "Pantalla",
-      "Pantalla AMOLED de 6.77\""
+      "Pantalla AMOLED de 6,77\""
      ],
      [
       "Más",
@@ -104439,7 +104387,7 @@
     [
      [
       "CPU",
-      "procesador de ocho núcleos, hasta 2.2 GHz"
+      "procesador de ocho núcleos, hasta 2,2 GHz"
      ],
      [
       "GPU",
@@ -104480,7 +104428,7 @@
      ],
      [
       "Más",
-      "Combina 16 en 1 para lograr un gran píxel de 2.24μm · Tamaño de sensor de 1/1.4\" · Lente 7P"
+      "Combina 16 en 1 para lograr un gran píxel de 2.24μm · Tamaño de sensor de 1/1,4\" · Lente 7P"
      ],
      [
       "Video",
@@ -104493,7 +104441,7 @@
     [
      [
       "Cámara",
-      "Cámara frontal de 32MP · Tamaño de sensor de 1/3.6\" · f/2.2 · Lente 4P"
+      "Cámara frontal de 32MP · Tamaño de sensor de 1/3,6\" · f/2.2 · Lente 4P"
      ],
      [
       "Video",
@@ -104589,15 +104537,15 @@
     [
      [
       "Altura",
-      "163.22 mm"
+      "163,22 mm"
      ],
      [
       "Ancho",
-      "76.29 mm"
+      "76,29 mm"
      ],
      [
       "Grosor",
-      "7.96 mm"
+      "7,96 mm"
      ],
      [
       "Peso",
@@ -105026,7 +104974,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n 2.4 GHz+5 GHz"
+      "802.11a/b/g/n 2,4 GHz+5 GHz"
      ],
      [
       "Perfiles Bluetooth",
@@ -105456,7 +105404,7 @@
      ],
      [
       "Pantalla",
-      "Pantalla OLED Xiaomi HyperRGB de 6.9\" (174.5 mm)"
+      "Pantalla OLED Xiaomi HyperRGB de 6,9\" (174,5 mm)"
      ],
      [
       "Más",
@@ -105497,7 +105445,7 @@
      ],
      [
       "Más",
-      "proceso de manufactura de 3nm · CPU: · 2× Prime Core, hasta 4.6 GHz · 6× Performance Core, hasta 3.62 GHz"
+      "proceso de manufactura de 3nm · CPU: · 2× Prime Core, hasta 4,6 GHz · 6× Performance Core, hasta 3,62 GHz"
      ],
      [
       "Versiones en Rocket Fix",
@@ -105522,11 +105470,11 @@
      ],
      [
       "Más (cont.)",
-      "Tamaño del sensor de 1/1.4\" · 2.24μm tamaño de píxel 16 en 1 · ƒ/2.39 a ƒ/2.96 · OIS · Distancia focal equivalente de 75-100 mm · Cámara ultra gran angular Leica de 14 mm · Sensor de imagen Samsung JN5"
+      "Tamaño del sensor de 1/1,4\" · 2.24μm tamaño de píxel 16 en 1 · ƒ/2.39 a ƒ/2.96 · OIS · Distancia focal equivalente de 75-100 mm · Cámara ultra gran angular Leica de 14 mm · Sensor de imagen Samsung JN5"
      ],
      [
       "Más (cont.)",
-      "Tamaño del sensor de 1/2.75\" · 1.28μm tamaño de píxel 4 en 1 · ƒ/2.2 · distancia focal equivalente de 14 mm · Campo de visión 115° · Funciones de fotografía de la cámara trasera"
+      "Tamaño del sensor de 1/2,75\" · 1.28μm tamaño de píxel 4 en 1 · ƒ/2.2 · distancia focal equivalente de 14 mm · Campo de visión 115° · Funciones de fotografía de la cámara trasera"
      ],
      [
       "Más (cont.)",
@@ -105567,7 +105515,7 @@
     [
      [
       "Cámara",
-      "Cámara de enfoque automático de 50MP · 50MP · sensor de imagen OV50M · Tamaño del sensor de 1/2.87\" · Distancia focal equivalente de 21 mm"
+      "Cámara de enfoque automático de 50MP · 50MP · sensor de imagen OV50M · Tamaño del sensor de 1/2,87\" · Distancia focal equivalente de 21 mm"
      ],
      [
       "Más",
@@ -105674,15 +105622,15 @@
     [
      [
       "Altura",
-      "162.9 mm"
+      "162,9 mm"
      ],
      [
       "Ancho",
-      "77.6 mm"
+      "77,6 mm"
      ],
      [
       "Grosor",
-      "8.29 mm"
+      "8,29 mm"
      ],
      [
       "Peso",
@@ -105802,7 +105750,7 @@
     [
      [
       "Procesador",
-      "2.5 GHz"
+      "2,5 GHz"
      ],
      [
       "Sistema operativo",
@@ -106443,7 +106391,7 @@
     [
      [
       "Tamaño",
-      "171.3 mm (6.7\" rectángulo completo) / 167.3 mm (6.6\" bordes redondeados)"
+      "171,3 mm (6,7\" rectángulo completo) / 167,3 mm (6,6\" bordes redondeados)"
      ],
      [
       "Resolución",
@@ -106464,7 +106412,7 @@
     [
      [
       "Velocidad de la CPU",
-      "2.2 GHz, 2 GHz"
+      "2,2 GHz, 2 GHz"
      ],
      [
       "Tipo de CPU",
@@ -106608,7 +106556,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac 2.4 GHz+5 GHz, VHT80"
+      "802.11a/b/g/n/ac 2,4 GHz+5 GHz, VHT80"
      ],
      [
       "Wi-Fi Direct",
@@ -106726,7 +106674,7 @@
     [
      [
       "Tamaño",
-      "193.2 mm (7.6\" rectángulo completo) / 192.5 mm (7.6\" esquinas redondeadas)"
+      "193,2 mm (7,6\" rectángulo completo) / 192,5 mm (7,6\" esquinas redondeadas)"
      ],
      [
       "Resolución",
@@ -106746,7 +106694,7 @@
      ],
      [
       "Tamaño (pantalla secundaria)",
-      "138.4 mm (5.5\" rectángulo completo) / 137.5 mm (5.4\" considerando esquinas redondeadas)"
+      "138,4 mm (5,5\" rectángulo completo) / 137,5 mm (5,4\" considerando esquinas redondeadas)"
      ],
      [
       "Resolución (pantalla secundaria)",
@@ -106767,7 +106715,7 @@
     [
      [
       "Velocidad de la CPU",
-      "4.74 GHz, 3.6 GHz"
+      "4,74 GHz, 3,6 GHz"
      ],
      [
       "Tipo de CPU",
@@ -106923,7 +106871,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax/be 2.4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
+      "802.11a/b/g/n/ac/ax/be 2,4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
      ],
      [
       "Wi-Fi Direct",
@@ -107530,7 +107478,7 @@
      ],
      [
       "Dimensiones (AlxAnxProf)",
-      "235.7 × 154.5 × 7.5 mm"
+      "235.7 × 154.5 × 7,5 mm"
      ],
      [
       "Cuerpo",
@@ -107559,11 +107507,11 @@
      ],
      [
       "Tamaño",
-      "10.1 pulgadas"
+      "10,1 pulgadas"
      ],
      [
       "Área de la pantalla",
-      "295.8 cm 2"
+      "295,8 cm 2"
      ],
      [
       "Proporción (Altura:Ancho)",
@@ -107605,7 +107553,7 @@
      ],
      [
       "Procesador central (CPU)",
-      "Octa-core (2x2.0 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)"
+      "Octa-core (2x2,0 GHz Cortex-A75 & 6x1,8 GHz Cortex-A55)"
      ],
      [
       "Procesador de gráficos (GPU)",
@@ -108487,7 +108435,7 @@
      ],
      [
       "Factor de forma",
-      "2.5 pulgadas"
+      "2,5 pulgadas"
      ],
      [
       "Interfaz",
@@ -108589,7 +108537,7 @@
      ],
      [
       "Factor de forma",
-      "2.5 pulgadas"
+      "2,5 pulgadas"
      ],
      [
       "Interfaz",
@@ -108617,7 +108565,7 @@
      ],
      [
       "Dimensiones",
-      "100 × 70 × 6.7 mm"
+      "100 × 70 × 6,7 mm"
      ],
      [
       "Temperatura de funcionamiento",
@@ -108929,7 +108877,7 @@
      ],
      [
       "Peso",
-      "Producto + Cables: 1450g+1350g · con Embalaje: 3.03kg"
+      "Producto + Cables: 1450g+1350g · con Embalaje: 3,03 kg"
      ]
     ]
    ]
@@ -110238,11 +110186,11 @@
     [
      [
       "Altura",
-      "201.1 mm"
+      "201,1 mm"
      ],
      [
       "Anchura",
-      "184.4 mm"
+      "184,4 mm"
      ],
      [
       "Profundidad",
@@ -110254,7 +110202,7 @@
      ],
      [
       "Longitud del cable",
-      "1.8 m"
+      "1,8 m"
      ]
     ]
    ],
@@ -110263,7 +110211,7 @@
     [
      [
       "Altura",
-      "29.7 mm"
+      "29,7 mm"
      ],
      [
       "Anchura",
@@ -110271,11 +110219,11 @@
      ],
      [
       "Profundidad",
-      "7.6 mm"
+      "7,6 mm"
      ],
      [
       "Peso",
-      "3.1 g"
+      "3,1 g"
      ]
     ]
    ],
@@ -110627,15 +110575,15 @@
      ],
      [
       "Altura (MX Mechanical)",
-      "131.55 mm"
+      "131,55 mm"
      ],
      [
       "Anchura (MX Mechanical)",
-      "433.85 mm"
+      "433,85 mm"
      ],
      [
       "Profundidad (MX Mechanical)",
-      "26.1 mm"
+      "26,1 mm"
      ],
      [
       "Peso (MX Mechanical)",
@@ -110643,19 +110591,19 @@
      ],
      [
       "Altura (Logi Bolt Receiver)",
-      "6.11 mm"
+      "6,11 mm"
      ],
      [
       "Anchura (Logi Bolt Receiver)",
-      "14.4 mm"
+      "14,4 mm"
      ],
      [
       "Profundidad (Logi Bolt Receiver)",
-      "18.65 mm"
+      "18,65 mm"
      ],
      [
       "Peso (Logi Bolt Receiver)",
-      "1.68 g"
+      "1,68 g"
      ]
     ]
    ],
@@ -111103,7 +111051,7 @@
      ],
      [
       "Peso (Base del volante *incluyendo adaptador QR)",
-      "4.4 kg"
+      "4,4 kg"
      ],
      [
       "Altura (RS Wheel Hub *incluyendo las palancas de cambio en la posición más amplia)",
@@ -111402,11 +111350,11 @@
      ],
      [
       "Peso (natural)",
-      "63.0 g"
+      "63,0 g"
      ],
      [
       "Peso (negro)",
-      "63.1 g"
+      "63,1 g"
      ],
      [
       "Tamaño y peso",
@@ -111491,7 +111439,7 @@
     [
      [
       "Conectividad",
-      "Todos los modelos · Compatible con redes Wi‑Fi de 2.4 GHz y 5 GHz · Wi‑Fi 4 (802.11n) · Bluetooth 5.3 · GPS de precisión y doble frecuencia (GPS, Galileo, QZSS y BeiDou) · Chip de banda ultraancha de segunda generación · Apple Pay · GymKit"
+      "Todos los modelos · Compatible con redes Wi‑Fi de 2,4 GHz y 5 GHz · Wi‑Fi 4 (802.11n) · Bluetooth 5.3 · GPS de precisión y doble frecuencia (GPS, Galileo, QZSS y BeiDou) · Chip de banda ultraancha de segunda generación · Apple Pay · GymKit"
      ]
     ]
    ],
@@ -112479,7 +112427,7 @@
     [
      [
       "Procesador",
-      "Unisoc T820 5G Octa-Core 2.7 GHz Gaming Processor"
+      "Unisoc T820 5G Octa-Core 2,7 GHz Gaming Processor"
      ],
      [
       "Núcleos",
@@ -112596,7 +112544,7 @@
      ],
      [
       "Relación de contraste",
-      "5,000,000:1"
+      "5.000.000:1"
      ],
      [
       "Frecuencia de actualización",
@@ -112628,7 +112576,7 @@
      ],
      [
       "Pantalla",
-      "Pantalla AMOLED ultrabrillante de 6.59\" y 185Hz"
+      "Pantalla AMOLED ultrabrillante de 6,59\" y 185Hz"
      ],
      [
       "Más",
@@ -112657,7 +112605,7 @@
      ],
      [
       "Más",
-      "Proceso de fabricación de 3nm · CPU de ocho núcleos · 2 × Prime Core, hasta 4.6 GHz · 6 × Performance Core, hasta 3.62 GHz · GPU Adreno™ · Motor de AI de Qualcomm · Procesador VisionBoost D8 · Proceso de fabricación de 12nm"
+      "Proceso de fabricación de 3nm · CPU de ocho núcleos · 2 × Prime Core, hasta 4,6 GHz · 6 × Performance Core, hasta 3,62 GHz · GPU Adreno™ · Motor de AI de Qualcomm · Procesador VisionBoost D8 · Proceso de fabricación de 12nm"
      ],
      [
       "Más (cont.)",
@@ -112698,7 +112646,7 @@
      ],
      [
       "Más",
-      "Super Pixel 16 en 1 de 2μm · lente 6P · distancia focal equivalente de 60 mm · tamaño del sensor de 1/2.75\" · f/2.0 · OIS · Momento en vivo · captura del movimiento · Modo documentos · Enfoque con seguimiento de movimiento"
+      "Super Pixel 16 en 1 de 2μm · lente 6P · distancia focal equivalente de 60 mm · tamaño del sensor de 1/2,75\" · f/2.0 · OIS · Momento en vivo · captura del movimiento · Modo documentos · Enfoque con seguimiento de movimiento"
      ],
      [
       "Más (cont.)",
@@ -112764,7 +112712,7 @@
      ],
      [
       "Carga inversa",
-      "Carga inversa con cable de hasta 27W · Carga inversa inalámbrica de hasta 22.5W"
+      "Carga inversa con cable de hasta 27W · Carga inversa inalámbrica de hasta 22,5 W"
      ],
      [
       "Más",
@@ -112859,15 +112807,15 @@
     [
      [
       "Altura",
-      "157.49 mm"
+      "157,49 mm"
      ],
      [
       "Ancho",
-      "75.25 mm"
+      "75,25 mm"
      ],
      [
       "Grosor",
-      "8.79 mm"
+      "8,79 mm"
      ],
      [
       "Peso",
@@ -113212,7 +113160,7 @@
     [
      [
       "Tamaño",
-      "169.1 mm (6.7\" rectángulo completo) / 164.5 mm (6.5\" bordes redondeados)"
+      "169,1 mm (6,7\" rectángulo completo) / 164,5 mm (6,5\" bordes redondeados)"
      ],
      [
       "Resolución",
@@ -113237,7 +113185,7 @@
     [
      [
       "Velocidad de la CPU",
-      "2.4 GHz, 1.8 GHz"
+      "2,4 GHz, 1,8 GHz"
      ],
      [
       "Tipo CPU",
@@ -113393,7 +113341,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac 2.4 GHz+5 GHz, VHT80"
+      "802.11a/b/g/n/ac 2,4 GHz+5 GHz, VHT80"
      ],
      [
       "Wi-Fi Directo",
@@ -113550,7 +113498,7 @@
      ],
      [
       "Pantalla",
-      "Pantalla AMOLED de 6.83\""
+      "Pantalla AMOLED de 6,83\""
      ],
      [
       "Protección",
@@ -113575,7 +113523,7 @@
     [
      [
       "CPU",
-      "procesador de ocho núcleos, hasta 2.4 GHz"
+      "procesador de ocho núcleos, hasta 2,4 GHz"
      ],
      [
       "GPU",
@@ -113749,15 +113697,15 @@
     [
      [
       "Altura",
-      "163.45 mm"
+      "163,45 mm"
      ],
      [
       "Anchura",
-      "78.27 mm"
+      "78,27 mm"
      ],
      [
       "Grosor",
-      "8.6 mm"
+      "8,6 mm"
      ],
      [
       "Peso",
@@ -113880,7 +113828,7 @@
      ],
      [
       "Velocidad del procesador",
-      "1.6 GHz"
+      "1,6 GHz"
      ]
     ]
    ],
@@ -113889,7 +113837,7 @@
     [
      [
       "Tamaño de pantalla",
-      "6.5\""
+      "6,5\""
      ]
     ]
    ],
@@ -114027,7 +113975,7 @@
     [
      [
       "Tamaño",
-      "Pantalla principal: 6.9 pulgadas Pantalla secundaria: 2 pulgadas"
+      "Pantalla principal: 6,9 pulgadas Pantalla secundaria: 2 pulgadas"
      ],
      [
       "Colores",
@@ -114172,7 +114120,7 @@
      ],
      [
       "Wi-Fi",
-      "Soporte para 802.11a/b/g/n/ac 2.4 GHz y 5 GHz"
+      "Soporte para 802.11a/b/g/n/ac 2,4 GHz y 5 GHz"
      ],
      [
       "Bluetooth",
@@ -114454,7 +114402,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11 a/b/g/n/ac, soporte para WLAN de 2.4 GHz y 5 GHz, punto de acceso WLAN y WLAN Direct."
+      "802.11 a/b/g/n/ac, soporte para WLAN de 2,4 GHz y 5 GHz, punto de acceso WLAN y WLAN Direct."
      ],
      [
       "Bluetooth",
@@ -115696,7 +115644,7 @@
      ],
      [
       "Peso del producto",
-      "33.7kg"
+      "33,7 kg"
      ],
      [
       "Inclinación máxima",
@@ -115887,7 +115835,7 @@
      ],
      [
       "Reloj turbo máximo",
-      "Hasta 5.6 GHz"
+      "Hasta 5,6 GHz"
      ],
      [
       "Reloj base",
@@ -118295,7 +118243,7 @@
     [
      [
       "Almacenamiento",
-      "Bahías:\n2 x 3.5″ / 2.5″ combinadas\n2 x 2.5″"
+      "Bahías:\n2 x 3,5″ / 2,5″ combinadas\n2 x 2,5″"
      ]
     ]
    ],
@@ -118339,11 +118287,11 @@
      ],
      [
       "Peso neto",
-      "4.59 kg"
+      "4,59 kg"
      ],
      [
       "Peso bruto",
-      "5.43 kg"
+      "5,43 kg"
      ]
     ]
    ]
@@ -118417,7 +118365,7 @@
      ],
      [
       "Bahías de 2,5\"",
-      "2+1 (converted from 3.5\" drive bays)"
+      "2+1 (converted from 3,5\" drive bays)"
      ],
      [
       "Ranuras de expansión",
@@ -118716,7 +118664,7 @@
      ],
      [
       "Tiempo de respuesta",
-      "0.5ms (GtG, Min)"
+      "0,5 ms (GtG, Min)"
      ],
      [
       "Admite HDR",
@@ -118772,15 +118720,15 @@
      ],
      [
       "Peso",
-      "4.7 kg (10.4 lbs) / 6.55 kg (14.4 lbs)"
+      "4,7 kg (10.4 lbs) / 6,55 kg (14.4 lbs)"
      ],
      [
       "Medidas con base (An × Pr × Al)",
-      "613.5 x 249.7 x 438.5 mm · (24.15 x 9.83 x 17.26 inch)"
+      "613.5 x 249.7 x 438,5 mm · (24.15 x 9.83 x 17.26 inch)"
      ],
      [
       "Medidas sin base (An × Pr × Al)",
-      "613.5 x 62.1 x 362.5 mm · (24.15 x 2.44 x 14.27 inch)"
+      "613.5 x 62.1 x 362,5 mm · (24.15 x 2.44 x 14.27 inch)"
      ],
      [
       "Accesorios",
@@ -118942,7 +118890,7 @@
     [
      [
       "Medidas",
-      "Altura Base 73 cm\nAltura Max 105 cm\nLargo1.60 cm\nAncho 60 cm"
+      "Altura Base 73 cm\nAltura Max 105 cm\nLargo1,60 cm\nAncho 60 cm"
      ]
     ]
    ]
@@ -118982,15 +118930,15 @@
     [
      [
       "Altura (Cámara web)",
-      "31.91 mm"
+      "31,91 mm"
      ],
      [
       "Anchura (Cámara web)",
-      "72.91 mm"
+      "72,91 mm"
      ],
      [
       "Profundidad (Cámara web)",
-      "66.64 mm"
+      "66,64 mm"
      ],
      [
       "Peso (Cámara web)",
@@ -118998,7 +118946,7 @@
      ],
      [
       "Longitud (Cable)",
-      "1.5 m"
+      "1,5 m"
      ],
      [
       "Medidas",
@@ -119573,11 +119521,11 @@
      ],
      [
       "Frecuencia base",
-      "3.6 GHz."
+      "3,6 GHz."
      ],
      [
       "Frecuencia máxima de aumento",
-      "Hasta 4.2 GHz."
+      "Hasta 4,2 GHz."
      ],
      [
       "Caché L1",
@@ -119715,15 +119663,15 @@
      ],
      [
       "Frecuencia turbo máxima",
-      "5.5 GHz"
+      "5,5 GHz"
      ],
      [
       "Frecuencia base de Performance-core",
-      "3.9 GHz"
+      "3,9 GHz"
      ],
      [
       "Frecuencia base de Efficient-core",
-      "3.3 GHz"
+      "3,3 GHz"
      ],
      [
       "Caché",
@@ -119751,7 +119699,7 @@
      ],
      [
       "Más",
-      "Frecuencia de la Tecnología Intel® Turbo Boost Max 3.0 ‡: 5.5 GHz\nFrecuencia turbo máxima del Performance-core :5.4 GHz\nFrecuencia turbo máxima de Efficient-core :4.6 GHz\nIntel® Deep Learning Boost (Intel® DL Boost): Si"
+      "Frecuencia de la Tecnología Intel® Turbo Boost Max 3.0 ‡: 5,5 GHz\nFrecuencia turbo máxima del Performance-core :5,4 GHz\nFrecuencia turbo máxima de Efficient-core :4,6 GHz\nIntel® Deep Learning Boost (Intel® DL Boost): Si"
      ],
      [
       "Tipos de memoria Up to",
@@ -120527,7 +120475,7 @@
      ],
      [
       "Dimensiones (largo, ancho y alto)",
-      "5.79″ x 4″ x 1.03″"
+      "5,79″ x 4″ x 1,03″"
      ]
     ]
    ]
@@ -120569,7 +120517,7 @@
      ],
      [
       "Dimensiones (largo, ancho y alto)",
-      "79″ x 4″ x 1.03″"
+      "79″ x 4″ x 1,03″"
      ],
      [
       "Peso",
@@ -121004,7 +120952,7 @@
      ],
      [
       "Peso",
-      "3.6 kg"
+      "3,6 kg"
      ],
      [
       "Función de arranque en frío",
@@ -121416,15 +121364,15 @@
      ],
      [
       "Altura",
-      "17.3 cm (control deslizante cerrado)"
+      "17,3 cm (control deslizante cerrado)"
      ],
      [
       "Anchura",
-      "18.3 cm"
+      "18,3 cm"
      ],
      [
       "Profundidad",
-      "7.7 cm"
+      "7,7 cm"
      ]
     ]
    ]
@@ -121458,7 +121406,7 @@
      ],
      [
       "Longitud del cable",
-      "1.8 m"
+      "1,8 m"
      ]
     ]
    ],
@@ -121590,7 +121538,7 @@
      ],
      [
       "Cable",
-      "mallado de 1.8 m."
+      "mallado de 1,8 m."
      ],
      [
       "Conexión",
@@ -121622,7 +121570,7 @@
      ],
      [
       "Dimensiones",
-      "7×8.1×4.1 cm."
+      "7×8.1×4,1 cm."
      ]
     ]
    ]
@@ -121648,7 +121596,7 @@
      ],
      [
       "Cable",
-      "Mallado de 1.8 m."
+      "Mallado de 1,8 m."
      ],
      [
       "Conexión",
@@ -121680,7 +121628,7 @@
      ],
      [
       "Dimensiones",
-      "2×9.2×4.2 cm"
+      "2×9.2×4,2 cm"
      ],
      [
       "Sistema de Pesas",
@@ -121718,7 +121666,7 @@
      ],
      [
       "Conectividad",
-      "Triple modo (2.4 GHz, Bluetooth 5.1 y USB-C)"
+      "Triple modo (2,4 GHz, Bluetooth 5.1 y USB-C)"
      ],
      [
       "Batería",
@@ -122356,7 +122304,7 @@
      ],
      [
       "Dimensiones del asiento",
-      "51 cm de ancho x 45.5 cm de profundidad"
+      "51 cm de ancho x 45,5 cm de profundidad"
      ],
      [
       "Distancia entre reposabrazos",
@@ -122364,11 +122312,11 @@
      ],
      [
       "Altura del asiento (desde el suelo)",
-      "Ajustable entre 48.5 y 54.5 cm"
+      "Ajustable entre 48.5 y 54,5 cm"
      ],
      [
       "Diámetro de la base",
-      "71.5 cm"
+      "71,5 cm"
      ],
      [
       "Material del tapizado",
@@ -122446,7 +122394,7 @@
      ],
      [
       "Peso del producto",
-      "24.6 kg (54.2 lb)"
+      "24,6 kg (54.2 lb)"
      ]
     ]
    ],
@@ -123137,7 +123085,7 @@
     [
      [
       "Dimensiones",
-      "24.4 × 24.4 cm (9.6″ × 9.6″)"
+      "24.4 × 24,4 cm (9,6″ × 9,6″)"
      ],
      [
       "Más",
@@ -123379,7 +123327,7 @@
     [
      [
       "Dimensiones",
-      "30.5 × 24.4 cm (12″ × 9.6″)"
+      "30.5 × 24,4 cm (12″ × 9,6″)"
      ],
      [
       "Más",
@@ -124248,7 +124196,7 @@
     [
      [
       "Dimensiones",
-      "30.5 × 24.4 cm (12″ × 9.6″)"
+      "30.5 × 24,4 cm (12″ × 9,6″)"
      ],
      [
       "Más",
@@ -124502,7 +124450,7 @@
      ],
      [
       "Dimensiones (largo, ancho y alto)",
-      "5.79″ x 4″ x 1.03″"
+      "5,79″ x 4″ x 1,03″"
      ]
     ]
    ],
@@ -124586,7 +124534,7 @@
      ],
      [
       "Carga combinada",
-      "125W / 125W / 1200W / 3.6W / 15W"
+      "125W / 125W / 1200W / 3,6 W / 15W"
      ],
      [
       "Potencia total",
@@ -124915,7 +124863,7 @@
      ],
      [
       "Nivel de ruido",
-      "39.6 dB(A)"
+      "39,6 dB(A)"
      ],
      [
       "Modo de control",
@@ -124928,7 +124876,7 @@
     [
      [
       "Características especiales",
-      "Monitor AMOLED de 6.67″\nCompatibilidad con AURA Sync"
+      "Monitor AMOLED de 6,67″\nCompatibilidad con AURA Sync"
      ]
     ]
    ],
@@ -125467,7 +125415,7 @@
     [
      [
       "Tamaño",
-      "26.5″"
+      "26,5″"
      ],
      [
       "Relación de aspecto",
@@ -125483,7 +125431,7 @@
      ],
      [
       "Área de visualización",
-      "590.42 × 333.72 mm"
+      "590.42 × 333,72 mm"
      ],
      [
       "Superficie",
@@ -125495,7 +125443,7 @@
      ],
      [
       "Contraste",
-      "1,500,000:1"
+      "1.500.000:1"
      ],
      [
       "Ángulos de visión",
@@ -125503,7 +125451,7 @@
      ],
      [
       "Tiempo de respuesta",
-      "0.03 ms (GTG)"
+      "0,03 ms (GTG)"
      ],
      [
       "Precisión de color",
@@ -125567,15 +125515,15 @@
     [
      [
       "Consumo típico",
-      "<26.8 W"
+      "<26,8 W"
      ],
      [
       "Modo ahorro",
-      "<0.5 W"
+      "<0,5 W"
      ],
      [
       "Apagado",
-      "<0.3 W"
+      "<0,3 W"
      ],
      [
       "Voltaje",
@@ -125617,15 +125565,15 @@
     [
      [
       "Con base",
-      "60.5 × 50.0 × 18.8 cm – 6.6 kg"
+      "60.5 × 50.0 × 18,8 cm – 6,6 kg"
      ],
      [
       "Sin base",
-      "60.5 × 36.8 × 6.3 cm – 4.8 kg"
+      "60.5 × 36.8 × 6,3 cm – 4,8 kg"
      ],
      [
       "Caja",
-      "78.0 × 47.0 × 18.6 cm – 8.6 kg"
+      "78.0 × 47.0 × 18,6 cm – 8,6 kg"
      ]
     ]
    ],
@@ -125694,7 +125642,7 @@
      ],
      [
       "Dimensiones del empaque",
-      "5 × 8.5 × 8.5 cm"
+      "5 × 8.5 × 8,5 cm"
      ],
      [
       "Color",
@@ -125776,7 +125724,7 @@
      ],
      [
       "Peso del producto",
-      "24.6 kg"
+      "24,6 kg"
      ],
      [
       "Capacidad de carga",
@@ -128401,7 +128349,7 @@
      ],
      [
       "Peso",
-      "10.66 kg"
+      "10,66 kg"
      ],
      [
       "Materiales",
@@ -128446,7 +128394,7 @@
      ],
      [
       "Bahías internas",
-      "2x 3.5″, 2x 2.5″"
+      "2x 3.5″, 2x 2,5″"
      ],
      [
       "Más",
@@ -128538,7 +128486,7 @@
      ],
      [
       "Peso",
-      "14.26 kg"
+      "14,26 kg"
      ]
     ]
    ],
@@ -128673,7 +128621,7 @@
      ],
      [
       "Peso",
-      "15.48 kg"
+      "15,48 kg"
      ]
     ]
    ],
@@ -128870,7 +128818,7 @@
      ],
      [
       "Peso",
-      "16.9 kg"
+      "16,9 kg"
      ]
     ]
    ],
@@ -129065,7 +129013,7 @@
     [
      [
       "Materiales y construcción",
-      "4 × Ø 6 mm de cobre con contacto directo\n54 × 0.4 mm de aluminio"
+      "4 × Ø 6 mm de cobre con contacto directo\n54 × 0,4 mm de aluminio"
      ]
     ]
    ],
@@ -129074,7 +129022,7 @@
     [
      [
       "Ventilador (P12 Pro A‑RGB)",
-      "120 × 120 × 25 mm\n600 – 3000 rpm (PWM, 0 rpm bajo 5 % PWM)\n77 CFM (131 m³/h)\n6.9 mm H₂O\nFluid Dynamic Bearing\n4‑Pin PWM\n200 mm\n0.33 A | 12 V DC"
+      "120 × 120 × 25 mm\n600 – 3000 rpm (PWM, 0 rpm bajo 5 % PWM)\n77 CFM (131 m³/h)\n6,9 mm H₂O\nFluid Dynamic Bearing\n4‑Pin PWM\n200 mm\n0,33 A | 12 V DC"
      ]
     ]
    ],
@@ -129083,7 +129031,7 @@
     [
      [
       "Iluminación A‑RGB",
-      "12 A‑RGB Gen 2\n0.4 A | 5 V DC\n200 mm + 80 mm (daisy‑chain)\n3‑Pin A‑RGB Plug + 3‑Pin Socket"
+      "12 A‑RGB Gen 2\n0,4 A | 5 V DC\n200 mm + 80 mm (daisy‑chain)\n3‑Pin A‑RGB Plug + 3‑Pin Socket"
      ]
     ]
    ]
@@ -129256,7 +129204,7 @@
      ],
      [
       "Presión de agua",
-      "1.4 m"
+      "1,4 m"
      ],
      [
       "Caudal",
@@ -129285,11 +129233,11 @@
      ],
      [
       "Peso neto",
-      "1.42 kg"
+      "1,42 kg"
      ],
      [
       "Peso bruto",
-      "2.01 kg"
+      "2,01 kg"
      ],
      [
       "UPC",
@@ -129328,15 +129276,15 @@
      ],
      [
       "Altura",
-      "136.9 mm"
+      "136,9 mm"
      ],
      [
       "Anchura",
-      "369.9 mm"
+      "369,9 mm"
      ],
      [
       "Profundidad",
-      "22.8 mm"
+      "22,8 mm"
      ],
      [
       "Peso",
@@ -129483,7 +129431,7 @@
      ],
      [
       "Duración de batería",
-      "Hasta 70 horas (modo 2.4 GHz)\nHasta 130 horas (modo Bluetooth)"
+      "Hasta 70 horas (modo 2,4 GHz)\nHasta 130 horas (modo Bluetooth)"
      ],
      [
       "Software de configuración",
@@ -129597,7 +129545,7 @@
      ],
      [
       "Sensibilidad",
-      "87.8 dB SPL @ 1 mW & 1 cm"
+      "87,8 dB SPL @ 1 mW & 1 cm"
      ]
     ]
    ],
@@ -130120,7 +130068,7 @@
     [
      [
       "Velocidad de la CPU",
-      "3.8 GHz, 3.26 GHz, 2.76 GHz"
+      "3,8 GHz, 3,26 GHz, 2,76 GHz"
      ],
      [
       "Tipo CPU",
@@ -130264,7 +130212,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax/be 2.4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
+      "802.11a/b/g/n/ac/ax/be 2,4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
      ],
      [
       "Wi-Fi Directo",
@@ -130450,7 +130398,7 @@
     [
      [
       "Tamaño",
-      "169.1 mm (6.7\" rectángulo completo) / 164.5 mm (6.5\" bordes redondeados)"
+      "169,1 mm (6,7\" rectángulo completo) / 164,5 mm (6,5\" bordes redondeados)"
      ],
      [
       "Resolución",
@@ -130471,7 +130419,7 @@
     [
      [
       "Velocidad de la CPU",
-      "2.2 GHz, 2 GHz"
+      "2,2 GHz, 2 GHz"
      ],
      [
       "Tipo CPU",
@@ -130615,7 +130563,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac 2.4 GHz+5 GHz, VHT80"
+      "802.11a/b/g/n/ac 2,4 GHz+5 GHz, VHT80"
      ],
      [
       "Wi-Fi Directo",
@@ -132521,7 +132469,7 @@
      ],
      [
       "Bandas de frecuencia",
-      "2.4 GHz, 5 GHz y 6 GHz."
+      "2,4 GHz, 5 GHz y 6 GHz."
      ],
      [
       "Estándares compatibles",
@@ -132877,7 +132825,7 @@
     [
      [
       "Tamaño",
-      "203.1 mm (8.0\" rectángulo completo) / 202.4 mm (8.0\" esquinas redondeadas)"
+      "203,1 mm (8,0\" rectángulo completo) / 202,4 mm (8,0\" esquinas redondeadas)"
      ],
      [
       "Resolución",
@@ -132897,7 +132845,7 @@
      ],
      [
       "Tamaño (pantalla secundaria)",
-      "164.8 mm (6.5\" rectángulo completo) / 164.1 mm (6.5\" considerando esquinas redondeadas)"
+      "164,8 mm (6,5\" rectángulo completo) / 164,1 mm (6,5\" considerando esquinas redondeadas)"
      ],
      [
       "Resolución (pantalla secundaria)",
@@ -132918,7 +132866,7 @@
     [
      [
       "Velocidad de la CPU",
-      "4.74 GHz, 3.6 GHz"
+      "4,74 GHz, 3,6 GHz"
      ],
      [
       "Tipo de CPU",
@@ -133074,7 +133022,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax/be 2.4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
+      "802.11a/b/g/n/ac/ax/be 2,4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
      ],
      [
       "Wi-Fi Direct",
@@ -135845,7 +135793,7 @@
      ],
      [
       "Conexión",
-      "Inalámbrica 2.4 GHz, Bluetooth y cable"
+      "Inalámbrica 2,4 GHz, Bluetooth y cable"
      ]
     ]
    ]
@@ -135900,7 +135848,7 @@
      ],
      [
       "Conexión",
-      "USB-C, Bluetooth y receptor 2.4 GHz"
+      "USB-C, Bluetooth y receptor 2,4 GHz"
      ],
      [
       "Frecuencia de sondeo",
@@ -135987,7 +135935,7 @@
      ],
      [
       "Conexión",
-      "Inalámbrica 2.4 GHz, Bluetooth y cable"
+      "Inalámbrica 2,4 GHz, Bluetooth y cable"
      ],
      [
       "Frecuencia de sondeo",
