@@ -30409,6 +30409,18 @@
     "texto": "Micrófono integrado: Mono.",
     "foto": 3
    }
+  ],
+  "cifras": [
+   [
+    "720p",
+    "",
+    "De resolución"
+   ],
+   [
+    "55°",
+    "",
+    "De ángulo de visión"
+   ]
   ]
  },
  "p62039": {
@@ -30660,6 +30672,18 @@
   "caja": [
    "Trípode",
    "Clip de montaje"
+  ],
+  "cifras": [
+   [
+    "1080p",
+    "",
+    "De resolución"
+   ],
+   [
+    "78°",
+    "",
+    "De ángulo de visión"
+   ]
   ]
  },
  "p62051": {
@@ -30761,6 +30785,18 @@
   ],
   "caja": [
    "Trípode"
+  ],
+  "cifras": [
+   [
+    "25",
+    "fps",
+    "Cuadros por segundo"
+   ],
+   [
+    "77°",
+    "",
+    "De ángulo de visión"
+   ]
   ]
  },
  "p45457": {
@@ -33392,6 +33428,23 @@
     "titulo": "Materiales y resistencia",
     "texto": "Resistencia IP54: contra polvo y salpicaduras."
    }
+  ],
+  "cifras": [
+   [
+    "37",
+    "h",
+    "De batería con estuche"
+   ],
+   [
+    "14,2",
+    "mm",
+    "De transductores"
+   ],
+   [
+    "5.4",
+    "",
+    "Versión de Bluetooth"
+   ]
   ]
  },
  "p31345": {
@@ -56247,6 +56300,18 @@
     "texto": "Subwoofer: 260 vatios de potencia de pico/130 vatios RMS.",
     "foto": 3
    }
+  ],
+  "cifras": [
+   [
+    "200",
+    "W",
+    "De potencia"
+   ],
+   [
+    "3",
+    "parlantes",
+    "En el sistema"
+   ]
   ]
  },
  "p30022": {
@@ -56323,6 +56388,18 @@
     "texto": "Características: Cuenta con control de volumen.",
     "foto": 3
    }
+  ],
+  "cifras": [
+   [
+    "12",
+    "W",
+    "De potencia"
+   ],
+   [
+    "2",
+    "parlantes",
+    "En el sistema"
+   ]
   ]
  },
  "p21082": {
@@ -58317,6 +58394,18 @@
    "Clip",
    "Montaje para trípode",
    "Tapa de privacidad"
+  ],
+  "cifras": [
+   [
+    "1080p",
+    "",
+    "De resolución"
+   ],
+   [
+    "90°",
+    "",
+    "De ángulo de visión"
+   ]
   ]
  },
  "p62017": {
@@ -78464,6 +78553,23 @@
     "titulo": "Materiales y resistencia",
     "texto": "Marco: Plástico (NCVM)."
    }
+  ],
+  "cifras": [
+   [
+    "1,96",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "18",
+    "días",
+    "De batería"
+   ],
+   [
+    "5",
+    "ATM",
+    "De resistencia al agua"
+   ]
   ]
  },
  "rw5active": {
@@ -78596,6 +78702,18 @@
     "texto": "Marco: Plástico (con revestimiento metálico pulverizado).",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "18",
+    "días",
+    "De batería"
+   ],
+   [
+    "5",
+    "ATM",
+    "De resistencia al agua"
+   ]
   ]
  },
  "apmax": {
@@ -84114,6 +84232,18 @@
     "texto": "Marco: Plástico (con recubrimiento por pulverización metálica).",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "1,96",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "18",
+    "días",
+    "De batería"
+   ]
   ]
  },
  "p31332": {
@@ -84512,6 +84642,18 @@
     "titulo": "Conectividad",
     "texto": "Cables incluidos: 4."
    }
+  ],
+  "cifras": [
+   [
+    "10.000",
+    "mAh",
+    "De capacidad"
+   ],
+   [
+    "10,5",
+    "W",
+    "De potencia"
+   ]
   ]
  },
  "p45648": {
@@ -112160,6 +112302,18 @@
     "titulo": "Sonido",
     "texto": "Tipo de Altavoz: Activo (lleva amplificador incorporado)."
    }
+  ],
+  "cifras": [
+   [
+    "7",
+    "W",
+    "De potencia"
+   ],
+   [
+    "12",
+    "h",
+    "De batería"
+   ]
   ]
  },
  "switch2": {
@@ -112983,6 +113137,23 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "33",
+    "h",
+    "De batería con estuche"
+   ],
+   [
+    "11",
+    "mm",
+    "De transductores"
+   ],
+   [
+    "5.4",
+    "",
+    "Versión de Bluetooth"
+   ]
   ]
  },
  "hplay20a": {
@@ -113695,6 +113866,23 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "100",
+    "W",
+    "De potencia"
+   ],
+   [
+    "15",
+    "h",
+    "De batería"
+   ],
+   [
+    "IP67",
+    "",
+    "Contra agua y polvo"
+   ]
   ]
  },
  "rbuds8": {
@@ -113769,6 +113957,18 @@
   "caja": [
    "Cable de carga USB-C",
    "Manual"
+  ],
+  "cifras": [
+   [
+    "44",
+    "h",
+    "De batería con estuche"
+   ],
+   [
+    "5.4",
+    "",
+    "Versión de Bluetooth"
+   ]
   ]
  },
  "rw6active": {
@@ -113868,6 +114068,18 @@
       "TPU"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "1,85",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "18",
+    "días",
+    "De batería"
    ]
   ]
  },
@@ -113969,6 +114181,23 @@
       "GPS, monitor de ritmo cardíaco, monitor de sueño, notificaciones y seguimiento de actividad física"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "1,96",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "18",
+    "días",
+    "De batería"
+   ],
+   [
+    "5",
+    "ATM",
+    "De resistencia al agua"
    ]
   ]
  },
@@ -114101,6 +114330,18 @@
       "Acelerómetro, frecuencia cardiaca, giroscopio y oxígeno en sangre"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "1,48",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "5",
+    "ATM",
+    "De resistencia al agua"
    ]
   ]
  },
@@ -124119,6 +124360,23 @@
    "Kit de montaje VESA",
    "Bolsa ROG y sticker ROG",
    "Cable de poder"
+  ],
+  "cifras": [
+   [
+    "26,5",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "240",
+    "Hz",
+    "De frecuencia"
+   ],
+   [
+    "0,03",
+    "ms",
+    "De respuesta"
+   ]
   ]
  },
  "p46111": {
@@ -124666,6 +124924,18 @@
       "Sí"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "100",
+    "W",
+    "De potencia"
+   ],
+   [
+    "15",
+    "h",
+    "De batería"
    ]
   ]
  },
@@ -125400,6 +125670,23 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "27",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "180",
+    "Hz",
+    "De frecuencia"
+   ],
+   [
+    "0,5",
+    "ms",
+    "De respuesta"
+   ]
   ]
  },
  "p15460": {
@@ -125467,6 +125754,23 @@
       "Sí"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "27",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "120",
+    "Hz",
+    "De frecuencia"
+   ],
+   [
+    "350",
+    "nits",
+    "De brillo"
    ]
   ]
  },
@@ -125944,6 +126248,28 @@
       "Sí"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "34",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "200",
+    "Hz",
+    "De frecuencia"
+   ],
+   [
+    "0,5",
+    "ms",
+    "De respuesta"
+   ],
+   [
+    "300",
+    "nits",
+    "De brillo"
    ]
   ]
  },
@@ -129355,6 +129681,18 @@
       "HDR10, AMD FreeSync Premium, base ajustable en altura"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "200",
+    "Hz",
+    "De frecuencia"
+   ],
+   [
+    "1",
+    "ms",
+    "De respuesta"
    ]
   ]
  },
@@ -133077,6 +133415,23 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "20",
+    "L",
+    "De capacidad"
+   ],
+   [
+    "15,6",
+    "\"",
+    "Para portátil de hasta"
+   ],
+   [
+    "508",
+    "g",
+    "De peso"
+   ]
   ]
  },
  "tgintellectadv": {
@@ -133130,6 +133485,23 @@
       "5, uno para botella"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "27",
+    "L",
+    "De capacidad"
+   ],
+   [
+    "15,6",
+    "\"",
+    "Para portátil de hasta"
+   ],
+   [
+    "400",
+    "g",
+    "De peso"
    ]
   ]
  },
@@ -133237,6 +133609,18 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "15,6",
+    "\"",
+    "Para portátil de hasta"
+   ],
+   [
+    "380",
+    "g",
+    "De peso"
+   ]
   ]
  },
  "lnb210": {
@@ -133306,6 +133690,18 @@
       "2"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "15,6",
+    "\"",
+    "Para portátil de hasta"
+   ],
+   [
+    "548",
+    "g",
+    "De peso"
    ]
   ]
  },
