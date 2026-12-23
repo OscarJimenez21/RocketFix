@@ -38332,36 +38332,142 @@
   ]
  },
  "p1128": {
-  "resumen": "Procesador Intel Core i9 14900F de 24 núcleos (8 de rendimiento y 16 de eficiencia) y 32 hilos para socket LGA1700. No tiene gráficos integrados.",
+  "resumen": "Procesador Intel Core i9-14900F de 14.ª generación: 24 núcleos (8 de rendimiento y 16 de eficiencia), 32 hilos, hasta 5,8 GHz, 36 MB de caché y potencia base de 65 W. No trae gráficos integrados: necesita tarjeta de video. Socket LGA1700.",
   "secciones": [
    [
-    "Características",
+    "Procesador",
     [
      [
-      "Características",
-      "Cantidad de núcleos 24\nCantidad de Performance-cores8\nCantidad de Efficient-cores16\nCantidad de subprocesos 32\nFrecuencia turbo máxima 5.8 GHz\nFrecuencia de Intel® Thermal Velocity Boost 5.8 GHz\nFrecuencia de la Tecnología Intel® Turbo Boost Max 3.0 ‡ 5.6 GHz\nFrecuencia turbo máxima del Performance-core 5.4 GHz\nFrecuencia turbo máxima de Efficient-core 4.3 GHz\nFrecuencia base de Performance-core2 GHz\nFrecuencia base de Efficient-core1.5 GHz\nCaché 36 MB Intel® Smart Cache\nCaché L2 total32 MB\nPotencia base del procesador 65 W\nPotencia turbo máxima 219 W"
-     ]
-    ]
-   ],
-   [
-    "Información complementaria",
-    [
-     [
-      "Información complementaria",
-      "Estado Launched\nFecha de lanzamiento Q1'24\nOpciones integradas disponibles No"
+      "Modelo",
+      "Core i9-14900F"
      ],
      [
-      "Información complementaria",
-      "Tamaño de memoria máximo (depende del tipo de memoria) 192 GB\nTipos de memoria Up to DDR5 5600 MT/s, Up to DDR4 3200 MT/s\nCantidad máxima de canales de memoria 2\nMáximo de ancho de banda de memoria 89.6 GB/s"
+      "Nombre en código",
+      "Raptor Lake (14.ª generación)"
+     ],
+     [
+      "Litografía",
+      "Intel 7"
+     ],
+     [
+      "Núcleos",
+      "24 (8 de rendimiento y 16 de eficiencia)"
+     ],
+     [
+      "Hilos",
+      "32"
+     ],
+     [
+      "Frecuencia turbo máxima",
+      "5,8 GHz"
+     ],
+     [
+      "Turbo Boost Max 3.0",
+      "5,6 GHz"
+     ],
+     [
+      "Turbo de núcleos de rendimiento",
+      "5,4 GHz"
+     ],
+     [
+      "Turbo de núcleos de eficiencia",
+      "4,3 GHz"
+     ],
+     [
+      "Frecuencia base (rendimiento)",
+      "2 GHz"
+     ],
+     [
+      "Frecuencia base (eficiencia)",
+      "1,5 GHz"
+     ],
+     [
+      "Caché",
+      "36 MB Intel Smart Cache"
+     ],
+     [
+      "Caché L2 total",
+      "32 MB"
+     ],
+     [
+      "Potencia base",
+      "65 W"
+     ],
+     [
+      "Potencia turbo máxima",
+      "219 W"
+     ],
+     [
+      "Desbloqueado para overclock",
+      "No"
+     ],
+     [
+      "Lanzamiento",
+      "1.er trimestre de 2024"
      ]
     ]
    ],
    [
-    "Opciones de expansión",
+    "Memoria",
     [
      [
-      "Opciones de expansión",
-      "Revisión de la interfaz de medios directa (DMI)4.0\nCantidad máxima de carriles DMI8\nEscalabilidad1S Only\nRevisión de PCI Express 5.0 and 4.0\nConfiguraciones de PCI Express ‡ Up to 1×16+4, 2×8+4\nCantidad máxima de líneas PCI Express 20"
+      "Memoria compatible",
+      "DDR5 hasta 5600 MT/s y DDR4 hasta 3200 MT/s"
+     ],
+     [
+      "Memoria máxima",
+      "192 GB"
+     ],
+     [
+      "Canales de memoria",
+      "2"
+     ],
+     [
+      "Ancho de banda máximo",
+      "89,6 GB/s"
+     ]
+    ]
+   ],
+   [
+    "Gráficos integrados",
+    [
+     [
+      "GPU",
+      "No tiene (serie F): necesita tarjeta de video"
+     ]
+    ]
+   ],
+   [
+    "Conexiones",
+    [
+     [
+      "PCI Express",
+      "5.0 y 4.0, hasta 20 líneas (1×16+4 o 2×8+4)"
+     ],
+     [
+      "DMI",
+      "4.0, 8 líneas"
+     ]
+    ]
+   ],
+   [
+    "Encapsulado",
+    [
+     [
+      "Socket",
+      "LGA1700"
+     ],
+     [
+      "Temperatura máxima",
+      "100 °C"
+     ],
+     [
+      "Tamaño del encapsulado",
+      "45 × 37,5 mm"
+     ],
+     [
+      "Solución térmica",
+      "PCG 2020C"
      ]
     ]
    ]
@@ -38375,65 +38481,202 @@
   ],
   "cifras": [
    [
-    "5.8",
+    "24",
+    "núcleos",
+    "8 de rendimiento y 16 de eficiencia"
+   ],
+   [
+    "5,8",
     "GHz",
-    "De frecuencia máxima"
+    "De frecuencia turbo máxima"
+   ],
+   [
+    "36",
+    "MB",
+    "De caché Intel Smart Cache"
    ],
    [
     "65",
     "W",
-    "De potencia"
+    "De potencia base"
    ]
   ],
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "Cantidad de núcleos 24. Frecuencia turbo máxima 5.8 GHz. Frecuencia de Intel® Thermal Velocity Boost 5.8 GHz. Frecuencia turbo máxima del Performance-core 5.4 GHz.",
+    "texto": "24 núcleos y 32 hilos, hasta 5,8 GHz, con potencia base de solo 65 W.",
     "foto": 1
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Tipos de memoria Up to DDR5 5600 MT/s, Up to DDR4 3200 MT/s. Cantidad máxima de canales de memoria 2. Máximo de ancho de banda de memoria 89.6 GB/s.",
+    "titulo": "Memoria",
+    "texto": "Compatible con DDR5 hasta 5600 MT/s y DDR4 hasta 3200 MT/s, en dos canales y hasta 192 GB.",
     "foto": 2
    },
    {
-    "titulo": "Funciones",
-    "texto": "Cantidad de Performance-cores8. Cantidad de Efficient-cores16. Cantidad de subprocesos 32.",
+    "titulo": "Sin gráficos integrados",
+    "texto": "Es serie F: necesita una tarjeta de video para dar imagen.",
     "foto": 3
+   },
+   {
+    "titulo": "Plataforma",
+    "texto": "Socket LGA1700, PCI Express 5.0 y 4.0 con hasta 20 líneas.",
+    "foto": 4
    }
   ]
  },
  "p1122": {
-  "resumen": "Procesador Intel Core i9 14900K de 24 núcleos y 32 hilos, desbloqueado, el tope de la 14.ª generación de Intel para socket LGA1700. No incluye disipador.",
+  "resumen": "Procesador Intel Core i9-14900K de 14.ª generación: 24 núcleos (8 de rendimiento y 16 de eficiencia), 32 hilos, hasta 6 GHz y 36 MB de caché. Desbloqueado para overclock, con gráficos Intel UHD 770 y socket LGA1700.",
   "secciones": [
    [
-    "Características",
+    "Procesador",
     [
      [
-      "Características",
-      "Cantidad de núcleos 24\nCantidad de Performance-cores8\nCantidad de Efficient-cores16\nCantidad de subprocesos 32\nFrecuencia turbo máxima 6 GHz\nFrecuencia de Intel® Thermal Velocity Boost 6 GHz\nFrecuencia de la Tecnología Intel® Turbo Boost Max 3.0 ‡ 5.8 GHz\nFrecuencia turbo máxima del Performance-core 5.6 GHz\nFrecuencia turbo máxima de Efficient-core 4.4 GHz\nFrecuencia base de Performance-core3.2 GHz\nFrecuencia base de Efficient-core2.4 GHz\nCaché 36 MB Intel® Smart Cache\nCaché L2 total32 MB\nPotencia base del procesador 125 W\nPotencia turbo máxima 253 W"
-     ]
-    ]
-   ],
-   [
-    "Información complementaria",
-    [
-     [
-      "Estado",
-      "Launched"
+      "Modelo",
+      "Core i9-14900K"
      ],
      [
-      "Más",
-      "Fecha de lanzamiento Q4'23\nOpciones integradas disponibles No\nEspecificaciones de memoria\nTamaño de memoria máximo (depende del tipo de memoria) 192 GB\nTipos de memoria Up to DDR5 5600 MT/s\nUp to DDR4 3200 MT/s\nCantidad máxima de canales de memoria 2\nMáximo de ancho de banda de memoria 89.6 GB/s\nCompatible con memoria ECC ‡ Yes"
+      "Nombre en código",
+      "Raptor Lake (14.ª generación)"
+     ],
+     [
+      "Litografía",
+      "Intel 7"
+     ],
+     [
+      "Núcleos",
+      "24 (8 de rendimiento y 16 de eficiencia)"
+     ],
+     [
+      "Hilos",
+      "32"
+     ],
+     [
+      "Frecuencia turbo máxima",
+      "6 GHz"
+     ],
+     [
+      "Turbo Boost Max 3.0",
+      "5,8 GHz"
+     ],
+     [
+      "Turbo de núcleos de rendimiento",
+      "5,6 GHz"
+     ],
+     [
+      "Turbo de núcleos de eficiencia",
+      "4,4 GHz"
+     ],
+     [
+      "Frecuencia base (rendimiento)",
+      "3,2 GHz"
+     ],
+     [
+      "Frecuencia base (eficiencia)",
+      "2,4 GHz"
+     ],
+     [
+      "Caché",
+      "36 MB Intel Smart Cache"
+     ],
+     [
+      "Caché L2 total",
+      "32 MB"
+     ],
+     [
+      "Potencia base",
+      "125 W"
+     ],
+     [
+      "Potencia turbo máxima",
+      "253 W"
+     ],
+     [
+      "Desbloqueado para overclock",
+      "Sí (serie K)"
+     ],
+     [
+      "Lanzamiento",
+      "4.º trimestre de 2023"
      ]
     ]
    ],
    [
-    "Opciones de expansión",
+    "Memoria",
     [
      [
-      "Opciones de expansión",
-      "Revisión de la interfaz de medios directa (DMI)4.0\nCantidad máxima de carriles DMI8\nEscalabilidad1S Only\nRevisión de PCI Express 5.0 and 4.0\nConfiguraciones de PCI Express ‡ Up to 1×16+4, 2×8+4\nCantidad máxima de líneas PCI Express 20"
+      "Memoria compatible",
+      "DDR5 hasta 5600 MT/s y DDR4 hasta 3200 MT/s"
+     ],
+     [
+      "Memoria máxima",
+      "192 GB"
+     ],
+     [
+      "Canales de memoria",
+      "2"
+     ],
+     [
+      "Ancho de banda máximo",
+      "89,6 GB/s"
+     ]
+    ]
+   ],
+   [
+    "Gráficos integrados",
+    [
+     [
+      "GPU",
+      "Intel UHD Graphics 770"
+     ],
+     [
+      "Frecuencia",
+      "Hasta 1,65 GHz"
+     ],
+     [
+      "Salidas",
+      "HDMI 2.1, DisplayPort 1.4a y eDP 1.4b"
+     ],
+     [
+      "Resolución máxima",
+      "Hasta 7680 × 4320 a 60 Hz (DisplayPort)"
+     ],
+     [
+      "DirectX",
+      "12"
+     ]
+    ]
+   ],
+   [
+    "Conexiones",
+    [
+     [
+      "PCI Express",
+      "5.0 y 4.0, hasta 20 líneas (1×16+4 o 2×8+4)"
+     ],
+     [
+      "DMI",
+      "4.0, 8 líneas"
+     ]
+    ]
+   ],
+   [
+    "Encapsulado",
+    [
+     [
+      "Socket",
+      "LGA1700"
+     ],
+     [
+      "Temperatura máxima",
+      "100 °C"
+     ],
+     [
+      "Tamaño del encapsulado",
+      "45 × 37,5 mm"
+     ],
+     [
+      "Solución térmica",
+      "PCG 2020A"
      ]
     ]
    ]
@@ -38446,30 +38689,46 @@
   ],
   "cifras": [
    [
+    "24",
+    "núcleos",
+    "8 de rendimiento y 16 de eficiencia"
+   ],
+   [
     "6",
     "GHz",
-    "De frecuencia máxima"
+    "De frecuencia turbo máxima"
+   ],
+   [
+    "36",
+    "MB",
+    "De caché Intel Smart Cache"
    ],
    [
     "125",
     "W",
-    "De potencia"
+    "De potencia base"
    ]
   ],
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "Cantidad de núcleos 24. Frecuencia turbo máxima 6 GHz. Frecuencia de Intel® Thermal Velocity Boost 6 GHz. Frecuencia turbo máxima del Performance-core 5.6 GHz.",
+    "texto": "24 núcleos y 32 hilos, hasta 6 GHz. Desbloqueado para overclock (serie K).",
     "foto": 1
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Especificaciones de memoria. Tipos de memoria Up to DDR5 5600 MT/s. Cantidad máxima de canales de memoria 2. Máximo de ancho de banda de memoria 89.6 GB/s.",
+    "titulo": "Memoria",
+    "texto": "Compatible con DDR5 hasta 5600 MT/s y DDR4 hasta 3200 MT/s, en dos canales y hasta 192 GB.",
     "foto": 2
    },
    {
-    "titulo": "Funciones",
-    "texto": "Cantidad de Performance-cores8. Cantidad de Efficient-cores16. Cantidad de subprocesos 32."
+    "titulo": "Gráficos integrados",
+    "texto": "Intel UHD Graphics 770 con salidas HDMI 2.1 y DisplayPort 1.4a: funciona sin tarjeta de video.",
+    "foto": 3
+   },
+   {
+    "titulo": "Plataforma",
+    "texto": "Socket LGA1700, PCI Express 5.0 y 4.0 con hasta 20 líneas.",
+    "foto": 4
    }
   ]
  },
@@ -119306,39 +119565,186 @@
   ]
  },
  "p1121": {
-  "resumen": "Procesador Intel Core i9 14900KF de 14.ª generación con 24 núcleos (8 de rendimiento), memoria hasta 192 GB y DMI 4.0. La versión KF no trae gráficos integrados.",
+  "resumen": "Procesador Intel Core i9-14900KF de 14.ª generación: 24 núcleos (8 de rendimiento y 16 de eficiencia), 32 hilos, hasta 6 GHz y 36 MB de caché, desbloqueado para overclock. No trae gráficos integrados: necesita tarjeta de video. Socket LGA1700.",
   "secciones": [
    [
-    "Características",
+    "Procesador",
     [
      [
-      "Características",
-      "Cantidad de núcleos 24\nCantidad de Performance-cores8\nCantidad de Efficient-cores16\nCantidad de subprocesos 32\nFrecuencia turbo máxima 5.8 GHz\nFrecuencia de Intel® Thermal Velocity Boost 5.8 GHz\nFrecuencia de la Tecnología Intel® Turbo Boost Max 3.0 ‡ 5.6 GHz\nFrecuencia turbo máxima del Performance-core 5.4 GHz\nFrecuencia turbo máxima de Efficient-core 4.3 GHz\nFrecuencia base de Performance-core2 GHz\nFrecuencia base de Efficient-core1.5 GHz\nCaché 36 MB Intel® Smart Cache\nCaché L2 total32 MB\nPotencia base del procesador 65 W\nPotencia turbo máxima 219 W"
-     ]
-    ]
-   ],
-   [
-    "Información complementaria",
-    [
-     [
-      "Información complementaria",
-      "Estado Launched\nFecha de lanzamiento Q1'24\nOpciones integradas disponibles No"
+      "Modelo",
+      "Core i9-14900KF"
      ],
      [
-      "Información complementaria",
-      "Tamaño de memoria máximo (depende del tipo de memoria) 192 GB\nTipos de memoria Up to DDR5 5600 MT/s, Up to DDR4 3200 MT/s\nCantidad máxima de canales de memoria 2\nMáximo de ancho de banda de memoria 89.6 GB/s"
+      "Nombre en código",
+      "Raptor Lake (14.ª generación)"
+     ],
+     [
+      "Litografía",
+      "Intel 7"
+     ],
+     [
+      "Núcleos",
+      "24 (8 de rendimiento y 16 de eficiencia)"
+     ],
+     [
+      "Hilos",
+      "32"
+     ],
+     [
+      "Frecuencia turbo máxima",
+      "6 GHz"
+     ],
+     [
+      "Turbo Boost Max 3.0",
+      "5,8 GHz"
+     ],
+     [
+      "Turbo de núcleos de rendimiento",
+      "5,6 GHz"
+     ],
+     [
+      "Turbo de núcleos de eficiencia",
+      "4,4 GHz"
+     ],
+     [
+      "Frecuencia base (rendimiento)",
+      "3,2 GHz"
+     ],
+     [
+      "Frecuencia base (eficiencia)",
+      "2,4 GHz"
+     ],
+     [
+      "Caché",
+      "36 MB Intel Smart Cache"
+     ],
+     [
+      "Caché L2 total",
+      "32 MB"
+     ],
+     [
+      "Potencia base",
+      "125 W"
+     ],
+     [
+      "Potencia turbo máxima",
+      "253 W"
+     ],
+     [
+      "Desbloqueado para overclock",
+      "Sí (serie K)"
+     ],
+     [
+      "Lanzamiento",
+      "4.º trimestre de 2023"
      ]
     ]
    ],
    [
-    "Opciones de expansión",
+    "Memoria",
     [
      [
-      "Opciones de expansión",
-      "Revisión de la interfaz de medios directa (DMI)4.0\nCantidad máxima de carriles DMI8\nEscalabilidad1S Only\nRevisión de PCI Express 5.0 and 4.0\nConfiguraciones de PCI Express ‡ Up to 1×16+4, 2×8+4\nCantidad máxima de líneas PCI Express 20"
+      "Memoria compatible",
+      "DDR5 hasta 5600 MT/s y DDR4 hasta 3200 MT/s"
+     ],
+     [
+      "Memoria máxima",
+      "192 GB"
+     ],
+     [
+      "Canales de memoria",
+      "2"
+     ],
+     [
+      "Ancho de banda máximo",
+      "89,6 GB/s"
+     ]
+    ]
+   ],
+   [
+    "Gráficos integrados",
+    [
+     [
+      "GPU",
+      "No tiene (serie F): necesita tarjeta de video"
+     ]
+    ]
+   ],
+   [
+    "Conexiones",
+    [
+     [
+      "PCI Express",
+      "5.0 y 4.0, hasta 20 líneas (1×16+4 o 2×8+4)"
+     ],
+     [
+      "DMI",
+      "4.0, 8 líneas"
+     ]
+    ]
+   ],
+   [
+    "Encapsulado",
+    [
+     [
+      "Socket",
+      "LGA1700"
+     ],
+     [
+      "Temperatura máxima",
+      "100 °C"
+     ],
+     [
+      "Tamaño del encapsulado",
+      "45 × 37,5 mm"
+     ],
+     [
+      "Solución térmica",
+      "PCG 2020A"
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "24",
+    "núcleos",
+    "8 de rendimiento y 16 de eficiencia"
+   ],
+   [
+    "6",
+    "GHz",
+    "De frecuencia turbo máxima"
+   ],
+   [
+    "36",
+    "MB",
+    "De caché Intel Smart Cache"
+   ],
+   [
+    "125",
+    "W",
+    "De potencia base"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Rendimiento",
+    "texto": "24 núcleos y 32 hilos, hasta 6 GHz. Desbloqueado para overclock (serie K)."
+   },
+   {
+    "titulo": "Memoria",
+    "texto": "Compatible con DDR5 hasta 5600 MT/s y DDR4 hasta 3200 MT/s, en dos canales y hasta 192 GB.",
+    "foto": 2
+   },
+   {
+    "titulo": "Sin gráficos integrados",
+    "texto": "Es serie F: necesita una tarjeta de video para dar imagen."
+   },
+   {
+    "titulo": "Plataforma",
+    "texto": "Socket LGA1700, PCI Express 5.0 y 4.0 con hasta 20 líneas."
+   }
   ]
  },
  "p34217": {
