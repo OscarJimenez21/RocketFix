@@ -859,23 +859,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 14\" Full HD",
-    "texto": "Pantalla: 14\" FHD Gris. Diagonal de la pantalla: 14\" (35,6 cm). Tipo de pantalla: TN. Relación de aspecto nativa: 16:9.",
+    "titulo": "AMD Ryzen 5 7520U",
+    "texto": "4 núcleos, 8 hilos, hasta 4,3 GHz.",
     "foto": 1
    },
    {
-    "titulo": "7520U",
-    "texto": "Modelo del procesador: 7520U. Número de núcleos de procesador: 4. Número de hilos de ejecución: 8. Frecuencia del procesador turbo: 4,3 GHz.",
+    "titulo": "Pantalla de 14\" Full HD",
+    "texto": "Panel TN, antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5. Tipo de RAM: LPDDR5-SDRAM. Forma de factor de memoria: Incorporado. Memoria interna máxima: 16 GB.",
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR5 y SSD NVMe de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD. Cámara con configuración de privacidad.",
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720 con tapa de privacidad.",
     "foto": 4
    }
   ]
@@ -1138,23 +1138,18 @@
   "destacados": [
    {
     "titulo": "AMD Ryzen 9 8940HX",
-    "texto": "Procesador: AMD Ryzen 9 8940HX. Gráfica: 8 GB RTX-5060.",
+    "texto": "Con tarjeta gráfica NVIDIA GeForce RTX 5060 de 8 GB.",
     "foto": 1
    },
    {
-    "titulo": "Pantalla de 16\"",
-    "texto": "Pantalla: 16″ WUXGA.",
+    "titulo": "Pantalla de 16\" WUXGA",
+    "texto": "Pantalla de 16 pulgadas con resolución WUXGA.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5.",
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR5 y SSD NVMe de 512 GB para guardar tus archivos.",
     "foto": 3
-   },
-   {
-    "titulo": "Almacenamiento",
-    "texto": "Unidad de estado sólido: M.2 NVMe 512 GB.",
-    "foto": 4
    }
   ],
   "cifras": [
@@ -1244,20 +1239,20 @@
   ],
   "destacados": [
    {
-    "titulo": "Intel Ultra 386H",
-    "texto": "Procesador: Intel Ultra 386H. Gráfica: 24 GB RTX-5090. Sistema operativo: Windows 11 Home."
+    "titulo": "Intel Core Ultra 386H",
+    "texto": "Con tarjeta gráfica NVIDIA GeForce RTX 5090 de 24 GB."
    },
    {
-    "titulo": "Pantalla de 16\"",
-    "texto": "Pantalla: 16″ OLED 3K."
+    "titulo": "Pantalla de 16\" OLED 3K",
+    "texto": "Pantalla de 16 pulgadas con resolución OLED 3K."
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 64 GB DDR5."
+    "titulo": "64 GB de RAM y SSD de 2 TB",
+    "texto": "64 GB de RAM DDR5 y SSD NVMe de 2 TB para guardar tus archivos."
    },
    {
-    "titulo": "Almacenamiento",
-    "texto": "Unidad de estado sólido: M.2 NVMe 2 TB."
+    "titulo": "Windows 11 Home incluido",
+    "texto": "Viene con Windows 11 Home instalado."
    }
   ],
   "cifras": [
@@ -1340,24 +1335,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Rendimiento",
-    "texto": "Procesador: CORE i7 13620H. Gráfica: 4 GB RTX-3050.",
+    "titulo": "Intel Core i7 13620H",
+    "texto": "Con tarjeta gráfica NVIDIA GeForce RTX 3050 de 4 GB.",
     "foto": 1
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR4. Unidad de estado sólido: M.2 NVMe 512 GB.",
-    "foto": 3
-   },
-   {
     "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Pantalla: 15,6″ FHD 144Hz.",
-    "foto": 4
+    "texto": "Pantalla de 15,6 pulgadas con resolución Full HD.",
+    "foto": 2
    },
    {
-    "titulo": "Funciones",
-    "texto": "Color: Cosmos Gray.",
-    "foto": 5
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR4 y SSD NVMe de 512 GB para guardar tus archivos.",
+    "foto": 3
    }
   ],
   "cifras": [
@@ -1451,22 +1441,18 @@
   "destacados": [
    {
     "titulo": "Intel Core i7 13620H",
-    "texto": "Procesador: Intel Core i7 13620H. Gráfica: 8 GB RTX-5060.",
+    "texto": "Con tarjeta gráfica NVIDIA GeForce RTX 5060 de 8 GB.",
     "foto": 1
    },
    {
-    "titulo": "Almacenamiento",
-    "texto": "Unidad de estado sólido: M.2 NVMe 512 GB. Accesorio: Morral.",
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Pantalla de 15,6 pulgadas con resolución Full HD.",
     "foto": 2
    },
    {
-    "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Pantalla: 15,6″ FHD.",
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR5 y SSD NVMe de 512 GB para guardar tus archivos.",
     "foto": 3
-   },
-   {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5."
    }
   ],
   "cifras": [
@@ -35645,23 +35631,18 @@
   "destacados": [
    {
     "titulo": "Intel Core 3 100U",
-    "texto": "Procesador: Intel Core 3 100U. Gráfica: Intel Graphics.",
+    "texto": "Procesador Intel Core 3 100U.",
     "foto": 1
    },
    {
-    "titulo": "Pantalla de 15.6\" Full HD",
-    "texto": "Pantalla: 15.6″ FHD.",
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Pantalla de 15,6 pulgadas con resolución Full HD.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5.",
-    "foto": 4
-   },
-   {
-    "titulo": "Almacenamiento",
-    "texto": "Unidad de estado sólido: NVMe 512 GB.",
-    "foto": 6
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR5 y SSD NVMe de 512 GB para guardar tus archivos.",
+    "foto": 3
    }
   ],
   "cifras": [
@@ -36044,24 +36025,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Diagonal de la pantalla: 15,6\" (39,6 cm). Resolución de la pantalla: 1920 x 1080 píxeles. Tipo HD: Full HD. Relación de aspecto nativa: 16:9.",
+    "titulo": "Intel Core i5 1334U",
+    "texto": "10 núcleos, 12 hilos, hasta 4,6 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Intel® Core™ i5 de 13ma Generación",
-    "texto": "Generación del procesador: Intel® Core™ i5 de 13ma Generación. Modelo del procesador: i5-1334U. Número de núcleos de procesador: 10. Número de hilos de ejecución: 12.",
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Resolución de 1920 × 1080 píxeles, antirreflejo.",
+    "foto": 2
+   },
+   {
+    "titulo": "12 GB de RAM y SSD de 512 GB",
+    "texto": "12 GB de RAM DDR5 (admite hasta 16 GB) y SSD NVMe de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 12 GB. Tipo de RAM: DDR4-SDRAM. Forma de factor de memoria: Incorporado + SO-DIMM. Ranuras de memoria: 1x SO-DIMM.",
-    "foto": 5
-   },
-   {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Calidad de la cámara: HD. Cámara con configuración de privacidad. Tipo de privacidad: Tapa de obturador.",
-    "foto": 6
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD con tapa de privacidad.",
+    "foto": 4
    }
   ]
  },
@@ -36141,16 +36122,20 @@
   ],
   "destacados": [
    {
-    "titulo": "Rendimiento",
-    "texto": "Procesador: Intel Core Ultra 9 285H. Gráfica: Intel Graphics. Sistema operativo: Windows 11 Home."
+    "titulo": "Intel Core Ultra 9 285H",
+    "texto": "Procesador Intel Core Ultra 9 285H."
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5. Unidad de estado sólido: M.2 NVMe 1 TB."
+    "titulo": "Pantalla de 14\" OLED WUXGA",
+    "texto": "Pantalla de 14 pulgadas con resolución OLED WUXGA."
    },
    {
-    "titulo": "Pantalla de 14\"",
-    "texto": "Pantalla: 14″ OLED WUXGA."
+    "titulo": "16 GB de RAM y SSD de 1 TB",
+    "texto": "16 GB de RAM DDR5 y SSD NVMe de 1 TB para guardar tus archivos."
+   },
+   {
+    "titulo": "Windows 11 Home incluido",
+    "texto": "Viene con Windows 11 Home instalado."
    }
   ],
   "cifras": [
@@ -36214,23 +36199,18 @@
   "destacados": [
    {
     "titulo": "Intel Core 7 240H",
-    "texto": "Procesador: Intel Core 7 240H. Tarjeta gráfica: RTX 5070 8 GB.",
+    "texto": "Con tarjeta gráfica NVIDIA GeForce RTX 5070 de 8 GB.",
     "foto": 1
    },
    {
-    "titulo": "Pantalla de 16\"",
-    "texto": "Pantalla: 16″ WUXGA.",
+    "titulo": "Pantalla de 16\" WUXGA",
+    "texto": "Pantalla de 16 pulgadas con resolución WUXGA.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5.",
-    "foto": 4
-   },
-   {
-    "titulo": "Almacenamiento",
-    "texto": "Unidad de estado sólido: NVMe 1 TB.",
-    "foto": 5
+    "titulo": "16 GB de RAM y SSD de 1 TB",
+    "texto": "16 GB de RAM DDR5 y SSD NVMe de 1 TB para guardar tus archivos.",
+    "foto": 3
    }
   ],
   "cifras": [
@@ -36614,24 +36594,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 16\" Full HD",
-    "texto": "Pantalla: 16\" WUXGA FHD 165 Hz RGB. Diagonal de la pantalla: 16\" (40,6 cm). Tipo de pantalla: IPS. Relación de aspecto nativa: 16:10.",
+    "titulo": "Intel Core i7 13620H",
+    "texto": "10 núcleos, 16 hilos, hasta 4,9 GHz. Con tarjeta gráfica NVIDIA GeForce RTX 5070 de 8 GB.",
     "foto": 1
    },
    {
-    "titulo": "Intel® Core™ i7 de 13ma Generación",
-    "texto": "Generación del procesador: Intel® Core™ i7 de 13ma Generación. Modelo del procesador: i7-13620H. Número de núcleos de procesador: 10. Número de hilos de ejecución: 16.",
+    "titulo": "Pantalla de 16\" WUXGA Full HD",
+    "texto": "Panel IPS a 165 Hz.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5. Tipo de RAM: DDR5-SDRAM. Disposición de la memoria: 1 x 16 GB. Memoria interna máxima: 64 GB.",
-    "foto": 4
+    "titulo": "16 GB de RAM y SSD de 1 TB",
+    "texto": "16 GB de RAM DDR5 (admite hasta 64 GB) y SSD NVMe de 1 TB para guardar tus archivos.",
+    "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD.",
-    "foto": 5
+    "titulo": "Windows 11 Home incluido",
+    "texto": "Viene con Windows 11 Home instalado.",
+    "foto": 4
    }
   ]
  },
@@ -86224,24 +86204,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 16\"",
-    "texto": "Pantalla: 16\" WUXGA. Diagonal de la pantalla: 16\" (40,6 cm). Tipo de pantalla: IPS. Nombre comercial de la tecnología de la pantalla: ComfyView.",
+    "titulo": "Intel Core Ultra 5 115U",
+    "texto": "8 núcleos, 10 hilos, hasta 4,2 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Intel Core Ultra",
-    "texto": "Generación del procesador: Intel Core Ultra (Serie 1). Modelo del procesador: 115U. Número de núcleos de procesador: 8. Número de hilos de ejecución: 10.",
+    "titulo": "Pantalla de 16\" WUXGA",
+    "texto": "Panel IPS.",
     "foto": 2
    },
    {
-    "titulo": "Memoria y almacenamiento",
-    "texto": "Memoria RAM: 16 GB DDR5. Tipo de RAM: DDR5-SDRAM. Almacenamiento: 512 GB SSD. Interfaces del SDD: PCI Express 4.0.",
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR5 y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara frontal (numérica): 2 MP. Resolución de la cámara delantera: 1920 x 1080 píxeles. Calidad de la cámara: Full HD.",
-    "foto": 5
+    "titulo": "Cámara Full HD",
+    "texto": "Cámara web Full HD de 1920 × 1080.",
+    "foto": 4
    }
   ]
  },
@@ -86468,24 +86448,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Pantalla: 15,6\" FHD. Diagonal de la pantalla: 15,6\" (39,6 cm). Tipo de pantalla: TN. Nombre comercial de la tecnología de la pantalla: ComfyView.",
+    "titulo": "AMD Ryzen 7 5700U",
+    "texto": "8 núcleos, 16 hilos, hasta 4,3 GHz.",
     "foto": 1
    },
    {
-    "titulo": "5700U",
-    "texto": "Modelo del procesador: 5700U. Número de núcleos de procesador: 8. Número de hilos de ejecución: 16. Frecuencia del procesador turbo: 4,3 GHz.",
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Panel TN.",
     "foto": 2
    },
    {
-    "titulo": "Memoria y almacenamiento",
-    "texto": "Memoria RAM: 8 GB DDR4. Tipo de RAM: DDR4-SDRAM. Almacenamiento: 512 GB SSD.",
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM DDR4 y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
-   },
-   {
-    "titulo": "Micrófono",
-    "texto": "Entrada de audífonos y micrófono. Número de altavoces incorporados: 1. Micrófono incorporado.",
-    "foto": 4
    }
   ]
  },
@@ -86532,23 +86507,18 @@
   "destacados": [
    {
     "titulo": "AMD Ryzen 5 40",
-    "texto": "Procesador: AMD Ryzen 5 40. Gráfica: AMD Graphics.",
+    "texto": "Procesador AMD Ryzen 5 40.",
     "foto": 1
    },
    {
-    "titulo": "Pantalla de 15.6\" Full HD",
-    "texto": "Pantalla: 15.6″ FHD IPS.",
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Pantalla de 15,6 pulgadas con resolución Full HD.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5.",
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM LPDDR5 y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
-   },
-   {
-    "titulo": "Almacenamiento",
-    "texto": "Unidad de estado sólido: NVMe 512 GB.",
-    "foto": 4
    }
   ],
   "cifras": [
@@ -86602,18 +86572,18 @@
   ],
   "destacados": [
    {
-    "titulo": "Memoria y almacenamiento",
-    "texto": "Memoria RAM: 8 GB DDR4. Almacenamiento: SSD de 512 GB.",
+    "titulo": "AMD Ryzen 7 5825U",
+    "texto": "Procesador AMD Ryzen 7 5825U.",
     "foto": 1
    },
    {
     "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Pantalla: 15,6\" FHD.",
+    "texto": "Pantalla de 15,6 pulgadas con resolución Full HD.",
     "foto": 2
    },
    {
-    "titulo": "Ryzen 7 5825U",
-    "texto": "Procesador: Ryzen 7 5825U.",
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM DDR4 y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    }
   ],
@@ -86924,24 +86894,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Pantalla: 15,6\" FHD. Diagonal de la pantalla: 15,6\" (39,6 cm). Tipo de pantalla: TN. Nombre comercial de la tecnología de la pantalla: ComfyView.",
+    "titulo": "Intel Core i7 13620H",
+    "texto": "10 núcleos, 16 hilos, hasta 4,9 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Intel® Core™ i7 de 13ma Generación",
-    "texto": "Generación del procesador: Intel® Core™ i7 de 13ma Generación. Modelo del procesador: i7-13620H. Número de núcleos de procesador: 10. Número de hilos de ejecución: 16.",
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Panel TN.",
     "foto": 2
    },
    {
-    "titulo": "Memoria y almacenamiento",
-    "texto": "Memoria RAM: 8 GB DDR5. Tipo de RAM: DDR5-SDRAM. Almacenamiento: 512 GB SSD. Interfaces del SDD: PCI Express 4.0.",
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM DDR5 y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
-   },
-   {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Cámara con configuración de privacidad. Tipo de privacidad: Tapa de obturador.",
-    "foto": 4
    }
   ]
  },
@@ -86992,23 +86957,18 @@
   "destacados": [
    {
     "titulo": "Intel Core i7 150U",
-    "texto": "Procesador: Intel Core i7 150U. Gráfica: Intel Graphics.",
+    "texto": "Procesador Intel Core i7 150U.",
+    "foto": 1
+   },
+   {
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Pantalla de 15,6 pulgadas con resolución Full HD.",
     "foto": 2
    },
    {
-    "titulo": "Pantalla de 15.6\" Full HD",
-    "texto": "Pantalla: 15.6″ FHD IPS.",
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR4 y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
-   },
-   {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR4.",
-    "foto": 4
-   },
-   {
-    "titulo": "Almacenamiento",
-    "texto": "Unidad de estado sólido: NVMe 512 GB.",
-    "foto": 5
    }
   ],
   "cifras": [
@@ -87369,24 +87329,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Pantalla: 15,6\" FHD. Diagonal de la pantalla: 15,6\" (39,6 cm). Tipo de pantalla: IPS. Relación de aspecto nativa: 16:9.",
+    "titulo": "Intel Core 5 210H",
+    "texto": "8 núcleos, 12 hilos, hasta 4,8 GHz. Con tarjeta gráfica NVIDIA GeForce RTX 5050 de 8 GB.",
     "foto": 1
    },
    {
-    "titulo": "Intel Core",
-    "texto": "Generación del procesador: Intel Core (Series 2). Modelo del procesador: 210H. Número de núcleos de procesador: 8. Número de hilos de ejecución: 12.",
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Panel IPS.",
+    "foto": 2
+   },
+   {
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR4 (admite hasta 32 GB) y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
-   },
-   {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR4. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: SO-DIMM. Ranuras de memoria: 2x SO-DIMM.",
-    "foto": 4
-   },
-   {
-    "titulo": "Hasta 5 horas de batería",
-    "texto": "Tecnología de batería: Polímero de litio. Autonomía: 9,5 h.",
-    "foto": 5
    }
   ]
  },
@@ -87749,24 +87704,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 15,6\"",
-    "texto": "Pantalla: 15,6\". Diagonal de la pantalla: 15,6\" (39,6 cm). Relación de aspecto nativa: 16:9. Pantalla antirreflectante.",
+    "titulo": "AMD Ryzen 3 30",
+    "texto": "4 núcleos, 8 hilos, hasta 4,1 GHz.",
     "foto": 1
    },
    {
-    "titulo": "AMD Ryzen 7000 Series",
-    "texto": "Generación del procesador: AMD Ryzen 7000 Series. Modelo del procesador: 7320U. Número de núcleos de procesador: 4. Número de hilos de ejecución: 8.",
+    "titulo": "Pantalla de 15,6\"",
+    "texto": "Pantalla de 15,6 pulgadas antirreflejo.",
+    "foto": 2
+   },
+   {
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM LPDDR5 y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 8 GB LPDDR5. Tipo de RAM: LPDDR5-SDRAM. Forma de factor de memoria: Incorporado. Memoria interna máxima: 8 GB.",
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720 con tapa de privacidad.",
     "foto": 4
-   },
-   {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD. Cámara con configuración de privacidad.",
-    "foto": 5
    }
   ]
  },
@@ -88138,24 +88093,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 14\" Full HD",
-    "texto": "Pantalla: 14\" FHD. Diagonal de la pantalla: 14\" (35,6 cm). Relación de aspecto nativa: 16:9. Pantalla antirreflectante.",
+    "titulo": "Intel Core 5 120U",
+    "texto": "10 núcleos, 12 hilos y hasta 5 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Intel Core",
-    "texto": "Generación del procesador: Intel Core (Series 1). Modelo del procesador: 120U. Número de núcleos de procesador: 10. Número de hilos de ejecución: 12.",
+    "titulo": "Pantalla de 14\" Full HD",
+    "texto": "Pantalla de 14 pulgadas antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: Incorporado + SO-DIMM. Ranuras de memoria: 1x SO-DIMM.",
-    "foto": 4
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR5 y SSD de 512 GB para guardar tus archivos.",
+    "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Calidad de la cámara: HD. Cámara con configuración de privacidad. Tipo de privacidad: Tapa de obturador.",
-    "foto": 5
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD con tapa de privacidad.",
+    "foto": 4
    }
   ]
  },
@@ -88580,23 +88535,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 14\" Full HD",
-    "texto": "Pantalla: 14\" FHD. Diagonal de la pantalla: 14\" (35,6 cm). Relación de aspecto nativa: 16:9. Pantalla antirreflectante.",
+    "titulo": "Intel Core i7 13.ª gen",
+    "texto": "10 núcleos, 12 hilos, hasta 4,6 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Intel® Core™ i5 de 13ma Generación",
-    "texto": "Generación del procesador: Intel® Core™ i5 de 13ma Generación. Modelo del procesador: i5-1334U. Número de núcleos de procesador: 10. Número de hilos de ejecución: 12.",
+    "titulo": "Pantalla de 14\" Full HD",
+    "texto": "Pantalla de 14 pulgadas antirreflejo.",
+    "foto": 2
+   },
+   {
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM DDR5 (admite hasta 64 GB) y SSD de 512 GB para guardar tus archivos.",
+    "foto": 3
+   },
+   {
+    "titulo": "Cámara Full HD",
+    "texto": "Cámara web Full HD de 1920 × 1080 con tapa de privacidad.",
     "foto": 4
-   },
-   {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 8 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 1 x 16 GB.",
-    "foto": 6
-   },
-   {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1920 x 1080 píxeles. Calidad de la cámara: Full HD. Cámara con configuración de privacidad."
    }
   ]
  },
@@ -89073,24 +89029,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 16\"",
-    "texto": "Diagonal de la pantalla: 16\" (40,6 cm). Resolución de la pantalla: 1920 x 1200 píxeles. Tipo HD: WUXGA. Relación de aspecto nativa: 16:10.",
+    "titulo": "AMD Ryzen AI 5 330",
+    "texto": "4 núcleos, 8 hilos, hasta 4,5 GHz.",
     "foto": 1
    },
    {
-    "titulo": "AMD Ryzen AI 300 Series",
-    "texto": "Generación del procesador: AMD Ryzen AI 300 Series. Modelo del procesador: 330. Número de núcleos de procesador: 4. Número de hilos de ejecución: 8.",
+    "titulo": "Pantalla de 16\" WUXGA",
+    "texto": "Resolución de 1920 × 1200 píxeles, antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: Incorporado. Memoria interna máxima: 32 GB.",
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR5 (admite hasta 32 GB) y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Calidad de la cámara: Full HD. Cámara infrarroja (IR). Cámara con configuración de privacidad.",
-    "foto": 5
+    "titulo": "Windows 11 Home incluido",
+    "texto": "Viene con Windows 11 Home instalado, en color Gris.",
+    "foto": 4
    }
   ]
  },
@@ -89534,23 +89490,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 16\"",
-    "texto": "Pantalla: 16\" WUXGA. Diagonal de la pantalla: 16\" (40,6 cm). Tipo de pantalla: IPS-Level. Relación de aspecto nativa: 16:10.",
+    "titulo": "AMD Ryzen AI 5 330",
+    "texto": "4 núcleos, 8 hilos, hasta 4,5 GHz.",
     "foto": 1
    },
    {
-    "titulo": "AMD Ryzen AI 300 Series",
-    "texto": "Generación del procesador: AMD Ryzen AI 300 Series. Modelo del procesador: 330. Número de núcleos de procesador: 4. Número de hilos de ejecución: 8.",
+    "titulo": "Pantalla de 16\" WUXGA",
+    "texto": "Panel IPS-Level, antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: Incorporado + SO-DIMM. Ranuras de memoria: 1x SO-DIMM.",
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR5 (admite hasta 32 GB) y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Calidad de la cámara: Full HD. Cámara infrarroja (IR). Cámara con configuración de privacidad.",
+    "titulo": "Cámara Full HD",
+    "texto": "Cámara web Full HD con tapa de privacidad.",
     "foto": 4
    }
   ]
@@ -89895,24 +89851,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Pantalla: 15,6\" FHD. Diagonal de la pantalla: 15,6\" (39,6 cm). Tipo de pantalla: IPS-Level. Relación de aspecto nativa: 16:9.",
+    "titulo": "Intel Core i7 13620H",
+    "texto": "10 núcleos, 16 hilos, hasta 4,9 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Intel® Core™ i7 de 13ma Generación",
-    "texto": "Generación del procesador: Intel® Core™ i7 de 13ma Generación. Modelo del procesador: i7-13620H. Número de núcleos de procesador: 10. Número de hilos de ejecución: 16.",
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Panel IPS-Level, antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR4. Tipo de RAM: DDR4-SDRAM. Forma de factor de memoria: Incorporado + SO-DIMM. Ranuras de memoria: 1x SO-DIMM.",
-    "foto": 4
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR4 y SSD de 512 GB para guardar tus archivos.",
+    "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Calidad de la cámara: HD. Cámara con configuración de privacidad. Tipo de privacidad: Tapa de obturador.",
-    "foto": 5
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD con tapa de privacidad.",
+    "foto": 4
    }
   ]
  },
@@ -90307,23 +90263,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 16\"",
-    "texto": "Pantalla: 16\" WUXGA. Diagonal de la pantalla: 16\" (40,6 cm). Tipo de pantalla: OLED. Relación de aspecto nativa: 16:10.",
+    "titulo": "Intel Core 9 270H",
+    "texto": "14 núcleos, 20 hilos, hasta 5,8 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Intel Core",
-    "texto": "Generación del procesador: Intel Core (Series 2). Modelo del procesador: 270H. Número de núcleos de procesador: 14. Número de hilos de ejecución: 20.",
+    "titulo": "Pantalla de 16\" WUXGA",
+    "texto": "Panel OLED.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: Incorporado + SO-DIMM. Disposición de la memoria: 1 x 8 GB.",
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR5 y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD. Cámara con configuración de privacidad.",
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720 con tapa de privacidad.",
     "foto": 4
    }
   ]
@@ -90768,24 +90724,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 14\"",
-    "texto": "Diagonal de la pantalla: 14\" (35,6 cm). Resolución de la pantalla: 1920 x 1200 píxeles. Tipo HD: WUXGA. Tipo de pantalla: OLED.",
+    "titulo": "Snapdragon X X1-26-100",
+    "texto": "8 núcleos.",
     "foto": 1
    },
    {
-    "titulo": "Snapdragon X",
-    "texto": "Generación del procesador: Snapdragon X. Modelo del procesador: X1-26-100. Número de núcleos de procesador: 8. Frecuencia del procesador: 3 GHz.",
+    "titulo": "Pantalla de 14\" OLED WUXGA",
+    "texto": "Panel OLED de 1920 × 1200 píxeles.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB. Tipo de RAM: LPDDR5x-SDRAM. Forma de factor de memoria: Incorporado. Memoria interna máxima: 16 GB.",
+    "titulo": "16 GB de RAM y SSD de 1 TB",
+    "texto": "16 GB de RAM LPDDR5X y SSD de 1 TB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1920 x 1080 píxeles. Calidad de la cámara: Full HD. Cámara infrarroja (IR).",
-    "foto": 5
+    "titulo": "Windows 11 incluido",
+    "texto": "Viene con Windows 11 instalado, en color Gray.",
+    "foto": 4
    }
   ]
  },
@@ -91270,23 +91226,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 16\"",
-    "texto": "Diagonal de la pantalla: 16\" (40,6 cm). Resolución de la pantalla: 2880 x 1800 píxeles. Pantalla táctil. Tipo HD: 3K.",
+    "titulo": "AMD Ryzen AI 7 350",
+    "texto": "8 núcleos, 16 hilos y hasta 5 GHz.",
     "foto": 1
    },
    {
-    "titulo": "AMD Ryzen AI 300 Series",
-    "texto": "Generación del procesador: AMD Ryzen AI 300 Series. Modelo del procesador: 350. Número de núcleos de procesador: 8. Número de hilos de ejecución: 16.",
+    "titulo": "Pantalla de 16\" OLED 3K",
+    "texto": "Panel OLED de 2880 × 1800 píxeles.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 24 GB. Tipo de RAM: LPDDR5x-SDRAM. Forma de factor de memoria: Incorporado. Memoria interna máxima: 24 GB.",
+    "titulo": "24 GB de RAM y SSD de 1 TB",
+    "texto": "24 GB de RAM LPDDR5X y SSD de 1 TB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1920 x 1080 píxeles. Calidad de la cámara: Full HD. Cámara infrarroja (IR).",
+    "titulo": "Windows 11 incluido",
+    "texto": "Viene con Windows 11 instalado, en color Gray.",
     "foto": 4
    }
   ]
@@ -91706,24 +91662,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 14\"",
-    "texto": "Diagonal de la pantalla: 14\" (35,6 cm). Resolución de la pantalla: 1366 x 768 píxeles. Tipo HD: HD. Relación de aspecto nativa: 16:9.",
+    "titulo": "Celeron N4500",
+    "texto": "2 núcleos, 2 hilos, hasta 2,8 GHz.",
     "foto": 1
    },
    {
-    "titulo": "N4500",
-    "texto": "Modelo del procesador: N4500. Número de núcleos de procesador: 2. Número de hilos de ejecución: 2. Frecuencia del procesador turbo: 2,8 GHz.",
+    "titulo": "Pantalla de 14\" HD",
+    "texto": "Resolución de 1366 × 768 píxeles, antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 8 GB. Tipo de RAM: DDR4-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 1 x 8 GB.",
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM DDR4 y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD.",
-    "foto": 5
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720.",
+    "foto": 4
    }
   ]
  },
@@ -91807,18 +91763,18 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 14\" Full HD",
-    "texto": "Tamaño: 14 pulgadas. Resolución: Full HD (1920 × 1080), IPS.",
+    "titulo": "AMD Athlon Silver 7120U",
+    "texto": "Procesador AMD Athlon Silver 7120U.",
     "foto": 1
    },
    {
-    "titulo": "Rendimiento",
-    "texto": "Procesador: AMD Athlon Silver 7120U, 2 núcleos, hasta 3,5 GHz. Gráficos: Integrados.",
+    "titulo": "Pantalla de 14\" HD",
+    "texto": "Pantalla de 14 pulgadas con resolución HD.",
     "foto": 2
    },
    {
-    "titulo": "Memoria y almacenamiento",
-    "texto": "Memoria RAM: 8 GB (1 ranura). Almacenamiento: SSD de 512 GB.",
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM LPDDR5 y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    }
   ]
@@ -92167,23 +92123,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 14\"",
-    "texto": "Pantalla: 14\" WUXGA. Diagonal de la pantalla: 16\" (40,6 cm). Tipo de pantalla: IPS. USB Type-C DisplayPort Alternate Mode.",
+    "titulo": "AMD Ryzen 3 210",
+    "texto": "6 núcleos, 6 hilos, hasta 4,6 GHz.",
     "foto": 1
    },
    {
-    "titulo": "210",
-    "texto": "Modelo del procesador: 210. Número de núcleos de procesador: 6. Número de hilos de ejecución: 6. Frecuencia del procesador turbo: 4,6 GHz.",
+    "titulo": "Pantalla de 14\" WUXGA",
+    "texto": "Panel IPS.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 8 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 1 x 8 GB.",
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM DDR5 y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1920 x 1080 píxeles. Calidad de la cámara: Full HD."
+    "titulo": "Cámara Full HD",
+    "texto": "Cámara web Full HD de 1920 × 1080.",
+    "foto": 4
    }
   ]
  },
@@ -92231,18 +92188,19 @@
   ],
   "destacados": [
    {
-    "titulo": "Memoria y almacenamiento",
-    "texto": "Memoria RAM: 16 GB DDR4. Almacenamiento: SSD de 1 TB.",
-    "foto": 2
+    "titulo": "Intel Core 3 N350",
+    "texto": "Procesador Intel Core 3 N350.",
+    "foto": 1
    },
    {
     "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Pantalla: 15,6\" FHD.",
-    "foto": 3
+    "texto": "Pantalla de 15,6 pulgadas con resolución Full HD.",
+    "foto": 2
    },
    {
-    "titulo": "Core 3 N350",
-    "texto": "Procesador: Core 3 N350."
+    "titulo": "16 GB de RAM y SSD de 1 TB",
+    "texto": "16 GB de RAM DDR4 y SSD de 1 TB para guardar tus archivos.",
+    "foto": 3
    }
   ]
  },
@@ -92599,24 +92557,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 15,6\"",
-    "texto": "Pantalla: 15,6\" HD. Diagonal de la pantalla: 15,6\" (39,6 cm). Tipo de pantalla: IPS. Relación de aspecto nativa: 16:9.",
+    "titulo": "Intel Core i5 1334U",
+    "texto": "10 núcleos, 12 hilos, hasta 4,6 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Intel® Core™ i5 de 13ma Generación",
-    "texto": "Generación del procesador: Intel® Core™ i5 de 13ma Generación. Modelo del procesador: i5-1334U. Número de núcleos de procesador: 10. Número de hilos de ejecución: 12.",
+    "titulo": "Pantalla de 15,6\" HD",
+    "texto": "Panel IPS, antirreflejo.",
+    "foto": 2
+   },
+   {
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM DDR4 (admite hasta 16 GB) y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 8 GB DDR4. Tipo de RAM: DDR4-SDRAM. Forma de factor de memoria: SO-DIMM. Ranuras de memoria: 2x SO-DIMM.",
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD.",
     "foto": 4
-   },
-   {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Calidad de la cámara: HD.",
-    "foto": 6
    }
   ]
  },
@@ -93009,23 +92967,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Pantalla: 15,6\" FHD. Diagonal de la pantalla: 15,6\" (39,6 cm). Relación de aspecto nativa: 16:9. Pantalla antirreflectante.",
+    "titulo": "AMD Ryzen 5 7520U",
+    "texto": "4 núcleos, 8 hilos, hasta 4,3 GHz.",
     "foto": 1
    },
    {
-    "titulo": "AMD Ryzen 7000 Series",
-    "texto": "Generación del procesador: AMD Ryzen 7000 Series. Modelo del procesador: 7520U. Número de núcleos de procesador: 4. Número de hilos de ejecución: 8.",
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Pantalla de 15,6 pulgadas antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB LPDDR5. Tipo de RAM: LPDDR5-SDRAM. Forma de factor de memoria: Incorporado. Memoria interna máxima: 16 GB.",
-    "foto": 4
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM LPDDR5 y SSD de 512 GB para guardar tus archivos.",
+    "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD."
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720.",
+    "foto": 4
    }
   ]
  },
@@ -93370,23 +93329,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 16\"",
-    "texto": "Pantalla: 16\" WUXGA. Diagonal de la pantalla: 16\" (40,6 cm). Tipo de pantalla: IPS. USB Type-C DisplayPort Alternate Mode.",
+    "titulo": "AMD Ryzen 5 220",
+    "texto": "6 núcleos, 12 hilos, hasta 4,9 GHz.",
     "foto": 1
    },
    {
-    "titulo": "220",
-    "texto": "Modelo del procesador: 220. Número de núcleos de procesador: 6. Número de hilos de ejecución: 12. Frecuencia del procesador turbo: 4,9 GHz.",
+    "titulo": "Pantalla de 16\" WUXGA",
+    "texto": "Panel IPS.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 2 x 8 GB.",
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR5 y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1920 x 1080 píxeles. Calidad de la cámara: Full HD.",
+    "titulo": "Cámara Full HD",
+    "texto": "Cámara web Full HD de 1920 × 1080.",
     "foto": 4
    }
   ]
@@ -93779,23 +93738,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Pantalla: 15,6\" FHD. Diagonal de la pantalla: 15,6\" (39,6 cm). Relación de aspecto nativa: 16:9. Pantalla antirreflectante.",
+    "titulo": "Intel Core 5 120U",
+    "texto": "10 núcleos, 12 hilos y hasta 5 GHz.",
     "foto": 1
    },
    {
-    "titulo": "120U",
-    "texto": "Modelo del procesador: 120U. Número de núcleos de procesador: 10. Número de hilos de ejecución: 12. Frecuencia del procesador turbo: 5 GHz.",
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Pantalla de 15,6 pulgadas antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 24 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 1 x 16 GB.",
+    "titulo": "24 GB de RAM y SSD de 512 GB",
+    "texto": "24 GB de RAM DDR5 y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD. Cámara con configuración de privacidad."
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720 con tapa de privacidad.",
+    "foto": 4
    }
   ]
  },
@@ -93832,18 +93792,18 @@
   ],
   "destacados": [
    {
-    "titulo": "Memoria y almacenamiento",
-    "texto": "Memoria RAM: 16 GB DDR4. Almacenamiento: SSD de 512 GB.",
+    "titulo": "AMD Ryzen 7 7730U",
+    "texto": "Procesador AMD Ryzen 7 7730U.",
     "foto": 1
    },
    {
-    "titulo": "Pantalla de 14\"",
-    "texto": "Pantalla: 14\" HD.",
+    "titulo": "Pantalla de 14\" HD",
+    "texto": "Pantalla de 14 pulgadas con resolución HD.",
     "foto": 2
    },
    {
-    "titulo": "Ryzen 7 7730U",
-    "texto": "Procesador: Ryzen 7 7730U.",
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR4 y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    }
   ],
@@ -94250,23 +94210,24 @@
   ],
   "destacados": [
    {
+    "titulo": "AMD Ryzen 7 7730U",
+    "texto": "8 núcleos, 16 hilos, hasta 4,5 GHz.",
+    "foto": 1
+   },
+   {
     "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Pantalla: 15,6\" FHD. Diagonal de la pantalla: 15,6\" (39,6 cm). Relación de aspecto nativa: 16:9. Pantalla antirreflectante.",
+    "texto": "Pantalla de 15,6 pulgadas antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "AMD Ryzen 7000 Series",
-    "texto": "Generación del procesador: AMD Ryzen 7000 Series. Modelo del procesador: 7730U. Número de núcleos de procesador: 8. Número de hilos de ejecución: 16.",
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR4 y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR4. Tipo de RAM: DDR4-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 2 x 8 GB.",
-    "foto": 5
-   },
-   {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1920 x 1080 píxeles. Calidad de la cámara: Full HD."
+    "titulo": "Cámara Full HD",
+    "texto": "Cámara web Full HD de 1920 × 1080.",
+    "foto": 4
    }
   ]
  },
@@ -94648,24 +94609,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Pantalla: 15,6\" FHD. Diagonal de la pantalla: 15,6\" (39,6 cm). Tipo de pantalla: SVA. Pantalla antirreflectante.",
+    "titulo": "Intel Core 7 150U",
+    "texto": "10 núcleos, 12 hilos, hasta 5,4 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Intel Core",
-    "texto": "Generación del procesador: Intel Core (Series 1). Modelo del procesador: 150U. Número de núcleos de procesador: 10. Número de hilos de ejecución: 12.",
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Panel SVA, antirreflejo.",
+    "foto": 2
+   },
+   {
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR5 y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5. Tipo de RAM: DDR4-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 1 x 16 GB.",
+    "titulo": "Cámara Full HD",
+    "texto": "Cámara web Full HD de 1920 × 1080.",
     "foto": 4
-   },
-   {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1920 x 1080 píxeles. Calidad de la cámara: Full HD.",
-    "foto": 5
    }
   ]
  },
@@ -95099,20 +95060,24 @@
   ],
   "destacados": [
    {
+    "titulo": "Intel Core Ultra 7 155H",
+    "texto": "16 núcleos, 22 hilos, hasta 4,8 GHz.",
+    "foto": 1
+   },
+   {
     "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Pantalla: 15,6\" FHD. Diagonal de la pantalla: 15,6\" (39,6 cm). Tipo de pantalla: IPS. Relación de aspecto nativa: 16:9."
+    "texto": "Panel IPS, antirreflejo.",
+    "foto": 2
    },
    {
-    "titulo": "Intel Core Ultra",
-    "texto": "Generación del procesador: Intel Core Ultra (Serie 1). Modelo del procesador: 155H. Número de núcleos de procesador: 16. Número de hilos de ejecución: 22."
+    "titulo": "24 GB de RAM y SSD de 512 GB",
+    "texto": "24 GB de RAM DDR5 y SSD de 512 GB para guardar tus archivos.",
+    "foto": 3
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 24 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 2 x 16 GB."
-   },
-   {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD."
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720.",
+    "foto": 4
    }
   ]
  },
@@ -95491,24 +95456,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 14\"",
-    "texto": "Pantalla: 14\" HD. Diagonal de la pantalla: 14\" (35,6 cm). Tipo de pantalla: IPS. Relación de aspecto nativa: 16:9.",
+    "titulo": "Intel Core i5 1335U",
+    "texto": "10 núcleos, hasta 4,6 GHz. Con tarjeta gráfica NVIDIA GeForce RTX 2050 de 4 GB.",
     "foto": 1
    },
    {
-    "titulo": "Intel® Core™ i5 de 13ma Generación",
-    "texto": "Generación del procesador: Intel® Core™ i5 de 13ma Generación. Modelo del procesador: i5-1335U. Número de núcleos de procesador: 10. Frecuencia del procesador turbo: 4,6 GHz.",
+    "titulo": "Pantalla de 14\" HD",
+    "texto": "Panel IPS.",
+    "foto": 2
+   },
+   {
+    "titulo": "32 GB de RAM y SSD de 1 TB",
+    "texto": "32 GB de RAM DDR4 y SSD de 1 TB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 32 GB DDR4. Tipo de RAM: DDR4-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 1 x 8 GB.",
+    "titulo": "Windows 11 incluido",
+    "texto": "Viene con Windows 11 instalado, en color Silver.",
     "foto": 4
-   },
-   {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Calidad de la cámara: HD.",
-    "foto": 5
    }
   ]
  },
@@ -95895,23 +95860,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 15,3\"",
-    "texto": "Pantalla: 15,3\" WUXGA. Diagonal de la pantalla: 15,3\" (38,9 cm). Tipo de pantalla: IPS. Relación de aspecto nativa: 16:10.",
+    "titulo": "Intel Core i5 13420H",
+    "texto": "8 núcleos y 12 hilos.",
     "foto": 1
    },
    {
-    "titulo": "i5-13420H",
-    "texto": "Modelo del procesador: i5-13420H. Número de núcleos de procesador: 8. Número de hilos de ejecución: 12. Caché del procesador: 12 MB.",
+    "titulo": "Pantalla de 15,3\" WUXGA",
+    "texto": "Panel IPS, antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 8 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: Incorporado + SO-DIMM. Ranuras de memoria: 1x SO-DIMM.",
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM DDR5 (admite hasta 24 GB) y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD. Cámara con configuración de privacidad.",
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720 con tapa de privacidad.",
     "foto": 4
    }
   ]
@@ -96299,23 +96264,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 14\" Full HD",
-    "texto": "Pantalla: 14\" FHD. Diagonal de la pantalla: 14\" (35,6 cm). Tipo de pantalla: TN. Relación de aspecto nativa: 16:9.",
+    "titulo": "Intel Core i5 13420H",
+    "texto": "8 núcleos y 12 hilos.",
     "foto": 1
    },
    {
-    "titulo": "i5-13420H",
-    "texto": "Modelo del procesador: i5-13420H. Número de núcleos de procesador: 8. Número de hilos de ejecución: 12. Velocidad de memoria del reloj: 5200 MHz.",
+    "titulo": "Pantalla de 14\" Full HD",
+    "texto": "Panel TN, antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 8 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 1 x 8 GB.",
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM DDR5 (admite hasta 32 GB) y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD. Cámara con configuración de privacidad.",
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720 con tapa de privacidad.",
     "foto": 4
    }
   ]
@@ -96691,24 +96656,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 15,3\"",
-    "texto": "Pantalla: 15,3\" WUXGA. Diagonal de la pantalla: 15,3\" (38,9 cm). Tipo de pantalla: IPS. Relación de aspecto nativa: 16:10.",
+    "titulo": "AMD Ryzen 5 8640HS",
+    "texto": "6 núcleos, 12 hilos, hasta 4,9 GHz.",
     "foto": 1
    },
    {
-    "titulo": "8640HS",
-    "texto": "Modelo del procesador: 8640HS. Número de núcleos de procesador: 6. Número de hilos de ejecución: 12. Frecuencia del procesador turbo: 4,9 GHz.",
+    "titulo": "Pantalla de 15,3\" WUXGA",
+    "texto": "Panel IPS, antirreflejo.",
+    "foto": 2
+   },
+   {
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM DDR5 (admite hasta 24 GB) y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 8 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: Incorporado + SO-DIMM. Ranuras de memoria: 1x SO-DIMM.",
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720 con tapa de privacidad.",
     "foto": 4
-   },
-   {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD. Cámara con configuración de privacidad.",
-    "foto": 5
    }
   ]
  },
@@ -96803,18 +96768,18 @@
   ],
   "destacados": [
    {
-    "titulo": "Componentes del equipo",
-    "texto": "Unidad de estado sólido: NVMe 512 GB. Monitor: 15″ FULL HD.",
+    "titulo": "AMD Ryzen 5 7520U",
+    "texto": "Procesador AMD Ryzen 5 7520U.",
     "foto": 1
    },
    {
-    "titulo": "AMD RYZEN 5 7520U.",
-    "texto": "Procesador: AMD RYZEN 5 7520U.",
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Pantalla de 15,6 pulgadas con resolución Full HD.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: DDR5 16 GB.",
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM LPDDR5 y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    }
   ],
@@ -97296,24 +97261,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 14\" Full HD",
-    "texto": "Pantalla: 14\" FHD. Diagonal de la pantalla: 14\" (35,6 cm). Tipo de pantalla: TN. Relación de aspecto nativa: 16:9.",
+    "titulo": "Intel Core 5 210H",
+    "texto": "8 núcleos, 12 hilos, hasta 4,8 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Intel Core",
-    "texto": "Generación del procesador: Intel Core (Series 2). Modelo del procesador: 210H. Número de núcleos de procesador: 8. Número de hilos de ejecución: 12.",
+    "titulo": "Pantalla de 14\" Full HD",
+    "texto": "Panel TN, antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 8 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 1 x 8 GB.",
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM DDR5 (admite hasta 32 GB) y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD. Cámara con configuración de privacidad.",
-    "foto": 5
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720 con tapa de privacidad.",
+    "foto": 4
    }
   ]
  },
@@ -97700,23 +97665,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 14\" Full HD",
-    "texto": "Pantalla: 14\" FHD. Diagonal de la pantalla: 14\" (35,6 cm). Tipo de pantalla: TN. Relación de aspecto nativa: 16:9.",
+    "titulo": "Intel Core i7 13620H",
+    "texto": "10 núcleos y 16 hilos.",
     "foto": 1
    },
    {
-    "titulo": "i7-13620H",
-    "texto": "Modelo del procesador: i7-13620H. Número de núcleos de procesador: 10. Número de hilos de ejecución: 16. Velocidad de memoria del reloj: 5200 MHz.",
+    "titulo": "Pantalla de 14\" Full HD",
+    "texto": "Panel TN, antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 8 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 1 x 8 GB.",
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM DDR5 (admite hasta 32 GB) y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD. Cámara con configuración de privacidad.",
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720 con tapa de privacidad.",
     "foto": 4
    }
   ]
@@ -98363,23 +98328,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 14\" Full HD",
-    "texto": "Pantalla: 14\" FHD. Diagonal de la pantalla: 14\" (35,6 cm). Tipo de pantalla: TN. Relación de aspecto nativa: 16:9.",
+    "titulo": "AMD Ryzen 7 170",
+    "texto": "8 núcleos, 16 hilos, hasta 4,75 GHz.",
     "foto": 1
    },
    {
-    "titulo": "AMD Ryzen 100 Series",
-    "texto": "Generación del procesador: AMD Ryzen 100 Series. Modelo del procesador: 170. Número de núcleos de procesador: 8. Número de hilos de ejecución: 16.",
+    "titulo": "Pantalla de 14\" Full HD",
+    "texto": "Panel TN, antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 1 x 16 GB.",
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR5 (admite hasta 32 GB) y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD. Cámara con configuración de privacidad."
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720 con tapa de privacidad.",
+    "foto": 4
    }
   ]
  },
@@ -98802,23 +98768,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Pantalla: 15,6\" FHD. Diagonal de la pantalla: 15,6\" (39,6 cm). Tipo de pantalla: TN. Relación de aspecto nativa: 16:9.",
+    "titulo": "Intel Core i7 13620H",
+    "texto": "10 núcleos, 16 hilos, hasta 4,9 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Intel® Core™ i7 de 13ma Generación",
-    "texto": "Generación del procesador: Intel® Core™ i7 de 13ma Generación. Modelo del procesador: i7-13620H. Número de núcleos de procesador: 10. Número de hilos de ejecución: 16.",
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Panel TN, antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 1 x 16 GB.",
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR5 (admite hasta 32 GB) y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD. Cámara con configuración de privacidad.",
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720 con tapa de privacidad.",
     "foto": 4
    }
   ]
@@ -99277,23 +99243,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 14\" Full HD",
-    "texto": "Pantalla: 14\" FHD. Diagonal de la pantalla: 14\" (35,6 cm). Relación de aspecto nativa: 16:9. Pantalla antirreflectante.",
+    "titulo": "Intel Core 7 240H",
+    "texto": "10 núcleos, 16 hilos, hasta 5,2 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Intel Core",
-    "texto": "Generación del procesador: Intel Core (Series 2). Modelo del procesador: 240H. Número de núcleos de procesador: 10. Número de hilos de ejecución: 16.",
+    "titulo": "Pantalla de 14\" Full HD",
+    "texto": "Pantalla de 14 pulgadas antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 8 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: SO-DIMM. Ranuras de memoria: 2x SO-DIMM.",
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM DDR5 (admite hasta 32 GB) y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD. Cámara con configuración de privacidad.",
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720 con tapa de privacidad.",
     "foto": 4
    }
   ]
@@ -99701,23 +99667,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 14\"",
-    "texto": "Pantalla: 14\" WUXGA. Diagonal de la pantalla: 14\" (35,6 cm). Tipo de pantalla: IPS. Relación de aspecto nativa: 16:10.",
+    "titulo": "Intel Core 5 210H",
+    "texto": "8 núcleos, hasta 4,8 GHz.",
     "foto": 1
    },
    {
-    "titulo": "210H",
-    "texto": "Modelo del procesador: 210H. Número de núcleos de procesador: 8. Frecuencia del procesador turbo: 4,8 GHz. Frecuencia del procesador: 2,2 GHz.",
+    "titulo": "Pantalla de 14\" WUXGA",
+    "texto": "Panel IPS, antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 1 x 16 GB.",
+    "titulo": "16 GB de RAM y SSD de 512 GB",
+    "texto": "16 GB de RAM DDR5 (admite hasta 64 GB) y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1920 x 1080 píxeles. Calidad de la cámara: Full HD. Cámara con configuración de privacidad.",
+    "titulo": "Cámara Full HD",
+    "texto": "Cámara web Full HD de 1920 × 1080 con tapa de privacidad.",
     "foto": 4
    }
   ]
@@ -100073,23 +100039,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Pantalla: 15,6\" FHD. Diagonal de la pantalla: 15,6\" (39,6 cm). Tipo de pantalla: IPS-Level. Pantalla antirreflectante.",
+    "titulo": "Intel Core i5 13420H",
+    "texto": "8 núcleos, 12 hilos, hasta 4,6 GHz. Con tarjeta gráfica NVIDIA GeForce RTX 3050 de 4 GB.",
     "foto": 1
    },
    {
-    "titulo": "Intel® Core™ i5 de 13ma Generación",
-    "texto": "Generación del procesador: Intel® Core™ i5 de 13ma Generación. Modelo del procesador: i5-13420H. Número de núcleos de procesador: 8. Número de hilos de ejecución: 12.",
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Panel IPS-Level, antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 8 GB DDR4. Tipo de RAM: DDR4-SDRAM. Disposición de la memoria: 2 x 8 GB. Ranuras de memoria: 2x SO-DIMM.",
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM DDR4 (admite hasta 64 GB) y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD. Velocidad de captura de vídeo: 30 pps.",
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720.",
     "foto": 4
    }
   ]
@@ -100453,23 +100419,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Pantalla: 15,6\" FHD. Diagonal de la pantalla: 15,6\" (39,6 cm). Relación de aspecto nativa: 16:9. Pantalla antirreflectante.",
+    "titulo": "Intel Core i7 13620H",
+    "texto": "10 núcleos, 16 hilos, hasta 4,9 GHz. Con tarjeta gráfica NVIDIA GeForce RTX 3050 de 4 GB.",
     "foto": 1
    },
    {
-    "titulo": "Intel® Core™ i7 de 13ma Generación",
-    "texto": "Generación del procesador: Intel® Core™ i7 de 13ma Generación. Modelo del procesador: i7-13620H. Número de núcleos de procesador: 10. Número de hilos de ejecución: 16.",
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Pantalla de 15,6 pulgadas antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 8 GB DDR4. Tipo de RAM: DDR4-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 2 x 8 GB.",
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM DDR4 (admite hasta 64 GB) y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD. Velocidad de captura de vídeo: 30 pps.",
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720.",
     "foto": 4
    }
   ]
@@ -100892,23 +100858,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla de 15,6\" Full HD",
-    "texto": "Pantalla: 15,6\" FHD. Diagonal de la pantalla: 15,6\" (39,6 cm). Tipo de pantalla: IPS. Relación de aspecto nativa: 16:9.",
+    "titulo": "Intel Core i5 1334U",
+    "texto": "10 núcleos, 12 hilos, hasta 4,6 GHz.",
     "foto": 1
    },
    {
-    "titulo": "Intel® Core™ i5 de 13ma Generación",
-    "texto": "Generación del procesador: Intel® Core™ i5 de 13ma Generación. Modelo del procesador: i5-1334U. Número de núcleos de procesador: 10. Número de hilos de ejecución: 12.",
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Panel IPS, antirreflejo.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 8 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 1 x 8 GB.",
+    "titulo": "8 GB de RAM y SSD de 512 GB",
+    "texto": "8 GB de RAM DDR5 (admite hasta 16 GB) y SSD de 512 GB para guardar tus archivos.",
     "foto": 3
    },
    {
-    "titulo": "Cámara",
-    "texto": "Cámara frontal. Resolución de la cámara frontal (numérica): 0,92 MP. Resolución de la cámara delantera: 1280 x 720 píxeles. Calidad de la cámara: HD.",
+    "titulo": "Cámara HD",
+    "texto": "Cámara web HD de 1280 × 720.",
     "foto": 4
    }
   ]
