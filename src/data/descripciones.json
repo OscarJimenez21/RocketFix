@@ -41,42 +41,47 @@
   ],
   "secciones": [
    [
-    "Características",
+    "Componentes",
     [
      [
       "Procesador",
       "Intel Core i5 12400"
      ],
      [
-      "Sistema de refrigeración",
-      "FAN A400C ARGB"
-     ],
-     [
       "Memoria RAM",
       "16 GB DDR4"
      ],
      [
-      "Unidad de estado sólido",
-      "M.2 NVMe 512 GB"
+      "Almacenamiento",
+      "SSD NVMe de 512 GB"
      ],
      [
-      "Chasis",
-      "POWER CL-W78 V.T.+ 7ARGB"
-     ],
-     [
-      "Fuente",
-      "600W BZ"
-     ],
-     [
-      "Board",
+      "Tarjeta madre",
       "B760M WiFi"
      ],
      [
-      "Monitor",
-      "ASUS 27″ IPS FHD 1ms-146Hz"
+      "Fuente de poder",
+      "600 W 80 Plus Bronze"
      ],
      [
-      "Teclado y Mouse",
+      "Refrigeración",
+      "Disipador A400C ARGB"
+     ],
+     [
+      "Caja",
+      "Power CL-W78 con vidrio templado y 7 ventiladores ARGB"
+     ]
+    ]
+   ],
+   [
+    "Incluido con el equipo",
+    [
+     [
+      "Monitor",
+      "ASUS 27\" IPS Full HD, 1 ms, 146 Hz"
+     ],
+     [
+      "Teclado y mouse",
       "801 RGB"
      ]
     ]
@@ -87,20 +92,20 @@
   ],
   "destacados": [
    {
-    "titulo": "Componentes del equipo",
-    "texto": "Unidad de estado sólido: M.2 NVMe 512 GB. Fuente: 600W BZ. Board: B760M WiFi. Monitor: ASUS 27″ IPS FHD 1ms-146Hz."
-   },
-   {
     "titulo": "Intel Core i5 12400",
-    "texto": "Procesador: Intel Core i5 12400."
+    "texto": "16 GB DDR4 de RAM y SSD NVMe de 512 GB. Se entrega armado y probado."
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR4."
+    "titulo": "Monitor incluido",
+    "texto": "Monitor ASUS 27\" IPS Full HD, 1 ms, 146 Hz."
    },
    {
-    "titulo": "Refrigeración",
-    "texto": "Sistema de refrigeración: FAN A400C ARGB."
+    "titulo": "Base del equipo",
+    "texto": "Tarjeta madre B760M WiFi, fuente de 600 W 80 Plus Bronze y caja Power CL-W78 con vidrio templado y 7 ventiladores ARGB."
+   },
+   {
+    "titulo": "Teclado y mouse",
+    "texto": "Trae teclado y mouse 801 RGB, listos para conectar."
    }
   ],
   "cifras": [
@@ -168,7 +173,7 @@
   ],
   "secciones": [
    [
-    "Características",
+    "Componentes",
     [
      [
       "Procesador",
@@ -179,31 +184,36 @@
       "16 GB DDR5"
      ],
      [
-      "Unidad de estado sólido",
-      "2 NVMe 512 GB"
+      "Almacenamiento",
+      "SSD NVMe de 512 GB"
      ],
      [
-      "Chasis",
-      "COUGAR FV150+ 4ARGB"
-     ],
-     [
-      "Ventilador adicional",
-      "FAN AA13"
-     ],
-     [
-      "Fuente",
-      "750W"
-     ],
-     [
-      "Board",
+      "Tarjeta madre",
       "B650EM-A"
      ],
      [
-      "Monitor",
-      "GIGABYTE 24.5″ SS IPS FHD 1ms-144Hz"
+      "Fuente de poder",
+      "750 W"
      ],
      [
-      "Teclado y Mouse",
+      "Refrigeración",
+      "Ventilador AA13"
+     ],
+     [
+      "Caja",
+      "Cougar FV150 con 4 ventiladores ARGB"
+     ]
+    ]
+   ],
+   [
+    "Incluido con el equipo",
+    [
+     [
+      "Monitor",
+      "Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz"
+     ],
+     [
+      "Teclado y mouse",
       "EVC MK102R"
      ]
     ]
@@ -218,23 +228,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Componentes del equipo",
-    "texto": "Unidad de estado sólido: M.2 NVMe 512 GB. Fuente: 750W. Board: B650EM-A. Monitor: GIGABYTE 24.5″ SS IPS FHD 1ms-144Hz.",
+    "titulo": "AMD Ryzen 5 9600X",
+    "texto": "16 GB DDR5 de RAM y SSD NVMe de 512 GB. Se entrega armado y probado.",
     "foto": 1
    },
    {
-    "titulo": "AMD Ryzen 5 9600X",
-    "texto": "Procesador: AMD Ryzen 5 9600X.",
+    "titulo": "Monitor incluido",
+    "texto": "Monitor Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5.",
+    "titulo": "Base del equipo",
+    "texto": "Tarjeta madre B650EM-A, fuente de 750 W y caja Cougar FV150 con 4 ventiladores ARGB.",
     "foto": 3
    },
    {
-    "titulo": "Refrigeración",
-    "texto": "Ventilador adicional: FAN AA13.",
+    "titulo": "Teclado y mouse",
+    "texto": "Trae teclado y mouse EVC MK102R, listos para conectar.",
     "foto": 4
    }
   ],
@@ -303,11 +313,48 @@
   ],
   "secciones": [
    [
-    "Características",
+    "Componentes",
     [
      [
-      "Características",
-      "Procesador: Intel Core i7 14700\nSistema de refrigeración: FAN A400C ARGB\nMemoria RAM: 16 GB DDR4\nUnidad de estado sólido: M.2 NVMe 512 GB\nChasis: POWER CL-W78 V.T.+ 7ARGB\nFuente: 600W BZ\nBoard: B760M WiFi\nMonitor: ASUS 27″ IPS FHD 1ms-146Hz\nTeclado y Mouse: 801 RGB"
+      "Procesador",
+      "Intel Core i7 14700"
+     ],
+     [
+      "Memoria RAM",
+      "16 GB DDR4"
+     ],
+     [
+      "Almacenamiento",
+      "SSD NVMe de 512 GB"
+     ],
+     [
+      "Tarjeta madre",
+      "B760M WiFi"
+     ],
+     [
+      "Fuente de poder",
+      "600 W 80 Plus Bronze"
+     ],
+     [
+      "Refrigeración",
+      "Disipador A400C ARGB"
+     ],
+     [
+      "Caja",
+      "Power CL-W78 con vidrio templado y 7 ventiladores ARGB"
+     ]
+    ]
+   ],
+   [
+    "Incluido con el equipo",
+    [
+     [
+      "Monitor",
+      "ASUS 27\" IPS Full HD, 1 ms, 146 Hz"
+     ],
+     [
+      "Teclado y mouse",
+      "801 RGB"
      ]
     ]
    ]
@@ -317,20 +364,20 @@
   ],
   "destacados": [
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR4. Unidad de estado sólido: M.2 NVMe 512 GB."
-   },
-   {
-    "titulo": "Iluminación ARGB",
-    "texto": "Sistema de refrigeración: FAN A400C ARGB. Chasis: POWER CL-W78 V.T.+ 7ARGB. Teclado y Mouse: 801 RGB."
-   },
-   {
-    "titulo": "Rendimiento",
-    "texto": "Procesador: Intel Core i7 14700."
+    "titulo": "Intel Core i7 14700",
+    "texto": "16 GB DDR4 de RAM y SSD NVMe de 512 GB. Se entrega armado y probado."
    },
    {
     "titulo": "Monitor incluido",
-    "texto": "Monitor: ASUS 27″ IPS FHD 1ms-146Hz."
+    "texto": "Monitor ASUS 27\" IPS Full HD, 1 ms, 146 Hz."
+   },
+   {
+    "titulo": "Base del equipo",
+    "texto": "Tarjeta madre B760M WiFi, fuente de 600 W 80 Plus Bronze y caja Power CL-W78 con vidrio templado y 7 ventiladores ARGB."
+   },
+   {
+    "titulo": "Teclado y mouse",
+    "texto": "Trae teclado y mouse 801 RGB, listos para conectar."
    }
   ]
  },
@@ -372,7 +419,7 @@
   ],
   "secciones": [
    [
-    "Características",
+    "Componentes",
     [
      [
       "Procesador",
@@ -383,27 +430,32 @@
       "16 GB DDR5"
      ],
      [
-      "Unidad de estado sólido",
-      "2 NVMe 512 GB"
+      "Almacenamiento",
+      "SSD NVMe de 512 GB"
      ],
      [
-      "Chasis",
-      "COUGAR Airface Pure V.T.+ 4RGB Fijo"
-     ],
-     [
-      "Fuente",
-      "750W BZ"
-     ],
-     [
-      "Board",
+      "Tarjeta madre",
       "B760GP WiFi"
      ],
      [
-      "Monitor",
-      "Gigabyte 24″ IPS FHD 1ms-144Hz"
+      "Fuente de poder",
+      "750 W 80 Plus Bronze"
      ],
      [
-      "Teclado y Mouse",
+      "Caja",
+      "Cougar Airface Pure con vidrio templado y 4 ventiladores RGB fijos"
+     ]
+    ]
+   ],
+   [
+    "Incluido con el equipo",
+    [
+     [
+      "Monitor",
+      "Gigabyte 24\" IPS Full HD, 1 ms, 144 Hz"
+     ],
+     [
+      "Teclado y mouse",
       "EVC MK102R"
      ]
     ]
@@ -418,23 +470,23 @@
   ],
   "destacados": [
    {
-    "titulo": "Componentes del equipo",
-    "texto": "Unidad de estado sólido: M.2 NVMe 512 GB. Fuente: 750W BZ. Board: B760GP WiFi. Monitor: Gigabyte 24″ IPS FHD 1ms-144Hz.",
+    "titulo": "Intel Core i7 14700",
+    "texto": "16 GB DDR5 de RAM y SSD NVMe de 512 GB. Se entrega armado y probado.",
     "foto": 1
    },
    {
-    "titulo": "Intel Core i7 14700",
-    "texto": "Procesador: Intel Core i7 14700.",
+    "titulo": "Monitor incluido",
+    "texto": "Monitor Gigabyte 24\" IPS Full HD, 1 ms, 144 Hz.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5.",
+    "titulo": "Base del equipo",
+    "texto": "Tarjeta madre B760GP WiFi, fuente de 750 W 80 Plus Bronze y caja Cougar Airface Pure con vidrio templado y 4 ventiladores RGB fijos.",
     "foto": 3
    },
    {
-    "titulo": "Materiales y resistencia",
-    "texto": "Chasis: COUGAR Airface Pure V.T.+ 4RGB Fijo.",
+    "titulo": "Teclado y mouse",
+    "texto": "Trae teclado y mouse EVC MK102R, listos para conectar.",
     "foto": 4
    }
   ],
@@ -35177,7 +35229,7 @@
   "resumen": "PC de escritorio con AMD Ryzen 7 5700G, procesador de 8 núcleos con gráficos Radeon integrados, ideal para trabajo, multitarea y juegos livianos sin tarjeta de video. Trae 16 GB de RAM DDR4 RGB, SSD NVMe de 512 GB, WiFi en la board y monitor ASUS de 24\" a 146 Hz, con teclado y mouse.",
   "secciones": [
    [
-    "Características",
+    "Componentes",
     [
      [
       "Procesador",
@@ -35188,28 +35240,33 @@
       "16 GB DDR4 RGB"
      ],
      [
-      "Unidad de estado sólido",
-      "M.2 NVMe 512 GB"
+      "Almacenamiento",
+      "SSD NVMe de 512 GB"
      ],
      [
-      "Chasis",
-      "Caja Power CL-X18 V.T.+4 ARGB"
-     ],
-     [
-      "Fuente",
-      "600W BZ"
-     ],
-     [
-      "Board",
+      "Tarjeta madre",
       "A520M WiFi"
      ],
      [
-      "Monitor",
-      "ASUS 24″ IPS FHD (1ms – 146Hz)"
+      "Fuente de poder",
+      "600 W 80 Plus Bronze"
      ],
      [
-      "Teclado y Mouse",
-      "T+M 801 RGB"
+      "Caja",
+      "Power CL-X18 con vidrio templado y 4 ventiladores ARGB"
+     ]
+    ]
+   ],
+   [
+    "Incluido con el equipo",
+    [
+     [
+      "Monitor",
+      "ASUS 24\" IPS Full HD, 1 ms, 146 Hz"
+     ],
+     [
+      "Teclado y mouse",
+      "801 RGB"
      ]
     ]
    ]
@@ -35220,21 +35277,21 @@
   ],
   "destacados": [
    {
-    "titulo": "Componentes del equipo",
-    "texto": "Unidad de estado sólido: M.2 NVMe 512 GB. Fuente: 600W BZ. Board: A520M WiFi. Monitor: ASUS 24″ IPS FHD (1ms – 146Hz).",
+    "titulo": "AMD Ryzen 7 5700G",
+    "texto": "16 GB DDR4 RGB de RAM y SSD NVMe de 512 GB. Se entrega armado y probado.",
     "foto": 1
    },
    {
-    "titulo": "AMD Ryzen 7 5700G",
-    "texto": "Procesador: AMD Ryzen 7 5700G."
+    "titulo": "Monitor incluido",
+    "texto": "Monitor ASUS 24\" IPS Full HD, 1 ms, 146 Hz."
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR4 RGB."
+    "titulo": "Base del equipo",
+    "texto": "Tarjeta madre A520M WiFi, fuente de 600 W 80 Plus Bronze y caja Power CL-X18 con vidrio templado y 4 ventiladores ARGB."
    },
    {
-    "titulo": "Materiales y resistencia",
-    "texto": "Chasis: Caja Power CL-X18 V.T.+4 ARGB."
+    "titulo": "Teclado y mouse",
+    "texto": "Trae teclado y mouse 801 RGB, listos para conectar."
    }
   ],
   "cifras": [
@@ -35264,7 +35321,7 @@
   "resumen": "PC de escritorio con AMD Ryzen 5 8600G y gráficos Radeon integrados, listo para estudio, trabajo y juegos en Full HD sin tarjeta de video. Trae 16 GB de RAM DDR5, SSD NVMe de 512 GB, board B840M con WiFi, fuente de 750 W y monitor MSI de 24\" a 144 Hz, con teclado y mouse.",
   "secciones": [
    [
-    "Características",
+    "Componentes",
     [
      [
       "Procesador",
@@ -35275,27 +35332,32 @@
       "16 GB DDR5"
      ],
      [
-      "Unidad de estado sólido",
-      "NVMe 512 GB"
+      "Almacenamiento",
+      "SSD NVMe de 512 GB"
      ],
      [
-      "Chasis",
-      "COUGAR FV150+4ARGB"
-     ],
-     [
-      "Fuente",
-      "750W BZ"
-     ],
-     [
-      "Board",
+      "Tarjeta madre",
       "B840M WiFi"
      ],
      [
-      "Monitor",
-      "MSI 24″ IPS FHD 1ms-144Hz"
+      "Fuente de poder",
+      "750 W 80 Plus Bronze"
      ],
      [
-      "Teclado y Mouse",
+      "Caja",
+      "Cougar FV150 con 4 ventiladores ARGB"
+     ]
+    ]
+   ],
+   [
+    "Incluido con el equipo",
+    [
+     [
+      "Monitor",
+      "MSI 24\" IPS Full HD, 1 ms, 144 Hz"
+     ],
+     [
+      "Teclado y mouse",
       "EVC MK102R"
      ]
     ]
@@ -35317,23 +35379,24 @@
   ],
   "destacados": [
    {
-    "titulo": "Componentes del equipo",
-    "texto": "Unidad de estado sólido: NVMe 512 GB. Fuente: 750W BZ. Board: B840M WiFi. Monitor: MSI 24″ IPS FHD 1ms-144Hz.",
+    "titulo": "AMD Ryzen 5 8600G",
+    "texto": "16 GB DDR5 de RAM y SSD NVMe de 512 GB. Se entrega armado y probado.",
     "foto": 1
    },
    {
-    "titulo": "AMD Ryzen 5 8600G",
-    "texto": "Procesador: AMD Ryzen 5 8600G.",
+    "titulo": "Monitor incluido",
+    "texto": "Monitor MSI 24\" IPS Full HD, 1 ms, 144 Hz.",
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16 GB DDR5.",
-    "foto": 4
+    "titulo": "Base del equipo",
+    "texto": "Tarjeta madre B840M WiFi, fuente de 750 W 80 Plus Bronze y caja Cougar FV150 con 4 ventiladores ARGB.",
+    "foto": 3
    },
    {
-    "titulo": "Materiales y resistencia",
-    "texto": "Chasis: COUGAR FV150+4ARGB."
+    "titulo": "Teclado y mouse",
+    "texto": "Trae teclado y mouse EVC MK102R, listos para conectar.",
+    "foto": 4
    }
   ],
   "cifras": [
@@ -119083,7 +119146,7 @@
   "resumen": "PC armado con AMD Ryzen 7 5700G, 16 GB DDR4, SSD NVMe de 500 GB, board B550M con Wi-Fi y fuente de 650 W en caja ASUS A32 Plus. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
   "secciones": [
    [
-    "Características",
+    "Componentes",
     [
      [
       "Procesador",
@@ -119094,27 +119157,32 @@
       "16 GB DDR4"
      ],
      [
-      "Unidad de estado sólido",
-      "NVMe 500 GB"
+      "Almacenamiento",
+      "SSD NVMe de 500 GB"
      ],
      [
-      "Chasis",
-      "ASUS A32 PLUS V.T. + 4 ARGB NEGRO"
-     ],
-     [
-      "Fuente",
-      "650W"
-     ],
-     [
-      "Board",
+      "Tarjeta madre",
       "B550M WiFi"
      ],
      [
-      "Monitor",
-      "GIGABYTE 24.5″ SS IPS FHD 1ms-144Hz"
+      "Fuente de poder",
+      "650 W"
      ],
      [
-      "Teclado y Mouse",
+      "Caja",
+      "ASUS A32 Plus negra con vidrio templado y 4 ventiladores ARGB"
+     ]
+    ]
+   ],
+   [
+    "Incluido con el equipo",
+    [
+     [
+      "Monitor",
+      "Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz"
+     ],
+     [
+      "Teclado y mouse",
       "EVC GKM301"
      ]
     ]
@@ -119141,13 +119209,35 @@
     "W",
     "De fuente de poder"
    ]
+  ],
+  "destacados": [
+   {
+    "titulo": "AMD Ryzen 7 5700G",
+    "texto": "16 GB DDR4 de RAM y SSD NVMe de 500 GB. Se entrega armado y probado.",
+    "foto": 1
+   },
+   {
+    "titulo": "Monitor incluido",
+    "texto": "Monitor Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz.",
+    "foto": 2
+   },
+   {
+    "titulo": "Base del equipo",
+    "texto": "Tarjeta madre B550M WiFi, fuente de 650 W y caja ASUS A32 Plus negra con vidrio templado y 4 ventiladores ARGB.",
+    "foto": 3
+   },
+   {
+    "titulo": "Teclado y mouse",
+    "texto": "Trae teclado y mouse EVC GKM301, listos para conectar.",
+    "foto": 4
+   }
   ]
  },
  "p51299": {
   "resumen": "PC armado con AMD Ryzen 5 8500G, 16 GB DDR5, SSD NVMe de 500 GB, board B840M con Wi-Fi y fuente de 650 W en caja ASUS A32 Plus. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
   "secciones": [
    [
-    "Características",
+    "Componentes",
     [
      [
       "Procesador",
@@ -119158,27 +119248,32 @@
       "16 GB DDR5"
      ],
      [
-      "Unidad de estado sólido",
-      "NVMe 500 GB"
+      "Almacenamiento",
+      "SSD NVMe de 500 GB"
      ],
      [
-      "Chasis",
-      "ASUS A32 PLUS V.T. + 4 ARGB NEGRO"
-     ],
-     [
-      "Fuente",
-      "650W BZ"
-     ],
-     [
-      "Board",
+      "Tarjeta madre",
       "B840M WiFi"
      ],
      [
-      "Monitor",
-      "GIGABYTE 24.5″ SS IPS FHD 1ms-144Hz"
+      "Fuente de poder",
+      "650 W 80 Plus Bronze"
      ],
      [
-      "Teclado y Mouse",
+      "Caja",
+      "ASUS A32 Plus negra con vidrio templado y 4 ventiladores ARGB"
+     ]
+    ]
+   ],
+   [
+    "Incluido con el equipo",
+    [
+     [
+      "Monitor",
+      "Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz"
+     ],
+     [
+      "Teclado y mouse",
       "EVC GKM301"
      ]
     ]
@@ -119205,13 +119300,35 @@
     "W",
     "De fuente de poder"
    ]
+  ],
+  "destacados": [
+   {
+    "titulo": "AMD Ryzen 5 8500G",
+    "texto": "16 GB DDR5 de RAM y SSD NVMe de 500 GB. Se entrega armado y probado.",
+    "foto": 1
+   },
+   {
+    "titulo": "Monitor incluido",
+    "texto": "Monitor Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz.",
+    "foto": 2
+   },
+   {
+    "titulo": "Base del equipo",
+    "texto": "Tarjeta madre B840M WiFi, fuente de 650 W 80 Plus Bronze y caja ASUS A32 Plus negra con vidrio templado y 4 ventiladores ARGB.",
+    "foto": 3
+   },
+   {
+    "titulo": "Teclado y mouse",
+    "texto": "Trae teclado y mouse EVC GKM301, listos para conectar.",
+    "foto": 4
+   }
   ]
  },
  "p51300": {
   "resumen": "PC armado con AMD Ryzen 5 8600G, 16 GB DDR5, SSD NVMe de 500 GB, board B650EM con Wi-Fi y fuente de 650 W en caja ASUS A32 Plus. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
   "secciones": [
    [
-    "Características",
+    "Componentes",
     [
      [
       "Procesador",
@@ -119222,27 +119339,32 @@
       "16 GB DDR5"
      ],
      [
-      "Unidad de estado sólido",
-      "NVMe 500 GB"
+      "Almacenamiento",
+      "SSD NVMe de 500 GB"
      ],
      [
-      "Chasis",
-      "ASUS A32 PLUS V.T. + 4 ARGB NEGRO"
-     ],
-     [
-      "Fuente",
-      "650W BZ"
-     ],
-     [
-      "Board",
+      "Tarjeta madre",
       "B650EM WiFi"
      ],
      [
-      "Monitor",
-      "GIGABYTE 24.5″ SS IPS FHD 1ms-144Hz"
+      "Fuente de poder",
+      "650 W 80 Plus Bronze"
      ],
      [
-      "Teclado y Mouse",
+      "Caja",
+      "ASUS A32 Plus negra con vidrio templado y 4 ventiladores ARGB"
+     ]
+    ]
+   ],
+   [
+    "Incluido con el equipo",
+    [
+     [
+      "Monitor",
+      "Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz"
+     ],
+     [
+      "Teclado y mouse",
       "EVC GKM301"
      ]
     ]
@@ -119269,13 +119391,35 @@
     "W",
     "De fuente de poder"
    ]
+  ],
+  "destacados": [
+   {
+    "titulo": "AMD Ryzen 5 8600G",
+    "texto": "16 GB DDR5 de RAM y SSD NVMe de 500 GB. Se entrega armado y probado.",
+    "foto": 1
+   },
+   {
+    "titulo": "Monitor incluido",
+    "texto": "Monitor Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz.",
+    "foto": 2
+   },
+   {
+    "titulo": "Base del equipo",
+    "texto": "Tarjeta madre B650EM WiFi, fuente de 650 W 80 Plus Bronze y caja ASUS A32 Plus negra con vidrio templado y 4 ventiladores ARGB.",
+    "foto": 3
+   },
+   {
+    "titulo": "Teclado y mouse",
+    "texto": "Trae teclado y mouse EVC GKM301, listos para conectar.",
+    "foto": 4
+   }
   ]
  },
  "p51298": {
   "resumen": "PC armado con AMD Ryzen 7 8700G, 16 GB DDR5, SSD NVMe de 500 GB, board B840M con Wi-Fi y fuente de 750 W en caja ASUS A32 Plus. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
   "secciones": [
    [
-    "Características",
+    "Componentes",
     [
      [
       "Procesador",
@@ -119286,27 +119430,32 @@
       "16 GB DDR5"
      ],
      [
-      "Unidad de estado sólido",
-      "NVMe 500 GB"
+      "Almacenamiento",
+      "SSD NVMe de 500 GB"
      ],
      [
-      "Chasis",
-      "ASUS A32 PLUS V.T. + 4 ARGB NEGRO"
-     ],
-     [
-      "Fuente",
-      "750W"
-     ],
-     [
-      "Board",
+      "Tarjeta madre",
       "B840M WiFi"
      ],
      [
-      "Monitor",
-      "GIGABYTE 24.5″ SS IPS FHD 1ms-144Hz"
+      "Fuente de poder",
+      "750 W"
      ],
      [
-      "Teclado y Mouse",
+      "Caja",
+      "ASUS A32 Plus negra con vidrio templado y 4 ventiladores ARGB"
+     ]
+    ]
+   ],
+   [
+    "Incluido con el equipo",
+    [
+     [
+      "Monitor",
+      "Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz"
+     ],
+     [
+      "Teclado y mouse",
       "EVC GKM301"
      ]
     ]
@@ -119333,13 +119482,35 @@
     "W",
     "De fuente de poder"
    ]
+  ],
+  "destacados": [
+   {
+    "titulo": "AMD Ryzen 7 8700G",
+    "texto": "16 GB DDR5 de RAM y SSD NVMe de 500 GB. Se entrega armado y probado.",
+    "foto": 1
+   },
+   {
+    "titulo": "Monitor incluido",
+    "texto": "Monitor Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz.",
+    "foto": 2
+   },
+   {
+    "titulo": "Base del equipo",
+    "texto": "Tarjeta madre B840M WiFi, fuente de 750 W y caja ASUS A32 Plus negra con vidrio templado y 4 ventiladores ARGB.",
+    "foto": 3
+   },
+   {
+    "titulo": "Teclado y mouse",
+    "texto": "Trae teclado y mouse EVC GKM301, listos para conectar.",
+    "foto": 4
+   }
   ]
  },
  "p51297": {
   "resumen": "PC armado con AMD Ryzen 5 9600X, 16 GB DDR5, SSD NVMe de 500 GB, board B840M con Wi-Fi y fuente de 650 W en caja ASUS A32 Plus. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
   "secciones": [
    [
-    "Características",
+    "Componentes",
     [
      [
       "Procesador",
@@ -119350,27 +119521,32 @@
       "16 GB DDR5"
      ],
      [
-      "Unidad de estado sólido",
-      "NVMe 500 GB"
+      "Almacenamiento",
+      "SSD NVMe de 500 GB"
      ],
      [
-      "Chasis",
-      "ASUS A32 PLUS V.T. + 4 ARGB NEGRO"
-     ],
-     [
-      "Fuente",
-      "650W BZ"
-     ],
-     [
-      "Board",
+      "Tarjeta madre",
       "B840M WiFi"
      ],
      [
-      "Monitor",
-      "GIGABYTE 24.5″ SS IPS FHD 1ms-144Hz"
+      "Fuente de poder",
+      "650 W 80 Plus Bronze"
      ],
      [
-      "Teclado y Mouse",
+      "Caja",
+      "ASUS A32 Plus negra con vidrio templado y 4 ventiladores ARGB"
+     ]
+    ]
+   ],
+   [
+    "Incluido con el equipo",
+    [
+     [
+      "Monitor",
+      "Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz"
+     ],
+     [
+      "Teclado y mouse",
       "EVC GKM301"
      ]
     ]
@@ -119397,6 +119573,28 @@
     "W",
     "De fuente de poder"
    ]
+  ],
+  "destacados": [
+   {
+    "titulo": "AMD Ryzen 5 9600X",
+    "texto": "16 GB DDR5 de RAM y SSD NVMe de 500 GB. Se entrega armado y probado.",
+    "foto": 1
+   },
+   {
+    "titulo": "Monitor incluido",
+    "texto": "Monitor Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz.",
+    "foto": 2
+   },
+   {
+    "titulo": "Base del equipo",
+    "texto": "Tarjeta madre B840M WiFi, fuente de 650 W 80 Plus Bronze y caja ASUS A32 Plus negra con vidrio templado y 4 ventiladores ARGB.",
+    "foto": 3
+   },
+   {
+    "titulo": "Teclado y mouse",
+    "texto": "Trae teclado y mouse EVC GKM301, listos para conectar.",
+    "foto": 4
+   }
   ]
  },
  "p2110": {
@@ -127848,11 +128046,15 @@
  "p51250": {
   "secciones": [
    [
-    "Equipo",
+    "Componentes",
     [
      [
       "Procesador",
       "AMD Ryzen 7 8700F"
+     ],
+     [
+      "Tarjeta de video",
+      "NVIDIA GeForce RTX 3050 de 6 GB"
      ],
      [
       "Memoria RAM",
@@ -127867,11 +128069,7 @@
       "B650M WiFi"
      ],
      [
-      "Tarjeta de video",
-      "NVIDIA GeForce RTX 3050 de 6 GB"
-     ],
-     [
-      "Fuente",
+      "Fuente de poder",
       "600 W 80 Plus Bronze"
      ],
      [
@@ -127881,15 +128079,15 @@
     ]
    ],
    [
-    "Monitor y accesorios",
+    "Incluido con el equipo",
     [
      [
       "Monitor",
       "ASUS 24\" IPS Full HD, 1 ms, 146 Hz"
      ],
      [
-      "Incluye",
-      "teclado y mouse 801 RGB"
+      "Teclado y mouse",
+      "801 RGB"
      ]
     ]
    ]
@@ -127915,6 +128113,24 @@
     "W",
     "De fuente de poder"
    ]
+  ],
+  "destacados": [
+   {
+    "titulo": "AMD Ryzen 7 8700F",
+    "texto": "Con tarjeta de video NVIDIA GeForce RTX 3050 de 6 GB, 16 GB DDR5 de RAM y SSD NVMe de 512 GB. Se entrega armado y probado."
+   },
+   {
+    "titulo": "Monitor incluido",
+    "texto": "Monitor ASUS 24\" IPS Full HD, 1 ms, 146 Hz."
+   },
+   {
+    "titulo": "Base del equipo",
+    "texto": "Tarjeta madre B650M WiFi, fuente de 600 W 80 Plus Bronze y caja Power W82 con vidrio templado y 7 ventiladores ARGB."
+   },
+   {
+    "titulo": "Teclado y mouse",
+    "texto": "Trae teclado y mouse 801 RGB, listos para conectar."
+   }
   ]
  },
  "p5382": {
