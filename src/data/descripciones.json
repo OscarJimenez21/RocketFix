@@ -88,7 +88,7 @@
   "destacados": [
    {
     "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: M.2 NVMe 512GB. Fuente: 600W BZ. Board: B760M WiFi. Monitor: ASUS 27″ IPS FHD 1ms-146Hz."
+    "texto": "Unidad de estado sólido: M.2 NVMe 512 GB. Fuente: 600W BZ. Board: B760M WiFi. Monitor: ASUS 27″ IPS FHD 1ms-146Hz."
    },
    {
     "titulo": "Intel Core i5 12400",
@@ -96,7 +96,7 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16GB DDR4."
+    "texto": "Memoria RAM: 16 GB DDR4."
    },
    {
     "titulo": "Refrigeración",
@@ -197,7 +197,7 @@
   "destacados": [
    {
     "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: 2 NVMe 512GB. Fuente: 750W. Board: B650EM-A. Monitor: GIGABYTE 24.5″ SS IPS FHD 1ms-144Hz.",
+    "texto": "Unidad de estado sólido: 2 NVMe 512 GB. Fuente: 750W. Board: B650EM-A. Monitor: GIGABYTE 24.5″ SS IPS FHD 1ms-144Hz.",
     "foto": 1
    },
    {
@@ -207,7 +207,7 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16GB DDR5.",
+    "texto": "Memoria RAM: 16 GB DDR5.",
     "foto": 3
    },
    {
@@ -274,7 +274,7 @@
   "destacados": [
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16GB DDR4. Unidad de estado sólido: M.2 NVMe 512GB."
+    "texto": "Memoria RAM: 16 GB DDR4. Unidad de estado sólido: M.2 NVMe 512 GB."
    },
    {
     "titulo": "Iluminación ARGB",
@@ -375,7 +375,7 @@
   "destacados": [
    {
     "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: 2 NVMe 512GB. Fuente: 750W BZ. Board: B760GP WiFi. Monitor: Gigabyte 24″ IPS FHD 1ms-144Hz.",
+    "texto": "Unidad de estado sólido: 2 NVMe 512 GB. Fuente: 750W BZ. Board: B760GP WiFi. Monitor: Gigabyte 24″ IPS FHD 1ms-144Hz.",
     "foto": 1
    },
    {
@@ -385,7 +385,7 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16GB DDR5.",
+    "texto": "Memoria RAM: 16 GB DDR5.",
     "foto": 3
    },
    {
@@ -841,12 +841,12 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16GB DDR5.",
+    "texto": "Memoria RAM: 16 GB DDR5.",
     "foto": 3
    },
    {
     "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: M.2 NVMe 512GB.",
+    "texto": "Unidad de estado sólido: M.2 NVMe 512 GB.",
     "foto": 5
    }
   ]
@@ -921,7 +921,7 @@
   "destacados": [
    {
     "titulo": "AMD Ryz 9 8940HX",
-    "texto": "Procesador: AMD Ryz 9 8940HX. Gráfica: 8GB RTX-5060.",
+    "texto": "Procesador: AMD Ryz 9 8940HX. Gráfica: 8 GB RTX-5060.",
     "foto": 1
    },
    {
@@ -931,12 +931,12 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16GB DDR5.",
+    "texto": "Memoria RAM: 16 GB DDR5.",
     "foto": 3
    },
    {
     "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: M.2 NVMe 512GB.",
+    "texto": "Unidad de estado sólido: M.2 NVMe 512 GB.",
     "foto": 4
    }
   ]
@@ -1006,7 +1006,7 @@
   "destacados": [
    {
     "titulo": "Intel Ultra 386H",
-    "texto": "Procesador: Intel Ultra 386H. Gráfica: 24GB RTX-5090. Sistema operativo: Windows 11 Home."
+    "texto": "Procesador: Intel Ultra 386H. Gráfica: 24 GB RTX-5090. Sistema operativo: Windows 11 Home."
    },
    {
     "titulo": "Pantalla de 16\"",
@@ -1014,11 +1014,11 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 64GB DDR5."
+    "texto": "Memoria RAM: 64 GB DDR5."
    },
    {
     "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: M.2 NVMe 2TB."
+    "texto": "Unidad de estado sólido: M.2 NVMe 2 TB."
    }
   ]
  },
@@ -1080,12 +1080,12 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "Procesador: CORE i7 13620H. Gráfica: 4GB RTX-3050.",
+    "texto": "Procesador: CORE i7 13620H. Gráfica: 4 GB RTX-3050.",
     "foto": 1
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16GB DDR4. Unidad de estado sólido: M.2 NVMe 512GB.",
+    "texto": "Memoria RAM: 16 GB DDR4. Unidad de estado sólido: M.2 NVMe 512 GB.",
     "foto": 3
    },
    {
@@ -1168,12 +1168,12 @@
   "destacados": [
    {
     "titulo": "Intel Core i7 13620H",
-    "texto": "Procesador: Intel Core i7 13620H. Gráfica: 8GB RTX-5060.",
+    "texto": "Procesador: Intel Core i7 13620H. Gráfica: 8 GB RTX-5060.",
     "foto": 1
    },
    {
     "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: M.2 NVMe 512GB. Accesorio: Morral.",
+    "texto": "Unidad de estado sólido: M.2 NVMe 512 GB. Accesorio: Morral.",
     "foto": 2
    },
    {
@@ -1183,7 +1183,7 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16GB DDR5."
+    "texto": "Memoria RAM: 16 GB DDR5."
    }
   ]
  },
@@ -1481,7 +1481,7 @@
   ]
  },
  "p2089": {
-  "resumen": "Especificaciones generales: Plataforma: Escritorio Familia de productos: Procesadores AMD Ryzen™ Línea de producto: Procesadores AMD Ryzen™ 7 Tecnologías AMD PRO: No Uso del consumidor: Si Disponibilidad regional: Global N° de núcleos de CPU: 8 Subprocesamiento múltiple (SMT): Si N° de los hilos: 16 Caché L1: 512KB Caché L2: 8MB Caché L3: 96MB TDP predeterminado: 120W Zócalo de la CPU: AM5 Conjuntos de chips compatibles: A620/X670E/X670/B650E/B650    Conectividad: Compatibilidad con USB tipo C®: Si Puertos nativos USB 3.2 Gen 2 (10 Gbps): 4 Puertos nativos USB 3.2 Gen 1 (5 Gbps): 0 Puertos nativos USB 2.0 (480 Mbps): 1 Puertos SATA nativos: 0 Versión PCI Express®: PCIe® 5.0 Tipo de memoria del sistema: DDR5 Canales de memoria: 2 máx.",
+  "resumen": "Especificaciones generales: Plataforma: Escritorio Familia de productos: Procesadores AMD Ryzen™ Línea de producto: Procesadores AMD Ryzen™ 7 Tecnologías AMD PRO: No Uso del consumidor: Si Disponibilidad regional: Global N° de núcleos de CPU: 8 Subprocesamiento múltiple (SMT): Si N° de los hilos: 16 Caché L1: 512KB Caché L2: 8MB Caché L3: 96MB TDP predeterminado: 120W Zócalo de la CPU: AM5 Conjuntos de chips compatibles: A620/X670E/X670/B650E/B650 Conectividad: Compatibilidad con USB tipo C®: Si Puertos nativos USB 3.2 Gen 2 (10 Gbps): 4 Puertos nativos USB 3.2 Gen 1 (5 Gbps): 0 Puertos nativos USB 2.0 (480 Mbps): 1 Puertos SATA nativos: 0 Versión PCI Express®: PCIe® 5.0 Tipo de memoria del sistema: DDR5 Canales de memoria: 2 máx.",
   "secciones": [
    [
     "Características",
@@ -1655,7 +1655,7 @@
   ]
  },
  "p2094": {
-  "resumen": "Especificaciones generales: Disponibilidad regional Global Plataforma: Computadora de escritorio Familia de productos: Procesadores AMD Ryzen™ Línea de productos: Procesadores de escritorio AMD Ryzen™ 5 serie 8000 G con gráficos Radeon™ ° de núcleos de CPU: 6 ° de subprocesos: 12 Reloj de aumento máx.: Hasta 5.0GHz Reloj base: 3,5 GHz Caché L2 total: 6MB Caché L3 total: 16MB TDP/TDP predeterminado: 65W TDP configurable de AMD (cTDP): 45-65W Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm Paquete: AM5 máx.: 95ºC Fecha de lanzamiento: 31/1/2024 *Compatible con SO: Windows 11 – edición de 64 bits, Windows 10 edición de 64 bits, RHEL x86 edición de 64·bits, Ubuntu x86 edición de 64·bits, *El soporte del sistema operativo (SO) variará según el fabricante.",
+  "resumen": "Especificaciones generales: Disponibilidad regional Global Plataforma: Computadora de escritorio Familia de productos: Procesadores AMD Ryzen™ Línea de productos: Procesadores de escritorio AMD Ryzen™ 5 serie 8000 G con gráficos Radeon™ ° de núcleos de CPU: 6 ° de subprocesos: 12 Reloj de aumento máx.: Hasta 5.0 GHz Reloj base: 3,5 GHz Caché L2 total: 6MB Caché L3 total: 16MB TDP/TDP predeterminado: 65W TDP configurable de AMD (cTDP): 45-65W Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm Paquete: AM5 máx.: 95ºC Fecha de lanzamiento: 31/1/2024 *Compatible con SO: Windows 11 – edición de 64 bits, Windows 10 edición de 64 bits, RHEL x86 edición de 64·bits, Ubuntu x86 edición de 64·bits, *El soporte del sistema operativo (SO) variará según el fabricante.",
   "secciones": [
    [
     "Características",
@@ -1778,7 +1778,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "° de núcleos de CPU: 6. Reloj de aumento máx.: Hasta 5.0GHz. Reloj base: 3,5 GHz. Caché L2 total: 6MB.",
+    "texto": "° de núcleos de CPU: 6. Reloj de aumento máx.: Hasta 5.0 GHz. Reloj base: 3,5 GHz. Caché L2 total: 6MB.",
     "foto": 1
    },
    {
@@ -1798,7 +1798,7 @@
   ]
  },
  "p2092": {
-  "resumen": "Especificaciones generales: Disponibilidad regional: Global Plataforma: Computadora de escritorio Familia de productos: Procesadores AMD Ryzen™ Línea de productos: Procesadores de escritorio AMD Ryzen™ 5 serie 8000 G con gráficos Radeon™ ° de núcleos de CPU: 6 ° de subprocesos: 12 Reloj de aumento máx.: Hasta 5.0GHz Reloj base: 4,3 GHz Total oculto L2: 6MB Total oculto L3: 16MB TDP/TDP predeterminado: 65W TDP configurable de AMD (cTDP): 45-65W Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm Desbloqueado: Sí AM5 máx.: 95ºC *Compatible con SO: Windows 11 – edición de 64 bits, Windows 10 edición de 64 bits.",
+  "resumen": "Especificaciones generales: Disponibilidad regional: Global Plataforma: Computadora de escritorio Familia de productos: Procesadores AMD Ryzen™ Línea de productos: Procesadores de escritorio AMD Ryzen™ 5 serie 8000 G con gráficos Radeon™ ° de núcleos de CPU: 6 ° de subprocesos: 12 Reloj de aumento máx.: Hasta 5.0 GHz Reloj base: 4,3 GHz Total oculto L2: 6MB Total oculto L3: 16MB TDP/TDP predeterminado: 65W TDP configurable de AMD (cTDP): 45-65W Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm Desbloqueado: Sí AM5 máx.: 95ºC *Compatible con SO: Windows 11 – edición de 64 bits, Windows 10 edición de 64 bits.",
   "secciones": [
    [
     "Características",
@@ -1938,7 +1938,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "° de núcleos de CPU: 6. Reloj de aumento máx.: Hasta 5.0GHz. Reloj base: 4,3 GHz. Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm.",
+    "texto": "° de núcleos de CPU: 6. Reloj de aumento máx.: Hasta 5.0 GHz. Reloj base: 4,3 GHz. Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm.",
     "foto": 1
    },
    {
@@ -1958,7 +1958,7 @@
   ]
  },
  "p2093": {
-  "resumen": "Especificaciones generales: Disponibilidad regional: Global Plataforma: Computadora de escritorio Familia de productos: Procesadores AMD Ryzen™ Línea de productos: Procesadores de escritorio AMD Ryzen™ 7 8000 serie G con gráficos Radeon™ ° de núcleos de CPU: 8 ° de subprocesos: dieciséis Reloj de aumento máx: Hasta 5.1GHz Reloj base: 4,2 GHz Total oculto L2: 8MB Total oculto L3: 16MB TDP/TDP predeterminado: 65W TDP configurable de AMD (cTDP): 45-65W Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm Desbloqueado: Sí Paquete: AM5 máx.: 95ºC Compatible con SO: Windows 11 – edición de 64 bits, Windows 10 edición de 64 bits.",
+  "resumen": "Especificaciones generales: Disponibilidad regional: Global Plataforma: Computadora de escritorio Familia de productos: Procesadores AMD Ryzen™ Línea de productos: Procesadores de escritorio AMD Ryzen™ 7 8000 serie G con gráficos Radeon™ ° de núcleos de CPU: 8 ° de subprocesos: dieciséis Reloj de aumento máx: Hasta 5.1 GHz Reloj base: 4,2 GHz Total oculto L2: 8MB Total oculto L3: 16MB TDP/TDP predeterminado: 65W TDP configurable de AMD (cTDP): 45-65W Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm Desbloqueado: Sí Paquete: AM5 máx.: 95ºC Compatible con SO: Windows 11 – edición de 64 bits, Windows 10 edición de 64 bits.",
   "secciones": [
    [
     "Características",
@@ -2100,7 +2100,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "° de núcleos de CPU: 8. Reloj de aumento máx: Hasta 5.1GHz. Reloj base: 4,2 GHz. Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm.",
+    "texto": "° de núcleos de CPU: 8. Reloj de aumento máx: Hasta 5.1 GHz. Reloj base: 4,2 GHz. Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm.",
     "foto": 1
    },
    {
@@ -2572,7 +2572,7 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "º de núcleos de CPU: 16. Reloj turbo máximo: Hasta 5.7 GHz. Reloj base: 4.3GHz. Caché L1: 1280 KB.",
+    "texto": "º de núcleos de CPU: 16. Reloj turbo máximo: Hasta 5.7 GHz. Reloj base: 4.3 GHz. Caché L1: 1280 KB.",
     "foto": 1
    },
    {
@@ -4770,7 +4770,7 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Velocidades: hasta 8000+ MT/s (OC). 4 x DIMM DDR5, hasta 256GB. Arquitectura Dual Channel. Soporte AMD EXPO™ y ASUS AEMP.",
+    "texto": "Velocidades: hasta 8000+ MT/s (OC). 4 x DIMM DDR5, hasta 256 GB. Arquitectura Dual Channel. Soporte AMD EXPO™ y ASUS AEMP.",
     "foto": 4
    },
    {
@@ -7409,7 +7409,7 @@
   "destacados": [
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Capacidad: 16GB (1 x 16GB). Latencia probada: 18. Latencia SPD: 15. Tipo de memoria: DDR4.",
+    "texto": "Capacidad: 16 GB (1 x 16 GB). Latencia probada: 18. Latencia SPD: 15. Tipo de memoria: DDR4.",
     "foto": 1
    },
    {
@@ -7495,12 +7495,12 @@
   "destacados": [
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Capacidad total: 32GB (1 módulo). Tipo de memoria: DDR4 U-DIMM.",
+    "texto": "Capacidad total: 32 GB (1 módulo). Tipo de memoria: DDR4 U-DIMM.",
     "foto": 1
    },
    {
     "titulo": "Funciones",
-    "texto": "Frecuencia: 3200MHz. Perfil de overclocking: Compatible con Intel® XMP 2.0. Software de control: XPG Prime y sincronización con software de placas base (ASUS Aura Sync, MSI Mystic Light, etc.). Diseño: Disipador de calor de bajo perfil con estética triangular.",
+    "texto": "Frecuencia: 3200 MHz. Perfil de overclocking: Compatible con Intel® XMP 2.0. Software de control: XPG Prime y sincronización con software de placas base (ASUS Aura Sync, MSI Mystic Light, etc.). Diseño: Disipador de calor de bajo perfil con estética triangular.",
     "foto": 2
    },
    {
@@ -7709,7 +7709,7 @@
    },
    {
     "titulo": "Funciones",
-    "texto": "Velocidad: 3200MHz. Velocidad de transferencia: 3200MHz.",
+    "texto": "Velocidad: 3200 MHz. Velocidad de transferencia: 3200 MHz.",
     "foto": 2
    },
    {
@@ -7762,7 +7762,7 @@
   "destacados": [
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Tipo de memoria: DDR4. Capacidades disponibles: 8GB, 16GB, 24GB, 32GB, 48GB.",
+    "texto": "Tipo de memoria: DDR4. Capacidades disponibles: 8 GB, 16 GB, 24 GB, 32 GB, 48 GB.",
     "foto": 1
    },
    {
@@ -8145,7 +8145,7 @@
   ]
  },
  "p13252": {
-  "resumen": "El Samsung SSD 9100 PRO GEN 5 de 1TB es una unidad M.2 de alto rendimiento diseñada para aprovechar la velocidad de la interfaz PCIe 5.0. Ofrece una solución de almacenamiento rápida y eficiente para sistemas exigentes, ideal para tareas intensivas como edición de video, gaming avanzado y procesamiento de datos.",
+  "resumen": "El Samsung SSD 9100 PRO GEN 5 de 1 TB es una unidad M.2 de alto rendimiento diseñada para aprovechar la velocidad de la interfaz PCIe 5.0. Ofrece una solución de almacenamiento rápida y eficiente para sistemas exigentes, ideal para tareas intensivas como edición de video, gaming avanzado y procesamiento de datos.",
   "secciones": [
    [
     "Interfaz",
@@ -9076,7 +9076,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Tamaño del ventilador: 120mm. Rodamiento del ventilador: Ventilador con Cojinete de Manguito. Velocidad del ventilador: 2400 ± 10% RPM.",
+    "texto": "Tamaño del ventilador: 120 mm. Rodamiento del ventilador: Ventilador con Cojinete de Manguito. Velocidad del ventilador: 2400 ± 10% RPM.",
     "foto": 2
    },
    {
@@ -10534,7 +10534,7 @@
   "destacados": [
    {
     "titulo": "Refrigeración",
-    "texto": "Ventiladores frontales soportados: 120mm x 3 / 140mm x 3. Ventiladores preinstalados (frontal): 120mm ARGB PWM ventilador x 3. Máximo de ventiladores: 8. Refrigeración líquida soportada (frontal): * 240mm / 140mm / 120mm.",
+    "texto": "Ventiladores frontales soportados: 120 mm x 3 / 140 mm x 3. Ventiladores preinstalados (frontal): 120 mm ARGB PWM ventilador x 3. Máximo de ventiladores: 8. Refrigeración líquida soportada (frontal): * 240 mm / 140 mm / 120 mm.",
     "foto": 1
    },
    {
@@ -10662,7 +10662,7 @@
   "destacados": [
    {
     "titulo": "Refrigeración",
-    "texto": "Ventiladores frontales soportados: 120mm x 3 / 140mm x 2. Máximo de ventiladores: 10. Refrigeración líquida soportada (superior): 360mm / 240mm / 120mm.",
+    "texto": "Ventiladores frontales soportados: 120 mm x 3 / 140 mm x 2. Máximo de ventiladores: 10. Refrigeración líquida soportada (superior): 360 mm / 240 mm / 120 mm.",
     "foto": 1
    },
    {
@@ -10838,7 +10838,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Ventiladores frontales soportados: 120mm x 3 / 140mm x 2. Ventiladores preinstalados (frontal): 120mm ARGB ventilador x 3. Máximo de ventiladores: 9. Refrigeración líquida soportada (frontal): *360mm / 280mm / 240 mm / 140 mm / 120mm.",
+    "texto": "Ventiladores frontales soportados: 120 mm x 3 / 140 mm x 2. Ventiladores preinstalados (frontal): 120 mm ARGB ventilador x 3. Máximo de ventiladores: 9. Refrigeración líquida soportada (frontal): *360 mm / 280 mm / 240 mm / 140 mm / 120 mm.",
     "foto": 5
    },
    {
@@ -11294,7 +11294,7 @@
   "destacados": [
    {
     "titulo": "Refrigeración",
-    "texto": "Frente: 3 * 120 mm, 2 * 140 mm. Parte superior: 2 * 120 mm. Posterior: 1 * 120 mm. Fondo: 1 * 120 mm.",
+    "texto": "Frente: 3 × 120 mm, 2 × 140 mm. Parte superior: 2 × 120 mm. Posterior: 1 × 120 mm. Fondo: 1 × 120 mm.",
     "foto": 1
    }
   ]
@@ -11506,12 +11506,12 @@
   "destacados": [
    {
     "titulo": "Refrigeración",
-    "texto": "Ventilador incluido: INVADERXMT:, 5 ventiladores ARGB de 120 mm, (4 ventiladores invertidos + 1 ventilador regular). Soporte del ventilador: TRASERO :120mm x 1 / 140mm x 1. Soporte del radiador: TRASERO:120mm, SUPERIOR: Hasta 360mm, Lateral: Hasta 360mm (Sólo montaje vertical de la GPU).",
+    "texto": "Ventilador incluido: INVADERXMT:, 5 ventiladores ARGB de 120 mm, (4 ventiladores invertidos + 1 ventilador regular). Soporte del ventilador: TRASERO :120 mm x 1 / 140 mm x 1. Soporte del radiador: TRASERO:120 mm, SUPERIOR: Hasta 360 mm, Lateral: Hasta 360 mm (Sólo montaje vertical de la GPU).",
     "foto": 1
    },
    {
     "titulo": "Materiales y resistencia",
-    "texto": "Material: SPCC/ Vidrio templado de 3mm. Tamaño del chasis: Mid-Tower.",
+    "texto": "Material: SPCC/ Vidrio templado de 3 mm. Tamaño del chasis: Mid-Tower.",
     "foto": 2
    },
    {
@@ -11815,7 +11815,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Presión estática máxima: 1.65mm H2O ±10%. Flujo de aire máximo: 65 CFM. Nivel de ruido: 32 dB(A). Protección del ventilador: Reinicio Automático.",
+    "texto": "Presión estática máxima: 1.65 mm H2O ±10%. Flujo de aire máximo: 65 CFM. Nivel de ruido: 32 dB(A). Protección del ventilador: Reinicio Automático.",
     "foto": 2
    },
    {
@@ -11825,7 +11825,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones: 120 x 120 x 25mm. Longitud del cable: 580mm ± 10% total, Incluye un cable alargador de 450 mm, Capaz de conectarse en cadena. Peso: Product：."
+    "texto": "Dimensiones: 120 x 120 x 25 mm. Longitud del cable: 580 mm ± 10% total, Incluye un cable alargador de 450 mm, Capaz de conectarse en cadena. Peso: Product：."
    }
   ]
  },
@@ -12201,7 +12201,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Presión estática máxima: Estándar, 2.74mm-H2O, Reversa, 3.29mm-H2O. Flujo de aire máximo: Padrão, 54,82 ± 10% CFM (Média), Reverso, 49,27 ± 10% CFM (Média). Nivel de ruido: Estándar, 23.36 dBA (Promedio), Reversa, 31.36 dBA (Promedio). Protección del ventilador: Reinicio Automático.",
+    "texto": "Presión estática máxima: Estándar, 2.74 mm-H2O, Reversa, 3.29 mm-H2O. Flujo de aire máximo: Padrão, 54,82 ± 10% CFM (Média), Reverso, 49,27 ± 10% CFM (Média). Nivel de ruido: Estándar, 23.36 dBA (Promedio), Reversa, 31.36 dBA (Promedio). Protección del ventilador: Reinicio Automático.",
     "foto": 4
    },
    {
@@ -12499,7 +12499,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Diámetro del tubo de calor: 6mm. Número de tubería de calor: 4 unidades. Artesanía: Aleta con cremallera. Modelo de ventilador: MHP120.",
+    "texto": "Diámetro del tubo de calor: 6 mm. Número de tubería de calor: 4 unidades. Artesanía: Aleta con cremallera. Modelo de ventilador: MHP120.",
     "foto": 2
    },
    {
@@ -13318,7 +13318,7 @@
   ]
  },
  "p47041": {
-  "resumen": "El Arctic TP‑3 Thermal Pad X2 (200x100mm, 0.5mm) es una solución térmica versátil y segura, ideal para quienes buscan mejorar la refrigeración de sus equipos electrónicos con un producto duradero, flexible y de alto rendimiento.",
+  "resumen": "El Arctic TP‑3 Thermal Pad X2 (200x100 mm, 0.5 mm) es una solución térmica versátil y segura, ideal para quienes buscan mejorar la refrigeración de sus equipos electrónicos con un producto duradero, flexible y de alto rendimiento.",
   "secciones": [
    [
     "Dimensiones y formato",
@@ -13839,7 +13839,7 @@
   ]
  },
  "p3645": {
-  "resumen": "ASUS Dual GeForce RTX™ 3050 OC Edition 6GB GDDR6 con dos potentes ventiladores Rendimiento de juegos AAA.",
+  "resumen": "ASUS Dual GeForce RTX™ 3050 OC Edition 6 GB GDDR6 con dos potentes ventiladores Rendimiento de juegos AAA.",
   "secciones": [
    [
     "Características",
@@ -14108,7 +14108,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Tipo de enfriamiento: Activo. Tecnología  de enfriamiento: MSI TORX FAN 5.0. Número de ventiladores: 2 Ventilador(es).",
+    "texto": "Tipo de enfriamiento: Activo. Tecnología de enfriamiento: MSI TORX FAN 5.0. Número de ventiladores: 2 Ventilador(es).",
     "foto": 4
    },
    {
@@ -14301,7 +14301,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Tipo de enfriamiento: Activo. Tecnología  de enfriamiento: GIGABYTE WINDFORCE 2X. Número de ventiladores: 2 Ventilador(es). Diámetro de ventilador: 12 cm.",
+    "texto": "Tipo de enfriamiento: Activo. Tecnología de enfriamiento: GIGABYTE WINDFORCE 2X. Número de ventiladores: 2 Ventilador(es). Diámetro de ventilador: 12 cm.",
     "foto": 4
    },
    {
@@ -14312,7 +14312,7 @@
   ]
  },
  "p3768": {
-  "resumen": "La ASUS Dual GeForce RTX 5050 OC Edition 8GB ofrece rendimiento gráfico avanzado en un diseño compacto y confiable, ideal para gaming fluido y creación de contenido con estabilidad y calidad visual superior.",
+  "resumen": "La ASUS Dual GeForce RTX 5050 OC Edition 8 GB ofrece rendimiento gráfico avanzado en un diseño compacto y confiable, ideal para gaming fluido y creación de contenido con estabilidad y calidad visual superior.",
   "secciones": [
    [
     "Procesador Gráfico",
@@ -14712,7 +14712,7 @@
   ]
  },
  "p25074": {
-  "resumen": "La Biwin MS100 microSD 32GB ofrece velocidades de hasta 100/50 MB/s, soporte para grabación en 4K UHD, clasificación A1 para aplicaciones móviles y resistencia a condiciones extremas, siendo una opción práctica y confiable para cámaras deportivas, drones, smartphones y tablets.",
+  "resumen": "La Biwin MS100 microSD 32 GB ofrece velocidades de hasta 100/50 MB/s, soporte para grabación en 4K UHD, clasificación A1 para aplicaciones móviles y resistencia a condiciones extremas, siendo una opción práctica y confiable para cámaras deportivas, drones, smartphones y tablets.",
   "secciones": [
    [
     "Especificaciones",
@@ -14897,7 +14897,7 @@
   ]
  },
  "p25075": {
-  "resumen": "La Biwin MS100 microSD de 64GB está pensada para quienes buscan capacidad equilibrada y velocidad constante en un formato compacto. Con una tasa de transferencia de hasta 100 MB/s, permite grabar y reproducir videos en 4K Ultra HD y capturar fotografías de alta resolución sin interrupciones.",
+  "resumen": "La Biwin MS100 microSD de 64 GB está pensada para quienes buscan capacidad equilibrada y velocidad constante en un formato compacto. Con una tasa de transferencia de hasta 100 MB/s, permite grabar y reproducir videos en 4K Ultra HD y capturar fotografías de alta resolución sin interrupciones.",
   "secciones": [
    [
     "Rendimiento",
@@ -15001,7 +15001,7 @@
   ]
  },
  "p25069": {
-  "resumen": "La Kingston Canvas Go! Plus microSD 64GB ofrece velocidades de hasta 200/85 MB/s, soporte para grabación en 4K UHD, clasificación A2 para aplicaciones móviles y resistencia a condiciones extremas, siendo una opción confiable para cámaras de acción",
+  "resumen": "La Kingston Canvas Go! Plus microSD 64 GB ofrece velocidades de hasta 200/85 MB/s, soporte para grabación en 4K UHD, clasificación A2 para aplicaciones móviles y resistencia a condiciones extremas, siendo una opción confiable para cámaras de acción",
   "secciones": [
    [
     "Rendimiento",
@@ -15102,7 +15102,7 @@
   "destacados": [
    {
     "titulo": "Hasta 200 MB/s",
-    "texto": "Velocidad de lectura: hasta 200 MB/s. Velocidad de escritura: hasta 85 MB/s (modelo de 64GB). Capacidad: 64 GB.",
+    "texto": "Velocidad de lectura: hasta 200 MB/s. Velocidad de escritura: hasta 85 MB/s (modelo de 64 GB). Capacidad: 64 GB.",
     "foto": 1
    },
    {
@@ -15121,7 +15121,7 @@
   ]
  },
  "p25076": {
-  "resumen": "La Biwin MS100 microSD 128GB combina velocidad de hasta 100 MB/s, soporte para grabación en 4K y capacidad equilibrada, siendo la elección ideal para quienes buscan rendimiento confiable y seguridad en memoria portátil.",
+  "resumen": "La Biwin MS100 microSD 128 GB combina velocidad de hasta 100 MB/s, soporte para grabación en 4K y capacidad equilibrada, siendo la elección ideal para quienes buscan rendimiento confiable y seguridad en memoria portátil.",
   "secciones": [
    [
     "Rendimiento",
@@ -15241,7 +15241,7 @@
   ]
  },
  "p25070": {
-  "resumen": "La Kingston Canvas Go! Plus microSD 128GB es una tarjeta de alto rendimiento con velocidades de hasta 200/100 MB/s, soporte para grabación en 4K UHD, clasificación A2 para aplicaciones móviles y resistencia a condiciones extremas",
+  "resumen": "La Kingston Canvas Go! Plus microSD 128 GB es una tarjeta de alto rendimiento con velocidades de hasta 200/100 MB/s, soporte para grabación en 4K UHD, clasificación A2 para aplicaciones móviles y resistencia a condiciones extremas",
   "secciones": [
    [
     "Rendimiento",
@@ -15484,7 +15484,7 @@
   ]
  },
  "p25077": {
-  "resumen": "la Biwin MS100 microSD 256GB combina gran capacidad de almacenamiento con velocidades de hasta 100/50 MB/s, soporte para grabación en 4K UHD, clasificación A1 para aplicaciones móviles y resistencia a condiciones extremas, siendo una opción confiable para cámaras deportivas, drones, smartphones y tablets.",
+  "resumen": "la Biwin MS100 microSD 256 GB combina gran capacidad de almacenamiento con velocidades de hasta 100/50 MB/s, soporte para grabación en 4K UHD, clasificación A1 para aplicaciones móviles y resistencia a condiciones extremas, siendo una opción confiable para cámaras deportivas, drones, smartphones y tablets.",
   "secciones": [
    [
     "Rendimiento",
@@ -20833,7 +20833,7 @@
    },
    {
     "titulo": "Batería de 500 mAh",
-    "texto": "Batería: Li-Ion 500mAh, 3,7V.",
+    "texto": "Batería: Li-Ion 500 mAh, 3,7V.",
     "foto": 8
    },
    {
@@ -20946,7 +20946,7 @@
    },
    {
     "titulo": "Batería de 500 mAh",
-    "texto": "Batería: Li-Ion 500mAh, 3,7V."
+    "texto": "Batería: Li-Ion 500 mAh, 3,7V."
    },
    {
     "titulo": "Materiales y resistencia",
@@ -22423,7 +22423,7 @@
    },
    {
     "titulo": "Funciones",
-    "texto": "Controles: Perilla multifunción dedicada. Contenido de la caja: teclado, receptor 2.4GHz, cable USB‑C, manual.",
+    "texto": "Controles: Perilla multifunción dedicada. Contenido de la caja: teclado, receptor 2.4 GHz, cable USB‑C, manual.",
     "foto": 3
    },
    {
@@ -26536,7 +26536,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Longitud de cable: 1,5 m. Dimensiones de teclado  (Ancho x Profundidad x Altura): 155 x 450 x 23,5 mm. Peso del teclado: 550 g. Dimensiones del ratón (Ancho x Profundidad x Altura): 62 x 38 x 113 mm.",
+    "texto": "Longitud de cable: 1,5 m. Dimensiones de teclado (Ancho x Profundidad x Altura): 155 x 450 x 23,5 mm. Peso del teclado: 550 g. Dimensiones del ratón (Ancho x Profundidad x Altura): 62 x 38 x 113 mm.",
     "foto": 4
    }
   ]
@@ -33429,7 +33429,7 @@
   "destacados": [
    {
     "titulo": "Sonido",
-    "texto": "Driver de 14.2mm con diafragma de titanio: para sonido claro y detallado. Doble micrófono con IA: que asegura llamadas nítidas y reducción de ruido de viento.",
+    "texto": "Driver de 14.2 mm con diafragma de titanio: para sonido claro y detallado. Doble micrófono con IA: que asegura llamadas nítidas y reducción de ruido de viento.",
     "foto": 2
    },
    {
@@ -33593,12 +33593,12 @@
   "destacados": [
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Auriculares: 45mAh. Parámetros de entrada de los auriculares: 5V ⎓ 150mA.",
+    "texto": "Auriculares: 45 mAh. Parámetros de entrada de los auriculares: 5V ⎓ 150mA.",
     "foto": 2
    },
    {
     "titulo": "Batería de 475 mAh",
-    "texto": "Estuche de carga: 475mAh. Puerto de carga: Type-C. Parámetros de entrada del estuche de carga: 5V ⎓ 800mA. Parámetros de salida del estuche de carga: 5V ⎓ 300mA.",
+    "texto": "Estuche de carga: 475 mAh. Puerto de carga: Type-C. Parámetros de entrada del estuche de carga: 5V ⎓ 800mA. Parámetros de salida del estuche de carga: 5V ⎓ 300mA.",
     "foto": 3
    },
    {
@@ -33695,17 +33695,17 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Audífonos: 54mAh.",
+    "texto": "Audífonos: 54 mAh.",
     "foto": 2
    },
    {
     "titulo": "Batería de 475 mAh",
-    "texto": "Estuche de carga: 475mAh.",
+    "texto": "Estuche de carga: 475 mAh.",
     "foto": 3
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones de un solo audífono: 13mm × 21.34mm × 23.5mm. Dimensiones del estuche de carga: 01mm × 51.71mm × 24.80mm. Peso de un solo audífono: 0g. Peso total: 2g.",
+    "texto": "Dimensiones de un solo audífono: 13 mm × 21.34 mm × 23.5 mm. Dimensiones del estuche de carga: 01 mm × 51.71 mm × 24.80 mm. Peso de un solo audífono: 0g. Peso total: 2g.",
     "foto": 4
    }
   ]
@@ -33957,12 +33957,12 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Capacidad de la batería: Audífonos:, 54mAh, Estuche de carga:, 480mAh.",
+    "texto": "Capacidad de la batería: Audífonos:, 54 mAh, Estuche de carga:, 480 mAh.",
     "foto": 3
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones de un solo audífono: 30.6mm × 21.4mm × 24.5mm. Dimensiones del estuche de carga: 61.05mm × 48.28mm × 25.17mm. Peso de un solo audífono: Aprox. 5.2g. Peso del estuche de carga: Aprox. 36.1g.",
+    "texto": "Dimensiones de un solo audífono: 30.6 mm × 21.4 mm × 24.5 mm. Dimensiones del estuche de carga: 61.05 mm × 48.28 mm × 25.17 mm. Peso de un solo audífono: Aprox. 5.2g. Peso del estuche de carga: Aprox. 36.1g.",
     "foto": 5
    }
   ]
@@ -34070,7 +34070,7 @@
   "destacados": [
    {
     "titulo": "Batería de 54 mAh",
-    "texto": "Audífonos: 54mAh. Estuche de carga: 480mAh. Puerto de carga: Tipo C. Parámetros de entrada del audífono: 5V ⎓ 160mA má.",
+    "texto": "Audífonos: 54 mAh. Estuche de carga: 480 mAh. Puerto de carga: Tipo C. Parámetros de entrada del audífono: 5V ⎓ 160mA má.",
     "foto": 1
    },
    {
@@ -34085,7 +34085,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones de un solo audífono: 6mm × 21.4mm × 24.5mm. Dimensiones del estuche de carga: 05mm × 48.28mm × 25.17mm. Peso de un solo audífono: 5.2g. Peso del estuche de carga: 36.1g.",
+    "texto": "Dimensiones de un solo audífono: 6 mm × 21.4 mm × 24.5 mm. Dimensiones del estuche de carga: 05 mm × 48.28 mm × 25.17 mm. Peso de un solo audífono: 5.2g. Peso del estuche de carga: 36.1g.",
     "foto": 4
    }
   ]
@@ -34921,7 +34921,7 @@
   "destacados": [
    {
     "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: M.2 NVMe 512GB. Fuente: 600W BZ. Board: A520M WiFi. Monitor: ASUS 24″ IPS FHD (1ms – 146Hz).",
+    "texto": "Unidad de estado sólido: M.2 NVMe 512 GB. Fuente: 600W BZ. Board: A520M WiFi. Monitor: ASUS 24″ IPS FHD (1ms – 146Hz).",
     "foto": 1
    },
    {
@@ -34930,7 +34930,7 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16GB DDR4 RGB."
+    "texto": "Memoria RAM: 16 GB DDR4 RGB."
    },
    {
     "titulo": "Materiales y resistencia",
@@ -34996,7 +34996,7 @@
   "destacados": [
    {
     "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: NVMe 512GB. Fuente: 750W BZ. Board: B840M WiFi. Monitor: MSI 24″ IPS FHD 1ms-144Hz.",
+    "texto": "Unidad de estado sólido: NVMe 512 GB. Fuente: 750W BZ. Board: B840M WiFi. Monitor: MSI 24″ IPS FHD 1ms-144Hz.",
     "foto": 1
    },
    {
@@ -35006,7 +35006,7 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16GB DDR5.",
+    "texto": "Memoria RAM: 16 GB DDR5.",
     "foto": 4
    },
    {
@@ -35126,12 +35126,12 @@
   "destacados": [
    {
     "titulo": "Rendimiento",
-    "texto": "° de núcleos de CPU: 8. Reloj de aumento máx: Hasta 5.1GHz. Reloj base: 4,2 GHz. Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm.",
+    "texto": "° de núcleos de CPU: 8. Reloj de aumento máx: Hasta 5.1 GHz. Reloj base: 4,2 GHz. Tecnología de procesador para núcleos de CPU: TSMC FinFET de 4 nm.",
     "foto": 1
    },
    {
     "titulo": "Memoria y almacenamiento",
-    "texto": "Memoria RAM: 16GB DDR5. Almacenamiento: SSD NVMe 500GB.",
+    "texto": "Memoria RAM: 16 GB DDR5. Almacenamiento: SSD NVMe 500 GB.",
     "foto": 2
    },
    {
@@ -35248,12 +35248,12 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16GB DDR5.",
+    "texto": "Memoria RAM: 16 GB DDR5.",
     "foto": 4
    },
    {
     "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: NVMe 512GB.",
+    "texto": "Unidad de estado sólido: NVMe 512 GB.",
     "foto": 6
    }
   ]
@@ -35722,7 +35722,7 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16GB DDR5. Unidad de estado sólido: M.2 NVMe 1TB."
+    "texto": "Memoria RAM: 16 GB DDR5. Unidad de estado sólido: M.2 NVMe 1 TB."
    },
    {
     "titulo": "Pantalla de 14\"",
@@ -35773,7 +35773,7 @@
   "destacados": [
    {
     "titulo": "Intel Core 7 240H",
-    "texto": "Procesador: Intel Core 7 240H. Tarjeta gráfica: RTX 5070 8GB.",
+    "texto": "Procesador: Intel Core 7 240H. Tarjeta gráfica: RTX 5070 8 GB.",
     "foto": 1
    },
    {
@@ -35783,12 +35783,12 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16GB DDR5.",
+    "texto": "Memoria RAM: 16 GB DDR5.",
     "foto": 4
    },
    {
     "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: NVMe 1TB.",
+    "texto": "Unidad de estado sólido: NVMe 1 TB.",
     "foto": 5
    }
   ]
@@ -37944,7 +37944,7 @@
    },
    {
     "titulo": "Conectividad",
-    "texto": "Native USB 4 (40Gbps): 4. Native USB 3.2 Gen 1 (5Gbps): 1. PCI Express® Version: PCIe® 5.0. Native PCIe® Lanes (Total/Usable): 28 , 24."
+    "texto": "Native USB 4 (40 Gbps): 4. Native USB 3.2 Gen 1 (5 Gbps): 1. PCI Express® Version: PCIe® 5.0. Native PCIe® Lanes (Total/Usable): 28 , 24."
    },
    {
     "titulo": "Compatibilidad",
@@ -42839,7 +42839,7 @@
   "destacados": [
    {
     "titulo": "Hasta 550 MB/s",
-    "texto": "Capacidad: 2TB. Velocidad máxima de lectura: Hasta 550 MB/s. Velocidad máxima de escritura: Hasta 500 MB/s. Consumo en lectura: 1695 mW.",
+    "texto": "Capacidad: 2 TB. Velocidad máxima de lectura: Hasta 550 MB/s. Velocidad máxima de escritura: Hasta 500 MB/s. Consumo en lectura: 1695 mW.",
     "foto": 1
    },
    {
@@ -42950,7 +42950,7 @@
   "destacados": [
    {
     "titulo": "Hasta 545 MB/s",
-    "texto": "Capacidad: 2TB. Velocidad de lectura secuencial: Hasta 545 MB/s. Velocidad de escritura secuencial: Hasta 515 MB/s.",
+    "texto": "Capacidad: 2 TB. Velocidad de lectura secuencial: Hasta 545 MB/s. Velocidad de escritura secuencial: Hasta 515 MB/s.",
     "foto": 1
    },
    {
@@ -43670,7 +43670,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Ventilador: 120mm FDB Silent ventilador.",
+    "texto": "Ventilador: 120 mm FDB Silent ventilador.",
     "foto": 2
    },
    {
@@ -43765,7 +43765,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Ventilador: 120mm FDB Silent ventilador.",
+    "texto": "Ventilador: 120 mm FDB Silent ventilador.",
     "foto": 2
    },
    {
@@ -44030,7 +44030,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Ventilador: 135mm FDB Silent ventilador.",
+    "texto": "Ventilador: 135 mm FDB Silent ventilador.",
     "foto": 2
    },
    {
@@ -44129,7 +44129,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Tecnología de rodamiento del ventilador: Sleeve. Tamaño del ventilador (mm): 120mm.",
+    "texto": "Tecnología de rodamiento del ventilador: Sleeve. Tamaño del ventilador (mm): 120 mm.",
     "foto": 2
    },
    {
@@ -44340,7 +44340,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Tamaño del ventilador: 135mm. Rodamiento del ventilador: FDB (Cojinete de fluido dinámico). Velocidad del ventilador: 2300±10 RPM.",
+    "texto": "Tamaño del ventilador: 135 mm. Rodamiento del ventilador: FDB (Cojinete de fluido dinámico). Velocidad del ventilador: 2300±10 RPM.",
     "foto": 3
    },
    {
@@ -44350,7 +44350,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones: 150 x 150 x 86mm. Peso: 1.8 kg."
+    "texto": "Dimensiones: 150 x 150 x 86 mm. Peso: 1.8 kg."
    }
   ]
  },
@@ -44483,7 +44483,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Tamaño del ventilador: 135 x 135 x 25mm. Rodamiento del ventilador: Rodamientos de doble bola. Velocidad del ventilador: 2700 ± 10% RPM.",
+    "texto": "Tamaño del ventilador: 135 x 135 x 25 mm. Rodamiento del ventilador: Rodamientos de doble bola. Velocidad del ventilador: 2700 ± 10% RPM.",
     "foto": 2
    },
    {
@@ -44493,7 +44493,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones: 210 x 150 x 86mm. Peso: Producto + cables：2.5kg + 1.84kg (5.51lb+4.06lb) ±5%.",
+    "texto": "Dimensiones: 210 x 150 x 86 mm. Peso: Producto + cables：2.5kg + 1.84kg (5.51lb+4.06lb) ±5%.",
     "foto": 4
    }
   ]
@@ -44642,7 +44642,7 @@
   "destacados": [
    {
     "titulo": "Refrigeración",
-    "texto": "Frontal: 3 x 120mm / 2 x 140mm. Superior: 2 x 120mm / 2 x 140mm. Fuente de poder: 2 x 120mm. Trasero: 1 x 120mm.",
+    "texto": "Frontal: 3 x 120 mm / 2 x 140 mm. Superior: 2 x 120 mm / 2 x 140 mm. Fuente de poder: 2 x 120 mm. Trasero: 1 x 120 mm.",
     "foto": 1
    },
    {
@@ -44652,7 +44652,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Largo máximo de la tarjeta de video: ≤ 340mm (con frontal ventilador), ≤ 370mm (without frontal ventilador). Altura máxima del disipador de CPU: ≤ 160mm. Largo máximo de la fuente: (Include cable) ≤ 200mm (con HDD), (Include cable) ≤ 370mm (without HDD). Peso neto: 6.3 Kg.",
+    "texto": "Largo máximo de la tarjeta de video: ≤ 340 mm (con frontal ventilador), ≤ 370 mm (without frontal ventilador). Altura máxima del disipador de CPU: ≤ 160 mm. Largo máximo de la fuente: (Include cable) ≤ 200 mm (con HDD), (Include cable) ≤ 370 mm (without HDD). Peso neto: 6.3 Kg.",
     "foto": 4
    }
   ]
@@ -44892,7 +44892,7 @@
   "destacados": [
    {
     "titulo": "Refrigeración",
-    "texto": "Frontal: 3 x 140 / 3 x 120mm. Superior: 2 x 140 / 3 x 120mm. Cubierta de la fuente: 2 x 140 / 2 x 120mm. Trasero: 1 x 140 / 1 x 120mm.",
+    "texto": "Frontal: 3 x 140 / 3 x 120 mm. Superior: 2 x 140 / 3 x 120 mm. Cubierta de la fuente: 2 x 140 / 2 x 120 mm. Trasero: 1 x 140 / 1 x 120 mm.",
     "foto": 1
    },
    {
@@ -44902,7 +44902,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Largo máximo de la tarjeta de video: ≤420mm. Altura máxima del disipador de CPU: ≤185mm. Largo máximo de la fuente: (Include cable)≤240mm. Peso neto: 7.70 Kg.",
+    "texto": "Largo máximo de la tarjeta de video: ≤420 mm. Altura máxima del disipador de CPU: ≤185 mm. Largo máximo de la fuente: (Include cable)≤240 mm. Peso neto: 7.70 Kg.",
     "foto": 3
    }
   ]
@@ -45044,7 +45044,7 @@
   "destacados": [
    {
     "titulo": "Refrigeración",
-    "texto": "Superior: 3 x 120mm / 2 x 140mm. Lateral: 2 x 120mm. Cubierta de la fuente: 3 x 120mm. Trasero: 120mm.",
+    "texto": "Superior: 3 x 120 mm / 2 x 140 mm. Lateral: 2 x 120 mm. Cubierta de la fuente: 3 x 120 mm. Trasero: 120 mm.",
     "foto": 1
    },
    {
@@ -45054,7 +45054,7 @@
    },
    {
     "titulo": "Pantalla",
-    "texto": "Panel lateral: 4mm vidrio templado.",
+    "texto": "Panel lateral: 4 mm vidrio templado.",
     "foto": 3
    },
    {
@@ -45341,7 +45341,7 @@
   "destacados": [
    {
     "titulo": "Refrigeración",
-    "texto": "Superior: 3 x 120 / 3 x 140 / 2 x 160mm. Lateral: 3 x 120 / 2 x 140mm. Inferior: 3 x 120 / 3 x 140 / 2 x 160mm. Trasero: 120 / 140mm.",
+    "texto": "Superior: 3 x 120 / 3 x 140 / 2 x 160 mm. Lateral: 3 x 120 / 2 x 140 mm. Inferior: 3 x 120 / 3 x 140 / 2 x 160 mm. Trasero: 120 / 140 mm.",
     "foto": 1
    },
    {
@@ -45351,7 +45351,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Largo máximo de la tarjeta de video: ≤ 440mm. Altura máxima del disipador de CPU: ≤ 175mm. Largo máximo de la fuente: (Not include cable)≤ 210mm. Peso neto: 10.78 Kg.",
+    "texto": "Largo máximo de la tarjeta de video: ≤ 440 mm. Altura máxima del disipador de CPU: ≤ 175 mm. Largo máximo de la fuente: (Not include cable)≤ 210 mm. Peso neto: 10.78 Kg.",
     "foto": 3
    }
   ],
@@ -46050,7 +46050,7 @@
   "destacados": [
    {
     "titulo": "Refrigeración",
-    "texto": "Ventiladores frontales soportados: 120mm x 3. Ventiladores preinstalados (frontal): 120mm fixed RGB ventilador x 3. Máximo de ventiladores: 6. Refrigeración líquida soportada (frontal): 240mm / 120mm.",
+    "texto": "Ventiladores frontales soportados: 120 mm x 3. Ventiladores preinstalados (frontal): 120 mm fixed RGB ventilador x 3. Máximo de ventiladores: 6. Refrigeración líquida soportada (frontal): 240 mm / 120 mm.",
     "foto": 1
    },
    {
@@ -46190,7 +46190,7 @@
   "destacados": [
    {
     "titulo": "Refrigeración",
-    "texto": "Ventiladores frontales soportados: 120mm x 3 / 140mm x 3. Ventiladores preinstalados (frontal): 120mm fixed RGB ventilador x 3. Máximo de ventiladores: 8. Refrigeración líquida soportada (frontal): * 240mm / 140mm / 120mm.",
+    "texto": "Ventiladores frontales soportados: 120 mm x 3 / 140 mm x 3. Ventiladores preinstalados (frontal): 120 mm fixed RGB ventilador x 3. Máximo de ventiladores: 8. Refrigeración líquida soportada (frontal): * 240 mm / 140 mm / 120 mm.",
     "foto": 1
    },
    {
@@ -46335,7 +46335,7 @@
   "destacados": [
    {
     "titulo": "Refrigeración",
-    "texto": "Ventiladores frontales soportados: 120mm x 3 / 140mm x 3. Ventiladores preinstalados (frontal): 120mm ARGB PWM ventilador x 3. Máximo de ventiladores: 8. Refrigeración líquida soportada (frontal): * 240mm / 140mm / 120mm.",
+    "texto": "Ventiladores frontales soportados: 120 mm x 3 / 140 mm x 3. Ventiladores preinstalados (frontal): 120 mm ARGB PWM ventilador x 3. Máximo de ventiladores: 8. Refrigeración líquida soportada (frontal): * 240 mm / 140 mm / 120 mm.",
     "foto": 1
    },
    {
@@ -46478,7 +46478,7 @@
   "destacados": [
    {
     "titulo": "Refrigeración",
-    "texto": "Ventiladores frontales soportados: 180mm x 2 / 140mm x 2 / 120mm x 3. Ventiladores preinstalados (frontal): 180mm ARGB PWM ventilador x 2. Máximo de ventiladores: 8. Refrigeración líquida soportada (frontal): 360mm / 280mm / 240mm.",
+    "texto": "Ventiladores frontales soportados: 180 mm x 2 / 140 mm x 2 / 120 mm x 3. Ventiladores preinstalados (frontal): 180 mm ARGB PWM ventilador x 2. Máximo de ventiladores: 8. Refrigeración líquida soportada (frontal): 360 mm / 280 mm / 240 mm.",
     "foto": 1
    },
    {
@@ -46735,7 +46735,7 @@
   "destacados": [
    {
     "titulo": "Refrigeración",
-    "texto": "Ventiladores superiores soportados: 120mm x 3 / 140mm x 2. Ventiladores preinstalados (inferior): 120mm Reversed ARGB PWM ventilador x 1. Máximo de ventiladores: 9. Refrigeración líquida soportada (superior): 360mm / 280mm / 240mm / 140mm / 120mm.",
+    "texto": "Ventiladores superiores soportados: 120 mm x 3 / 140 mm x 2. Ventiladores preinstalados (inferior): 120 mm Reversed ARGB PWM ventilador x 1. Máximo de ventiladores: 9. Refrigeración líquida soportada (superior): 360 mm / 280 mm / 240 mm / 140 mm / 120 mm.",
     "foto": 2
    },
    {
@@ -46826,12 +46826,12 @@
   "destacados": [
    {
     "titulo": "Refrigeración",
-    "texto": "Ventilador incluido: INVADERXMINIMT:, 5 x 120mm ARGB, (4 x ventiladores invertidos + 1 x ventilador normal). Soporte del ventilador: Parte Trasera: 120mm x 1, Parte Superior: 120mm x 2 / 140mm x 2, Cubierta PSU :120mm x 2. Soporte del radiador: Trasero 120mm, Parte superior: 240 mm.",
+    "texto": "Ventilador incluido: INVADERXMINIMT:, 5 x 120 mm ARGB, (4 x ventiladores invertidos + 1 x ventilador normal). Soporte del ventilador: Parte Trasera: 120 mm x 1, Parte Superior: 120 mm x 2 / 140 mm x 2, Cubierta PSU :120 mm x 2. Soporte del radiador: Trasero 120 mm, Parte superior: 240 mm.",
     "foto": 1
    },
    {
     "titulo": "Materiales y resistencia",
-    "texto": "Material: SPCC/ Vidrio templado de 4mm. Tamaño del chasis: Mid-Tower.",
+    "texto": "Material: SPCC/ Vidrio templado de 4 mm. Tamaño del chasis: Mid-Tower.",
     "foto": 3
    },
    {
@@ -46841,7 +46841,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones: 460mm x 210mm x 359mm (Al*An*P). Peso: INVADERXMINIMT, Producto: 5,7kg, con Paquete: 6,8kg.",
+    "texto": "Dimensiones: 460 mm x 210 mm x 359 mm (Al*An*P). Peso: INVADERXMINIMT, Producto: 5,7kg, con Paquete: 6,8kg.",
     "foto": 5
    }
   ]
@@ -48216,7 +48216,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Tipo de enfriamiento: Activo. Tecnología  de enfriamiento: MSI TORX FAN 5.0. Número de ventiladores: 2 Ventilador(es).",
+    "texto": "Tipo de enfriamiento: Activo. Tecnología de enfriamiento: MSI TORX FAN 5.0. Número de ventiladores: 2 Ventilador(es).",
     "foto": 3
    },
    {
@@ -48482,7 +48482,7 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Capacidad: 64GB (también disponible en 128GB, 256GB y 512GB).",
+    "texto": "Capacidad: 64 GB (también disponible en 128 GB, 256 GB y 512 GB).",
     "foto": 2
    },
    {
@@ -48492,7 +48492,7 @@
    },
    {
     "titulo": "Funciones",
-    "texto": "Número de parte: DTXS/64GB."
+    "texto": "Número de parte: DTXS/64 GB."
    }
   ]
  },
@@ -48955,7 +48955,7 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Capacidad: 256GB.",
+    "texto": "Capacidad: 256 GB.",
     "foto": 2
    },
    {
@@ -51259,7 +51259,7 @@
    },
    {
     "titulo": "Sonido",
-    "texto": "Drivers: 50mm. Impedancia: 32 Ohms @ 1 kHz. Respuesta de frecuencia (audífonos): 20Hz-40kHz. Sensibilidad (audífonos): 116dB (+/-3dB).",
+    "texto": "Drivers: 50 mm. Impedancia: 32 Ohms @ 1 kHz. Respuesta de frecuencia (audífonos): 20Hz-40kHz. Sensibilidad (audífonos): 116dB (+/-3dB).",
     "foto": 3
    },
    {
@@ -52020,7 +52020,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Longitud: 216mm / 8.5 pulgadas. Ancho: 192mm / 7.5 pulgadas. Altura: 91mm / 3.6 pulgadas. Peso: 300g.",
+    "texto": "Longitud: 216 mm / 8.5 pulgadas. Ancho: 192 mm / 7.5 pulgadas. Altura: 91 mm / 3.6 pulgadas. Peso: 300g.",
     "foto": 3
    }
   ]
@@ -53365,7 +53365,7 @@
    },
    {
     "titulo": "Conexión inalámbrica",
-    "texto": "Conexión: cable USB-C a USB-C con adaptador USB-A extraíble, dongle USB 2.4GHz, Bluetooth 5.0/3.0."
+    "texto": "Conexión: cable USB-C a USB-C con adaptador USB-A extraíble, dongle USB 2.4 GHz, Bluetooth 5.0/3.0."
    }
   ]
  },
@@ -58053,7 +58053,7 @@
   "destacados": [
    {
     "titulo": "Pantalla",
-    "texto": "Panel de puertos: USB 3.0 x 1 / USB 2.0 x 1 / 3.5mm Audio jack x 2 / RGB button.",
+    "texto": "Panel de puertos: USB 3.0 x 1 / USB 2.0 x 1 / 3.5 mm Audio jack x 2 / RGB button.",
     "foto": 1
    },
    {
@@ -59949,7 +59949,7 @@
    },
    {
     "titulo": "Funciones",
-    "texto": "Velocidad de transferencia: Hasta que 5Gbps."
+    "texto": "Velocidad de transferencia: Hasta 5 Gbps."
    }
   ]
  },
@@ -60730,12 +60730,12 @@
   "destacados": [
    {
     "titulo": "Funciones",
-    "texto": "Estándares y Protocolos: IEEE 802.3i, IEEE 802.3u, IEEE 802.3ab , IEEE 802.3x. Interface: 16 10/100/1000Mbps RJ45 Ports (Auto Negotiation/Auto MDI/MDIX). Consumo de Energía: Máximo: 13.3W (220V/50Hz). Consumo Máximo de energía: 9.95W(220V/50Hz).",
+    "texto": "Estándares y Protocolos: IEEE 802.3i, IEEE 802.3u, IEEE 802.3ab , IEEE 802.3x. Interface: 16 10/100/1000 Mbps RJ45 Ports (Auto Negotiation/Auto MDI/MDIX). Consumo de Energía: Máximo: 13.3W (220V/50Hz). Consumo Máximo de energía: 9.95W(220V/50Hz).",
     "foto": 1
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Capacidad de Switcheo: 32Gbps.",
+    "texto": "Capacidad de Switcheo: 32 Gbps.",
     "foto": 3
    },
    {
@@ -65062,7 +65062,7 @@
    },
    {
     "titulo": "Batería de 6.000 mAh",
-    "texto": "6000mAh (típ). Carga rápida de 15W.",
+    "texto": "6000 mAh (típ). Carga rápida de 15W.",
     "foto": 3
    }
   ],
@@ -65356,7 +65356,7 @@
    },
    {
     "titulo": "Batería de 5.500 mAh",
-    "texto": "5500mAh (típ). Carga turbo de 45W.",
+    "texto": "5500 mAh (típ). Carga turbo de 45W.",
     "foto": 3
    }
   ],
@@ -65649,7 +65649,7 @@
    },
    {
     "titulo": "Batería de 6.000 mAh",
-    "texto": "6000mAh (típ). Soporta carga rápida de 33W.",
+    "texto": "6000 mAh (típ). Soporta carga rápida de 33W.",
     "foto": 3
    }
   ],
@@ -65939,7 +65939,7 @@
    },
    {
     "titulo": "Batería de 7.000 mAh",
-    "texto": "Batería de 7000mAh (típ). Carga rápida de 33W.",
+    "texto": "Batería de 7000 mAh (típ). Carga rápida de 33W.",
     "foto": 3
    }
   ],
@@ -66230,7 +66230,7 @@
    },
    {
     "titulo": "Batería de 7.500 mAh",
-    "texto": "7500mAh (típ). Admite carga turbo de 45W.",
+    "texto": "7500 mAh (típ). Admite carga turbo de 45W.",
     "foto": 3
    }
   ],
@@ -66529,7 +66529,7 @@
    },
    {
     "titulo": "Batería de 7.700 mAh",
-    "texto": "Batería de 7700mAh (típ). Carga turbo de 45W.",
+    "texto": "Batería de 7700 mAh (típ). Carga turbo de 45W.",
     "foto": 3
    }
   ],
@@ -66870,7 +66870,7 @@
    },
    {
     "titulo": "Batería de 5.110 mAh",
-    "texto": "5110mAh (típ.). HyperCharge de 120W.",
+    "texto": "5110 mAh (típ.). HyperCharge de 120W.",
     "foto": 3
    }
   ],
@@ -67193,7 +67193,7 @@
    },
    {
     "titulo": "Batería de 8.340 mAh",
-    "texto": "Batería de silicio-carbono de 8340mAh(típ). HyperCharge de 67W.",
+    "texto": "Batería de silicio-carbono de 8340 mAh(típ). HyperCharge de 67W.",
     "foto": 3
    }
   ],
@@ -67565,7 +67565,7 @@
    },
    {
     "titulo": "Batería de 7.000 mAh",
-    "texto": "Batería de 7000mAh (típ) con silicio-carbono. HyperCharge de 100W con cable.",
+    "texto": "Batería de 7000 mAh (típ) con silicio-carbono. HyperCharge de 100W con cable.",
     "foto": 3
    }
   ],
@@ -67906,7 +67906,7 @@
    },
    {
     "titulo": "Batería de 8.500 mAh",
-    "texto": "8500mAh (típ). HyperCharge de 100W.",
+    "texto": "8500 mAh (típ). HyperCharge de 100W.",
     "foto": 3
    }
   ],
@@ -68181,7 +68181,7 @@
    },
    {
     "titulo": "Batería de 5.200 mAh",
-    "texto": "5200mAh (típ.). Admite la carga rápida de 15W.",
+    "texto": "5200 mAh (típ.). Admite la carga rápida de 15W.",
     "foto": 3
    }
   ],
@@ -68633,7 +68633,7 @@
    },
    {
     "titulo": "Batería de 6.500 mAh",
-    "texto": "Batería de 6500mAh (típ). HyperCharge de 100W.",
+    "texto": "Batería de 6500 mAh (típ). HyperCharge de 100W.",
     "foto": 3
    }
   ],
@@ -69685,7 +69685,7 @@
    },
    {
     "titulo": "Batería de 5.130 mAh",
-    "texto": "Capacidad: 5130mAh (valor nominal), 5260mAh (valor típico). Tipo: Batería de polímero de iones de litio. Carga por cable: Compatible con 15W.",
+    "texto": "Capacidad: 5130 mAh (valor nominal), 5260 mAh (valor típico). Tipo: Batería de polímero de iones de litio. Carga por cable: Compatible con 15W.",
     "foto": 3
    }
   ],
@@ -70154,7 +70154,7 @@
    },
    {
     "titulo": "Batería de 5.000 mAh",
-    "texto": "Capacidad: 5000mAh (valor típico). Tipo: Batería de polimero de iones de litio. Carga por cable: Soporta carga hasta 5V/2A.",
+    "texto": "Capacidad: 5000 mAh (valor típico). Tipo: Batería de polimero de iones de litio. Carga por cable: Soporta carga hasta 5V/2A.",
     "foto": 3
    }
   ],
@@ -72838,7 +72838,7 @@
    },
    {
     "titulo": "Batería de 5.000 mAh",
-    "texto": "Batería de 5.000 mAh y procesador Unisoc T7250 Octa-Core 1.8GHz, con Android 15.",
+    "texto": "Batería de 5.000 mAh y procesador Unisoc T7250 Octa-Core 1.8 GHz, con Android 15.",
     "foto": 4
    }
   ],
@@ -74466,7 +74466,7 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6.67\"",
-    "texto": "Tamaño Pantalla: 6.67 Pulgadas. Tipo de Pantalla: TFT. Resolución Pantalla: 720 * 1600.",
+    "texto": "Tamaño Pantalla: 6.67 Pulgadas. Tipo de Pantalla: TFT. Resolución Pantalla: 720 × 1600.",
     "foto": 1
    },
    {
@@ -75857,17 +75857,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 10.4\"",
-    "texto": "Tamaño (Pantalla principal): 10.4\" (263.1mm). Resolución (Pantalla principal): 2000 x 1200 (WUXGA+). Tecnología (Pantalla principal): TFT. Intensidad de color (Pantalla principal): 16M.",
+    "texto": "Tamaño (Pantalla principal): 10.4\" (263.1 mm). Resolución (Pantalla principal): 2000 x 1200 (WUXGA+). Tecnología (Pantalla principal): TFT. Intensidad de color (Pantalla principal): 16M.",
     "foto": 2
    },
    {
     "titulo": "Rendimiento",
-    "texto": "Velocidad de la CPU: 2.3GHz, 1.8GHz. Tipo CPU: Octa-Core.",
+    "texto": "Velocidad de la CPU: 2.3 GHz, 1.8 GHz. Tipo CPU: Octa-Core.",
     "foto": 4
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria_(GB): 4. Almacenamiento (GB): 64. Almacenamiento disponible (GB): 45.8. Soporte de almacenamiento externo: MicroSD (Hasta 1TB).",
+    "texto": "Memoria_(GB): 4. Almacenamiento (GB): 64. Almacenamiento disponible (GB): 45.8. Soporte de almacenamiento externo: MicroSD (Hasta 1 TB).",
     "foto": 5
    },
    {
@@ -76390,12 +76390,12 @@
   "destacados": [
    {
     "titulo": "Pantalla de 8.7\"",
-    "texto": "Tamaño (Pantalla Principal): 220.5mm (8.7\" rectangulo completo) / 219.6mm (8.6\" esquinas redondeadas). Resolución (Pantalla principal): 1340 x 800 (WXGA+). Tecnología (Pantalla principal): TFT. Intensidad de color (Pantalla principal): 16M.",
+    "texto": "Tamaño (Pantalla Principal): 220.5 mm (8.7\" rectangulo completo) / 219.6 mm (8.6\" esquinas redondeadas). Resolución (Pantalla principal): 1340 x 800 (WXGA+). Tecnología (Pantalla principal): TFT. Intensidad de color (Pantalla principal): 16M.",
     "foto": 1
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria_(GB): 8. Almacenamiento (GB): 128. Almacenamiento disponible (GB): 108.5. Soporte de almacenamiento externo: MicroSD (Hasta 2TB).",
+    "texto": "Memoria_(GB): 8. Almacenamiento (GB): 128. Almacenamiento disponible (GB): 108.5. Soporte de almacenamiento externo: MicroSD (Hasta 2 TB).",
     "foto": 2
    },
    {
@@ -76623,16 +76623,16 @@
    },
    {
     "titulo": "Rendimiento",
-    "texto": "Procesador: MediaTek Helio G100-Ultra Proceso de fabricación de 6nm CPU: A76+A55, 2×A76@2.2GHz + 6×A55@2.0GHz GPU: Mali-G57 MC2.",
+    "texto": "Procesador: MediaTek Helio G100-Ultra Proceso de fabricación de 6nm CPU: A76+A55, 2×A76@2.2 GHz + 6×A55@2.0 GHz GPU: Mali-G57 MC2.",
     "foto": 5
    },
    {
     "titulo": "Memoria y almacenamiento",
-    "texto": "Almacenamiento y RAM: 4GB + 128GB, 6GB + 128GB, 8GB + 256GB, LPDDR4X + UFS 2.2, Soporta almacenamiento ampliable: hasta 2TB."
+    "texto": "Almacenamiento y RAM: 4 GB + 128 GB, 6 GB + 128 GB, 8 GB + 256 GB, LPDDR4X + UFS 2.2, Soporta almacenamiento ampliable: hasta 2 TB."
    },
    {
     "titulo": "Batería de 9000 mAh",
-    "texto": "Batería y carga: 9000mAh (típ.), Carga rápida de 18W (incluye cargador de 15W), USB tipo C, PD2.0 / QC2.0."
+    "texto": "Batería y carga: 9000 mAh (típ.), Carga rápida de 18W (incluye cargador de 15W), USB tipo C, PD2.0 / QC2.0."
    }
   ]
  },
@@ -80618,12 +80618,12 @@
   "destacados": [
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Audífonos: 45mAh. Parámetros de entrada del audífono: 5V⎓100mA.",
+    "texto": "Audífonos: 45 mAh. Parámetros de entrada del audífono: 5V⎓100mA.",
     "foto": 3
    },
    {
     "titulo": "Batería de 480 mAh",
-    "texto": "Estuche de carga: 480mAh. Puerto de carga: Tipo C. Parámetros de entrada del estuche de carga: 5V⎓500mA máx. Parámetros de salida del estuche de carga: 5V⎓200mA máx."
+    "texto": "Estuche de carga: 480 mAh. Puerto de carga: Tipo C. Parámetros de entrada del estuche de carga: 5V⎓500mA máx. Parámetros de salida del estuche de carga: 5V⎓200mA máx."
    },
    {
     "titulo": "Sonido",
@@ -80898,7 +80898,7 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Capacidad de la batería: Audífonos, 57mAh, Estuche de carga, 600mAh.",
+    "texto": "Capacidad de la batería: Audífonos, 57 mAh, Estuche de carga, 600 mAh.",
     "foto": 3
    },
    {
@@ -81227,7 +81227,7 @@
   "destacados": [
    {
     "titulo": "Batería de 5200 mAh",
-    "texto": "Batería: Iones de litio, 7.3V, 5200mAh. Carga de batería: 5V 3A, 9V 2A, 12V 2A (12V 2A 4 horas).",
+    "texto": "Batería: Iones de litio, 7.3V, 5200 mAh. Carga de batería: 5V 3A, 9V 2A, 12V 2A (12V 2A 4 horas).",
     "foto": 2
    },
    {
@@ -82941,7 +82941,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Peso del producto: Aprox. 16.3kg ±3%. Altura del conductor: 140cm a 200cm.",
+    "texto": "Peso del producto: Aprox. 16.3kg ±3%. Altura del conductor: 140 cm a 200 cm.",
     "foto": 4
    }
   ]
@@ -83089,7 +83089,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones (L/A/Al): 1140 × 512 × 1264mm (desplegado) 1140 × 512 × 555mm (plegado). Peso del producto: Aprox. 18.1kg ±3%. Altura del conductor: 140 a 200cm.",
+    "texto": "Dimensiones (L/A/Al): 1140 × 512 × 1264 mm (desplegado) 1140 × 512 × 555 mm (plegado). Peso del producto: Aprox. 18.1kg ±3%. Altura del conductor: 140 a 200 cm.",
     "foto": 4
    }
   ]
@@ -83235,7 +83235,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones (L/W/H): 1274 x 595 x 1292mm (desplegado) 1274 x 595 x 619mm (plegado). Peso del producto: Aprox. 26.3kg ±3%. Altura del conductor: 140 a 200cm."
+    "texto": "Dimensiones (L/W/H): 1274 x 595 x 1292 mm (desplegado) 1274 x 595 x 619 mm (plegado). Peso del producto: Aprox. 26.3kg ±3%. Altura del conductor: 140 a 200 cm."
    }
   ]
  },
@@ -84055,7 +84055,7 @@
    },
    {
     "titulo": "Compatibilidad",
-    "texto": "Compatibilidad de muñeca: Band 10 / Band 10 Ceramic Edition: 135–210mm, Band 10 Glimmer Edition: De 135 a 180 mm. Apps compatibles: App Mi Fitness.",
+    "texto": "Compatibilidad de muñeca: Band 10 / Band 10 Ceramic Edition: 135–210 mm, Band 10 Glimmer Edition: De 135 a 180 mm. Apps compatibles: App Mi Fitness.",
     "foto": 3
    },
    {
@@ -84271,7 +84271,7 @@
    },
    {
     "titulo": "Batería de 470 mAh",
-    "texto": "Batería: Uso ligero: 18 días, Uso normal: 12 días, Uso intensivo: 6 días, Capacidad: 470mAh.",
+    "texto": "Batería: Uso ligero: 18 días, Uso normal: 12 días, Uso intensivo: 6 días, Capacidad: 470 mAh.",
     "foto": 2
    },
    {
@@ -84500,7 +84500,7 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Capacidad de la batería: Audífonos, 57mAh, Estuche de carga, 600mAh.",
+    "texto": "Capacidad de la batería: Audífonos, 57 mAh, Estuche de carga, 600 mAh.",
     "foto": 4
    },
    {
@@ -84622,12 +84622,12 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Capacidad de la batería: Audífonos:, 54mAh, Estuche de carga:, 480mAh.",
+    "texto": "Capacidad de la batería: Audífonos:, 54 mAh, Estuche de carga:, 480 mAh.",
     "foto": 3
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones de un solo audífono: 30.6mm × 21.4mm × 24.5mm. Dimensiones del estuche de carga: 61.05mm × 48.28mm × 25.17mm. Peso de un solo audífono: Aprox. 5.2g. Peso del estuche de carga: Aprox. 36.1g.",
+    "texto": "Dimensiones de un solo audífono: 30.6 mm × 21.4 mm × 24.5 mm. Dimensiones del estuche de carga: 61.05 mm × 48.28 mm × 25.17 mm. Peso de un solo audífono: Aprox. 5.2g. Peso del estuche de carga: Aprox. 36.1g.",
     "foto": 4
    }
   ]
@@ -85871,12 +85871,12 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16GB DDR5.",
+    "texto": "Memoria RAM: 16 GB DDR5.",
     "foto": 3
    },
    {
     "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: NVMe 512GB.",
+    "texto": "Unidad de estado sólido: NVMe 512 GB.",
     "foto": 4
    }
   ]
@@ -85915,7 +85915,7 @@
   "destacados": [
    {
     "titulo": "Memoria y almacenamiento",
-    "texto": "Memoria RAM: 8GB DDR4. Almacenamiento: SSD de 512GB.",
+    "texto": "Memoria RAM: 8 GB DDR4. Almacenamiento: SSD de 512 GB.",
     "foto": 1
    },
    {
@@ -86297,12 +86297,12 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16GB DDR4.",
+    "texto": "Memoria RAM: 16 GB DDR4.",
     "foto": 4
    },
    {
     "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: NVMe 512GB.",
+    "texto": "Unidad de estado sólido: NVMe 512 GB.",
     "foto": 5
    }
   ]
@@ -91510,7 +91510,7 @@
   "destacados": [
    {
     "titulo": "Memoria y almacenamiento",
-    "texto": "Memoria RAM: 16GB DDR4. Almacenamiento: SSD de 1TB.",
+    "texto": "Memoria RAM: 16 GB DDR4. Almacenamiento: SSD de 1 TB.",
     "foto": 2
    },
    {
@@ -93111,7 +93111,7 @@
   "destacados": [
    {
     "titulo": "Memoria y almacenamiento",
-    "texto": "Memoria RAM: 16GB DDR4. Almacenamiento: SSD de 512GB.",
+    "texto": "Memoria RAM: 16 GB DDR4. Almacenamiento: SSD de 512 GB.",
     "foto": 1
    },
    {
@@ -96065,7 +96065,7 @@
   "destacados": [
    {
     "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: NVMe 512GB. Monitor: 15″ FULL HD.",
+    "texto": "Unidad de estado sólido: NVMe 512 GB. Monitor: 15″ FULL HD.",
     "foto": 1
    },
    {
@@ -96075,7 +96075,7 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: DDR5 16GB.",
+    "texto": "Memoria RAM: DDR5 16 GB.",
     "foto": 3
    }
   ]
@@ -97064,12 +97064,12 @@
    },
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Memoria RAM: 16GB DDR5.",
+    "texto": "Memoria RAM: 16 GB DDR5.",
     "foto": 3
    },
    {
     "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: M.2 NVMe 512GB.",
+    "texto": "Unidad de estado sólido: M.2 NVMe 512 GB.",
     "foto": 4
    }
   ]
@@ -101511,7 +101511,7 @@
    },
    {
     "titulo": "Batería de 5.200 mAh",
-    "texto": "5200mAh (típ). Carga rápida de 15W.",
+    "texto": "5200 mAh (típ). Carga rápida de 15W.",
     "foto": 2
    }
   ],
@@ -102168,7 +102168,7 @@
    },
    {
     "titulo": "Batería de hasta 7.500 mAh",
-    "texto": "Capacidad: LBU-LX1: 7000mAh (valor típico) LBU-LX2&LBU-LX3: 7500mAh (valor típico) · LBU-LX1:. Tipo: Batería de polímero de iones de litio. Carga por cable: Soporta hasta 45W (11V/4.1A) de super carga.",
+    "texto": "Capacidad: LBU-LX1: 7000 mAh (valor típico) LBU-LX2&LBU-LX3: 7500 mAh (valor típico) · LBU-LX1:. Tipo: Batería de polímero de iones de litio. Carga por cable: Soporta hasta 45W (11V/4.1A) de super carga.",
     "foto": 3
    }
   ],
@@ -102434,7 +102434,7 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,78 pulgadas",
-    "texto": "Pantalla AMOLED de 6,78 pulgadas, con resolución 1208*2644.",
+    "texto": "Pantalla AMOLED de 6,78 pulgadas, con resolución 1208 × 2644.",
     "foto": 1
    },
    {
@@ -103899,7 +103899,7 @@
    },
    {
     "titulo": "Batería de 6.500 mAh",
-    "texto": "Batería de 6500mAh(típ). Carga turbo de 45W.",
+    "texto": "Batería de 6500 mAh(típ). Carga turbo de 45W.",
     "foto": 3
    }
   ],
@@ -104339,7 +104339,7 @@
    },
    {
     "titulo": "Conexión inalámbrica",
-    "texto": "Infra: Solo Wi-Fi, Solo Bluetooth. Tecnología de localización: GPS, Glonass, Beidou, Galileo. Wi-Fi: 802.11a/b/g/n 2.4GHz+5GHz. Perfiles Bluetooth: A2DP, AVRCP, HFP, HSP.",
+    "texto": "Infra: Solo Wi-Fi, Solo Bluetooth. Tecnología de localización: GPS, Glonass, Beidou, Galileo. Wi-Fi: 802.11a/b/g/n 2.4 GHz+5 GHz. Perfiles Bluetooth: A2DP, AVRCP, HFP, HSP.",
     "foto": 4
    }
   ]
@@ -104974,17 +104974,17 @@
   "destacados": [
    {
     "titulo": "Pantalla de 6,9\"",
-    "texto": "Pantalla OLED Xiaomi HyperRGB de 6.9\" (174.5mm). Xiaomi Shield Glass 3.0. Resolución: 2608×1200 Xiaomi HyperRGB.",
+    "texto": "Pantalla OLED Xiaomi HyperRGB de 6.9\" (174.5 mm). Xiaomi Shield Glass 3.0. Resolución: 2608×1200 Xiaomi HyperRGB.",
     "foto": 1
    },
    {
     "titulo": "Cámara de 50 MP",
-    "texto": "50MP. Telefoto Leica de 200MP de 75-100mm. 200MP. 50MP. 50MP (Gran angular/Ultra gran angular/Telefoto). Modo 200MP (Telefoto).",
+    "texto": "50MP. Telefoto Leica de 200MP de 75-100 mm. 200MP. 50MP. 50MP (Gran angular/Ultra gran angular/Telefoto). Modo 200MP (Telefoto).",
     "foto": 2
    },
    {
     "titulo": "Batería de 6.000 mAh",
-    "texto": "6000mAh (típ). HyperCharge con cable de 90W.",
+    "texto": "6000 mAh (típ). HyperCharge con cable de 90W.",
     "foto": 3
    }
   ],
@@ -107971,7 +107971,7 @@
   "destacados": [
    {
     "titulo": "Capacidad y velocidad",
-    "texto": "Velocidad de Lectura: 1700. Velocidad de Escritura: 1100. Capacidad: 512GB.",
+    "texto": "Velocidad de Lectura: 1700. Velocidad de Escritura: 1100. Capacidad: 512 GB.",
     "foto": 1
    },
    {
@@ -108203,7 +108203,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Dimensiones (L x W x H): 140 x 150 x 86mm. Peso: Producto + Cables: 1450g+1350g, con Embalaje: 3.03kg.",
+    "texto": "Dimensiones (L x W x H): 140 x 150 x 86 mm. Peso: Producto + Cables: 1450g+1350g, con Embalaje: 3.03kg.",
     "foto": 5
    }
   ]
@@ -108401,7 +108401,7 @@
    },
    {
     "titulo": "Refrigeración",
-    "texto": "Tipo de enfriamiento: Activo. Tecnología  de enfriamiento: GIGABYTE WINDFORCE 2X. Número de ventiladores: 2 Ventilador(es).",
+    "texto": "Tipo de enfriamiento: Activo. Tecnología de enfriamiento: GIGABYTE WINDFORCE 2X. Número de ventiladores: 2 Ventilador(es).",
     "foto": 4
    },
    {
@@ -111790,7 +111790,7 @@
    },
    {
     "titulo": "Batería de 5.000 mAh",
-    "texto": "Batería de 5.000 mAh y procesador Unisoc T820 5G Octa-Core 2.7GHz Gaming Processor, con Android 15."
+    "texto": "Batería de 5.000 mAh y procesador Unisoc T820 5G Octa-Core 2.7 GHz Gaming Processor, con Android 15."
    }
   ],
   "distintas": [
@@ -112150,7 +112150,7 @@
    },
    {
     "titulo": "Batería de 6.330 mAh",
-    "texto": "6330mAh (típ). HyperCharge con cable de 100W.",
+    "texto": "6330 mAh (típ). HyperCharge con cable de 100W.",
     "foto": 3
    }
   ],
@@ -113052,7 +113052,7 @@
    },
    {
     "titulo": "Batería de 8.340 mAh",
-    "texto": "Batería de 8340mAh (típ) con silicio-carbono. HyperCharge de 67W.",
+    "texto": "Batería de 8340 mAh (típ) con silicio-carbono. HyperCharge de 67W.",
     "foto": 3
    }
   ],
@@ -117580,7 +117580,7 @@
   "destacados": [
    {
     "titulo": "Refrigeración",
-    "texto": "Ventiladores frontales soportados: 120mm x 3 / 140mm x 3. Ventiladores preinstalados (frontal): 140mm ARGB PWM ventilador x 3. Máximo de ventiladores: 7. Refrigeración líquida soportada (frontal): * 360mm / 280mm / 240mm / 140mm / 120mm.",
+    "texto": "Ventiladores frontales soportados: 120 mm x 3 / 140 mm x 3. Ventiladores preinstalados (frontal): 140 mm ARGB PWM ventilador x 3. Máximo de ventiladores: 7. Refrigeración líquida soportada (frontal): * 360 mm / 280 mm / 240 mm / 140 mm / 120 mm.",
     "foto": 1
    },
    {
@@ -117590,7 +117590,7 @@
    },
    {
     "titulo": "Pantalla",
-    "texto": "Panel de puertos: USB 3.2 Gen 2x1 (10Gbps) tipo C x 1, USB 3.0 Type-A x 2, 4 Pole Headset Audio Jack, RGB Button.",
+    "texto": "Panel de puertos: USB 3.2 Gen 2x1 (10 Gbps) tipo C x 1, USB 3.0 Type-A x 2, 4 Pole Headset Audio Jack, RGB Button.",
     "foto": 3
    },
    {
@@ -117716,7 +117716,7 @@
   "destacados": [
    {
     "titulo": "Refrigeración",
-    "texto": "Ventiladores frontales soportados: *120mm x 2 / *140mm x 2 / 160mm x 2. Ventiladores preinstalados (frontal): 160mm ARGB PWM ventilador x 2 (Forward Blade). Máximo de ventiladores: 7. Refrigeración líquida soportada (frontal): *280mm / *240 mm / *140 mm / *120mm.",
+    "texto": "Ventiladores frontales soportados: *120 mm x 2 / *140 mm x 2 / 160 mm x 2. Ventiladores preinstalados (frontal): 160 mm ARGB PWM ventilador x 2 (Forward Blade). Máximo de ventiladores: 7. Refrigeración líquida soportada (frontal): *280 mm / *240 mm / *140 mm / *120 mm.",
     "foto": 1
    },
    {
@@ -118007,7 +118007,7 @@
   ]
  },
  "p45376": {
-  "resumen": "Eleva tus logros, con el escritorio Gamer AY1 con base de fibra de carbo, iluminiación RGB en sus laterales, porta vasos y diademas con placa de sistema electrico ajustable desde 73cm hasta 105cm de altura.",
+  "resumen": "Eleva tus logros, con el escritorio Gamer AY1 con base de fibra de carbo, iluminiación RGB en sus laterales, porta vasos y diademas con placa de sistema electrico ajustable desde 73 cm hasta 105 cm de altura.",
   "secciones": [
    [
     "Características",
@@ -118050,7 +118050,7 @@
    },
    {
     "titulo": "Diseño y medidas",
-    "texto": "Altura Base 73cm. Altura Max 105cm. Largo1.60cm. Ancho 60cm.",
+    "texto": "Altura Base 73 cm. Altura Max 105 cm. Largo1.60 cm. Ancho 60 cm.",
     "foto": 1
    }
   ]
@@ -132418,7 +132418,7 @@
   ]
  },
  "asfx608jmitu265": {
-  "resumen": "Portátil ASUS TUF Gaming FX608JMI-TU265 con procesador Intel Core i7 14650HX, 16 GB DDR5 de RAM, SSD de 1 TB y pantalla de 16\" WUXGA, con gráfica NVIDIA GeForce RTX 5060 8GB. Color Gray.",
+  "resumen": "Portátil ASUS TUF Gaming FX608JMI-TU265 con procesador Intel Core i7 14650HX, 16 GB DDR5 de RAM, SSD de 1 TB y pantalla de 16\" WUXGA, con gráfica NVIDIA GeForce RTX 5060 8 GB. Color Gray.",
   "ficha": [
    [
     "Procesador",
@@ -132478,7 +132478,7 @@
   ]
  },
  "lnlegion515iax10": {
-  "resumen": "Portátil Lenovo Legion 5 15IAX10 con procesador Intel Core Ultra 7 255HX, 32 GB DDR5 de RAM, SSD de 1 TB y pantalla de 15,1\" WQXGA OLED, con gráfica NVIDIA GeForce RTX 5060 8GB. Color Black.",
+  "resumen": "Portátil Lenovo Legion 5 15IAX10 con procesador Intel Core Ultra 7 255HX, 32 GB DDR5 de RAM, SSD de 1 TB y pantalla de 15,1\" WQXGA OLED, con gráfica NVIDIA GeForce RTX 5060 8 GB. Color Black.",
   "ficha": [
    [
     "Procesador",
@@ -132546,7 +132546,7 @@
   ]
  },
  "lnloq15ahp11": {
-  "resumen": "Portátil Lenovo LOQ 15AHP11 con procesador AMD Ryzen 7 250, 32 GB DDR5 de RAM, SSD de 1 TB y pantalla de 15,3\" WUXGA, con gráfica NVIDIA GeForce RTX 5060 8GB. Color Luna Grey.",
+  "resumen": "Portátil Lenovo LOQ 15AHP11 con procesador AMD Ryzen 7 250, 32 GB DDR5 de RAM, SSD de 1 TB y pantalla de 15,3\" WUXGA, con gráfica NVIDIA GeForce RTX 5060 8 GB. Color Luna Grey.",
   "ficha": [
    [
     "Procesador",
@@ -132832,7 +132832,7 @@
   ]
  },
  "acanv155251mb": {
-  "resumen": "Portátil Acer Nitro ANV15-52-51MB con procesador Intel Core 5 210H, 16 GB DDR5 de RAM, SSD de 512 GB y pantalla de 15,6\" FHD, con gráfica NVIDIA GeForce RTX 4050 6GB. Color Black.",
+  "resumen": "Portátil Acer Nitro ANV15-52-51MB con procesador Intel Core 5 210H, 16 GB DDR5 de RAM, SSD de 512 GB y pantalla de 15,6\" FHD, con gráfica NVIDIA GeForce RTX 4050 6 GB. Color Black.",
   "ficha": [
    [
     "Procesador",
@@ -132892,7 +132892,7 @@
   ]
  },
  "msicyborgb2rwfkg": {
-  "resumen": "Portátil MSI Cyborg 15 B2RWFKG-295US con procesador Intel Core 5 210H, 16 GB DDR5 de RAM, SSD de 512 GB y pantalla de 15,6\" FHD, con gráfica NVIDIA GeForce RTX 5060 8GB.",
+  "resumen": "Portátil MSI Cyborg 15 B2RWFKG-295US con procesador Intel Core 5 210H, 16 GB DDR5 de RAM, SSD de 512 GB y pantalla de 15,6\" FHD, con gráfica NVIDIA GeForce RTX 5060 8 GB.",
   "ficha": [
    [
     "Procesador",
@@ -132952,7 +132952,7 @@
   ]
  },
  "msicyborgc13we093": {
-  "resumen": "Portátil MSI Cyborg 15 C13WE-093US con procesador Intel Core i5 13420H, 16 GB DDR5 de RAM, SSD de 512 GB y pantalla de 15,6\" 144 Hz, con gráfica NVIDIA GeForce RTX 5050 8GB.",
+  "resumen": "Portátil MSI Cyborg 15 C13WE-093US con procesador Intel Core i5 13420H, 16 GB DDR5 de RAM, SSD de 512 GB y pantalla de 15,6\" 144 Hz, con gráfica NVIDIA GeForce RTX 5050 8 GB.",
   "ficha": [
    [
     "Procesador",
@@ -133012,7 +133012,7 @@
   ]
  },
  "acanv15a31r5aq": {
-  "resumen": "Portátil Acer Nitro ANV15-A31-R5AQ con procesador AMD Ryzen 7 170, 16 GB DDR5 de RAM, SSD de 1 TB y pantalla de 15,6\" FHD, con gráfica NVIDIA GeForce RTX 5050 8GB. Color Black.",
+  "resumen": "Portátil Acer Nitro ANV15-A31-R5AQ con procesador AMD Ryzen 7 170, 16 GB DDR5 de RAM, SSD de 1 TB y pantalla de 15,6\" FHD, con gráfica NVIDIA GeForce RTX 5050 8 GB. Color Black.",
   "ficha": [
    [
     "Procesador",
@@ -133080,7 +133080,7 @@
   ]
  },
  "dellaw15r5": {
-  "resumen": "Portátil Dell Alienware 15 Ryzen 5 220 con procesador AMD Ryzen 5 220, 16 GB DDR5 de RAM, SSD de 512 GB y pantalla de 15,3\" WUXGA 165 Hz, con gráfica NVIDIA GeForce RTX 4050 6GB. Color Black.",
+  "resumen": "Portátil Dell Alienware 15 Ryzen 5 220 con procesador AMD Ryzen 5 220, 16 GB DDR5 de RAM, SSD de 512 GB y pantalla de 15,3\" WUXGA 165 Hz, con gráfica NVIDIA GeForce RTX 4050 6 GB. Color Black.",
   "ficha": [
    [
     "Procesador",
@@ -133358,7 +133358,7 @@
   ]
  },
  "asv3607vmrp011": {
-  "resumen": "Portátil ASUS V3607VM-RP011 con procesador Intel Core 7 240H, 16 GB DDR5 de RAM, SSD de 1 TB y pantalla de 16\" WUXGA, con gráfica NVIDIA GeForce RTX 5060 8GB. Color Gray.",
+  "resumen": "Portátil ASUS V3607VM-RP011 con procesador Intel Core 7 240H, 16 GB DDR5 de RAM, SSD de 1 TB y pantalla de 16\" WUXGA, con gráfica NVIDIA GeForce RTX 5060 8 GB. Color Gray.",
   "ficha": [
    [
     "Procesador",
@@ -133418,7 +133418,7 @@
   ]
  },
  "lnlegion515ahp10": {
-  "resumen": "Portátil Lenovo Legion 5 15AHP10 con procesador AMD Ryzen 7 260, 16 GB DDR5 de RAM, SSD de 1 TB y pantalla de 15,1\" WQXGA OLED, con gráfica NVIDIA GeForce RTX 5060 8GB. Color Black.",
+  "resumen": "Portátil Lenovo Legion 5 15AHP10 con procesador AMD Ryzen 7 260, 16 GB DDR5 de RAM, SSD de 1 TB y pantalla de 15,1\" WQXGA OLED, con gráfica NVIDIA GeForce RTX 5060 8 GB. Color Black.",
   "ficha": [
    [
     "Procesador",
