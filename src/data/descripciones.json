@@ -29828,16 +29828,16 @@
      [
       "Altura total",
       "114,5 a 131 cm"
-     ],
-     [
-      "Peso máximo",
-      "120 kg"
      ]
     ]
    ],
    [
     "Más detalles",
     [
+     [
+      "Referencia",
+      "CGR-SPO-BLB"
+     ],
      [
       "Tapizado",
       "Tejido mallado"
@@ -29926,6 +29926,32 @@
       "22 kg (48.5 lb)"
      ]
     ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "72 × 68 × 124 cm"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Asiento",
+      "Profundidad ajustable"
+     ],
+     [
+      "Tapizado",
+      "Cuero PVC e imitación de lino"
+     ],
+     [
+      "Referencia",
+      "CGR-PRM-GLB"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -29954,6 +29980,18 @@
     "titulo": "Diseño y medidas",
     "texto": "Soporte máximo de peso: 120 kg (264.6 lb). Peso del producto: 22 kg (48.5 lb)."
    }
+  ],
+  "cifras": [
+   [
+    "120",
+    "kg",
+    "De peso máximo"
+   ],
+   [
+    "22",
+    "kg",
+    "Pesa la silla"
+   ]
   ]
  },
  "p61145": {
@@ -30278,6 +30316,15 @@
      [
       "Medidas sin empaque (ancho × alto × fondo)",
       "670 x 860 x 990 (mm)"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "CGR-RAE-GEB"
      ]
     ]
    ]
@@ -54818,6 +54865,23 @@
     "texto": "Ultra liviano, pequeño y ergonó.",
     "foto": 5
    }
+  ],
+  "cifras": [
+   [
+    "10.000",
+    "DPI",
+    "De resolución máxima"
+   ],
+   [
+    "42",
+    "g",
+    "De peso"
+   ],
+   [
+    "5",
+    "botones",
+    "En total"
+   ]
   ]
  },
  "p19112": {
@@ -57900,6 +57964,35 @@
      [
       "Medidas sin empaque (ancho × alto × fondo)",
       "700 x 590 x 1310 (mm)"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Respaldo",
+      "Multizona, con carcasa externa PAFRP"
+     ],
+     [
+      "Cojines",
+      "Para cabeza y zona lumbar"
+     ],
+     [
+      "Tapizado",
+      "Cuero sintético Hyper-Dura"
+     ],
+     [
+      "Apoyabrazos",
+      "Ajustables en 3D"
+     ],
+     [
+      "Ruedas",
+      "Silenciosas"
+     ],
+     [
+      "Referencia",
+      "CGR-ARX-BLB"
      ]
     ]
    ]
@@ -105532,10 +105625,6 @@
     "Más detalles",
     [
      [
-      "Formato",
-      "Over-ear"
-     ],
-     [
       "Micrófono",
       "Sí, manos libres"
      ],
@@ -105624,20 +105713,12 @@
       "Sí, manos libres"
      ],
      [
-      "Transductores",
-      "40 mm"
-     ],
-     [
       "Impedancia",
       "32 Ω"
      ],
      [
       "Respuesta de frecuencia",
       "20 Hz – 20 kHz"
-     ],
-     [
-      "Formato",
-      "Over-ear"
      ]
     ]
    ]
@@ -118084,10 +118165,6 @@
      [
       "Medidas",
       "10,2 × 2,7 × 2,7 cm"
-     ],
-     [
-      "Peso",
-      "63 g"
      ]
     ]
    ],
@@ -121289,6 +121366,24 @@
       "24.6 kg (54.2 lb)"
      ]
     ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "67 × 86 × 99 cm"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "CGR-RAE"
+     ]
+    ]
    ]
   ],
   "cifras": [
@@ -123642,6 +123737,18 @@
       "110 V"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "750",
+    "W",
+    "De potencia"
+   ],
+   [
+    "4",
+    "PCIe",
+    "Conectores"
    ]
   ]
  },
@@ -129630,20 +129737,12 @@
       "Sí, manos libres"
      ],
      [
-      "Transductores",
-      "40 mm"
-     ],
-     [
       "Respuesta de frecuencia",
       "20 Hz – 20 kHz"
      ],
      [
       "Controles",
       "Volumen, canciones y llamadas"
-     ],
-     [
-      "Formato",
-      "Over-ear"
      ],
      [
       "Asistentes de voz",
@@ -130816,6 +130915,23 @@
    "Cable auxiliar",
    "Funda",
    "Tarjeta de sonido USB"
+  ],
+  "cifras": [
+   [
+    "50",
+    "mm",
+    "De transductores"
+   ],
+   [
+    "70",
+    "h",
+    "De batería"
+   ],
+   [
+    "38",
+    "Ω",
+    "De impedancia"
+   ]
   ]
  },
  "p20288": {
@@ -132047,10 +132163,6 @@
      [
       "Micrófono",
       "Sí, 2 micrófonos"
-     ],
-     [
-      "Transductores",
-      "9 mm"
      ],
      [
       "Respuesta de frecuencia",
