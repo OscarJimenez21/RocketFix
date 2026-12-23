@@ -2146,7 +2146,13 @@
   "fotos/galeria/p19125-k3.jpg"
  ],
  "p19144": [
-  "fotos/galeria/p19144-2.jpg"
+  "fotos/galeria/p19144-2.jpg",
+  "fotos/galeria/p19144-m2.jpg",
+  "fotos/galeria/p19144-m3.jpg",
+  "fotos/galeria/p19144-m4.jpg",
+  "fotos/galeria/p19144-m5.jpg",
+  "fotos/galeria/p19144-m6.jpg",
+  "fotos/galeria/p19144-m7.jpg"
  ],
  "p19150": [
   "fotos/galeria/p19150-2.jpg",
@@ -2776,7 +2782,8 @@
   "fotos/galeria/p20289-5.jpg"
  ],
  "p20290": [
-  "fotos/galeria/p20290-2.jpg"
+  "fotos/galeria/p20290-2.jpg",
+  "fotos/galeria/p20290-m2.jpg"
  ],
  "p2069": [
   "fotos/galeria/p2069-2.jpg",
@@ -6280,5 +6287,20 @@
   "fotos/galeria/p45646-m2.jpg",
   "fotos/galeria/p45646-m3.jpg",
   "fotos/galeria/p45646-m4.jpg"
+ ],
+ "p6109": [
+  "fotos/galeria/p6109-m1.jpg"
+ ],
+ "tgintellect": [
+  "fotos/galeria/tgintellect-m1.jpg"
+ ],
+ "p16594": [
+  "fotos/galeria/p16594-m1.jpg"
+ ],
+ "tgintellectess": [
+  "fotos/galeria/tgintellectess-m1.jpg",
+  "fotos/galeria/tgintellectess-m2.jpg",
+  "fotos/galeria/tgintellectess-m3.jpg",
+  "fotos/galeria/tgintellectess-m4.jpg"
  ]
 }
