@@ -4999,7 +4999,7 @@
     [
      [
       "Ventilación",
-      "1 x CPU Fan, 1 x CPU OPT Fan, 1 x AIO Pump, 3 x Chassis Fan"
+      "1 conector para ventilador de CPU, 1 opcional de CPU, 1 para bomba AIO y 3 para ventiladores de la caja"
      ],
      [
       "Energía",
@@ -51748,7 +51748,7 @@
      ],
      [
       "Accesorios",
-      "1x HDMI™ Cable (2.0), 1x Power Cord (C13), 1x Power Adaptor, 1x Quick Guide"
+      "Cable HDMI 2.0, cable de corriente (C13), adaptador de corriente y guía rápida"
      ]
     ]
    ]
@@ -85141,8 +85141,8 @@
     "Función inteligente",
     [
      [
-      "Multi Device Experience",
-      "Mobile to TV, Sound Mirroring, Wireless TV On"
+      "Conexión con otros equipos",
+      "Del celular al TV, duplicación de sonido y encendido inalámbrico del TV"
      ],
      [
       "Apple AirPlay",
@@ -112214,7 +112214,7 @@
      ],
      [
       "Aplicación de personalización",
-      "Supported by Logi Options+ App on Windows® and macOS"
+      "Logi Options+ para Windows y macOS"
      ]
     ]
    ],
