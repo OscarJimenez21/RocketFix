@@ -15993,27 +15993,35 @@
   "resumen": "DataTraveler® Exodia de Kingston alcanza un rendimiento de grado, que facilita el acceso a portátiles, equipos de sobremesa, monitores y otros dispositivos digitales.",
   "secciones": [
    [
-    "Características",
+    "Datos técnicos",
     [
      [
-      "Capacidades",
+      "Capacidad",
       "256 GB"
      ],
      [
-      "Dimensiones",
-      "67,3 mm x 21,04 mm x 10,14 mm"
+      "Interfaz",
+      "USB 3.2 Gen 1 (USB-A)"
+     ],
+     [
+      "Medidas",
+      "67,3 × 21,04 × 10,14 mm"
      ],
      [
       "Peso",
-      "11g"
+      "11 g"
      ],
      [
-      "Temperatura de servicio",
-      "0°C~60°C"
+      "Diseño",
+      "Tapa protectora y aro para llavero"
+     ],
+     [
+      "Temperatura de uso",
+      "0 a 60 °C"
      ],
      [
       "Temperatura de almacenamiento",
-      "-20°C~85°C"
+      "-20 a 85 °C"
      ]
     ]
    ]
@@ -30850,14 +30858,6 @@
      [
       "Peso",
       "24,6 kg (54.2 lb)"
-     ],
-     [
-      "Peso neto",
-      "24.6(kg)"
-     ],
-     [
-      "Medidas sin empaque (ancho × alto × fondo)",
-      "670 x 860 x 990 (mm)"
      ]
     ]
    ],
@@ -30867,6 +30867,31 @@
      [
       "Referencia",
       "CGR-RAE-GEB"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Medidas",
+      "67 × 86 × 99 cm"
+     ],
+     [
+      "Reclinación",
+      "3 posiciones: 95°, 135° y 160°"
+     ],
+     [
+      "Relleno",
+      "Espuma de alta densidad"
+     ],
+     [
+      "Cabecera",
+      "Ergonómica"
+     ],
+     [
+      "Color",
+      "Verde militar (Army Green)"
      ]
     ]
    ]
@@ -49294,10 +49319,6 @@
       "57 mm x 19 mm x 11,8 mm"
      ],
      [
-      "Peso",
-      "72 g"
-     ],
-     [
       "Temperatura de funcionamiento",
       "0 °C a 60 °C"
      ],
@@ -49312,6 +49333,15 @@
      [
       "Número de parte",
       "DTXS/64 GB"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Peso",
+      "8,72 g"
      ]
     ]
    ]
@@ -49610,16 +49640,37 @@
       "USB-A 3.2 Gen 1"
      ],
      [
-      "Tapa",
-      "Extraíble"
-     ],
-     [
       "Material",
       "Plástico"
      ],
      [
       "Línea",
       "DataTraveler Exodia S"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Tapa",
+      "Giratoria, protege el conector"
+     ],
+     [
+      "Medidas",
+      "57 × 19 × 11,8 mm"
+     ],
+     [
+      "Peso",
+      "8,72 g"
+     ],
+     [
+      "Temperatura de uso",
+      "0 a 60 °C"
+     ],
+     [
+      "Compatible con",
+      "Windows 11, macOS 13.7.6+, Linux 4.4+ y Chrome OS"
      ]
     ]
    ]
@@ -49664,10 +49715,6 @@
       "USB-A 3.2 Gen 1"
      ],
      [
-      "Tapa",
-      "Extraíble"
-     ],
-     [
       "Material",
       "Plástico"
      ],
@@ -49678,11 +49725,27 @@
     ]
    ],
    [
-    "Más detalles",
+    "Más datos",
     [
      [
-      "Cierre",
-      "Tapa deslizante"
+      "Tapa",
+      "Giratoria, protege el conector"
+     ],
+     [
+      "Medidas",
+      "57 × 19 × 11,8 mm"
+     ],
+     [
+      "Peso",
+      "8,72 g"
+     ],
+     [
+      "Temperatura de uso",
+      "0 a 60 °C"
+     ],
+     [
+      "Compatible con",
+      "Windows 11, macOS 13.7.6+, Linux 4.4+ y Chrome OS"
      ]
     ]
    ]
@@ -61014,6 +61077,27 @@
       "Cremallera"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Interior",
+      "Forrado en TPU resistente a rayones, con compartimentos acolchados"
+     ],
+     [
+      "Cremalleras",
+      "Con cinta impermeable"
+     ],
+     [
+      "Extras",
+      "Correas MOLLE para agregar estuches"
+     ],
+     [
+      "Referencia",
+      "RC81-03630101"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -61059,6 +61143,27 @@
      [
       "Edición",
       "Chromatic"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Interior",
+      "Forrado en TPU resistente a rayones, con compartimentos acolchados"
+     ],
+     [
+      "Cremalleras",
+      "Con cinta impermeable"
+     ],
+     [
+      "Extras",
+      "Correas MOLLE para agregar estuches"
+     ],
+     [
+      "Detalle",
+      "Logotipo holográfico Chromatic"
      ]
     ]
    ]
@@ -123965,6 +124070,23 @@
      [
       "Referencia",
       "CGR-RAE"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Reclinación",
+      "3 posiciones: 95°, 135° y 160°"
+     ],
+     [
+      "Relleno",
+      "Espuma de alta densidad"
+     ],
+     [
+      "Cabecera",
+      "Ergonómica"
      ]
     ]
    ]
