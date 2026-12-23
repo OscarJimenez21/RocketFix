@@ -2534,7 +2534,7 @@
       "Sí"
      ],
      [
-      "AMD Ryzen™ Master Support",
+      "Compatible con AMD Ryzen Master",
       "Sí"
      ],
      [
@@ -2580,7 +2580,7 @@
      ],
      [
       "Más",
-      "Puertos USB 3.2 de 2.ª generación nativos (10 Gbps): 4\nAdditional Usable PCIe Lanes from Motherboard\nX870E 8x Gen4\nX870 4x Gen4\nX670E 12x Gen4\nX670 12x Gen4\nB650E 8x Gen4\nB650 8x Gen4"
+      "Puertos USB 3.2 de 2.ª generación nativos (10 Gbps): 4\nCarriles PCIe adicionales desde la placa:\nX870E 8x Gen4\nX870 4x Gen4\nX670E 12x Gen4\nX670 12x Gen4\nB650E 8x Gen4\nB650 8x Gen4"
      ],
      [
       "Compatibilidad con NVMe",
@@ -2773,7 +2773,7 @@
       "Sí"
      ],
      [
-      "AMD Ryzen™ Master Support",
+      "Compatible con AMD Ryzen Master",
       "Sí"
      ],
      [
@@ -2843,7 +2843,7 @@
      ],
      [
       "Más",
-      "Additional Usable PCIe Lanes from Motherboard\nX870E 8x Gen4\nX870 4x Gen4\nX670E 12x Gen4\nX670 12x Gen4\nB650E 8x Gen4\nB650 8x Gen4\nVelocidad máxima de memoria\n2x1R DDR5-5600\n2x2R DDR5-5600\n4x1R DDR5-3600\n4x2R DDR5-3600\nCompatibilidad con ECC (error correcting code, código de corrección de errores): Yes (Requires mobo support)"
+      "Carriles PCIe adicionales desde la placa:\nX870E 8x Gen4\nX870 4x Gen4\nX670E 12x Gen4\nX670 12x Gen4\nB650E 8x Gen4\nB650 8x Gen4\nVelocidad máxima de memoria\n2x1R DDR5-5600\n2x2R DDR5-5600\n4x1R DDR5-3600\n4x2R DDR5-3600\nCompatibilidad con ECC (error correcting code, código de corrección de errores): Yes (Requires mobo support)"
      ]
     ]
    ],
@@ -3014,7 +3014,7 @@
       "Sí"
      ],
      [
-      "AMD Ryzen™ Master Support",
+      "Compatible con AMD Ryzen Master",
       "Sí"
      ],
      [
@@ -3038,8 +3038,8 @@
       "AES, AVX512, AVX2, AVX, FMA3, MMX-plus, SSE2, SSE4.2, SSE4A, SSE4.1, SSE3, SSSE3, SSE, x86-64"
      ],
      [
-      "Recommended Cooler",
-      "Liquid cooler recommended for optimal performance"
+      "Disipador recomendado",
+      "Refrigeración líquida, para el mejor rendimiento"
      ],
      [
       "Temperatura de funcionamiento máxima (Tjmax)",
@@ -5105,10 +5105,6 @@
     "CPU",
     [
      [
-      "Consulte https",
-      "//www.asus.com/support/download-center/ para ver la lista de CPU compatibles."
-     ],
-     [
       "Más",
       "AMD Socket AM5 para procesadores de escritorio AMD Ryzen ™ series 9000, 8000 y 7000*"
      ]
@@ -5660,7 +5656,7 @@
      ],
      [
       "Tipos de memoria",
-      "Up to DDR5 4800 MT/s, Up to DDR4 3200 MT/s"
+      "Hasta DDR5 4800 MT/s, Hasta DDR4 3200 MT/s"
      ],
      [
       "Cantidad máxima de canales de memoria",
@@ -5681,7 +5677,7 @@
     [
      [
       "Escalabilidad",
-      "1S Only"
+      "1 procesador (1S)"
      ],
      [
       "Cantidad máxima de carriles DMI",
@@ -5689,11 +5685,11 @@
      ],
      [
       "Revisión de PCI Express",
-      "5.0 and 4.0"
+      "5.0 y 4.0"
      ],
      [
       "Configuraciones de PCI Express",
-      "Up to 1×16+4, 2×8+4"
+      "Hasta 1×16+4, 2×8+4"
      ],
      [
       "Cantidad máxima de líneas PCI Express",
@@ -5958,7 +5954,7 @@
       "159 W"
      ],
      [
-      "AI Software Frameworks Supported by CPU",
+      "Programas de IA compatibles",
       "OpenVINO™, WindowsML, DirectML, ONNX RT, WebNN"
      ],
      [
@@ -5982,7 +5978,7 @@
       "2"
      ],
      [
-      "Compatible con memoria ECC ‡",
+      "Compatible con memoria ECC",
       "Sí"
      ],
      [
@@ -5990,7 +5986,7 @@
       "Tamaño de memoria máximo (depende del tipo de memoria): 192 GB"
      ],
      [
-      "Nombre de la GPU ‡ Gráficos",
+      "Gráficos integrados",
       "Intel®"
      ],
      [
@@ -6014,11 +6010,11 @@
       "4"
      ],
      [
-      "Resolución máxima (HDMI)‡",
+      "Resolución máxima (HDMI)",
       "4K a 60 Hz (HDMI 2.1 TMDS) 8K a 60 Hz (HDMI 2.1 FRL)"
      ],
      [
-      "Resolución máxima (DP)‡",
+      "Resolución máxima (DP)",
       "8K a 60 Hz"
      ],
      [
@@ -6038,7 +6034,7 @@
       "Sí"
      ],
      [
-      "Cantidad de pantallas admitidas ‡",
+      "Cantidad de pantallas admitidas",
       "4"
      ],
      [
@@ -6047,10 +6043,10 @@
      ],
      [
       "Más",
-      "Resolución máxima (eDP – panel plano integrado)‡: 4K@60Hz\nIntel® Deep Learning Boost (Intel® DL Boost) en la GPU: Sí"
+      "Resolución máxima (eDP – panel plano integrado): 4K@60Hz\nIntel® Deep Learning Boost (Intel® DL Boost) en la GPU: Sí"
      ],
      [
-      "Nombre de la UNP ‡",
+      "Nombre de la UNP",
       "Impulso de IA Intel®"
      ],
      [
@@ -6087,7 +6083,7 @@
       "5.0 y 4.0"
      ],
      [
-      "Configuraciones de PCI Express ‡",
+      "Configuraciones de PCI Express",
       "Hasta 1×16+2×4, 2×8+2×4,1×8+4×4"
      ],
      [
@@ -6128,11 +6124,11 @@
       "Sí"
      ],
      [
-      "Tecnología Intel® Turbo Boost ‡",
+      "Tecnología Intel® Turbo Boost",
       "2.0"
      ],
      [
-      "Intel® 64 ‡",
+      "Intel® 64",
       "Sí"
      ],
      [
@@ -6458,7 +6454,7 @@
       "182 W"
      ],
      [
-      "AI Software Frameworks Supported by CPU",
+      "Programas de IA compatibles",
       "OpenVINO™, WindowsML, DirectML, ONNX RT, WebNN"
      ],
      [
@@ -6492,7 +6488,7 @@
      ],
      [
       "Tipos de memoria",
-      "Up to DDR5 6400 MT/s"
+      "Hasta DDR5 6400 MT/s"
      ],
      [
       "Cantidad máxima de canales de memoria",
@@ -10888,7 +10884,7 @@
      ],
      [
       "Superior",
-      "* 240 mm / 120 mm (When installing the superior radiador, the RAM height limitation is 43 mm.)"
+      "* 240 mm / 120 mm (con radiador arriba, la RAM puede medir hasta 43 mm de alto)"
      ],
      [
       "Trasero",
@@ -12177,10 +12173,15 @@
      [
       "Longitud del cable",
       "580 mm ± 10% total · Incluye un cable alargador de 450 mm · Capaz de conectarse en cadena"
-     ],
+     ]
+    ]
+   ],
+   [
+    "M?s datos",
+    [
      [
       "Peso",
-      "Product： · Single Pack: 191g (6.73oz) · Triple Pack: 580g (20.45oz) · with Package： · Single Pack: 220g (7.76oz) · Triple Pack: 640g (22.57oz)"
+      "191 g (uno) ? 580 g (paquete de 3)"
      ]
     ]
    ]
@@ -14472,7 +14473,7 @@
       "Activo"
      ],
      [
-      "Tecnología  de enfriamiento",
+      "Tecnología de enfriamiento",
       "MSI TORX FAN 5.0"
      ],
      [
@@ -14653,7 +14654,7 @@
       "Activo"
      ],
      [
-      "Tecnología  de enfriamiento",
+      "Tecnología de enfriamiento",
       "GIGABYTE WINDFORCE 2X"
      ],
      [
@@ -26047,7 +26048,7 @@
      ],
      [
       "Plataformas soportadas",
-      "PC (Dinput and Xinput), PlayStation 3."
+      "PC (DInput y XInput), PlayStation 3."
      ],
      [
       "Interfaz",
@@ -26974,7 +26975,7 @@
     "Medidas y peso",
     [
      [
-      "Dimensiones de teclado  (Ancho x Profundidad x Altura)",
+      "Dimensiones de teclado (Ancho x Profundidad x Altura)",
       "155 x 450 x 23,5 mm"
      ],
      [
@@ -27171,7 +27172,7 @@
     "Medidas y peso",
     [
      [
-      "Dimensiones de teclado  (Ancho x Profundidad x Altura)",
+      "Dimensiones de teclado (Ancho x Profundidad x Altura)",
       "137,5 x 435,5 x 20,5 mm"
      ],
      [
@@ -27395,7 +27396,7 @@
     "Medidas y peso",
     [
      [
-      "Dimensiones de teclado  (Ancho x Profundidad x Altura)",
+      "Dimensiones de teclado (Ancho x Profundidad x Altura)",
       "441 x 149 x 18 mm"
      ],
      [
@@ -27615,7 +27616,7 @@
     "Medidas y peso",
     [
      [
-      "Dimensiones de teclado  (Ancho x Profundidad x Altura)",
+      "Dimensiones de teclado (Ancho x Profundidad x Altura)",
       "457,3 x 193,5 x 24 mm"
      ],
      [
@@ -27823,7 +27824,7 @@
     "Medidas y peso",
     [
      [
-      "Dimensiones de teclado  (Ancho x Profundidad x Altura)",
+      "Dimensiones de teclado (Ancho x Profundidad x Altura)",
       "186,7 x 447,2 x 21,4 mm"
      ],
      [
@@ -37998,7 +37999,7 @@
       "Sí"
      ],
      [
-      "AMD Ryzen™ Master Support",
+      "Compatible con AMD Ryzen Master",
       "Sí"
      ],
      [
@@ -38044,7 +38045,7 @@
      ],
      [
       "Más",
-      "Puertos USB 3.2 de 2.ª generación nativos (10 Gbps): 4\nAdditional Usable PCIe Lanes from Motherboard\nX870E 8x Gen4\nX870 4x Gen4\nX670E 12x Gen4\nX670 12x Gen4\nB650E 8x Gen4\nB650 8x Gen4"
+      "Puertos USB 3.2 de 2.ª generación nativos (10 Gbps): 4\nCarriles PCIe adicionales desde la placa:\nX870E 8x Gen4\nX870 4x Gen4\nX670E 12x Gen4\nX670 12x Gen4\nB650E 8x Gen4\nB650 8x Gen4"
      ],
      [
       "Compatibilidad con NVMe",
@@ -38618,7 +38619,7 @@
       "Sí"
      ],
      [
-      "AMD Ryzen™ Master Support",
+      "Compatible con AMD Ryzen Master",
       "Sí"
      ],
      [
@@ -38847,7 +38848,7 @@
      ],
      [
       "Tipos de memoria",
-      "Up to DDR5 4800 MT/s · Up to DDR4 3200 MT/s"
+      "Hasta DDR5 4800 MT/s · Hasta DDR4 3200 MT/s"
      ],
      [
       "Cantidad máxima de canales de memoria",
@@ -38872,11 +38873,11 @@
      ],
      [
       "Revisión de PCI Express",
-      "5.0 and 4.0"
+      "5.0 y 4.0"
      ],
      [
-      "Configuraciones de PCI Express ‡",
-      "Up to 1x16+4, 2x8+4"
+      "Configuraciones de PCI Express",
+      "Hasta 1x16+4, 2x8+4"
      ],
      [
       "Cantidad máxima de líneas PCI Express",
@@ -38921,7 +38922,7 @@
       "Sí"
      ],
      [
-      "Compatible con la memoria Intel® Optane™ ‡",
+      "Compatible con la memoria Intel® Optane™",
       "Sí"
      ],
      [
@@ -38929,19 +38930,19 @@
       "Sí"
      ],
      [
-      "Tecnología Intel® Turbo Boost Max 3.0 ‡",
+      "Tecnología Intel® Turbo Boost Max 3.0",
       "No"
      ],
      [
-      "Tecnología Intel® Turbo Boost ‡",
+      "Tecnología Intel® Turbo Boost",
       "2.0"
      ],
      [
-      "Tecnología Intel® Hyper-Threading ‡",
+      "Tecnología Intel® Hyper-Threading",
       "Sí"
      ],
      [
-      "Intel® 64 ‡",
+      "Intel® 64",
       "Sí"
      ],
      [
@@ -38974,7 +38975,7 @@
     "Seguridad y confiabilidad",
     [
      [
-      "Administración estándar de Intel® ‡",
+      "Administración estándar de Intel®",
       "Sí"
      ],
      [
@@ -38994,7 +38995,7 @@
       "Sí"
      ],
      [
-      "Bit de desactivación de ejecución ‡",
+      "Bit de desactivación de ejecución",
       "Sí"
      ],
      [
@@ -39002,11 +39003,11 @@
       "Sí"
      ],
      [
-      "Tecnología de virtualización Intel® (VT-x) ‡",
+      "Tecnología de virtualización Intel® (VT-x)",
       "Sí"
      ],
      [
-      "Intel® VT-x con tablas de páginas extendidas (EPT) ‡",
+      "Intel® VT-x con tablas de páginas extendidas (EPT)",
       "Sí"
      ]
     ]
@@ -39333,7 +39334,7 @@
      ],
      [
       "Tipos de memoria",
-      "Up to DDR5 5600 MT/s · Up to DDR4 3200 MT/s"
+      "Hasta DDR5 5600 MT/s · Hasta DDR4 3200 MT/s"
      ],
      [
       "Cantidad máxima de canales de memoria",
@@ -39344,7 +39345,7 @@
       "89,6 GB/s"
      ],
      [
-      "Compatible con memoria ECC ‡",
+      "Compatible con memoria ECC",
       "Sí"
      ]
     ]
@@ -39353,7 +39354,7 @@
     "GPU Specifications",
     [
      [
-      "GPU Name ‡",
+      "Gráficos integrados",
       "Intel® UHD Graphics 770"
      ],
      [
@@ -39373,15 +39374,15 @@
       "32"
      ],
      [
-      "Resolución máxima (HDMI)‡",
+      "Resolución máxima (HDMI)",
       "4096 x 2160 @ 60Hz"
      ],
      [
-      "Resolución máxima (DP)‡",
+      "Resolución máxima (DP)",
       "7680 x 4320 @ 60Hz"
      ],
      [
-      "Resolución máxima (eDP - panel plano integrado)‡",
+      "Resolución máxima (eDP - panel plano integrado)",
       "5120 x 3200 @ 120Hz"
      ],
      [
@@ -39409,7 +39410,7 @@
       "Sí"
      ],
      [
-      "Cantidad de pantallas admitidas ‡",
+      "Cantidad de pantallas admitidas",
       "4"
      ],
      [
@@ -39431,11 +39432,11 @@
      ],
      [
       "Revisión de PCI Express",
-      "5.0 and 4.0"
+      "5.0 y 4.0"
      ],
      [
-      "Configuraciones de PCI Express ‡",
-      "Up to 1x16+4, 2x8+4"
+      "Configuraciones de PCI Express",
+      "Hasta 1x16+4, 2x8+4"
      ],
      [
       "Cantidad máxima de líneas PCI Express",
@@ -39484,15 +39485,15 @@
       "Sí"
      ],
      [
-      "Tecnología Intel® Turbo Boost ‡",
+      "Tecnología Intel® Turbo Boost",
       "2.0"
      ],
      [
-      "Tecnología Intel® Hyper-Threading ‡",
+      "Tecnología Intel® Hyper-Threading",
       "Sí"
      ],
      [
-      "Intel® 64 ‡",
+      "Intel® 64",
       "Sí"
      ],
      [
@@ -39525,7 +39526,7 @@
     "Seguridad y confiabilidad",
     [
      [
-      "La elegibilidad de Intel vPro® ‡",
+      "La elegibilidad de Intel vPro®",
       "Intel vPro® Enterprise, Intel vPro® Essentials, Intel vPro® Platform"
      ],
      [
@@ -39533,23 +39534,23 @@
       "Sí"
      ],
      [
-      "Intel® Active Management Technology (AMT) ‡",
+      "Intel® Active Management Technology (AMT)",
       "Sí"
      ],
      [
-      "Administración estándar de Intel® ‡",
+      "Administración estándar de Intel®",
       "Sí"
      ],
      [
-      "Intel® Remote Platform Erase (RPE) ‡",
+      "Intel® Remote Platform Erase (RPE)",
       "Sí"
      ],
      [
-      "Intel® One-Click Recovery ‡",
+      "Intel® One-Click Recovery",
       "Sí"
      ],
      [
-      "Elegibilidad de Intel® Hardware Shield ‡",
+      "Elegibilidad de Intel® Hardware Shield",
       "Sí"
      ],
      [
@@ -39573,11 +39574,11 @@
       "Sí"
      ],
      [
-      "Tecnología Intel® Trusted Execution ‡",
+      "Tecnología Intel® Trusted Execution",
       "Sí"
      ],
      [
-      "Bit de desactivación de ejecución ‡",
+      "Bit de desactivación de ejecución",
       "Sí"
      ],
      [
@@ -39589,11 +39590,11 @@
       "Sí"
      ],
      [
-      "Tecnología de virtualización Intel® (VT-x) ‡",
+      "Tecnología de virtualización Intel® (VT-x)",
       "Sí"
      ],
      [
-      "Intel® VT-x con tablas de páginas extendidas (EPT) ‡",
+      "Intel® VT-x con tablas de páginas extendidas (EPT)",
       "Sí"
      ]
     ]
@@ -39694,7 +39695,7 @@
       "5,6 GHz"
      ],
      [
-      "Frecuencia de la Tecnología Intel® Turbo Boost Max 3.0 ‡",
+      "Frecuencia de la Tecnología Intel® Turbo Boost Max 3.0",
       "5,6 GHz"
      ],
      [
@@ -39753,7 +39754,7 @@
      ],
      [
       "Tipos de memoria",
-      "Up to DDR5 5600 MT/s · Up to DDR4 3200 MT/s"
+      "Hasta DDR5 5600 MT/s · Hasta DDR4 3200 MT/s"
      ],
      [
       "Cantidad máxima de canales de memoria",
@@ -39764,7 +39765,7 @@
       "89,6 GB/s"
      ],
      [
-      "Compatible con memoria ECC ‡",
+      "Compatible con memoria ECC",
       "Sí"
      ]
     ]
@@ -39773,7 +39774,7 @@
     "GPU Specifications",
     [
      [
-      "GPU Name ‡",
+      "Gráficos integrados",
       "Intel® UHD Graphics 770"
      ],
      [
@@ -39793,15 +39794,15 @@
       "32"
      ],
      [
-      "Resolución máxima (HDMI)‡",
+      "Resolución máxima (HDMI)",
       "4096 x 2160 @ 60Hz"
      ],
      [
-      "Resolución máxima (DP)‡",
+      "Resolución máxima (DP)",
       "7680 x 4320 @ 60Hz"
      ],
      [
-      "Resolución máxima (eDP - panel plano integrado)‡",
+      "Resolución máxima (eDP - panel plano integrado)",
       "5120 x 3200 @ 120Hz"
      ],
      [
@@ -39829,7 +39830,7 @@
       "Sí"
      ],
      [
-      "Cantidad de pantallas admitidas ‡",
+      "Cantidad de pantallas admitidas",
       "4"
      ],
      [
@@ -39851,11 +39852,11 @@
      ],
      [
       "Revisión de PCI Express",
-      "5.0 and 4.0"
+      "5.0 y 4.0"
      ],
      [
-      "Configuraciones de PCI Express ‡",
-      "Up to 1x16+4, 2x8+4"
+      "Configuraciones de PCI Express",
+      "Hasta 1x16+4, 2x8+4"
      ],
      [
       "Cantidad máxima de líneas PCI Express",
@@ -39904,19 +39905,19 @@
       "Sí"
      ],
      [
-      "Tecnología Intel® Turbo Boost Max 3.0 ‡",
+      "Tecnología Intel® Turbo Boost Max 3.0",
       "Sí"
      ],
      [
-      "Tecnología Intel® Turbo Boost ‡",
+      "Tecnología Intel® Turbo Boost",
       "2.0"
      ],
      [
-      "Tecnología Intel® Hyper-Threading ‡",
+      "Tecnología Intel® Hyper-Threading",
       "Sí"
      ],
      [
-      "Intel® 64 ‡",
+      "Intel® 64",
       "Sí"
      ],
      [
@@ -39949,7 +39950,7 @@
     "Seguridad y confiabilidad",
     [
      [
-      "La elegibilidad de Intel vPro® ‡",
+      "La elegibilidad de Intel vPro®",
       "Intel vPro® Enterprise, Intel vPro® Essentials, Intel vPro® Platform"
      ],
      [
@@ -39957,23 +39958,23 @@
       "Sí"
      ],
      [
-      "Intel® Active Management Technology (AMT) ‡",
+      "Intel® Active Management Technology (AMT)",
       "Sí"
      ],
      [
-      "Administración estándar de Intel® ‡",
+      "Administración estándar de Intel®",
       "Sí"
      ],
      [
-      "Intel® Remote Platform Erase (RPE) ‡",
+      "Intel® Remote Platform Erase (RPE)",
       "Sí"
      ],
      [
-      "Intel® One-Click Recovery ‡",
+      "Intel® One-Click Recovery",
       "Sí"
      ],
      [
-      "Elegibilidad de Intel® Hardware Shield ‡",
+      "Elegibilidad de Intel® Hardware Shield",
       "Sí"
      ],
      [
@@ -39997,11 +39998,11 @@
       "Sí"
      ],
      [
-      "Tecnología Intel® Trusted Execution ‡",
+      "Tecnología Intel® Trusted Execution",
       "Sí"
      ],
      [
-      "Bit de desactivación de ejecución ‡",
+      "Bit de desactivación de ejecución",
       "Sí"
      ],
      [
@@ -40013,11 +40014,11 @@
       "Sí"
      ],
      [
-      "Tecnología de virtualización Intel® (VT-x) ‡",
+      "Tecnología de virtualización Intel® (VT-x)",
       "Sí"
      ],
      [
-      "Intel® VT-x con tablas de páginas extendidas (EPT) ‡",
+      "Intel® VT-x con tablas de páginas extendidas (EPT)",
       "Sí"
      ]
     ]
@@ -45604,7 +45605,7 @@
      ],
      [
       "Largo máximo de la fuente",
-      "(Include cable) ≤ 200 mm (con HDD) · (Include cable) ≤ 370 mm (without HDD)"
+      "(con cables) ≤ 200 mm (con HDD) · (con cables) ≤ 370 mm (without HDD)"
      ]
     ]
    ],
@@ -45820,7 +45821,7 @@
      ],
      [
       "Ventiladores incluidos",
-      "3 x 140 mm ARGB PWM ventiladores at the frontal + 1 x 140 mm ARGB PWM ventilador at the trasero + 6-port ARGB PWM ventilador controller"
+      "3 x 140 mm ARGB PWM ventiladores al frente + 1 x 140 mm ARGB PWM ventilador en la parte trasero + 6-port ARGB PWM ventilador controller"
      ]
     ]
    ],
@@ -45854,7 +45855,7 @@
      ],
      [
       "Largo máximo de la fuente",
-      "(Include cable)≤240 mm"
+      "(con cables)≤240 mm"
      ]
     ]
    ],
@@ -46005,7 +46006,7 @@
      ],
      [
       "Largo máximo de la fuente",
-      "(Include cable) ≤210 mm (With HDD) · (Not Include cable) ≤270 mm (Without HDD)"
+      "(con cables) ≤210 mm (con disco duro) · (sin cables) ≤270 mm (sin disco duro)"
      ]
     ]
    ],
@@ -46315,7 +46316,7 @@
      ],
      [
       "Largo máximo de la fuente",
-      "(Not include cable)≤ 210 mm"
+      "(sin cables)≤ 210 mm"
      ]
     ]
    ],
@@ -47147,7 +47148,7 @@
      ],
      [
       "Superior",
-      "* 240 mm / 120 mm · (When installing the superior radiador, the RAM height limitation is 43 mm.)"
+      "* 240 mm / 120 mm · (con radiador arriba, la RAM puede medir hasta 43 mm de alto)"
      ],
      [
       "Trasero",
@@ -47288,7 +47289,7 @@
      ],
      [
       "Superior",
-      "* 240 mm / 120 mm (When installing the superior radiador, the RAM height limitation is 43 mm.)"
+      "* 240 mm / 120 mm (con radiador arriba, la RAM puede medir hasta 43 mm de alto)"
      ],
      [
       "Trasero",
@@ -47702,7 +47703,7 @@
      ],
      [
       "Largo máximo de la tarjeta de video (horizontal)",
-      "420 (mm) / 16.5 (in) (Only ventiladores at the M/B lateral) · 330 (mm) / 13 (in) (radiador con ventiladores at the M/B lateral)"
+      "420 (mm) / 16.5 (in) (solo con ventiladores del lado de la placa) · 330 (mm) / 13 (in) (radiador con ventiladores at the M/B lateral)"
      ],
      [
       "Vertical",
@@ -49170,7 +49171,7 @@
       "Activo"
      ],
      [
-      "Tecnología  de enfriamiento",
+      "Tecnología de enfriamiento",
       "MSI TORX FAN 5.0"
      ],
      [
@@ -50921,7 +50922,7 @@
      ],
      [
       "Temperatura de color. Selección",
-      "Yes(5 modes)"
+      "Sí (5 modos)"
      ],
      [
       "Ajuste de color",
@@ -51042,11 +51043,11 @@
     [
      [
       "Inclinación",
-      "Yes (+23° ~ -5°)"
+      "Sí (+23° ~ -5°)"
      ],
      [
       "Giratorio",
-      "Yes (+30° ~ -30°)"
+      "Sí (+30° ~ -30°)"
      ],
      [
       "Pivante",
@@ -51762,7 +51763,7 @@
      ],
      [
       "Modo consola",
-      "Supported Resolution & Refresh Rate: · 1080p: 60Hz and 120Hz · HDMI™ CEC: Supported · VRR: PS5 and Xbox Supported"
+      "Resoluciones y frecuencias compatibles: · 1080p: 60Hz y 120Hz · HDMI™ CEC: compatible · VRR: PS5 and Xbox Supported"
      ],
      [
       "Soporte VESA",
@@ -53149,7 +53150,7 @@
     "Medidas y peso",
     [
      [
-      "Dimensiones de teclado  (Ancho x Profundidad x Altura)",
+      "Dimensiones de teclado (Ancho x Profundidad x Altura)",
       "279 x 124 x 16 mm"
      ],
      [
@@ -57802,7 +57803,7 @@
     "Medidas y peso",
     [
      [
-      "Dimensiones de teclado  (Ancho x Profundidad x Altura)",
+      "Dimensiones de teclado (Ancho x Profundidad x Altura)",
       "441 x 18 x 149 mm"
      ],
      [
@@ -58028,7 +58029,7 @@
     "Medidas y peso",
     [
      [
-      "Dimensiones de teclado  (Ancho x Profundidad x Altura)",
+      "Dimensiones de teclado (Ancho x Profundidad x Altura)",
       "324,51 x 22 x 136,96 mm"
      ],
      [
@@ -58633,7 +58634,7 @@
      ],
      [
       "Valor máximo",
-      "Up to 4000"
+      "Hasta 4000"
      ]
     ]
    ],
@@ -62211,7 +62212,7 @@
      ],
      [
       "Seguridad Inalámbrica",
-      "Support 64/128 bit WEP, WPA/WAP2/WPA3, WPA-PSK/WPA2-PSK, 802.1x"
+      "Compatible con WEP de 64/128 bits, WPA/WAP2/WPA3, WPA-PSK/WPA2-PSK, 802.1x"
      ],
      [
       "Tecnología de Modulación",
@@ -71105,7 +71106,7 @@
       "2025, Octubre 23"
      ],
      [
-      "Dimensiones (AlxAnxProf)",
+      "Medidas",
       "167 × 77 × 7,9 mm"
      ],
      [
@@ -71122,24 +71123,12 @@
       "TFT LCD"
      ],
      [
-      "Pantalla táctil",
-      "sí, capacitiva"
-     ],
-     [
-      "Profundidad del color",
-      "16M"
-     ],
-     [
       "Tamaño",
       "6,74 pulgadas"
      ],
      [
-      "Área de la pantalla",
-      "109,7 cm²"
-     ],
-     [
-      "Proporción (Altura:Ancho)",
-      "20:9 (Al:An)"
+      "Proporción",
+      "20:9"
      ],
      [
       "Resolución",
@@ -71156,15 +71145,15 @@
     [
      [
       "Cámara trasera principal",
-      "50 MP, cámara singular"
+      "50 MP, una cámara"
      ],
      [
       "Funciones",
       "LED flash, HDR, panorama"
      ],
      [
-      "Cámara frontal (selfie)",
-      "5 MP, cámara singular"
+      "Cámara frontal",
+      "5 MP, una cámara"
      ]
     ]
    ],
@@ -71172,7 +71161,7 @@
     "Rendimiento",
     [
      [
-      "Sistema Operativo (OS)",
+      "Sistema operativo",
       "Android 15, MagicOS 9"
      ],
      [
@@ -71180,16 +71169,16 @@
       "Mediatek Helio G81 (12 nm)"
      ],
      [
-      "Procesador central (CPU)",
+      "CPU",
       "Octa-core (2x2,0 GHz Cortex-A75 & 6x1,7 GHz Cortex-A55)"
      ],
      [
-      "Procesador de gráficos (GPU)",
+      "GPU",
       "Mali-G52 MC2"
      ],
      [
-      "Tarjeta de memoria externa",
-      "microSDXC (utiliza compartido/a SIM slot)"
+      "Tarjeta de memoria",
+      "microSDXC (comparte ranura con la SIM)"
      ]
     ]
    ],
@@ -71205,16 +71194,8 @@
       "GSM / HSPA / LTE"
      ],
      [
-      "GPRS",
-      "Sí"
-     ],
-     [
-      "Edge",
-      "Sí"
-     ],
-     [
       "Wi-Fi",
-      "Wi-Fi 802.11 a/b/g/n/ac, banda dual, Wi-Fi Direct"
+      "Wi-Fi 802.11 a/b/g/n/ac, doble banda, Wi-Fi Direct"
      ],
      [
       "GPS",
@@ -71239,10 +71220,10 @@
     [
      [
       "Radio",
-      "FM radio"
+      "Radio FM"
      ],
      [
-      "Jack de auriculares",
+      "Conector de audífonos 3,5 mm",
       "Sí"
      ]
     ]
@@ -72301,12 +72282,8 @@
       "2025, Septiembre 25"
      ],
      [
-      "Dimensiones (AlxAnxProf)",
-      "8.1 × × mm"
-     ],
-     [
       "Batería",
-      "5000 mAh,"
+      "5000 mAh"
      ]
     ]
    ],
@@ -72318,24 +72295,12 @@
       "IPS LCD"
      ],
      [
-      "Pantalla táctil",
-      "sí, capacitiva"
-     ],
-     [
-      "Profundidad del color",
-      "16M"
-     ],
-     [
       "Tamaño",
       "6,75 pulgadas"
      ],
      [
-      "Área de la pantalla",
-      "110,0 cm²"
-     ],
-     [
-      "Proporción (Altura:Ancho)",
-      "20:9 (Al:An)"
+      "Proporción",
+      "20:9"
      ],
      [
       "Resolución",
@@ -72352,15 +72317,15 @@
     [
      [
       "Cámara trasera principal",
-      "8 MP, cámara singular"
+      "8 MP, una cámara"
      ],
      [
       "Funciones",
       "LED flash"
      ],
      [
-      "Cámara frontal (selfie)",
-      "8 MP, cámara singular"
+      "Cámara frontal",
+      "8 MP, una cámara"
      ]
     ]
    ],
@@ -72368,7 +72333,7 @@
     "Rendimiento",
     [
      [
-      "Sistema Operativo (OS)",
+      "Sistema operativo",
       "Android 15 (Go edition), itel OS 15"
      ],
      [
@@ -72376,15 +72341,15 @@
       "Unisoc T7250 (12 nm)"
      ],
      [
-      "Procesador central (CPU)",
+      "CPU",
       "Octa-core (2x1,8 GHz Cortex-A75 & 6x1,6 GHz Cortex-A55)"
      ],
      [
-      "Procesador de gráficos (GPU)",
+      "GPU",
       "Mali-G57 MP1"
      ],
      [
-      "Tarjeta de memoria externa",
+      "Tarjeta de memoria",
       "microSDXC"
      ]
     ]
@@ -72399,14 +72364,6 @@
      [
       "Red",
       "GSM / HSPA / LTE"
-     ],
-     [
-      "GPRS",
-      "Sí"
-     ],
-     [
-      "Edge",
-      "Sí"
      ],
      [
       "Wi-Fi",
@@ -72434,7 +72391,7 @@
     "Música y Audio",
     [
      [
-      "Jack de auriculares",
+      "Conector de audífonos 3,5 mm",
       "Sí"
      ]
     ]
@@ -72492,12 +72449,8 @@
       "2026, Febrero"
      ],
      [
-      "Dimensiones (AlxAnxProf)",
-      "8.3 × × mm"
-     ],
-     [
       "Batería",
-      "5000 mAh,"
+      "5000 mAh"
      ]
     ]
    ],
@@ -72509,24 +72462,12 @@
       "IPS LCD"
      ],
      [
-      "Pantalla táctil",
-      "sí, capacitiva"
-     ],
-     [
-      "Profundidad del color",
-      "16M"
-     ],
-     [
       "Tamaño",
       "6,75 pulgadas"
      ],
      [
-      "Área de la pantalla",
-      "110,0 cm²"
-     ],
-     [
-      "Proporción (Altura:Ancho)",
-      "20:9 (Al:An)"
+      "Proporción",
+      "20:9"
      ],
      [
       "Resolución",
@@ -72543,15 +72484,15 @@
     [
      [
       "Cámara trasera principal",
-      "13 MP, cámara singular"
+      "13 MP, una cámara"
      ],
      [
       "Funciones",
       "LED flash"
      ],
      [
-      "Cámara frontal (selfie)",
-      "5 MP, cámara singular"
+      "Cámara frontal",
+      "5 MP, una cámara"
      ]
     ]
    ],
@@ -72559,7 +72500,7 @@
     "Rendimiento",
     [
      [
-      "Sistema Operativo (OS)",
+      "Sistema operativo",
       "Android 15 (Go edition), itel OS 15.1"
      ],
      [
@@ -72567,15 +72508,15 @@
       "Unisoc T7250 (12 nm)"
      ],
      [
-      "Procesador central (CPU)",
+      "CPU",
       "Octa-core (2x1,8 GHz Cortex-A75 & 6x1,6 GHz Cortex-A55)"
      ],
      [
-      "Procesador de gráficos (GPU)",
+      "GPU",
       "Mali-G57 MP1"
      ],
      [
-      "Tarjeta de memoria externa",
+      "Tarjeta de memoria",
       "microSDXC"
      ]
     ]
@@ -72590,14 +72531,6 @@
      [
       "Red",
       "GSM / HSPA / LTE"
-     ],
-     [
-      "GPRS",
-      "Sí"
-     ],
-     [
-      "Edge",
-      "Sí"
      ],
      [
       "Wi-Fi",
@@ -72625,7 +72558,7 @@
     "Música y Audio",
     [
      [
-      "Jack de auriculares",
+      "Conector de audífonos 3,5 mm",
       "Sí"
      ]
     ]
@@ -85276,7 +85209,7 @@
      ],
      [
       "HDMI (alta frecuencia de imagen)",
-      "4K 60Hz (for HDMI 1/2/3)"
+      "4K 60Hz (en HDMI 1/2/3)"
      ],
      [
       "HDMI Audio Return Channel",
@@ -85292,7 +85225,7 @@
      ],
      [
       "Entrada RF (entrada terrestre/por cable/por satélite)",
-      "1/1(Common Use for Terrestrial)/0"
+      "1/1(compartida para TV terrestre)/0"
      ]
     ]
    ],
@@ -85342,15 +85275,15 @@
       "English (US),Portuguese (Brazil),Spanish (Mexico)"
      ],
      [
-      "Low Vision Support",
+      "Accesibilidad visual",
       "Audio Description, Zoom Menu and Text, High Contrast, SeeColors, Color Inversion, Grayscale, Auto Picture Off"
      ],
      [
-      "Hearing Impaired Support",
+      "Accesibilidad auditiva",
       "Closed Caption (Subtitle), Multi-output Audio, Sign Language Zoom"
      ],
      [
-      "Motor Impaired Support",
+      "Accesibilidad motriz",
       "Slow Button Repeat, Remote Control App. for All"
      ]
     ]
@@ -85413,8 +85346,8 @@
       "Sí"
      ],
      [
-      "Zigbee / Thread Module",
-      "Dongle Support"
+      "Módulo Zigbee / Thread",
+      "Con adaptador (dongle)"
      ],
      [
       "Manual del usuario",
@@ -87039,15 +86972,15 @@
       "Inglés (EE. UU.), Portugués (Brasil), Español (México)"
      ],
      [
-      "Low Vision Support",
+      "Accesibilidad visual",
       "Descripción de audio, menú y texto de zoom, alto contraste, SeeColors, escala de grises, apagado automático de la imagen."
      ],
      [
-      "Hearing Impaired Support",
+      "Accesibilidad auditiva",
       "Subtítulos ocultos (subtítulos), lenguaje de signos Zoom"
      ],
      [
-      "Motor Impaired Support",
+      "Accesibilidad motriz",
       "Botón de repetición lenta, aplicación de control remoto para todos"
      ]
     ]
@@ -90295,10 +90228,6 @@
       "64 bits"
      ],
      [
-      "Software de prueba",
-      "1-month trial for new Microsoft 365 customers. Credit card required. McAfee® 30 days free trial"
-     ],
-     [
       "Sistema operativo instalado",
       "Windows 11 Home"
      ]
@@ -92486,16 +92415,8 @@
       "Sí"
      ],
      [
-      "Software de prueba",
-      "1-month trial for new Microsoft 365 customers. Credit card required."
-     ],
-     [
       "Sistema operativo instalado",
       "Windows 11 Home"
-     ],
-     [
-      "Software incluido",
-      "1-month subscription to Adobe Creative Cloud All Apps, individual.\nRedemption period is from September 15, 2021 to August 31, 2026.\nXbox Game Pass Premium_2 months (*Terms and exclusions apply. Offer only available in eligible markets for Xbox Game Pass Premium. Eligible markets are determined at activation. Game catalog varies by region, device, and time.)"
      ]
     ]
    ],
@@ -92969,8 +92890,8 @@
       "HP TrueVision HD"
      ],
      [
-      "HP Security tools",
-      "Trusted Platform Module (Firmware TPM) support"
+      "Seguridad HP",
+      "Compatible con TPM por firmware"
      ],
      [
       "Segmento HP",
@@ -94276,7 +94197,7 @@
       "HP TrueVision HD"
      ],
      [
-      "HP Security tools",
+      "Seguridad HP",
       "Tecla para silenciado de micrófono; Interruptor de privacidad para la cámara; Compatible con el módulo de plataforma segura (firmware TPM);"
      ],
      [
@@ -95047,7 +94968,7 @@
       "HP TrueVision HD"
      ],
      [
-      "HP Security tools",
+      "Seguridad HP",
       "Tecla para silenciado de micrófono; Interruptor de privacidad para la cámara; Compatible con el módulo de plataforma segura (firmware TPM);"
      ],
      [
@@ -95540,7 +95461,7 @@
       "HP TrueVision FHD"
      ],
      [
-      "HP Security tools",
+      "Seguridad HP",
       "Tecla para silenciado de micrófono; Interruptor de privacidad para la cámara; Compatible con el módulo de plataforma segura (firmware TPM);"
      ],
      [
@@ -96385,7 +96306,7 @@
       "HP TrueVision HD"
      ],
      [
-      "HP Security tools",
+      "Seguridad HP",
       "Tecla para silenciado de micrófono; Interruptor de privacidad para la cámara; Compatible con el módulo de plataforma segura (firmware TPM);"
      ],
      [
@@ -107357,7 +107278,7 @@
      ],
      [
       "SIM",
-      "SIM dual (nano SIM + nano SIM o nano SIM + eSIM, eSIM + eSIM) · Admite 2×2 MIMO, 8×8 Sounding para MU-MIMO, Wi-Fi Direct, Miracast, banda dual simultánea"
+      "SIM dual (nano SIM + nano SIM o nano SIM + eSIM, eSIM + eSIM) · Admite 2×2 MIMO, 8×8 Sounding para MU-MIMO, Wi-Fi Direct, Miracast, doble banda simultánea"
      ],
      [
       "Más",
@@ -109266,7 +109187,7 @@
       "2025, Agosto 14"
      ],
      [
-      "Dimensiones (AlxAnxProf)",
+      "Medidas",
       "235.7 × 154.5 × 7,5 mm"
      ],
      [
@@ -109287,24 +109208,12 @@
       "IPS LCD"
      ],
      [
-      "Pantalla táctil",
-      "sí, capacitiva"
-     ],
-     [
-      "Profundidad del color",
-      "16M"
-     ],
-     [
       "Tamaño",
       "10,1 pulgadas"
      ],
      [
-      "Área de la pantalla",
-      "295,8 cm²"
-     ],
-     [
-      "Proporción (Altura:Ancho)",
-      "16:10 (Al:An)"
+      "Proporción",
+      "16:10"
      ],
      [
       "Resolución",
@@ -109321,11 +109230,11 @@
     [
      [
       "Cámara trasera principal",
-      "8 MP, cámara singular"
+      "8 MP, una cámara"
      ],
      [
-      "Cámara frontal (selfie)",
-      "5 MP, cámara singular"
+      "Cámara frontal",
+      "5 MP, una cámara"
      ]
     ]
    ],
@@ -109333,7 +109242,7 @@
     "Rendimiento",
     [
      [
-      "Sistema Operativo (OS)",
+      "Sistema operativo",
       "Android 14"
      ],
      [
@@ -109341,16 +109250,16 @@
       "Mediatek Helio G85 (12 nm)"
      ],
      [
-      "Procesador central (CPU)",
+      "CPU",
       "Octa-core (2x2,0 GHz Cortex-A75 & 6x1,8 GHz Cortex-A55)"
      ],
      [
-      "Procesador de gráficos (GPU)",
+      "GPU",
       "Mali-G52 MC2"
      ],
      [
-      "Tarjeta de memoria externa",
-      "microSDXC (slot dedicado)"
+      "Tarjeta de memoria",
+      "microSDXC (ranura propia)"
      ]
     ]
    ],
@@ -109359,27 +109268,19 @@
     [
      [
       "Tarjeta SIM",
-      "Nano-SIM (cellular modelo only)"
+      "Nano-SIM (solo versión con datos móviles)"
      ],
      [
       "Red",
       "GSM / HSPA / LTE"
      ],
      [
-      "GPRS",
-      "Sí"
-     ],
-     [
-      "Edge",
-      "Sí"
-     ],
-     [
       "Wi-Fi",
-      "Wi-Fi 802.11 a/b/g/n/ac, banda dual, Wi-Fi Direct"
+      "Wi-Fi 802.11 a/b/g/n/ac, doble banda, Wi-Fi Direct"
      ],
      [
       "GPS",
-      "GPS, GLONASS, GALILEO, BDS - cellular model only"
+      "GPS, GLONASS, GALILEO, BDS (solo versión con datos móviles)"
      ],
      [
       "NFC",
@@ -109400,10 +109301,10 @@
     [
      [
       "Radio",
-      "FM radio"
+      "Radio FM"
      ],
      [
-      "Jack de auriculares",
+      "Conector de audífonos 3,5 mm",
       "Sí"
      ]
     ]
@@ -109847,7 +109748,7 @@
      ],
      [
       "Más",
-      "Frecuencia de Intel® Thermal Velocity Boost: 5,7 GHz\nFrecuencia de la Tecnología Intel® Turbo Boost Max 3.0 ‡: 5,6 GHz\nFrecuencia turbo máxima del Performance-core: 5,5 GHz\nFrecuencia turbo máxima de Efficient-core: 4,6 GHz\nIntel® Deep Learning Boost (Intel® DL Boost): Sí\nMarcos de software de IA compatibles con CPU: OpenVINO™, WindowsML, DirectML, ONNX RT, WebNN"
+      "Frecuencia de Intel® Thermal Velocity Boost: 5,7 GHz\nFrecuencia de la Tecnología Intel® Turbo Boost Max 3.0: 5,6 GHz\nFrecuencia turbo máxima del Performance-core: 5,5 GHz\nFrecuencia turbo máxima de Efficient-core: 4,6 GHz\nIntel® Deep Learning Boost (Intel® DL Boost): Sí\nMarcos de software de IA compatibles con CPU: OpenVINO™, WindowsML, DirectML, ONNX RT, WebNN"
      ],
      [
       "Tipos de memoria",
@@ -110850,7 +110751,7 @@
       "Activo"
      ],
      [
-      "Tecnología  de enfriamiento",
+      "Tecnología de enfriamiento",
       "GIGABYTE WINDFORCE 2X"
      ],
      [
@@ -117927,7 +117828,7 @@
       "Sí"
      ],
      [
-      "AMD Ryzen™ Master Support",
+      "Compatible con AMD Ryzen Master",
       "Sí"
      ],
      [
@@ -117997,7 +117898,7 @@
      ],
      [
       "Más",
-      "Additional Usable PCIe Lanes from Motherboard\nX870E 8x Gen4\nX870 4x Gen4\nX670E 12x Gen4\nX670 12x Gen4\nB650E 8x Gen4\nB650 8x Gen4\nVelocidad máxima de memoria\n2x1R DDR5-5600\n2x2R DDR5-5600\n4x1R DDR5-3600\n4x2R DDR5-3600\nCompatibilidad con ECC (error correcting code, código de corrección de errores): Yes (Requires mobo support)"
+      "Carriles PCIe adicionales desde la placa:\nX870E 8x Gen4\nX870 4x Gen4\nX670E 12x Gen4\nX670 12x Gen4\nB650E 8x Gen4\nB650 8x Gen4\nVelocidad máxima de memoria\n2x1R DDR5-5600\n2x2R DDR5-5600\n4x1R DDR5-3600\n4x2R DDR5-3600\nCompatibilidad con ECC (error correcting code, código de corrección de errores): Yes (Requires mobo support)"
      ]
     ]
    ],
@@ -121801,7 +121702,7 @@
       "250 W"
      ],
      [
-      "AI Software Frameworks Supported by CPU",
+      "Programas de IA compatibles",
       "OpenVINO™, WindowsML, DirectML, ONNX RT, WebNN"
      ],
      [
@@ -121810,7 +121711,7 @@
      ],
      [
       "Más",
-      "Frecuencia de la Tecnología Intel® Turbo Boost Max 3.0 ‡: 5,5 GHz\nFrecuencia turbo máxima del Performance-core :5,4 GHz\nFrecuencia turbo máxima de Efficient-core :4,6 GHz\nIntel® Deep Learning Boost (Intel® DL Boost): Si"
+      "Frecuencia de la Tecnología Intel® Turbo Boost Max 3.0: 5,5 GHz\nFrecuencia turbo máxima del Performance-core :5,4 GHz\nFrecuencia turbo máxima de Efficient-core :4,6 GHz\nIntel® Deep Learning Boost (Intel® DL Boost): Si"
      ],
      [
       "Tipos de memoria Up to",
@@ -121829,7 +121730,7 @@
       "Tamaño de memoria máximo (depende del tipo de memoria): 192 GB"
      ],
      [
-      "NPU Name‡",
+      "NPU Name",
       "Intel® AI Boost"
      ],
      [
@@ -121863,15 +121764,11 @@
      ],
      [
       "Escalabilidad",
-      "1S Only"
+      "1 procesador (1S)"
      ],
      [
       "Revisión de PCI Express",
-      "5.0 and 4.0"
-     ],
-     [
-      "Configuraciones de PCI Express ‡",
-      "Up to 1×16+2×4, 2×8+2×4,"
+      "5.0 y 4.0"
      ],
      [
       "Cantidad máxima de líneas PCI Express",
@@ -121904,23 +121801,23 @@
      ],
      [
       "Intel® Thread Director",
-      "Yes"
+      "Sí"
      ],
      [
       "Tecnología Intel® Speed Shift",
-      "Yes"
+      "Sí"
      ],
      [
-      "Tecnología Intel® Turbo Boost Max 3.0 ‡",
-      "Yes"
+      "Tecnología Intel® Turbo Boost Max 3.0",
+      "Sí"
      ],
      [
-      "Tecnología Intel® Turbo Boost ‡",
+      "Tecnología Intel® Turbo Boost",
       "2.0"
      ],
      [
-      "Intel® 64 ‡",
-      "Yes"
+      "Intel® 64",
+      "Sí"
      ],
      [
       "Conjunto de instrucciones",
@@ -121947,6 +121844,15 @@
       "Dispositivo de gestión de volúmenes (VMD) Intel®: Yes"
      ]
     ]
+   ],
+   [
+    "M?s datos",
+    [
+     [
+      "Configuraciones de PCI Express",
+      "Hasta 1?16+2?4 o 2?8+2?4"
+     ]
+    ]
    ]
   ]
  },
@@ -121956,10 +121862,6 @@
    [
     "CPU",
     [
-     [
-      "Consulte https",
-      "//www.asus.com/support/download-center/ para ver la lista de CPU compatibles.**"
-     ],
      [
       "Más",
       "Compatible con procesadores Intel® Core™ Ultra (serie 2), LGA1851*\nCompatible con la tecnología Intel® Turbo Boost 2.0 y la tecnología Intel® Turbo Boost Max 3.0***\nLa compatibilidad con la tecnología Intel® Turbo Boost Max 3.0 depende de los tipos de CPU."
@@ -123257,7 +123159,7 @@
      ],
      [
       "Accesorios incluidos",
-      "Dongle USB inalámbrico de 2,4 GHz\nCable USB-C a USB-A de 2 metros"
+      "Adaptador USB inalámbrico de 2,4 GHz\nCable USB-C a USB-A de 2 metros"
      ]
     ]
    ],
@@ -125513,10 +125415,6 @@
     "CPU",
     [
      [
-      "Consulte https",
-      "//www.asus.com/support/download-center/ para ver la lista de CPU compatibles."
-     ],
-     [
       "Más",
       "AMD Socket AM5 para procesadores de escritorio AMD Ryzen ™ series 9000, 8000 y 7000*"
      ]
@@ -125708,10 +125606,6 @@
    [
     "CPU",
     [
-     [
-      "Consulte https",
-      "//www.asus.com/support/download-center/ para ver la lista de CPU compatibles."
-     ],
      [
       "Más",
       "AMD Socket AM5 para procesadores de escritorio AMD Ryzen™ series 9000, 8000 y 7000*"
