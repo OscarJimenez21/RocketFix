@@ -379,6 +379,18 @@
     "titulo": "Teclado y mouse",
     "texto": "Trae teclado y mouse 801 RGB, listos para conectar."
    }
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM"
+   ],
+   [
+    "27",
+    "\"",
+    "Monitor incluido"
+   ]
   ]
  },
  "p51285": {
@@ -8135,6 +8147,23 @@
     "texto": "Voltaje de alimentación: 1.20.",
     "foto": 3
    }
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De capacidad"
+   ],
+   [
+    "3200",
+    "MHz",
+    "De velocidad"
+   ],
+   [
+    "22",
+    "CL",
+    "De latencia"
+   ]
   ]
  },
  "p6134": {
@@ -8206,6 +8235,18 @@
     "texto": "Voltaje de funcionamiento: 1,2 V (DDR4 estándar).",
     "foto": 3
    }
+  ],
+  "cifras": [
+   [
+    "32",
+    "GB",
+    "De capacidad"
+   ],
+   [
+    "3200",
+    "MHz",
+    "De velocidad"
+   ]
   ]
  },
  "p12121": {
@@ -8375,6 +8416,28 @@
     "texto": "Esperanza de vida útil (MTTF): 1,5 millones de horas. Unidad de 500 GB: 120 TB. Más: Total de bytes escritos (TBW), equivalente a 65 GB por día.",
     "foto": 1
    }
+  ],
+  "cifras": [
+   [
+    "500",
+    "GB",
+    "De capacidad"
+   ],
+   [
+    "540",
+    "MB/s",
+    "De lectura"
+   ],
+   [
+    "500",
+    "MB/s",
+    "De escritura"
+   ],
+   [
+    "120",
+    "TBW",
+    "De resistencia"
+   ]
   ]
  },
  "p12135": {
@@ -24307,6 +24370,18 @@
     "titulo": "Diseño y medidas",
     "texto": "Medidas: 35,7 × 14,8 × 2,2 cm. Peso: 594 g."
    }
+  ],
+  "cifras": [
+   [
+    "594",
+    "g",
+    "De peso"
+   ],
+   [
+    "1,5",
+    "m",
+    "De cable"
+   ]
   ]
  },
  "p20198": {
@@ -24609,6 +24684,18 @@
     "titulo": "Diseño y medidas",
     "texto": "Largo: 394 mm. Ancho: 144 mm. Alto: 39 mm. Peso: 822 g ± 20 g."
    }
+  ],
+  "cifras": [
+   [
+    "8.000",
+    "Hz",
+    "De frecuencia de sondeo"
+   ],
+   [
+    "822",
+    "g",
+    "De peso"
+   ]
   ]
  },
  "p20217": {
@@ -25253,6 +25340,18 @@
    "Botones laterales opcionales (2 izquierdos, 2 derechos)",
    "Cubiertas de botones (2 izquierdas, 2 derechas)",
    "Documentación del usuario"
+  ],
+  "cifras": [
+   [
+    "44.000",
+    "DPI",
+    "De resolución máxima"
+   ],
+   [
+    "80",
+    "g",
+    "De peso"
+   ]
   ]
  },
  "p19226": {
@@ -25706,6 +25805,23 @@
     "titulo": "Funciones",
     "texto": "Botones: 8 (7 programables)."
    }
+  ],
+  "cifras": [
+   [
+    "107",
+    "g",
+    "De peso"
+   ],
+   [
+    "8",
+    "botones",
+    "En total"
+   ],
+   [
+    "1000",
+    "Hz",
+    "De frecuencia de sondeo"
+   ]
   ]
  },
  "p19305": {
@@ -27173,6 +27289,18 @@
    "Two satellite speakers",
    "Subwoofer",
    "User documentation"
+  ],
+  "cifras": [
+   [
+    "25",
+    "W",
+    "De potencia"
+   ],
+   [
+    "3",
+    "parlantes",
+    "En el sistema"
+   ]
   ]
  },
  "p30034": {
@@ -27468,6 +27596,18 @@
     "texto": "Largo: 420 mm. Ancho: 50 mm. Alto: 69 mm. Peso: 640 ± 15 g.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "3",
+    "W",
+    "De potencia"
+   ],
+   [
+    "2",
+    "parlantes",
+    "En el sistema"
+   ]
   ]
  },
  "p21006": {
@@ -32408,6 +32548,19 @@
       "macOS 13 o posterior · Windows 10 (64 bits) o posterior"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Touch Points",
+      "2"
+     ],
+     [
+      "Infobar",
+      "Muestra la hora, la página de acciones y más"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -33300,6 +33453,35 @@
      [
       "Peso aproximado",
       "4,26 kg"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Giro",
+      "270° o 900°"
+     ],
+     [
+      "Volante",
+      "280 mm"
+     ],
+     [
+      "Vibración",
+      "Doble motor (sin force feedback)"
+     ],
+     [
+      "Plataformas",
+      "PC, PS4, Xbox One/Series X|S y Switch"
+     ],
+     [
+      "Montaje",
+      "Abrazadera o ventosas"
+     ],
+     [
+      "Cambios",
+      "2 paletas en el volante"
      ]
     ]
    ]
@@ -45907,6 +46089,23 @@
     "texto": "Protección Total: Múltiples protecciones (OVP, OPP, SCP, UVP, OTP, SIP) para salvaguardar tu equipo contra sobrevoltajes, sobrecargas, cortocircuitos, y más.",
     "foto": 5
    }
+  ],
+  "cifras": [
+   [
+    "700",
+    "W",
+    "De potencia"
+   ],
+   [
+    "2",
+    "PCIe",
+    "Conectores"
+   ],
+   [
+    "100.000",
+    "horas",
+    "De vida útil (MTBF)"
+   ]
   ]
  },
  "p14268": {
@@ -46851,6 +47050,18 @@
     "texto": "Placas compatibles: Micro-ATX y Mini-ITX.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "3",
+    "ventiladores",
+    "Incluidos"
+   ],
+   [
+    "160",
+    "mm",
+    "Para disipador"
+   ]
   ]
  },
  "p16554": {
@@ -46949,6 +47160,18 @@
   "caja": [
    "3 ventiladores ARGB",
    "Filtro de polvo"
+  ],
+  "cifras": [
+   [
+    "7",
+    "ranuras",
+    "De expansión"
+   ],
+   [
+    "160",
+    "mm",
+    "Para disipador"
+   ]
   ]
  },
  "p16547": {
@@ -47445,10 +47668,27 @@
      [
       "Peso",
       "9,3 kg"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Radiador",
+      "Hasta 360 mm"
      ],
      [
-      "Más",
-      "Longitud máxima de fuente de alimentación: 190 mm"
+      "Ventiladores",
+      "Hasta 3 de 120 mm"
+     ],
+     [
+      "Ventilador incluido",
+      "Crossflow de hasta 2500 rpm (PWM de 4 pines)"
+     ],
+     [
+      "Fuente de poder",
+      "Hasta 190 mm de largo"
      ]
     ]
    ]
@@ -50772,6 +51012,31 @@
       "Predator (BIWIN/acer)"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Medidas",
+      "61,2 × 71,8 × 11,5 mm"
+     ],
+     [
+      "Peso",
+      "66,5 g"
+     ],
+     [
+      "Cable",
+      "USB-A/USB-C a USB-C"
+     ],
+     [
+      "Estuche",
+      "Bolsa de protección incluida"
+     ],
+     [
+      "Temperatura de uso",
+      "0 a 70 °C"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -53707,6 +53972,23 @@
     "texto": "Impedancia: 64 Ω ± 15 % (1 kHz). Sensibilidad: 110 ± 3 dB. Respuesta de frecuencia: 50 Hz – 20 kHz. Patrón: Omnidireccional.",
     "foto": 3
    }
+  ],
+  "cifras": [
+   [
+    "53",
+    "mm",
+    "De transductores"
+   ],
+   [
+    "338",
+    "g",
+    "De peso"
+   ],
+   [
+    "64",
+    "Ω",
+    "De impedancia"
+   ]
   ]
  },
  "p31322": {
@@ -56387,6 +56669,18 @@
   "caja": [
    "Mouse Razer Cobra",
    "Guía de información del producto"
+  ],
+  "cifras": [
+   [
+    "58",
+    "g",
+    "De peso"
+   ],
+   [
+    "6",
+    "botones",
+    "En total"
+   ]
   ]
  },
  "p19200": {
@@ -61581,6 +61875,31 @@
      [
       "Compatible con",
       "PC con Windows 7, 8, 10 y 11"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Torque",
+      "4 Nm constantes / 5 Nm pico (direct drive)"
+     ],
+     [
+      "Motor",
+      "20 polos, baja inercia"
+     ],
+     [
+      "Encoder",
+      "24 bits"
+     ],
+     [
+      "Incluye",
+      "Base, volante, pedales, abrazadera Z8, adaptador de corriente y herramientas"
+     ],
+     [
+      "Compatibilidad",
+      "Solo PC"
      ]
     ]
    ]
@@ -74496,6 +74815,23 @@
     "titulo": "Conectividad",
     "texto": "Red: 5G, doble SIM."
    }
+  ],
+  "cifras": [
+   [
+    "6,78",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "50",
+    "MP",
+    "Cámara principal"
+   ],
+   [
+    "6.150",
+    "mAh",
+    "De batería"
+   ]
   ]
  },
  "ihot70": {
@@ -76079,6 +76415,23 @@
     "texto": "Almacenamiento: 256 GB. Memoria RAM: 20 GB.",
     "foto": 1
    }
+  ],
+  "cifras": [
+   [
+    "6,8",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "5.000",
+    "mAh",
+    "De batería"
+   ],
+   [
+    "256",
+    "GB",
+    "De almacenamiento"
+   ]
   ]
  },
  "nneo5": {
@@ -84807,6 +85160,31 @@
       "La carga rápida necesita el cable original"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Peso",
+      "102 g"
+     ],
+     [
+      "Incluye",
+      "Cable USB-C"
+     ],
+     [
+      "Carga normal",
+      "5 V⎓3 A (15 W)"
+     ],
+     [
+      "Control de temperatura",
+      "Ajusta la potencia según la temperatura"
+     ],
+     [
+      "Carcasa",
+      "Material ignífugo UL94-V0"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -84913,6 +85291,18 @@
     "texto": "Puertos: USB-C y USB-A.",
     "foto": 2
    }
+  ],
+  "cifras": [
+   [
+    "35",
+    "W",
+    "De potencia"
+   ],
+   [
+    "2",
+    "puertos",
+    "USB-C y USB-A"
+   ]
   ]
  },
  "adata35c": {
@@ -84999,6 +85389,23 @@
   ],
   "caja": [
    "Cable"
+  ],
+  "cifras": [
+   [
+    "35",
+    "W",
+    "De potencia"
+   ],
+   [
+    "2",
+    "puertos",
+    "USB-C y USB-A"
+   ],
+   [
+    "2",
+    "m",
+    "De cable USB-C incluido"
+   ]
   ]
  },
  "adata65": {
@@ -86199,6 +86606,55 @@
      [
       "Sistema",
       "Smart TV"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Procesador",
+      "Crystal Processor 4K"
+     ],
+     [
+      "HDR",
+      "HDR10"
+     ],
+     [
+      "Frecuencia",
+      "60 Hz"
+     ],
+     [
+      "Funciones para juegos",
+      "ALLM, VRR y HGiG"
+     ],
+     [
+      "HDMI",
+      "3 (4K a 60 Hz, eARC/ARC)"
+     ],
+     [
+      "USB",
+      "1 USB-A"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Inalámbrica",
+      "Wi-Fi 5 y Bluetooth 5.2"
+     ],
+     [
+      "Audio",
+      "20 W RMS, 2 canales, OTS Lite y Q-Symphony"
+     ],
+     [
+      "Sintonizador",
+      "DVB-T2"
+     ],
+     [
+      "VESA",
+      "200 × 200 mm"
      ]
     ]
    ]
@@ -96220,6 +96676,19 @@
      [
       "Peso",
       "Desde 1,36 kg"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Memoria máxima",
+      "DDR4-3200, hasta 16 GB en 2 ranuras"
+     ],
+     [
+      "Wi-Fi",
+      "Wi-Fi 6 y Bluetooth 5.3"
      ]
     ]
    ]
@@ -106797,6 +107266,23 @@
     "texto": "Procesador: OCTA CORE.",
     "foto": 5
    }
+  ],
+  "cifras": [
+   [
+    "5,45",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "13",
+    "MP",
+    "Cámara principal"
+   ],
+   [
+    "4.860",
+    "mAh",
+    "De batería"
+   ]
   ]
  },
  "ip16": {
@@ -108932,6 +109418,27 @@
      [
       "Peso",
       "510 g"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Memoria",
+      "8 GB de RAM y 128 GB, ampliable a 512 GB"
+     ],
+     [
+      "Parlantes",
+      "4, más de 80 dB"
+     ],
+     [
+      "Wi-Fi",
+      "Doble banda y Bluetooth 5.2"
+     ],
+     [
+      "Brillo",
+      "440 nits"
      ]
     ]
    ]
@@ -111662,20 +112169,57 @@
       "Disco duro (HDD) para videovigilancia 24/7"
      ],
      [
-      "Capacidad",
-      "8 TB"
-     ],
-     [
-      "Formato",
-      "3,5 pulgadas"
-     ],
-     [
       "Conexión",
       "SATA"
      ],
      [
       "Línea",
       "WD Purple"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Capacidad",
+      "8 TB"
+     ],
+     [
+      "Formato",
+      "3,5\" SATA"
+     ],
+     [
+      "Velocidad",
+      "5640 rpm"
+     ],
+     [
+      "Caché",
+      "256 MB"
+     ],
+     [
+      "Carga de trabajo",
+      "180 TB por año"
+     ],
+     [
+      "MTBF",
+      "Hasta 1 millón de horas"
+     ],
+     [
+      "Transferencia",
+      "Hasta 215 MB/s"
+     ],
+     [
+      "Grabación",
+      "CMR"
+     ],
+     [
+      "Temperatura de uso",
+      "0 a 65 °C"
+     ],
+     [
+      "Referencia",
+      "WD85PURZ"
      ]
     ]
    ]
@@ -116747,6 +117291,28 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "6,56",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "13",
+    "MP",
+    "Cámara principal"
+   ],
+   [
+    "5.000",
+    "mAh",
+    "De batería"
+   ],
+   [
+    "128",
+    "GB",
+    "De almacenamiento"
+   ]
   ]
  },
  "p31346": {
@@ -117469,6 +118035,22 @@
      [
       "Red",
       "5G"
+     ],
+     [
+      "Pantalla",
+      "6,75\" HD+"
+     ],
+     [
+      "Batería",
+      "5000 mAh"
+     ],
+     [
+      "Cámara",
+      "Doble de 50 MP con IA"
+     ],
+     [
+      "Grosor",
+      "8,2 mm"
      ]
     ]
    ]
@@ -118420,6 +119002,31 @@
      [
       "Grosor",
       "8 mm"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Redes",
+      "Apple Find My o Google Find Hub (una a la vez)"
+     ],
+     [
+      "Resistencia",
+      "IP67 (1 m durante 30 min)"
+     ],
+     [
+      "Bluetooth",
+      "BLE 5.4"
+     ],
+     [
+      "NFC",
+      "Sí, para el modo perdido en Apple"
+     ],
+     [
+      "Sensores",
+      "Acelerómetro y zumbador"
      ]
     ]
    ]
@@ -123840,20 +124447,45 @@
       "Hasta 64 cámaras por disco para sistemas videovigilancia y seguridad con más de ocho compartimentos."
      ],
      [
-      "Velocidad de transferencia",
-      "up to 110MB/s"
+      "Dimensiones (largo, ancho y alto)",
+      "5,79″ x 4″ x 1,03″"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Velocidad",
+      "5400 rpm"
      ],
      [
-      "Recording Technology",
+      "Caché",
+      "64 MB"
+     ],
+     [
+      "Transferencia",
+      "Hasta 110 MB/s"
+     ],
+     [
+      "Grabación",
       "CMR"
      ],
      [
-      "Cache Size",
-      "64MB"
+      "Carga de trabajo",
+      "Hasta 180 TB por año"
      ],
      [
-      "Dimensiones (largo, ancho y alto)",
-      "5,79″ x 4″ x 1,03″"
+      "MTBF",
+      "Hasta 1 millón de horas"
+     ],
+     [
+      "Uso",
+      "DVR/NVR 24/7"
+     ],
+     [
+      "Referencia",
+      "WD11PURZ"
      ]
     ]
    ]
@@ -130019,6 +130651,18 @@
   ],
   "caja": [
    "Adaptador USB"
+  ],
+  "cifras": [
+   [
+    "50",
+    "mm",
+    "De transductores"
+   ],
+   [
+    "282",
+    "g",
+    "De peso"
+   ]
   ]
  },
  "p52410": {
@@ -131696,6 +132340,18 @@
    "Manual",
    "Cable de 3,5 mm",
    "Micrófono"
+  ],
+  "cifras": [
+   [
+    "253",
+    "g",
+    "De peso"
+   ],
+   [
+    "64",
+    "Ω",
+    "De impedancia"
+   ]
   ]
  },
  "p20289": {
@@ -131775,6 +132431,18 @@
       "1,06\" de estado"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "943",
+    "g",
+    "De peso"
+   ],
+   [
+    "1,8",
+    "m",
+    "De cable"
    ]
   ]
  },
@@ -133108,6 +133776,18 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "3000",
+    "RPM",
+    "De velocidad máxima"
+   ],
+   [
+    "77",
+    "CFM",
+    "De flujo de aire"
+   ]
   ]
  },
  "p10098": {
@@ -134114,6 +134794,23 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "3",
+    "ventiladores",
+    "Incluidos"
+   ],
+   [
+    "8",
+    "ranuras",
+    "De expansión"
+   ],
+   [
+    "190",
+    "mm",
+    "Para disipador"
+   ]
   ]
  },
  "p19144": {
@@ -134565,6 +135262,35 @@
      [
       "Incluye",
       "consola, control inalámbrico Xbox y cable HDMI"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Velocidad del SSD",
+      "2,4 GB/s (4,8 GB/s comprimido)"
+     ],
+     [
+      "Medidas",
+      "15,1 × 15,1 × 30,1 cm"
+     ],
+     [
+      "Peso",
+      "4,45 kg (con lector) / 3,58 kg (digital)"
+     ],
+     [
+      "HDMI",
+      "1 HDMI 2.1 (ALLM, VRR y FreeSync)"
+     ],
+     [
+      "USB",
+      "3 USB 3.1 Gen 1"
+     ],
+     [
+      "Red",
+      "Wi-Fi 802.11ac doble banda y Ethernet gigabit"
      ]
     ]
    ]
@@ -135178,6 +135904,18 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "3000",
+    "W",
+    "De potencia"
+   ],
+   [
+    "120.000",
+    "horas",
+    "De vida útil (MTBF)"
+   ]
   ]
  },
  "p16644": {
@@ -135250,6 +135988,18 @@
       "Atrás 1 × 120 mm · arriba 2 × 120 o 2 × 140 mm · cubierta de la fuente 2 × 120 mm"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "5",
+    "ventiladores",
+    "Incluidos"
+   ],
+   [
+    "166",
+    "mm",
+    "Para disipador"
    ]
   ]
  },
@@ -135347,6 +136097,23 @@
   ],
   "caja": [
    "Pasta térmica"
+  ],
+  "cifras": [
+   [
+    "2100",
+    "RPM",
+    "De velocidad máxima"
+   ],
+   [
+    "75,49",
+    "CFM",
+    "De flujo de aire"
+   ],
+   [
+    "21,44",
+    "dB",
+    "De ruido"
+   ]
   ]
  },
  "p47045": {
@@ -135852,6 +136619,18 @@
       "100 Hz – 10 kHz"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "230",
+    "g",
+    "De peso"
+   ],
+   [
+    "32",
+    "Ω",
+    "De impedancia"
    ]
   ]
  },
@@ -136537,6 +137316,23 @@
    "Correa de la pulsera",
    "Cable de carga",
    "Manual del usuario"
+  ],
+  "cifras": [
+   [
+    "1,74",
+    "\"",
+    "De pantalla"
+   ],
+   [
+    "21",
+    "días",
+    "De batería"
+   ],
+   [
+    "5",
+    "ATM",
+    "De resistencia al agua"
+   ]
   ]
  },
  "p34341": {
@@ -136576,6 +137372,31 @@
      [
       "Extras",
       "USB-C y botón Q-Flash Plus"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "VRM",
+      "8+2 fases, digital híbrido"
+     ],
+     [
+      "LAN",
+      "Realtek 2,5 GbE"
+     ],
+     [
+      "Wi-Fi",
+      "Realtek Wi-Fi 7 y Bluetooth 5.4"
+     ],
+     [
+      "Audio",
+      "Realtek HD, hasta 7.1 canales"
+     ],
+     [
+      "Panel trasero",
+      "HDMI, DisplayPort, USB 3.2 Gen 2, 3 USB 3.2 Gen 1, USB-C, 2 USB 2.0 y RJ-45"
      ]
     ]
    ]
@@ -138045,6 +138866,39 @@
      [
       "Edición",
       "The Legend of Zelda, 40 aniversario"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Pantalla",
+      "LCD táctil de 7,9\", 1920 × 1080, HDR10, hasta 120 Hz"
+     ],
+     [
+      "Almacenamiento",
+      "256 GB (UFS)"
+     ],
+     [
+      "Tarjeta de memoria",
+      "microSD Express hasta 2 TB"
+     ],
+     [
+      "Batería",
+      "5220 mAh, de 2 a 6,5 h según el juego"
+     ],
+     [
+      "Tiempo de carga",
+      "Unas 3 h"
+     ],
+     [
+      "Peso",
+      "Unos 534 g con los Joy-Con 2"
+     ],
+     [
+      "Salida a TV",
+      "Hasta 4K con el dock"
      ]
     ]
    ]
@@ -141381,6 +142235,18 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "De capacidad"
+   ],
+   [
+    "3200",
+    "MHz",
+    "De velocidad"
+   ]
   ]
  },
  "p6109": {
@@ -141418,6 +142284,18 @@
       "Portátiles y mini PC con ranura DDR5 SO-DIMM"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "De capacidad"
+   ],
+   [
+    "5600",
+    "MHz",
+    "De velocidad"
    ]
   ]
  },
