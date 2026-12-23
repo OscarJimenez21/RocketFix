@@ -53,11 +53,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR4"
+      "16 GB DDR4"
      ],
      [
       "Unidad de estado sólido",
-      "M.2 NVMe 512GB"
+      "M.2 NVMe 512 GB"
      ],
      [
       "Chasis",
@@ -154,11 +154,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "2 NVMe 512GB"
+      "2 NVMe 512 GB"
      ],
      [
       "Chasis",
@@ -263,7 +263,7 @@
     [
      [
       "Características",
-      "Procesador: Intel Core i7 14700\nSistema de refrigeración: FAN A400C ARGB\nMemoria RAM: 16GB DDR4\nUnidad de estado sólido: M.2 NVMe 512GB\nChasis: POWER CL-W78 V.T.+ 7ARGB\nFuente: 600W BZ\nBoard: B760M WiFi\nMonitor: ASUS 27″ IPS FHD 1ms-146Hz\nTeclado y Mouse: 801 RGB"
+      "Procesador: Intel Core i7 14700\nSistema de refrigeración: FAN A400C ARGB\nMemoria RAM: 16 GB DDR4\nUnidad de estado sólido: M.2 NVMe 512 GB\nChasis: POWER CL-W78 V.T.+ 7ARGB\nFuente: 600W BZ\nBoard: B760M WiFi\nMonitor: ASUS 27″ IPS FHD 1ms-146Hz\nTeclado y Mouse: 801 RGB"
      ]
     ]
    ]
@@ -336,11 +336,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "2 NVMe 512GB"
+      "2 NVMe 512 GB"
      ],
      [
       "Chasis",
@@ -800,11 +800,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "M.2 NVMe 512GB"
+      "M.2 NVMe 512 GB"
      ],
      [
       "Pantalla",
@@ -889,11 +889,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "M.2 NVMe 512GB"
+      "M.2 NVMe 512 GB"
      ],
      [
       "Pantalla",
@@ -901,7 +901,7 @@
      ],
      [
       "Gráfica",
-      "8GB RTX-5060"
+      "8 GB RTX-5060"
      ],
      [
       "Color",
@@ -979,11 +979,11 @@
      ],
      [
       "Memoria RAM",
-      "64GB DDR5"
+      "64 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "M.2 NVMe 2TB"
+      "M.2 NVMe 2 TB"
      ],
      [
       "Pantalla",
@@ -991,7 +991,7 @@
      ],
      [
       "Gráfica",
-      "24GB RTX-5090"
+      "24 GB RTX-5090"
      ],
      [
       "Sistema operativo",
@@ -1064,7 +1064,7 @@
     [
      [
       "Características",
-      "Procesador: CORE i7 13620H\nMemoria RAM: 16GB DDR4\nUnidad de estado sólido: M.2 NVMe 512GB\nPantalla: 15,6″ FHD 144Hz\nGráfica: 4GB RTX-3050\nColor: Cosmos Gray\nMedidas: 359 x 254 x 21,7 mm\nPeso: 2"
+      "Procesador: CORE i7 13620H\nMemoria RAM: 16 GB DDR4\nUnidad de estado sólido: M.2 NVMe 512 GB\nPantalla: 15,6″ FHD 144Hz\nGráfica: 4 GB RTX-3050\nColor: Cosmos Gray\nMedidas: 359 x 254 x 21,7 mm\nPeso: 2"
      ]
     ]
    ]
@@ -1138,11 +1138,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "M.2 NVMe 512GB"
+      "M.2 NVMe 512 GB"
      ],
      [
       "Pantalla",
@@ -1150,7 +1150,7 @@
      ],
      [
       "Gráfica",
-      "8GB RTX-5060"
+      "8 GB RTX-5060"
      ],
      [
       "Accesorio",
@@ -1686,7 +1686,7 @@
      ],
      [
       "Reloj de aumento máx.",
-      "Hasta 5.0GHz"
+      "Hasta 5.0 GHz"
      ],
      [
       "Reloj base",
@@ -1726,7 +1726,7 @@
      ],
      [
       "*Compatible con SO",
-      "Windows 11 – edición de 64 bits , Windows 10 edición de 64 bits , RHEL x86 edición de 64·bits , Ubuntu x86 edición de 64·bits , *El soporte del sistema operativo (SO) variará según el fabricante."
+      "Windows 11 – edición de 64 bits, Windows 10 edición de 64 bits, RHEL x86 edición de 64·bits, Ubuntu x86 edición de 64·bits, *El soporte del sistema operativo (SO) variará según el fabricante."
      ]
     ]
    ],
@@ -1764,7 +1764,7 @@
      ],
      [
       "Frecuencia de gráficos",
-      "2800MHz"
+      "2800 MHz"
      ]
     ]
    ]
@@ -1829,7 +1829,7 @@
      ],
      [
       "Reloj de aumento máx.",
-      "Hasta 5.0GHz"
+      "Hasta 5.0 GHz"
      ],
      [
       "Reloj base",
@@ -1865,7 +1865,7 @@
      ],
      [
       "*Compatible con SO",
-      "Windows 11 – edición de 64 bits , Windows 10 edición de 64 bits . RHEL x86 edición de 64·bits , Ubuntu x86 edición de 64 bits , *El soporte del sistema operativo (SO) variará según el fabricante."
+      "Windows 11 – edición de 64 bits, Windows 10 edición de 64 bits. RHEL x86 edición de 64·bits, Ubuntu x86 edición de 64 bits, *El soporte del sistema operativo (SO) variará según el fabricante."
      ],
      [
       "Más",
@@ -1907,7 +1907,7 @@
      ],
      [
       "Frecuencia de gráficos",
-      "2800MHz"
+      "2800 MHz"
      ]
     ]
    ],
@@ -1989,7 +1989,7 @@
      ],
      [
       "Reloj de aumento máx",
-      "Hasta 5.1GHz"
+      "Hasta 5.1 GHz"
      ],
      [
       "Reloj base",
@@ -2029,7 +2029,7 @@
      ],
      [
       "Compatible con SO",
-      "Windows 11 – edición de 64 bits , Windows 10 edición de 64 bits . RHEL x86 edición de 64·bits , Ubuntu x86 edición de 64 bits , *El soporte del sistema operativo (SO) variará según el fabricante."
+      "Windows 11 – edición de 64 bits, Windows 10 edición de 64 bits. RHEL x86 edición de 64·bits, Ubuntu x86 edición de 64 bits, *El soporte del sistema operativo (SO) variará según el fabricante."
      ]
     ]
    ],
@@ -2067,7 +2067,7 @@
      ],
      [
       "Frecuencia de gráficos",
-      "2900MHz"
+      "2900 MHz"
      ]
     ]
    ],
@@ -2140,7 +2140,7 @@
      ],
      [
       "Formato",
-      "Computadoras de escritorio , Procesador en caja"
+      "Computadoras de escritorio, Procesador en caja"
      ],
      [
       "Market Segment",
@@ -2224,7 +2224,7 @@
      ],
      [
       "Supporting Chipsets",
-      "A620 , X670E , X670 , B650E , B650 , X870E , X870"
+      "A620, X670E, X670, B650E, B650, X870E, X870"
      ],
      [
       "CPU Boost Technology",
@@ -2236,7 +2236,7 @@
      ],
      [
       "Extensiones compatibles",
-      "AES , AMD-V , AVX , AVX2 , AVX512 , FMA3 , MMX-plus , SHA , SSE , SSE2 , SSE3 , SSE4.1 , SSE4.2 , SSE4A , SSSE3 , x86-64"
+      "AES, AMD-V, AVX, AVX2, AVX512, FMA3, MMX-plus, SHA, SSE, SSE2, SSE3, SSE4.1, SSE4.2, SSE4A, SSSE3, x86-64"
      ],
      [
       "Más",
@@ -2265,7 +2265,7 @@
      ],
      [
       "Compatibilidad con NVMe",
-      "Boot , RAID0 , RAID1 , RAID5 , RAID10"
+      "Boot, RAID0, RAID1, RAID5, RAID10"
      ],
      [
       "Tipo de memoria del sistema",
@@ -2407,7 +2407,7 @@
      ],
      [
       "Reloj base",
-      "4.3GHz"
+      "4.3 GHz"
      ],
      [
       "Caché L1",
@@ -2463,7 +2463,7 @@
      ],
      [
       "Supporting Chipsets",
-      "A620 , X670E , X670 , B650E , B650 , X870E , X870"
+      "A620, X670E, X670, B650E, B650, X870E, X870"
      ],
      [
       "CPU Boost Technology",
@@ -2475,7 +2475,7 @@
      ],
      [
       "Extensiones compatibles",
-      "AES , AMD-V , AVX , AVX2 , AVX512 , FMA3 , MMX-plus , SHA , SSE , SSE2 , SSE3 , SSE4.1 , SSE4.2 , SSE4A , SSSE3 , x86-64"
+      "AES, AMD-V, AVX, AVX2, AVX512, FMA3, MMX-plus, SHA, SSE, SSE2, SSE3, SSE4.1, SSE4.2, SSE4A, SSSE3, x86-64"
      ],
      [
       "Temperatura de funcionamiento máxima (Tjmax)",
@@ -2483,7 +2483,7 @@
      ],
      [
       "Compatibilidad con SO",
-      "Windows 11 – 64-Bit Edition , Windows 10 – 64-Bit Edition , RHEL x86 64-Bit , Ubuntu x86 64-Bit"
+      "Windows 11 – 64-Bit Edition, Windows 10 – 64-Bit Edition, RHEL x86 64-Bit, Ubuntu x86 64-Bit"
      ]
     ]
    ],
@@ -2508,7 +2508,7 @@
      ],
      [
       "Compatibilidad con NVMe",
-      "Boot , RAID0 , RAID1 , RAID5 , RAID10"
+      "Boot, RAID0, RAID1, RAID5, RAID10"
      ],
      [
       "Tipo de memoria del sistema",
@@ -2612,7 +2612,7 @@
      ],
      [
       "Formato",
-      "Computadoras de escritorio , Procesador en caja"
+      "Computadoras de escritorio, Procesador en caja"
      ],
      [
       "Market Segment",
@@ -2704,7 +2704,7 @@
      ],
      [
       "Supporting Chipsets",
-      "A620 , X670E , X670 , B650E , B650 , X870E , X870 , B840 , B850"
+      "A620, X670E, X670, B650E, B650, X870E, X870, B840, B850"
      ],
      [
       "CPU Boost Technology",
@@ -2716,7 +2716,7 @@
      ],
      [
       "Extensiones compatibles",
-      "AES , AVX512 , AVX2 , AVX , FMA3 , MMX-plus , SSE2 , SSE4.2 , SSE4A , SSE4.1 , SSE3 , SSSE3 , SSE , x86-64"
+      "AES, AVX512, AVX2, AVX, FMA3, MMX-plus, SSE2, SSE4.2, SSE4A, SSE4.1, SSE3, SSSE3, SSE, x86-64"
      ],
      [
       "Recommended Cooler",
@@ -4387,7 +4387,7 @@
      ],
      [
       "Más",
-      "2 ranuras DIMM, hasta 128GB DDR5\nECC y Non-ECC Un-buffered DIMM\nArquitectura de doble canal\nSoporte EXPO™ y ASUS AEMP"
+      "2 ranuras DIMM, hasta 128 GB DDR5\nECC y Non-ECC Un-buffered DIMM\nArquitectura de doble canal\nSoporte EXPO™ y ASUS AEMP"
      ]
     ]
    ],
@@ -4432,11 +4432,11 @@
     [
      [
       "Traseros (8)",
-      "2 x USB 10Gbps, 2 x USB 5Gbps, 4 x USB 2.0"
+      "2 x USB 10 Gbps, 2 x USB 5 Gbps, 4 x USB 2.0"
      ],
      [
       "Frontales (7)",
-      "USB Type-C® 5Gbps, headers para USB 5Gbps y USB 2.0"
+      "USB Type-C® 5 Gbps, headers para USB 5 Gbps y USB 2.0"
      ]
     ]
    ],
@@ -4454,7 +4454,7 @@
     [
      [
       "Panel Trasero",
-      "2 x USB 10Gbps\n2 x USB 5Gbps\n4 x USB 2.0\n1 x HDMI™\n1 x Wi-Fi\n1 x Ethernet 2.5Gb\n3 x jacks de audio\nBotón BIOS FlashBack™"
+      "2 x USB 10 Gbps\n2 x USB 5 Gbps\n4 x USB 2.0\n1 x HDMI™\n1 x Wi-Fi\n1 x Ethernet 2.5Gb\n3 x jacks de audio\nBotón BIOS FlashBack™"
      ]
     ]
    ],
@@ -4588,7 +4588,7 @@
      ],
      [
       "Más",
-      "4 x DIMM DDR5, hasta 256GB\nArquitectura Dual Channel\nCompatible con ECC y Non-ECC Un-buffered DIMM\nSoporte AMD EXPO™ y ASUS AEMP\nOn-Die ECC en memorias DDR5"
+      "4 x DIMM DDR5, hasta 256 GB\nArquitectura Dual Channel\nCompatible con ECC y Non-ECC Un-buffered DIMM\nSoporte AMD EXPO™ y ASUS AEMP\nOn-Die ECC en memorias DDR5"
      ]
     ]
    ],
@@ -4645,11 +4645,11 @@
     [
      [
       "Traseros (8)",
-      "2 x USB 10Gbps Type-A, 2 x USB 5Gbps Type-A, 4 x USB 2.0"
+      "2 x USB 10 Gbps Type-A, 2 x USB 5 Gbps Type-A, 4 x USB 2.0"
      ],
      [
       "Frontales (7)",
-      "1 x USB 5Gbps Type-C, 1 x USB 5Gbps header (2 puertos), 2 x USB 2.0 headers (4 puertos)"
+      "1 x USB 5 Gbps Type-C, 1 x USB 5 Gbps header (2 puertos), 2 x USB 2.0 headers (4 puertos)"
      ]
     ]
    ],
@@ -4671,7 +4671,7 @@
     [
      [
       "Panel Trasero",
-      "2 x USB 10Gbps Type-A\n2 x USB 5Gbps Type-A\n4 x USB 2.0\n2 x DisplayPort\n1 x HDMI™\n1 x Ethernet 2.5Gb\n3 x jacks de audio\n1 x BIOS FlashBack™ button"
+      "2 x USB 10 Gbps Type-A\n2 x USB 5 Gbps Type-A\n4 x USB 2.0\n2 x DisplayPort\n1 x HDMI™\n1 x Ethernet 2.5Gb\n3 x jacks de audio\n1 x BIOS FlashBack™ button"
      ]
     ]
    ],
@@ -4692,7 +4692,7 @@
      ],
      [
       "USB",
-      "1 x USB 5Gbps Type-C, 1 x USB 5Gbps header (2 puertos), 2 x USB 2.0 headers (4 puertos)"
+      "1 x USB 5 Gbps Type-C, 1 x USB 5 Gbps header (2 puertos), 2 x USB 2.0 headers (4 puertos)"
      ],
      [
       "Otros",
@@ -4870,7 +4870,7 @@
     [
      [
       "USB frontal (7 puertos en total)",
-      "1 conector USB 20 Gbps (compatible con USB Type-C ® con carga rápida PD de hasta 30 W)**\n1 encabezado USB 5 Gbps admite 2 puertos USB 5 Gbps adicionales\n2 encabezados USB 2.0 admiten 4 puertos USB 2.0 adicionales\nSalida de suministro de energía USB Type-C ® : máx. 5 V/3 A ** Salida de suministro de energía USB Type-C ® : 5 V/9 V máx. 3 A, 12 V máx. 2,5 A, 15 V máx. 2 A."
+      "1 conector USB 20 Gbps (compatible con USB Type-C ® con carga rápida PD de hasta 30 W)**\n1 encabezado USB 5 Gbps admite 2 puertos USB 5 Gbps adicionales\n2 encabezados USB 2.0 admiten 4 puertos USB 2.0 adicionales\nSalida de suministro de energía USB Type-C ®: máx. 5 V/3 A ** Salida de suministro de energía USB Type-C ®: 5 V/9 V máx. 3 A, 12 V máx. 2,5 A, 15 V máx. 2 A."
      ]
     ]
    ],
@@ -6247,7 +6247,7 @@
      ],
      [
       "Más",
-      "Salida de gráficos DP2.1 UHBR20, HDM2.1 FRL 12GHz, eDP1.4b\nResolución máxima (eDP – panel plano integrado): 4K @ 60Hz\nIntel® Deep Learning Boost (Intel® DL Boost) on GPU: Si"
+      "Salida de gráficos DP2.1 UHBR20, HDM2.1 FRL 12 GHz, eDP1.4b\nResolución máxima (eDP – panel plano integrado): 4K @ 60Hz\nIntel® Deep Learning Boost (Intel® DL Boost) on GPU: Si"
      ],
      [
       "Nombre de la NPU",
@@ -7309,7 +7309,7 @@
     [
      [
       "Capacidad",
-      "16GB (1 x 16GB)"
+      "16 GB (1 x 16 GB)"
      ],
      [
       "Latencia probada",
@@ -7329,11 +7329,11 @@
      ],
      [
       "Velocidad nominal",
-      "PC4-28800 (3600MHz)"
+      "PC4-28800 (3600 MHz)"
      ],
      [
       "Velocidad SPD",
-      "2133MHz"
+      "2133 MHz"
      ],
      [
       "Latencia SPD",
@@ -7441,7 +7441,7 @@
      ],
      [
       "Capacidad total",
-      "32GB (1 módulo)"
+      "32 GB (1 módulo)"
      ],
      [
       "Tipo de memoria",
@@ -7449,7 +7449,7 @@
      ],
      [
       "Frecuencia",
-      "3200MHz"
+      "3200 MHz"
      ],
      [
       "Voltaje de operación",
@@ -7675,11 +7675,11 @@
      ],
      [
       "Velocidad",
-      "3200MHz"
+      "3200 MHz"
      ],
      [
       "Velocidad de transferencia",
-      "3200MHz"
+      "3200 MHz"
      ],
      [
       "Capacidad total gb",
@@ -7735,7 +7735,7 @@
      ],
      [
       "Capacidades disponibles",
-      "8GB, 16GB, 24GB, 32GB, 48GB"
+      "8 GB, 16 GB, 24 GB, 32 GB, 48 GB"
      ],
      [
       "Velocidad",
@@ -9032,7 +9032,7 @@
      ],
      [
       "Tamaño del ventilador",
-      "120mm"
+      "120 mm"
      ],
      [
       "Rodamiento del ventilador",
@@ -10180,7 +10180,7 @@
      ],
      [
       "Compatibilidad de placas",
-      "Mini-ITX, MicroATX, ATX, E-ATX (305mm x 277mm)"
+      "Mini-ITX, MicroATX, ATX, E-ATX (305 mm x 277 mm)"
      ],
      [
       "Altura",
@@ -10447,27 +10447,27 @@
      ],
      [
       "Ventiladores frontales soportados",
-      "120mm x 3 / 140mm x 3"
+      "120 mm x 3 / 140 mm x 3"
      ],
      [
       "Superior",
-      "120mm x 2 / 140mm x 2"
+      "120 mm x 2 / 140 mm x 2"
      ],
      [
       "Cubierta de la fuente",
-      "120mm x 2"
+      "120 mm x 2"
      ],
      [
       "Trasero",
-      "120mm x 1 / 140mm x 1"
+      "120 mm x 1 / 140 mm x 1"
      ],
      [
       "Ventiladores preinstalados (frontal)",
-      "120mm ARGB PWM ventilador x 3"
+      "120 mm ARGB PWM ventilador x 3"
      ],
      [
       "Trasero",
-      "120mm ARGB PWM ventilador x 1"
+      "120 mm ARGB PWM ventilador x 1"
      ],
      [
       "Velocidad",
@@ -10483,15 +10483,15 @@
      ],
      [
       "Refrigeración líquida soportada (frontal)",
-      "* 240mm / 140mm / 120mm"
+      "* 240 mm / 140 mm / 120 mm"
      ],
      [
       "Superior",
-      "* 240mm / 120mm (When installing the superior radiador, the RAM height limitation is 43mm.)"
+      "* 240 mm / 120 mm (When installing the superior radiador, the RAM height limitation is 43 mm.)"
      ],
      [
       "Trasero",
-      "140mm / 120mm"
+      "140 mm / 120 mm"
      ],
      [
       "Sincronización RGB con la placa base",
@@ -10589,19 +10589,19 @@
      ],
      [
       "Ventiladores frontales soportados",
-      "120mm x 3 / 140mm x 2"
+      "120 mm x 3 / 140 mm x 2"
      ],
      [
       "Superior",
-      "120mm x 3 / 140mm x 2"
+      "120 mm x 3 / 140 mm x 2"
      ],
      [
       "Cubierta de la fuente",
-      "120mm x 3"
+      "120 mm x 3"
      ],
      [
       "Trasero",
-      "120mm x 1"
+      "120 mm x 1"
      ],
      [
       "Conector",
@@ -10613,11 +10613,11 @@
      ],
      [
       "Refrigeración líquida soportada (superior)",
-      "360mm / 240mm / 120mm"
+      "360 mm / 240 mm / 120 mm"
      ],
      [
       "Trasero",
-      "120mm"
+      "120 mm"
      ],
      [
       "Sincronización RGB con la placa base",
@@ -10722,27 +10722,27 @@
      ],
      [
       "Ventiladores frontales soportados",
-      "120mm x 3 / 140mm x 2"
+      "120 mm x 3 / 140 mm x 2"
      ],
      [
       "Superior",
-      "120mm x 3 / 140mm x 2"
+      "120 mm x 3 / 140 mm x 2"
      ],
      [
       "Cubierta de la fuente",
-      "120mm x 2"
+      "120 mm x 2"
      ],
      [
       "Trasero",
-      "120mm x 1 / 140mm x 1"
+      "120 mm x 1 / 140 mm x 1"
      ],
      [
       "Ventiladores preinstalados (frontal)",
-      "120mm ARGB ventilador x 3"
+      "120 mm ARGB ventilador x 3"
      ],
      [
       "Trasero",
-      "120mm ARGB ventilador x 1"
+      "120 mm ARGB ventilador x 1"
      ],
      [
       "Velocidad",
@@ -10758,15 +10758,15 @@
      ],
      [
       "Refrigeración líquida soportada (frontal)",
-      "*360mm / 280mm / 240 mm / 140 mm / 120mm"
+      "*360 mm / 280 mm / 240 mm / 140 mm / 120 mm"
      ],
      [
       "Superior",
-      "*360mm / 280mm / 240 mm / 140 mm / 120mm"
+      "*360 mm / 280 mm / 240 mm / 140 mm / 120 mm"
      ],
      [
       "Trasero",
-      "140 mm / 120mm"
+      "140 mm / 120 mm"
      ],
      [
       "Panel izquierdo transparente",
@@ -11217,23 +11217,23 @@
     [
      [
       "Frente",
-      "3 * 120 mm, 2 * 140 mm."
+      "3 × 120 mm, 2 × 140 mm."
      ],
      [
       "Parte superior",
-      "2 * 120 mm."
+      "2 × 120 mm."
      ],
      [
       "Posterior",
-      "1 * 120 mm."
+      "1 × 120 mm."
      ],
      [
       "Fondo",
-      "1 * 120 mm."
+      "1 × 120 mm."
      ],
      [
       "Lado derecho",
-      "2 * 120 mm."
+      "2 × 120 mm."
      ]
     ]
    ],
@@ -11250,7 +11250,7 @@
      ],
      [
       "Lado derecho",
-      "1 * 240 mm."
+      "1 × 240 mm."
      ],
      [
       "Posterior",
@@ -11455,7 +11455,7 @@
      ],
      [
       "Material",
-      "SPCC/ Vidrio templado de 3mm"
+      "SPCC/ Vidrio templado de 3 mm"
      ],
      [
       "Factor de forma",
@@ -11475,15 +11475,15 @@
      ],
      [
       "Soporte del ventilador",
-      "TRASERO :120mm x 1 / 140mm x 1 · SUPERIOR:120 mm x 3 / 140 mm x 2 · Lateral:120mm x 3 · Inferior: 120mm x 1 / 140mm x 1 · Protector de PSU :120mm x 2"
+      "TRASERO :120 mm x 1 / 140 mm x 1 · SUPERIOR:120 mm x 3 / 140 mm x 2 · Lateral:120 mm x 3 · Inferior: 120 mm x 1 / 140 mm x 1 · Protector de PSU :120 mm x 2"
      ],
      [
       "Soporte del radiador",
-      "TRASERO:120mm · SUPERIOR: Hasta 360mm · Lateral: Hasta 360mm (Sólo montaje vertical de la GPU)"
+      "TRASERO:120 mm · SUPERIOR: Hasta 360 mm · Lateral: Hasta 360 mm (Sólo montaje vertical de la GPU)"
      ],
      [
       "Distancia de seguridad",
-      "Tarjeta gráfica: · 400mm (Montaje GPU vertical / horizontal sin radiador lateral) · 270 mm (montaje horizontal de GPU con radiador lateral) · instalación vertical de la tarjeta gráfica: 30.5mm · Altura del enfriador de la CPU: hasta 175 mm · Longitud de la fuente de alimentación (PSU): hasta 240 mm"
+      "Tarjeta gráfica: · 400 mm (Montaje GPU vertical / horizontal sin radiador lateral) · 270 mm (montaje horizontal de GPU con radiador lateral) · instalación vertical de la tarjeta gráfica: 30.5 mm · Altura del enfriador de la CPU: hasta 175 mm · Longitud de la fuente de alimentación (PSU): hasta 240 mm"
      ],
      [
       "Bandeja para unidades de disco duro y de estado sólido de 3.5\"",
@@ -11491,7 +11491,7 @@
      ],
      [
       "Peso",
-      "Producto: 8,95kg · con Embalaje : 10,2kg · Sin ventiladores preinstalados: · Producto: 8,2kg · con Embalaje : 9,5kg"
+      "Producto: 8,95kg · con Embalaje: 10,2kg · Sin ventiladores preinstalados: · Producto: 8,2kg · con Embalaje: 9,5kg"
      ]
     ]
    ]
@@ -11719,7 +11719,7 @@
     [
      [
       "Dimensiones",
-      "120 x 120 x 25mm"
+      "120 x 120 x 25 mm"
      ],
      [
       "Tipo de rodamiento",
@@ -11731,7 +11731,7 @@
      ],
      [
       "Presión estática máxima",
-      "1.65mm H2O ±10%"
+      "1.65 mm H2O ±10%"
      ],
      [
       "Flujo de aire máximo",
@@ -11775,7 +11775,7 @@
      ],
      [
       "Longitud del cable",
-      "580mm ± 10% total · Incluye un cable alargador de 450 mm · Capaz de conectarse en cadena"
+      "580 mm ± 10% total · Incluye un cable alargador de 450 mm · Capaz de conectarse en cadena"
      ],
      [
       "Peso",
@@ -11949,7 +11949,7 @@
      ],
      [
       "Medidas",
-      "120 * 120 * 25 mm"
+      "120 × 120 × 25 mm"
      ],
      [
       "Tipo de rodamiento",
@@ -11977,19 +11977,19 @@
      ],
      [
       "Conector",
-      "Ventilador: 4-pin PWM | ARGB : 3-pin"
+      "Ventilador: 4-pin PWM | ARGB: 3-pin"
      ],
      [
       "Voltaje nominal",
-      "Ventilador : DC 12V / ARGB : DC 5V"
+      "Ventilador: DC 12V / ARGB: DC 5V"
      ],
      [
       "Voltaje de operación",
-      "Ventilador : DC 6 ~ 13.2V / ARGB : DC 4.5 ~ 5.2V"
+      "Ventilador: DC 6 ~ 13.2V / ARGB: DC 4.5 ~ 5.2V"
      ],
      [
       "Corriente nominal",
-      "Ventilador : 0.22 ± 10%A / ARGB : 0.80 ± 10%A"
+      "Ventilador: 0.22 ± 10%A / ARGB: 0.80 ± 10%A"
      ]
     ]
    ]
@@ -12131,7 +12131,7 @@
      ],
      [
       "Dimensiones",
-      "120 x 120 x 25mm"
+      "120 x 120 x 25 mm"
      ],
      [
       "Tipo de rodamiento",
@@ -12143,7 +12143,7 @@
      ],
      [
       "Presión estática máxima",
-      "Estándar · 2.74mm-H2O · Reversa · 3.29mm-H2O"
+      "Estándar · 2.74 mm-H2O · Reversa · 3.29 mm-H2O"
      ],
      [
       "Flujo de aire máximo",
@@ -12390,7 +12390,7 @@
      ],
      [
       "Diámetro del tubo de calor",
-      "6mm"
+      "6 mm"
      ],
      [
       "Número de tubería de calor",
@@ -12406,7 +12406,7 @@
      ],
      [
       "Dimensión (Ancho x Profundidad x Altura)",
-      "50x135x155mm"
+      "50x135x155 mm"
      ],
      [
       "Peso",
@@ -12427,7 +12427,7 @@
      ],
      [
       "Dimensiones (An. x Pr. x Al.)",
-      "120x120x25mm"
+      "120x120x25 mm"
      ],
      [
       "Velocidad del ventilador",
@@ -12463,7 +12463,7 @@
      ],
      [
       "Longitud del cable",
-      "200mm"
+      "200 mm"
      ],
      [
       "Conector y control",
@@ -12522,7 +12522,7 @@
     [
      [
       "Dimensiones",
-      "120x120x25mm"
+      "120x120x25 mm"
      ],
      [
       "Tipo",
@@ -12559,7 +12559,7 @@
     [
      [
       "Dimensiones",
-      "397x120x27mm"
+      "397x120x27 mm"
      ],
      [
       "Material",
@@ -12572,7 +12572,7 @@
     [
      [
       "Dimensiones",
-      "66,7x67x56mm"
+      "66,7x67x56 mm"
      ],
      [
       "Conector",
@@ -12838,7 +12838,7 @@
     [
      [
       "Dimensiones del radiador",
-      "397x120x27mm"
+      "397x120x27 mm"
      ],
      [
       "Material del radiador",
@@ -12912,7 +12912,7 @@
      ],
      [
       "Dimensiones",
-      "120x120x25mm"
+      "120x120x25 mm"
      ],
      [
       "Tipo de rodamiento",
@@ -12956,7 +12956,7 @@
      ],
      [
       "Corriente nominal",
-      "VENTILADOR: ≤ 0,21 A | LED : ≤ 0,58A"
+      "VENTILADOR: ≤ 0,21 A | LED: ≤ 0,58A"
      ],
      [
       "CPU de compatibilidad de zócalos",
@@ -15012,7 +15012,7 @@
      ],
      [
       "Velocidad de escritura",
-      "hasta 85 MB/s (modelo de 64GB)"
+      "hasta 85 MB/s (modelo de 64 GB)"
      ],
      [
       "Clasificación de velocidad",
@@ -18666,11 +18666,11 @@
      ],
      [
       "Dimensiones con peana (Ancho x Alto x Profundo)",
-      "613.5*476.9*220"
+      "613.5 × 476.9 × 220"
      ],
      [
       "Dimensiones sin peana (Ancho x Alto x Profundo)",
-      "613.5*363.5*45.4"
+      "613.5 × 363.5 × 45.4"
      ],
      [
       "Peso con Peana",
@@ -20744,7 +20744,7 @@
      ],
      [
       "Batería",
-      "Li-Ion 500mAh, 3,7V"
+      "Li-Ion 500 mAh, 3,7V"
      ],
      [
       "Conectores",
@@ -20858,7 +20858,7 @@
      ],
      [
       "Batería",
-      "Li-Ion 500mAh, 3,7V"
+      "Li-Ion 500 mAh, 3,7V"
      ],
      [
       "Conectores",
@@ -22356,7 +22356,7 @@
      ],
      [
       "Conectividad",
-      "Bluetooth 3.0/5.0, RF 2.4GHz, USB‑C cableado"
+      "Bluetooth 3.0/5.0, RF 2.4 GHz, USB‑C cableado"
      ],
      [
       "Batería",
@@ -22392,7 +22392,7 @@
      ],
      [
       "Contenido de la caja",
-      "teclado, receptor 2.4GHz, cable USB‑C, manual"
+      "teclado, receptor 2.4 GHz, cable USB‑C, manual"
      ]
     ]
    ]
@@ -24190,7 +24190,7 @@
     [
      [
       "REQUISITOS",
-      "Windows 7 o posteriores.\nMac OS X 10.11 o posteriores.\nChrome OS .\nPuerto USB.\nAcceso a Internet para descargar el software Logitech G HUB."
+      "Windows 7 o posteriores.\nMac OS X 10.11 o posteriores.\nChrome OS.\nPuerto USB.\nAcceso a Internet para descargar el software Logitech G HUB."
      ]
     ]
    ]
@@ -28479,11 +28479,11 @@
      ],
      [
       "Altura del producto principal (en mm)",
-      "120mm"
+      "120 mm"
      ],
      [
       "Ancho del producto principal (en mm)",
-      "63mm"
+      "63 mm"
      ],
      [
       "Peso de la unidad principal",
@@ -28491,7 +28491,7 @@
      ],
      [
       "Más",
-      "Profundidad del producto principal (en mm): 75mm"
+      "Profundidad del producto principal (en mm): 75 mm"
      ]
     ]
    ],
@@ -28611,7 +28611,7 @@
      ],
      [
       "Longitud del cable principal",
-      "150cm"
+      "150 cm"
      ]
     ]
    ],
@@ -28729,7 +28729,7 @@
      ],
      [
       "Más",
-      "Profundidad del producto principal (en mm): 120mm"
+      "Profundidad del producto principal (en mm): 120 mm"
      ]
     ]
    ],
@@ -33494,7 +33494,7 @@
      ],
      [
       "Dimensiones del estuche de carga",
-      "56.43mm × 55.99mm × 26.24mm"
+      "56.43 mm × 55.99 mm × 26.24 mm"
      ],
      [
       "Peso total",
@@ -33507,11 +33507,11 @@
     [
      [
       "Auriculares",
-      "45mAh"
+      "45 mAh"
      ],
      [
       "Estuche de carga",
-      "475mAh"
+      "475 mAh"
      ],
      [
       "Puerto de carga",
@@ -33621,11 +33621,11 @@
     [
      [
       "Dimensiones de un solo audífono",
-      "13mm × 21.34mm × 23.5mm"
+      "13 mm × 21.34 mm × 23.5 mm"
      ],
      [
       "Dimensiones del estuche de carga",
-      "01mm × 51.71mm × 24.80mm"
+      "01 mm × 51.71 mm × 24.80 mm"
      ],
      [
       "Peso de un solo audífono",
@@ -33642,11 +33642,11 @@
     [
      [
       "Audífonos",
-      "54mAh"
+      "54 mAh"
      ],
      [
       "Estuche de carga",
-      "475mAh"
+      "475 mAh"
      ]
     ]
    ],
@@ -33862,11 +33862,11 @@
     [
      [
       "Dimensiones de un solo audífono",
-      "30.6mm × 21.4mm × 24.5mm"
+      "30.6 mm × 21.4 mm × 24.5 mm"
      ],
      [
       "Dimensiones del estuche de carga",
-      "61.05mm × 48.28mm × 25.17mm"
+      "61.05 mm × 48.28 mm × 25.17 mm"
      ],
      [
       "Peso de un solo audífono",
@@ -33887,7 +33887,7 @@
     [
      [
       "Capacidad de la batería",
-      "Audífonos: · 54mAh · Estuche de carga: · 480mAh"
+      "Audífonos: · 54 mAh · Estuche de carga: · 480 mAh"
      ],
      [
       "Puerto de carga",
@@ -33988,11 +33988,11 @@
     [
      [
       "Dimensiones de un solo audífono",
-      "6mm × 21.4mm × 24.5mm"
+      "6 mm × 21.4 mm × 24.5 mm"
      ],
      [
       "Dimensiones del estuche de carga",
-      "05mm × 48.28mm × 25.17mm"
+      "05 mm × 48.28 mm × 25.17 mm"
      ],
      [
       "Peso de un solo audífono",
@@ -34013,11 +34013,11 @@
     [
      [
       "Audífonos",
-      "54mAh"
+      "54 mAh"
      ],
      [
       "Estuche de carga",
-      "480mAh"
+      "480 mAh"
      ],
      [
       "Puerto de carga",
@@ -34885,11 +34885,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR4 RGB"
+      "16 GB DDR4 RGB"
      ],
      [
       "Unidad de estado sólido",
-      "M.2 NVMe 512GB"
+      "M.2 NVMe 512 GB"
      ],
      [
       "Chasis",
@@ -34950,11 +34950,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "NVMe 512GB"
+      "NVMe 512 GB"
      ],
      [
       "Chasis",
@@ -35031,7 +35031,7 @@
      ],
      [
       "Reloj de aumento máx",
-      "Hasta 5.1GHz"
+      "Hasta 5.1 GHz"
      ],
      [
       "Reloj base",
@@ -35060,11 +35060,11 @@
     [
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Almacenamiento",
-      "SSD NVMe 500GB"
+      "SSD NVMe 500 GB"
      ]
     ]
    ],
@@ -35207,11 +35207,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "NVMe 512GB"
+      "NVMe 512 GB"
      ],
      [
       "Gráfica",
@@ -35707,7 +35707,7 @@
     [
      [
       "Características",
-      "Procesador: Intel Core Ultra 9 285H\nMemoria RAM: 16GB DDR5\nUnidad de estado sólido: M.2 NVMe 1TB\nPantalla: 14″ OLED WUXGA\nGráfica: Intel Graphics\nSistema operativo: Windows 11 Home\nColor: Azul"
+      "Procesador: Intel Core Ultra 9 285H\nMemoria RAM: 16 GB DDR5\nUnidad de estado sólido: M.2 NVMe 1 TB\nPantalla: 14″ OLED WUXGA\nGráfica: Intel Graphics\nSistema operativo: Windows 11 Home\nColor: Azul"
      ]
     ]
    ]
@@ -35742,15 +35742,15 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "NVMe 1TB"
+      "NVMe 1 TB"
      ],
      [
       "Tarjeta gráfica",
-      "RTX 5070 8GB"
+      "RTX 5070 8 GB"
      ],
      [
       "Pantalla",
@@ -35921,7 +35921,7 @@
     [
      [
       "Tarjeta de video",
-      "RTX 5070 8GB"
+      "RTX 5070 8 GB"
      ],
      [
       "Capacidad memoria de adaptador gráfico",
@@ -36593,7 +36593,7 @@
     [
      [
       "Modelo",
-      "Radeon™  Graphics"
+      "Radeon™ Graphics"
      ],
      [
       "Núcleos gráficos",
@@ -37123,7 +37123,7 @@
      ],
      [
       "Formato",
-      "Computadoras de escritorio , Procesador en caja"
+      "Computadoras de escritorio, Procesador en caja"
      ],
      [
       "Market Segment",
@@ -37207,7 +37207,7 @@
      ],
      [
       "Supporting Chipsets",
-      "A620 , X670E , X670 , B650E , B650 , X870E , X870"
+      "A620, X670E, X670, B650E, B650, X870E, X870"
      ],
      [
       "CPU Boost Technology",
@@ -37219,7 +37219,7 @@
      ],
      [
       "Extensiones compatibles",
-      "AES , AMD-V , AVX , AVX2 , AVX512 , FMA3 , MMX-plus , SHA , SSE , SSE2 , SSE3 , SSE4.1 , SSE4.2 , SSE4A , SSSE3 , x86-64"
+      "AES, AMD-V, AVX, AVX2, AVX512, FMA3, MMX-plus, SHA, SSE, SSE2, SSE3, SSE4.1, SSE4.2, SSE4A, SSSE3, x86-64"
      ],
      [
       "Más",
@@ -37248,7 +37248,7 @@
      ],
      [
       "Compatibilidad con NVMe",
-      "Boot , RAID0 , RAID1 , RAID5 , RAID10"
+      "Boot, RAID0, RAID1, RAID5, RAID10"
      ],
      [
       "Tipo de memoria del sistema",
@@ -37827,7 +37827,7 @@
      ],
      [
       "Supporting Chipsets",
-      "A620 , X670E , X670 , B650E , B650 , X870E , X870 , B840 , B850"
+      "A620, X670E, X670, B650E, B650, X870E, X870, B840, B850"
      ],
      [
       "CPU Boost Technology",
@@ -37839,7 +37839,7 @@
      ],
      [
       "Extensiones compatibles",
-      "AES , AMD-V , AVX512 , AVX2 , AVX , FMA3 , MMX-plus , SHA , SSE2 , SSE4.2 , SSE4A , SSE4.1 , SSE3 , SSSE3 , SSE , x86-64"
+      "AES, AMD-V, AVX512, AVX2, AVX, FMA3, MMX-plus, SHA, SSE2, SSE4.2, SSE4A, SSE4.1, SSE3, SSSE3, SSE, x86-64"
      ],
      [
       "Temperatura de funcionamiento máxima (Tjmax)",
@@ -37847,7 +37847,7 @@
      ],
      [
       "Compatibilidad con SO",
-      "Windows 11 – 64-Bit Edition , Windows 10 – 64-Bit Edition , RHEL x86 64-Bit , Ubuntu x86 64-Bit"
+      "Windows 11 – 64-Bit Edition, Windows 10 – 64-Bit Edition, RHEL x86 64-Bit, Ubuntu x86 64-Bit"
      ]
     ]
    ],
@@ -37868,11 +37868,11 @@
      ],
      [
       "Native PCIe® Lanes (Total/Usable)",
-      "28 , 24"
+      "28, 24"
      ],
      [
       "Compatibilidad con NVMe",
-      "Boot , RAID0 , RAID1 , RAID5 , RAID10"
+      "Boot, RAID0, RAID1, RAID5, RAID10"
      ],
      [
       "Tipo de memoria del sistema",
@@ -38281,11 +38281,11 @@
      ],
      [
       "Información complementaria",
-      "Tamaño de memoria máximo (depende del tipo de memoria) 192GB\nTipos de memoria Hasta DDR5 4800 MT/s, Hasta DDR4 3200 MT/s\nCantidad máxima de canales de memoria 2\nMáximo de ancho de banda de memoria 76,8 GB/s"
+      "Tamaño de memoria máximo (depende del tipo de memoria) 192 GB\nTipos de memoria Hasta DDR5 4800 MT/s, Hasta DDR4 3200 MT/s\nCantidad máxima de canales de memoria 2\nMáximo de ancho de banda de memoria 76,8 GB/s"
      ],
      [
       "Información complementaria",
-      "Nombre de GPU ‡ Gráficos Intel® UHD 730\nFrecuencia dinámica máxima de gráficos 1,55GHz\nSalida de gráficos eDP 1.4b, DP 1.4a, HDMI 2.1\nUnidades de ejecución 24\nResolución máxima (HDMI)‡ 4096 x 2160 a 60 Hz\nResolución máxima (DP)‡ 7680 x 4320 a 60 Hz\nResolución máxima (eDP – panel plano integrado)‡ 5120 x 3200 a 120 Hz\nCompatibilidad con DirectX* 12\nCompatibilidad con OpenGL* 4.5\nCompatibilidad con OpenCL* 3.0\nMotores de códec multiformato 1\nVídeo de sincronización rápida Intel® Sí\nTecnología Intel® Clear Video HD Sí\nCantidad de pantallas admitidas ‡4\nID de dispositivo0x4682/0xA782"
+      "Nombre de GPU ‡ Gráficos Intel® UHD 730\nFrecuencia dinámica máxima de gráficos 1,55 GHz\nSalida de gráficos eDP 1.4b, DP 1.4a, HDMI 2.1\nUnidades de ejecución 24\nResolución máxima (HDMI)‡ 4096 x 2160 a 60 Hz\nResolución máxima (DP)‡ 7680 x 4320 a 60 Hz\nResolución máxima (eDP – panel plano integrado)‡ 5120 x 3200 a 120 Hz\nCompatibilidad con DirectX* 12\nCompatibilidad con OpenGL* 4.5\nCompatibilidad con OpenCL* 3.0\nMotores de códec multiformato 1\nVídeo de sincronización rápida Intel® Sí\nTecnología Intel® Clear Video HD Sí\nCantidad de pantallas admitidas ‡4\nID de dispositivo0x4682/0xA782"
      ]
     ]
    ],
@@ -40381,7 +40381,7 @@
     [
      [
       "AMD B550 Chipset",
-      "1 x M.2_2 socket 3, con clave M, tipo 2242/2260/2280 (modos PCIE 3.0 x4 y SATA) dispositivos de almacenamiento compatibles con\n4 puertos SATA de 6 Gb/s ,\nIncursión de apoyo 0, 1, 10"
+      "1 x M.2_2 socket 3, con clave M, tipo 2242/2260/2280 (modos PCIE 3.0 x4 y SATA) dispositivos de almacenamiento compatibles con\n4 puertos SATA de 6 Gb/s,\nIncursión de apoyo 0, 1, 10"
      ]
     ]
    ],
@@ -42732,7 +42732,7 @@
      ],
      [
       "Capacidad",
-      "2TB"
+      "2 TB"
      ],
      [
       "Tipo",
@@ -42878,7 +42878,7 @@
      ],
      [
       "Capacidad",
-      "2TB"
+      "2 TB"
      ],
      [
       "Tipo",
@@ -43454,7 +43454,7 @@
      ],
      [
       "Capacidad",
-      "2TB"
+      "2 TB"
      ],
      [
       "Formato",
@@ -43531,7 +43531,7 @@
      ],
      [
       "TBW estimado",
-      "no especificado para el modelo de 2TB, pero se espera alto rendimiento sostenido"
+      "no especificado para el modelo de 2 TB, pero se espera alto rendimiento sostenido"
      ]
     ]
    ],
@@ -43641,7 +43641,7 @@
      ],
      [
       "Ventilador",
-      "120mm FDB Silent ventilador"
+      "120 mm FDB Silent ventilador"
      ],
      [
       "Conector",
@@ -43737,7 +43737,7 @@
      ],
      [
       "Ventilador",
-      "120mm FDB Silent ventilador"
+      "120 mm FDB Silent ventilador"
      ],
      [
       "Conector",
@@ -43989,7 +43989,7 @@
      ],
      [
       "Ventilador",
-      "135mm FDB Silent ventilador"
+      "135 mm FDB Silent ventilador"
      ],
      [
       "Conector",
@@ -44085,7 +44085,7 @@
      ],
      [
       "Tamaño del ventilador (mm)",
-      "120mm"
+      "120 mm"
      ],
      [
       "Potencia continua (W)",
@@ -44225,7 +44225,7 @@
     [
      [
       "Dimensiones",
-      "150 x 150 x 86mm"
+      "150 x 150 x 86 mm"
      ],
      [
       "Clasificación Cybenetics",
@@ -44277,7 +44277,7 @@
      ],
      [
       "Tamaño del ventilador",
-      "135mm"
+      "135 mm"
      ],
      [
       "Rodamiento del ventilador",
@@ -44362,7 +44362,7 @@
     [
      [
       "Dimensiones",
-      "210 x 150 x 86mm"
+      "210 x 150 x 86 mm"
      ],
      [
       "Clasificación Cybenetics",
@@ -44414,7 +44414,7 @@
      ],
      [
       "Tamaño del ventilador",
-      "135 x 135 x 25mm"
+      "135 x 135 x 25 mm"
      ],
      [
       "Rodamiento del ventilador",
@@ -44506,7 +44506,7 @@
     [
      [
       "Medidas",
-      "393 x 205 x 485mm (DWH)"
+      "393 x 205 x 485 mm (DWH)"
      ],
      [
       "Formato",
@@ -44552,23 +44552,23 @@
     [
      [
       "Frontal",
-      "3 x 120mm / 2 x 140mm"
+      "3 x 120 mm / 2 x 140 mm"
      ],
      [
       "Superior",
-      "2 x 120mm / 2 x 140mm"
+      "2 x 120 mm / 2 x 140 mm"
      ],
      [
       "Fuente de poder",
-      "2 x 120mm"
+      "2 x 120 mm"
      ],
      [
       "Trasero",
-      "1 x 120mm"
+      "1 x 120 mm"
      ],
      [
       "Ventiladores incluidos",
-      "3 x 120mm ARGB ventiladores in frontal + 1 x 120mm ARGB ventilador in trasero"
+      "3 x 120 mm ARGB ventiladores in frontal + 1 x 120 mm ARGB ventilador in trasero"
      ]
     ]
    ],
@@ -44577,15 +44577,15 @@
     [
      [
       "Frontal",
-      "120 / 140 / 240 / 280 / 360mm"
+      "120 / 140 / 240 / 280 / 360 mm"
      ],
      [
       "Superior",
-      "120 / 240mm"
+      "120 / 240 mm"
      ],
      [
       "Trasero",
-      "120mm"
+      "120 mm"
      ]
     ]
    ],
@@ -44594,15 +44594,15 @@
     [
      [
       "Largo máximo de la tarjeta de video",
-      "≤ 340mm (con frontal ventilador) · ≤ 370mm (without frontal ventilador)"
+      "≤ 340 mm (con frontal ventilador) · ≤ 370 mm (without frontal ventilador)"
      ],
      [
       "Altura máxima del disipador de CPU",
-      "≤ 160mm"
+      "≤ 160 mm"
      ],
      [
       "Largo máximo de la fuente",
-      "(Include cable) ≤ 200mm (con HDD) · (Include cable) ≤ 370mm (without HDD)"
+      "(Include cable) ≤ 200 mm (con HDD) · (Include cable) ≤ 370 mm (without HDD)"
      ]
     ]
    ],
@@ -44752,7 +44752,7 @@
     [
      [
       "Medidas",
-      "480 x 235 x 470mm"
+      "480 x 235 x 470 mm"
      ],
      [
       "Formato",
@@ -44764,11 +44764,11 @@
      ],
      [
       "Placas base compatibles",
-      "E-ATX, ATX, Micro-ATX , ITX"
+      "E-ATX, ATX, Micro-ATX, ITX"
      ],
      [
       "Puertos y botones frontales",
-      "Encendido, reinicio, botón de control de luces, USB3.0 x 2, tipo C 3.2 Gen 2 (10Gbps)x 1, Mic/HD-AUDIO"
+      "Encendido, reinicio, botón de control de luces, USB3.0 x 2, tipo C 3.2 Gen 2 (10 Gbps)x 1, Mic/HD-AUDIO"
      ],
      [
       "Panel lateral",
@@ -44802,23 +44802,23 @@
     [
      [
       "Frontal",
-      "3 x 140 / 3 x 120mm"
+      "3 x 140 / 3 x 120 mm"
      ],
      [
       "Superior",
-      "2 x 140 / 3 x 120mm"
+      "2 x 140 / 3 x 120 mm"
      ],
      [
       "Cubierta de la fuente",
-      "2 x 140 / 2 x 120mm"
+      "2 x 140 / 2 x 120 mm"
      ],
      [
       "Trasero",
-      "1 x 140 / 1 x 120mm"
+      "1 x 140 / 1 x 120 mm"
      ],
      [
       "Ventiladores incluidos",
-      "3 x 140mm ARGB PWM ventiladores at the frontal + 1 x 140mm ARGB PWM ventilador at the trasero + 6-port ARGB PWM ventilador controller"
+      "3 x 140 mm ARGB PWM ventiladores at the frontal + 1 x 140 mm ARGB PWM ventilador at the trasero + 6-port ARGB PWM ventilador controller"
      ]
     ]
    ],
@@ -44827,15 +44827,15 @@
     [
      [
       "Frontal",
-      "120 / 140 / 240 / 280 / 360mm"
+      "120 / 140 / 240 / 280 / 360 mm"
      ],
      [
       "Superior",
-      "120 / 140 / 240 / 280 / 360mm（Maximum RAM height: 52mm）"
+      "120 / 140 / 240 / 280 / 360 mm（Maximum RAM height: 52 mm）"
      ],
      [
       "Trasero",
-      "120 / 140mm"
+      "120 / 140 mm"
      ]
     ]
    ],
@@ -44844,15 +44844,15 @@
     [
      [
       "Largo máximo de la tarjeta de video",
-      "≤420mm"
+      "≤420 mm"
      ],
      [
       "Altura máxima del disipador de CPU",
-      "≤185mm"
+      "≤185 mm"
      ],
      [
       "Largo máximo de la fuente",
-      "(Include cable)≤240mm"
+      "(Include cable)≤240 mm"
      ]
     ]
    ],
@@ -44915,7 +44915,7 @@
     [
      [
       "Medidas",
-      "436 x 210 x 446mm (DWH)"
+      "436 x 210 x 446 mm (DWH)"
      ],
      [
       "Formato",
@@ -44927,15 +44927,15 @@
      ],
      [
       "Placas base compatibles",
-      "Micro-ATX , ITX"
+      "Micro-ATX, ITX"
      ],
      [
       "Puertos y botones frontales",
-      "Encendido, botón de control de luces, USB3.0 x 2 , tipo C 3.2 Gen 2 x 1, conector combinado de audífonos y micrófono"
+      "Encendido, botón de control de luces, USB3.0 x 2, tipo C 3.2 Gen 2 x 1, conector combinado de audífonos y micrófono"
      ],
      [
       "Panel lateral",
-      "4mm vidrio templado"
+      "4 mm vidrio templado"
      ]
     ]
    ],
@@ -44961,23 +44961,23 @@
     [
      [
       "Superior",
-      "3 x 120mm / 2 x 140mm"
+      "3 x 120 mm / 2 x 140 mm"
      ],
      [
       "Lateral",
-      "2 x 120mm"
+      "2 x 120 mm"
      ],
      [
       "Cubierta de la fuente",
-      "3 x 120mm"
+      "3 x 120 mm"
      ],
      [
       "Trasero",
-      "120mm"
+      "120 mm"
      ],
      [
       "Ventiladores incluidos",
-      "2 x 120mm ARGB reverse ventiladores on right lateral + 1 x 120mm ARGB ventilador in trasero"
+      "2 x 120 mm ARGB reverse ventiladores on right lateral + 1 x 120 mm ARGB ventilador in trasero"
      ]
     ]
    ],
@@ -44986,7 +44986,7 @@
     [
      [
       "Superior",
-      "120 / 140 / 240 / 280 / 360mm"
+      "120 / 140 / 240 / 280 / 360 mm"
      ]
     ]
    ],
@@ -44995,15 +44995,15 @@
     [
      [
       "Largo máximo de la tarjeta de video",
-      "≤415mm"
+      "≤415 mm"
      ],
      [
       "Altura máxima del disipador de CPU",
-      "≤165mm"
+      "≤165 mm"
      ],
      [
       "Largo máximo de la fuente",
-      "(Include cable) ≤210mm (With HDD) · (Not Include cable) ≤270mm (Without HDD)"
+      "(Include cable) ≤210 mm (With HDD) · (Not Include cable) ≤270 mm (Without HDD)"
      ]
     ]
    ],
@@ -45217,7 +45217,7 @@
     [
      [
       "Medidas",
-      "464 x 303 x 476mm (DWH)"
+      "464 x 303 x 476 mm (DWH)"
      ],
      [
       "Formato",
@@ -45229,15 +45229,15 @@
      ],
      [
       "Placas base compatibles",
-      "E-ATX(280mm), ATX, M-ATX, ITX"
+      "E-ATX(280 mm), ATX, M-ATX, ITX"
      ],
      [
       "Puertos y botones frontales",
-      "Encendido, reinicio, USB 3.0 x 2, tipo C 10Gbps x 1, · conector combinado de audífonos y micrófono"
+      "Encendido, reinicio, USB 3.0 x 2, tipo C 10 Gbps x 1, · conector combinado de audífonos y micrófono"
      ],
      [
       "Panel lateral",
-      "4mm vidrio templado"
+      "4 mm vidrio templado"
      ]
     ]
    ],
@@ -45263,19 +45263,19 @@
     [
      [
       "Superior",
-      "3 x 120 / 3 x 140 / 2 x 160mm"
+      "3 x 120 / 3 x 140 / 2 x 160 mm"
      ],
      [
       "Lateral",
-      "3 x 120 / 2 x 140mm"
+      "3 x 120 / 2 x 140 mm"
      ],
      [
       "Inferior",
-      "3 x 120 / 3 x 140 / 2 x 160mm"
+      "3 x 120 / 3 x 140 / 2 x 160 mm"
      ],
      [
       "Trasero",
-      "120 / 140mm"
+      "120 / 140 mm"
      ]
     ]
    ],
@@ -45284,19 +45284,19 @@
     [
      [
       "Superior",
-      "120 / 140 / 240 / 280 / 360mm"
+      "120 / 140 / 240 / 280 / 360 mm"
      ],
      [
       "Lateral",
-      "120 / 140 / 240 / 280 / 360mm"
+      "120 / 140 / 240 / 280 / 360 mm"
      ],
      [
       "Inferior",
-      "120 / 140 / 240 / 280 / 360mm"
+      "120 / 140 / 240 / 280 / 360 mm"
      ],
      [
       "Trasero",
-      "120mm"
+      "120 mm"
      ]
     ]
    ],
@@ -45305,15 +45305,15 @@
     [
      [
       "Largo máximo de la tarjeta de video",
-      "≤ 440mm"
+      "≤ 440 mm"
      ],
      [
       "Altura máxima del disipador de CPU",
-      "≤ 175mm"
+      "≤ 175 mm"
      ],
      [
       "Largo máximo de la fuente",
-      "(Not include cable)≤ 210mm"
+      "(Not include cable)≤ 210 mm"
      ]
     ]
    ],
@@ -45988,23 +45988,23 @@
      ],
      [
       "Ventiladores frontales soportados",
-      "120mm x 3"
+      "120 mm x 3"
      ],
      [
       "Superior",
-      "120mm x 2"
+      "120 mm x 2"
      ],
      [
       "Trasero",
-      "120mm x 1"
+      "120 mm x 1"
      ],
      [
       "Ventiladores preinstalados (frontal)",
-      "120mm fixed RGB ventilador x 3"
+      "120 mm fixed RGB ventilador x 3"
      ],
      [
       "Trasero",
-      "120mm fixed RGB ventilador x 1"
+      "120 mm fixed RGB ventilador x 1"
      ],
      [
       "Velocidad",
@@ -46020,11 +46020,11 @@
      ],
      [
       "Refrigeración líquida soportada (frontal)",
-      "240mm / 120mm"
+      "240 mm / 120 mm"
      ],
      [
       "Trasero",
-      "120mm"
+      "120 mm"
      ],
      [
       "Largo máximo de la tarjeta de video",
@@ -46105,27 +46105,27 @@
      ],
      [
       "Ventiladores frontales soportados",
-      "120mm x 3 / 140mm x 3"
+      "120 mm x 3 / 140 mm x 3"
      ],
      [
       "Superior",
-      "120mm x 2 / 140mm x 2"
+      "120 mm x 2 / 140 mm x 2"
      ],
      [
       "Cubierta de la fuente",
-      "120mm x 2"
+      "120 mm x 2"
      ],
      [
       "Trasero",
-      "120mm x 1 / 140mm x 1"
+      "120 mm x 1 / 140 mm x 1"
      ],
      [
       "Ventiladores preinstalados (frontal)",
-      "120mm fixed RGB ventilador x 3"
+      "120 mm fixed RGB ventilador x 3"
      ],
      [
       "Trasero",
-      "120mm fixed RGB ventilador x 1"
+      "120 mm fixed RGB ventilador x 1"
      ],
      [
       "Velocidad",
@@ -46141,15 +46141,15 @@
      ],
      [
       "Refrigeración líquida soportada (frontal)",
-      "* 240mm / 140mm / 120mm"
+      "* 240 mm / 140 mm / 120 mm"
      ],
      [
       "Superior",
-      "* 240mm / 120mm · (When installing the superior radiador, the RAM height limitation is 43mm.)"
+      "* 240 mm / 120 mm · (When installing the superior radiador, the RAM height limitation is 43 mm.)"
      ],
      [
       "Trasero",
-      "140mm / 120mm"
+      "140 mm / 120 mm"
      ],
      [
       "Largo máximo de la tarjeta de video",
@@ -46246,27 +46246,27 @@
      ],
      [
       "Ventiladores frontales soportados",
-      "120mm x 3 / 140mm x 3"
+      "120 mm x 3 / 140 mm x 3"
      ],
      [
       "Superior",
-      "120mm x 2 / 140mm x 2"
+      "120 mm x 2 / 140 mm x 2"
      ],
      [
       "Cubierta de la fuente",
-      "120mm x 2"
+      "120 mm x 2"
      ],
      [
       "Trasero",
-      "120mm x 1 / 140mm x 1"
+      "120 mm x 1 / 140 mm x 1"
      ],
      [
       "Ventiladores preinstalados (frontal)",
-      "120mm ARGB PWM ventilador x 3"
+      "120 mm ARGB PWM ventilador x 3"
      ],
      [
       "Trasero",
-      "120mm ARGB PWM ventilador x 1"
+      "120 mm ARGB PWM ventilador x 1"
      ],
      [
       "Velocidad",
@@ -46282,15 +46282,15 @@
      ],
      [
       "Refrigeración líquida soportada (frontal)",
-      "* 240mm / 140mm / 120mm"
+      "* 240 mm / 140 mm / 120 mm"
      ],
      [
       "Superior",
-      "* 240mm / 120mm (When installing the superior radiador, the RAM height limitation is 43mm.)"
+      "* 240 mm / 120 mm (When installing the superior radiador, the RAM height limitation is 43 mm.)"
      ],
      [
       "Trasero",
-      "140mm / 120mm"
+      "140 mm / 120 mm"
      ],
      [
       "Sincronización RGB con la placa base",
@@ -46395,35 +46395,35 @@
      ],
      [
       "Ventiladores frontales soportados",
-      "180mm x 2 / 140mm x 2 / 120mm x 3"
+      "180 mm x 2 / 140 mm x 2 / 120 mm x 3"
      ],
      [
       "Superior",
-      "140mm x 2/ 120mm x 2"
+      "140 mm x 2/ 120 mm x 2"
      ],
      [
       "Cubierta de la fuente",
-      "120mm x 2"
+      "120 mm x 2"
      ],
      [
       "Trasero",
-      "120mm x 1"
+      "120 mm x 1"
      ],
      [
       "Ventiladores preinstalados (frontal)",
-      "180mm ARGB PWM ventilador x 2"
+      "180 mm ARGB PWM ventilador x 2"
      ],
      [
       "Trasero",
-      "120mm ARGB PWM ventilador x 1"
+      "120 mm ARGB PWM ventilador x 1"
      ],
      [
       "Velocidad",
-      "180mm ARGB PWM ventilador : 300-1200 ± 10% RPM · 120mm ARGB PWM ventilador : 1200 ± 10% RPM"
+      "180 mm ARGB PWM ventilador: 300-1200 ± 10% RPM · 120 mm ARGB PWM ventilador: 1200 ± 10% RPM"
      ],
      [
       "Conector",
-      "180mm ARGB PWM ventilador Connector : 5V 3 Pin (ARGB) / 4 Pin PWM (ventilador) · 120mm ARGB PWM ventilador Connector : 5V 3 Pin (ARGB) / 4 Pin PWM (ventilador)"
+      "180 mm ARGB PWM ventilador Connector: 5V 3 Pin (ARGB) / 4 Pin PWM (ventilador) · 120 mm ARGB PWM ventilador Connector: 5V 3 Pin (ARGB) / 4 Pin PWM (ventilador)"
      ],
      [
       "Máximo de ventiladores",
@@ -46431,15 +46431,15 @@
      ],
      [
       "Refrigeración líquida soportada (frontal)",
-      "360mm / 280mm / 240mm"
+      "360 mm / 280 mm / 240 mm"
      ],
      [
       "Superior",
-      "280mm / 240mm"
+      "280 mm / 240 mm"
      ],
      [
       "Trasero",
-      "120mm"
+      "120 mm"
      ],
      [
       "Sincronización RGB con la placa base",
@@ -46640,27 +46640,27 @@
      ],
      [
       "Ventiladores superiores soportados",
-      "120mm x 3 / 140mm x 2"
+      "120 mm x 3 / 140 mm x 2"
      ],
      [
       "Lado de la placa base",
-      "120mm x 2 / 140mm x 2"
+      "120 mm x 2 / 140 mm x 2"
      ],
      [
       "Cubierta de la fuente",
-      "120mm x 2 / 140mm x 2"
+      "120 mm x 2 / 140 mm x 2"
      ],
      [
       "Inferior",
-      "120mm x 1"
+      "120 mm x 1"
      ],
      [
       "Trasero",
-      "120mm x 1 / 140mm x 1"
+      "120 mm x 1 / 140 mm x 1"
      ],
      [
       "Ventiladores preinstalados (inferior)",
-      "120mm Reversed ARGB PWM ventilador x 1"
+      "120 mm Reversed ARGB PWM ventilador x 1"
      ],
      [
       "Velocidad",
@@ -46676,15 +46676,15 @@
      ],
      [
       "Refrigeración líquida soportada (superior)",
-      "360mm / 280mm / 240mm / 140mm / 120mm"
+      "360 mm / 280 mm / 240 mm / 140 mm / 120 mm"
      ],
      [
       "Lado de la placa base",
-      "280mm / 240mm / 140mm / 120mm"
+      "280 mm / 240 mm / 140 mm / 120 mm"
      ],
      [
       "Cubierta de la fuente",
-      "240mm / 120mm"
+      "240 mm / 120 mm"
      ],
      [
       "Inferior",
@@ -46692,7 +46692,7 @@
      ],
      [
       "Trasero",
-      "140mm / 120mm"
+      "140 mm / 120 mm"
      ],
      [
       "Sincronización RGB con la placa base",
@@ -46763,7 +46763,7 @@
     [
      [
       "Dimensiones",
-      "460mm x 210mm x 359mm (Al*An*P)"
+      "460 mm x 210 mm x 359 mm (Al*An*P)"
      ],
      [
       "Colores",
@@ -46771,7 +46771,7 @@
      ],
      [
       "Material",
-      "SPCC/ Vidrio templado de 4mm"
+      "SPCC/ Vidrio templado de 4 mm"
      ],
      [
       "Factor de forma",
@@ -46787,15 +46787,15 @@
      ],
      [
       "Ventilador incluido",
-      "INVADERXMINIMT: · 5 x 120mm ARGB · (4 x ventiladores invertidos + 1 x ventilador normal)"
+      "INVADERXMINIMT: · 5 x 120 mm ARGB · (4 x ventiladores invertidos + 1 x ventilador normal)"
      ],
      [
       "Soporte del ventilador",
-      "Parte Trasera: 120mm x 1 · Parte Superior: 120mm x 2 / 140mm x 2 · Cubierta PSU :120mm x 2"
+      "Parte Trasera: 120 mm x 1 · Parte Superior: 120 mm x 2 / 140 mm x 2 · Cubierta PSU :120 mm x 2"
      ],
      [
       "Soporte del radiador",
-      "Trasero 120mm · Parte superior: 240 mm"
+      "Trasero 120 mm · Parte superior: 240 mm"
      ],
      [
       "Distancia de seguridad",
@@ -47080,7 +47080,7 @@
      ],
      [
       "Medidas",
-      "120*120*25 mm"
+      "120 × 120 × 25 mm"
      ],
      [
       "Tipo de rodamiento",
@@ -47120,7 +47120,7 @@
      ],
      [
       "Corriente nominal",
-      "Ventilador : ≤ 0.29A±10% | LED : ≤ 0.28A±10%"
+      "Ventilador: ≤ 0.29A±10% | LED: ≤ 0.28A±10%"
      ]
     ]
    ]
@@ -47427,7 +47427,7 @@
      ],
      [
       "Medidas (ancho × fondo × alto)",
-      "82.9 x 73.3 x 50.7mm"
+      "82.9 x 73.3 x 50.7 mm"
      ],
      [
       "Material de la placa fría",
@@ -47455,7 +47455,7 @@
      ],
      [
       "Medidas (ancho × fondo × alto)",
-      "POSEIDON ELITE ARGB 240 : · 272 x 121 x 27mm · POSEIDON ELITE ARGB 360 : · 392 x 121 x 27mm"
+      "POSEIDON ELITE ARGB 240: · 272 x 121 x 27 mm · POSEIDON ELITE ARGB 360: · 392 x 121 x 27 mm"
      ],
      [
       "Material",
@@ -47467,7 +47467,7 @@
      ],
      [
       "Cantidad de ventiladores",
-      "POSEIDON ELITE ARGB 240 : 2 · POSEIDON ELITE ARGB 360 : 3"
+      "POSEIDON ELITE ARGB 240: 2 · POSEIDON ELITE ARGB 360: 3"
      ],
      [
       "Medidas (ancho × fondo × alto)",
@@ -47503,7 +47503,7 @@
      ],
      [
       "Conector y control",
-      "Ventilador : 2510-4Pin PWM · Lights : 5V-3Pin ARGB"
+      "Ventilador: 2510-4Pin PWM · Lights: 5V-3Pin ARGB"
      ]
     ]
    ]
@@ -48419,7 +48419,7 @@
     [
      [
       "Capacidad",
-      "64GB (también disponible en 128GB, 256GB y 512GB)"
+      "64 GB (también disponible en 128 GB, 256 GB y 512 GB)"
      ],
      [
       "Interfaz / Velocidad",
@@ -48451,7 +48451,7 @@
      ],
      [
       "Número de parte",
-      "DTXS/64GB"
+      "DTXS/64 GB"
      ]
     ]
    ]
@@ -48857,7 +48857,7 @@
     [
      [
       "Capacidad",
-      "256GB"
+      "256 GB"
      ],
      [
       "Interfaz del dispositivo",
@@ -51160,7 +51160,7 @@
      ],
      [
       "Drivers",
-      "50mm"
+      "50 mm"
      ],
      [
       "Tipo de audífonos",
@@ -51959,15 +51959,15 @@
     [
      [
       "Longitud",
-      "216mm / 8.5 pulgadas"
+      "216 mm / 8.5 pulgadas"
      ],
      [
       "Ancho",
-      "192mm / 7.5 pulgadas"
+      "192 mm / 7.5 pulgadas"
      ],
      [
       "Altura",
-      "91mm / 3.6 pulgadas"
+      "91 mm / 3.6 pulgadas"
      ],
      [
       "Peso",
@@ -51995,7 +51995,7 @@
      ],
      [
       "DAC",
-      "Tamaño: 50mm x 27mm x 13mm · Chip DAC: Chip ESS · Formato de audio: Hasta 32bits/96kHz · Entrada: USB-Tipo-C · Salida: Puerto de audio de 4.4 mm · Puerto de micrófono de 3.5 mm"
+      "Tamaño: 50 mm x 27 mm x 13 mm · Chip DAC: Chip ESS · Formato de audio: Hasta 32bits/96kHz · Entrada: USB-Tipo-C · Salida: Puerto de audio de 4.4 mm · Puerto de micrófono de 3.5 mm"
      ]
     ]
    ]
@@ -53304,7 +53304,7 @@
      ],
      [
       "Conexión",
-      "cable USB-C a USB-C con adaptador USB-A extraíble, dongle USB 2.4GHz, Bluetooth 5.0/3.0"
+      "cable USB-C a USB-C con adaptador USB-A extraíble, dongle USB 2.4 GHz, Bluetooth 5.0/3.0"
      ],
      [
       "Matriz",
@@ -58025,7 +58025,7 @@
     [
      [
       "Panel de puertos",
-      "USB 3.0 x 1 / USB 2.0 x 1 / 3.5mm Audio jack x 2 / RGB button"
+      "USB 3.0 x 1 / USB 2.0 x 1 / 3.5 mm Audio jack x 2 / RGB button"
      ],
      [
       "Medidas del escritorio (ancho × alto × fondo)",
@@ -59920,11 +59920,11 @@
      ],
      [
       "Tamaño",
-      "104 * 37 * 24mm"
+      "104 × 37 × 24 mm"
      ],
      [
       "Velocidad de transferencia",
-      "Hasta que 5Gbps"
+      "Hasta 5 Gbps"
      ],
      [
       "Color",
@@ -60630,11 +60630,11 @@
     [
      [
       "Estándares y Protocolos",
-      "IEEE 802.3i, IEEE 802.3u, IEEE 802.3ab , IEEE 802.3x"
+      "IEEE 802.3i, IEEE 802.3u, IEEE 802.3ab, IEEE 802.3x"
      ],
      [
       "Interface",
-      "16 10/100/1000Mbps RJ45 Ports (Auto Negotiation/Auto MDI/MDIX)"
+      "16 10/100/1000 Mbps RJ45 Ports (Auto Negotiation/Auto MDI/MDIX)"
      ],
      [
       "Medios de Red",
@@ -60658,7 +60658,7 @@
      ],
      [
       "Dimensiones (W X D X H)",
-      "11.6*7.1*1.7 pulgadas (294*180*44 mm)"
+      "11.6 × 7.1 × 1.7 pulgadas (294 × 180 × 44 mm)"
      ],
      [
       "Consumo Máximo de energía",
@@ -60691,7 +60691,7 @@
      ],
      [
       "Capacidad de Switcheo",
-      "32Gbps"
+      "32 Gbps"
      ],
      [
       "Tasa de Reenvío de Paquetes",
@@ -60803,11 +60803,11 @@
      ],
      [
       "Sensibilidad de recepción WLAN 5 GHz",
-      "11ax HE80: -57.0dBm 11ax HE40: -60.0dBm 11ax HE20: -63.0dBm 11ac VHT80: -59.5dBm 11ac VHT40: -62.5dBm 11ac VHT20: -67.5dBm 11n HT40: -69.5dBm 11n HT20: -72.5dBm 11a 54Mbps: -74.0dBm 11a 6Mbps: -94.5dBm 4GHz: 11ax HE40: -60.0dBm 11ax HE20: -63.0dBm 11n HT40: -69.5dBm 11n HT20: -72.5dBm 11g 54Mbps: -74.0dBm 11b 11Mbps: -88.0dBm"
+      "11ax HE80: -57.0dBm 11ax HE40: -60.0dBm 11ax HE20: -63.0dBm 11ac VHT80: -59.5dBm 11ac VHT40: -62.5dBm 11ac VHT20: -67.5dBm 11n HT40: -69.5dBm 11n HT20: -72.5dBm 11a 54 Mbps: -74.0dBm 11a 6 Mbps: -94.5dBm 4 GHz: 11ax HE40: -60.0dBm 11ax HE20: -63.0dBm 11n HT40: -69.5dBm 11n HT20: -72.5dBm 11g 54 Mbps: -74.0dBm 11b 11 Mbps: -88.0dBm"
      ],
      [
       "Potencia de transmisión WLAN",
-      "5 GHz : 27dBm(FCC) / 23dBm(CE) (EIRP) 4 GHz : 25dBm(FCC) / 20dBm(CE) (EIRP)"
+      "5 GHz: 27dBm(FCC) / 23dBm(CE) (EIRP) 4 GHz: 25dBm(FCC) / 20dBm(CE) (EIRP)"
      ],
      [
       "Modos WLAN",
@@ -62048,7 +62048,7 @@
     [
      [
       "Tamaño",
-      "171.3mm (6.7\" rectángulo completo) / 167.3mm (6.6\" esquinas redondeadas)"
+      "171.3 mm (6.7\" rectángulo completo) / 167.3 mm (6.6\" esquinas redondeadas)"
      ],
      [
       "Resolución",
@@ -62069,7 +62069,7 @@
     [
      [
       "Velocidad de la CPU",
-      "2.2GHz, 2GHz"
+      "2.2 GHz, 2 GHz"
      ],
      [
       "Tipo CPU",
@@ -62077,7 +62077,7 @@
      ],
      [
       "Soporte de almacenamiento externo",
-      "MicroSD (Hasta 2TB)"
+      "MicroSD (Hasta 2 TB)"
      ],
      [
       "Versiones en Rocket Fix",
@@ -62094,7 +62094,7 @@
      ],
      [
       "F número",
-      "F1.8 , F2.4"
+      "F1.8, F2.4"
      ],
      [
       "Auto focus",
@@ -62209,11 +62209,11 @@
      ],
      [
       "Conector de audífonos",
-      "3.5mm estéreo"
+      "3.5 mm estéreo"
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac 2.4GHz+5GHz, VHT80"
+      "802.11a/b/g/n/ac 2.4 GHz+5 GHz, VHT80"
      ],
      [
       "Wi-Fi Directo",
@@ -62335,7 +62335,7 @@
     [
      [
       "Tamaño",
-      "169.1mm (6.7\" rectángulo completo) / 164.5mm (6.5\" bordes redondeados)"
+      "169.1 mm (6.7\" rectángulo completo) / 164.5 mm (6.5\" bordes redondeados)"
      ],
      [
       "Resolución",
@@ -62360,7 +62360,7 @@
     [
      [
       "Velocidad de la CPU",
-      "2.2GHz, 2GHz (4G) · 2.4GHz, 2GHz (5G)"
+      "2.2 GHz, 2 GHz (4G) · 2.4 GHz, 2 GHz (5G)"
      ],
      [
       "Tipo CPU",
@@ -62368,7 +62368,7 @@
      ],
      [
       "Soporte de almacenamiento externo",
-      "MicroSD (Hasta 2TB)"
+      "MicroSD (Hasta 2 TB)"
      ],
      [
       "Versiones en Rocket Fix",
@@ -62385,7 +62385,7 @@
      ],
      [
       "F número",
-      "F1.8 , F2.2 , F2.4"
+      "F1.8, F2.2, F2.4"
      ],
      [
       "Auto focus",
@@ -62520,7 +62520,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac 2.4GHz+5GHz, VHT80"
+      "802.11a/b/g/n/ac 2.4 GHz+5 GHz, VHT80"
      ],
      [
       "Wi-Fi Directo",
@@ -62674,7 +62674,7 @@
     [
      [
       "Velocidad de la CPU",
-      "2.75GHz, 2GHz"
+      "2.75 GHz, 2 GHz"
      ],
      [
       "Tipo CPU",
@@ -62695,7 +62695,7 @@
      ],
      [
       "F número",
-      "F1.8 , F2.2 , F2.4"
+      "F1.8, F2.2, F2.4"
      ],
      [
       "Auto focus",
@@ -62826,7 +62826,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax 2.4GHz+5GHz, HE80, MIMO, 1024-QAM"
+      "802.11a/b/g/n/ac/ax 2.4 GHz+5 GHz, HE80, MIMO, 1024-QAM"
      ],
      [
       "Wi-Fi Directo",
@@ -62982,7 +62982,7 @@
     [
      [
       "Velocidad de la CPU",
-      "2.9GHz, 2.6GHz, 1.9GHz"
+      "2.9 GHz, 2.6 GHz, 1.9 GHz"
      ],
      [
       "Tipo CPU",
@@ -63003,7 +63003,7 @@
      ],
      [
       "F número",
-      "F1.8 , F2.2 , F2.4"
+      "F1.8, F2.2, F2.4"
      ],
      [
       "Auto focus",
@@ -63134,7 +63134,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax 2.4GHz+5GHz+6GHz, HE80, MIMO, 1024-QAM"
+      "802.11a/b/g/n/ac/ax 2.4 GHz+5 GHz+6 GHz, HE80, MIMO, 1024-QAM"
      ],
      [
       "Wi-Fi Directo",
@@ -63266,7 +63266,7 @@
     [
      [
       "Tamaño",
-      "171.1mm (6.7\" rectángulo completo) / 166.4mm (6.6\" esquinas redondeadas)"
+      "171.1 mm (6.7\" rectángulo completo) / 166.4 mm (6.6\" esquinas redondeadas)"
      ],
      [
       "Resolución",
@@ -63291,7 +63291,7 @@
     [
      [
       "Velocidad CPU",
-      "3.2GHz, 2.9GHz, 2.6GHz, 1.95GHz"
+      "3.2 GHz, 2.9 GHz, 2.6 GHz, 1.95 GHz"
      ],
      [
       "Tipo CPU",
@@ -63316,7 +63316,7 @@
      ],
      [
       "Apertura",
-      "F1.8 , F2.2 , F2.4"
+      "F1.8, F2.2, F2.4"
      ],
      [
       "Autofocus",
@@ -63328,7 +63328,7 @@
      ],
      [
       "Zoom",
-      "Zoom óptico 3x, zoom de calidad óptica 2x (Enabled by Adaptive Pixel sensor) , Zoom digital hasta 30x"
+      "Zoom óptico 3x, zoom de calidad óptica 2x (Enabled by Adaptive Pixel sensor), Zoom digital hasta 30x"
      ],
      [
       "Flash",
@@ -63451,7 +63451,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax 2.4GHz+5GHz+6GHz, HE160, MIMO, 1024-QAM"
+      "802.11a/b/g/n/ac/ax 2.4 GHz+5 GHz+6 GHz, HE160, MIMO, 1024-QAM"
      ],
      [
       "Wi-Fi Direct",
@@ -63575,7 +63575,7 @@
     [
      [
       "Tamaño",
-      "174.2mm (6.9\" rectángulo completo) / 172.2mm (6.8\" esquinas redondeadas)"
+      "174.2 mm (6.9\" rectángulo completo) / 172.2 mm (6.8\" esquinas redondeadas)"
      ],
      [
       "Resolución",
@@ -63604,7 +63604,7 @@
     [
      [
       "Velocidad de la CPU",
-      "4.47GHz, 3.5GHz"
+      "4.47 GHz, 3.5 GHz"
      ],
      [
       "Tipo CPU",
@@ -63625,7 +63625,7 @@
      ],
      [
       "F número",
-      "F1.7 , F3.4 , F1.9 , F2.4"
+      "F1.7, F3.4, F1.9, F2.4"
      ],
      [
       "Auto focus",
@@ -63748,7 +63748,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax/be 2.4GHz+5GHz+6GHz, EHT320, MIMO, 4096-QAM"
+      "802.11a/b/g/n/ac/ax/be 2.4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
      ],
      [
       "Wi-Fi Directo",
@@ -63886,7 +63886,7 @@
     [
      [
       "Velocidad de la CPU",
-      "3.3GHz, 2.74GHz, 2.36GHz, 1.8GHz"
+      "3.3 GHz, 2.74 GHz, 2.36 GHz, 1.8 GHz"
      ],
      [
       "Tipo CPU",
@@ -63911,7 +63911,7 @@
      ],
      [
       "F número",
-      "F1.8 , F2.2 , F2.4"
+      "F1.8, F2.2, F2.4"
      ],
      [
       "Auto focus",
@@ -64034,7 +64034,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax 2.4GHz+5GHz+6GHz, HE160, MIMO, 1024-QAM"
+      "802.11a/b/g/n/ac/ax 2.4 GHz+5 GHz+6 GHz, HE160, MIMO, 1024-QAM"
      ],
      [
       "Wi-Fi Directo",
@@ -64165,7 +64165,7 @@
     [
      [
       "Tamaño",
-      "174.9mm (rectángulo completo de 6.9\") / 171.4mm (esquinas redondeadas de 6.7\")"
+      "174.9 mm (rectángulo completo de 6.9\") / 171.4 mm (esquinas redondeadas de 6.7\")"
      ],
      [
       "Resolución",
@@ -64194,7 +64194,7 @@
     [
      [
       "Velocidad CPU",
-      "4.74GHz, 3.6GHz"
+      "4.74 GHz, 3.6 GHz"
      ],
      [
       "Tipo de CPU",
@@ -64215,7 +64215,7 @@
      ],
      [
       "F Número",
-      "F1.4 , F2.9 , F1.9 , F2.4"
+      "F1.4, F2.9, F1.9, F2.4"
      ],
      [
       "Enfoque Automático",
@@ -64338,7 +64338,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax/be 2.4GHz+5GHz+6GHz, EHT320, MIMO, 4096-QAM"
+      "802.11a/b/g/n/ac/ax/be 2.4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
      ],
      [
       "Wi-Fi Directo",
@@ -64473,7 +64473,7 @@
     [
      [
       "Tamaño",
-      "174.1mm (6.9\", rectángulo completo) / 171.5mm (6.8\", esquinas redondeadas)"
+      "174.1 mm (6.9\", rectángulo completo) / 171.5 mm (6.8\", esquinas redondeadas)"
      ],
      [
       "Resolución",
@@ -64493,7 +64493,7 @@
      ],
      [
       "Tamaño (pantalla secundaria)",
-      "104.8mm (4.1\", rectángulo completo) / 102.3mm (4.0\", contemplando esquinas redondeadas)"
+      "104.8 mm (4.1\", rectángulo completo) / 102.3 mm (4.0\", contemplando esquinas redondeadas)"
      ],
      [
       "Resolución (pantalla secundaria)",
@@ -64514,7 +64514,7 @@
     [
      [
       "Velocidad de la CPU",
-      "3.8GHz, 3.26 GHz, 2.76GHz"
+      "3.8 GHz, 3.26 GHz, 2.76 GHz"
      ],
      [
       "Tipo de CPU",
@@ -64547,7 +64547,7 @@
      ],
      [
       "Zoom",
-      "zoom de calidad óptica 2x (Enabled by Adaptive Pixel sensor) , Zoom digital hasta 10x"
+      "zoom de calidad óptica 2x (Enabled by Adaptive Pixel sensor), Zoom digital hasta 10x"
      ],
      [
       "Flash",
@@ -64658,7 +64658,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax/be 2.4GHz+5GHz+6GHz, EHT320, MIMO, 4096-QAM"
+      "802.11a/b/g/n/ac/ax/be 2.4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
      ],
      [
       "Wi-Fi Direct",
@@ -64813,11 +64813,11 @@
     [
      [
       "Admite extensión de memoria",
-      "4GB hasta 8GB"
+      "4 GB hasta 8 GB"
      ],
      [
       "Más",
-      "4+64GB, 4+128GB"
+      "4+64 GB, 4+128 GB"
      ],
      [
       "Tipo de memoria",
@@ -64855,7 +64855,7 @@
      ],
      [
       "Frecuencia máxima de CPU",
-      "1.8GHz"
+      "1.8 GHz"
      ],
      [
       "GPU",
@@ -64863,7 +64863,7 @@
      ],
      [
       "Más",
-      "Luz de relleno, Modo HDR, Time-lapse, Modo retrato, Modo nocturno · Conjunto de chips · Procesador UNISOC T7250 de 12nm, ocho núcleos · CPU: · 2×A75@1.8GHz + 6×A55@1.6GHz"
+      "Luz de relleno, Modo HDR, Time-lapse, Modo retrato, Modo nocturno · Conjunto de chips · Procesador UNISOC T7250 de 12nm, ocho núcleos · CPU: · 2×A75@1.8 GHz + 6×A55@1.6 GHz"
      ],
      [
       "Video",
@@ -64876,7 +64876,7 @@
     [
      [
       "Batería",
-      "6000mAh (típ)"
+      "6000 mAh (típ)"
      ],
      [
       "Carga rápida",
@@ -64957,7 +64957,7 @@
      ],
      [
       "Wi-Fi",
-      "Soporta Wi-Fi de 2.4GHz, Wi-Fi de 5GHz"
+      "Soporta Wi-Fi de 2.4 GHz, Wi-Fi de 5 GHz"
      ]
     ]
    ],
@@ -64966,7 +64966,7 @@
     [
      [
       "Conector de audífonos",
-      "Entrada de auriculares de 3.5mm"
+      "Entrada de auriculares de 3.5 mm"
      ],
      [
       "Parlantes",
@@ -64983,7 +64983,7 @@
     [
      [
       "Dimensiones",
-      "171.56mm × 79.47mm × 8.15mm"
+      "171.56 mm × 79.47 mm × 8.15 mm"
      ],
      [
       "Peso",
@@ -65123,7 +65123,7 @@
     [
      [
       "CPU",
-      "Procesador de ocho núcleos, hasta 2.2GHz"
+      "Procesador de ocho núcleos, hasta 2.2 GHz"
      ],
      [
       "GPU",
@@ -65135,7 +65135,7 @@
      ],
      [
       "Más",
-      "Proceso de fabricación de 6nm · 8+256GB · Almacenamiento ampliable hasta 1TB"
+      "Proceso de fabricación de 6nm · 8+256 GB · Almacenamiento ampliable hasta 1 TB"
      ],
      [
       "Tipo de memoria",
@@ -65190,7 +65190,7 @@
     [
      [
       "Batería",
-      "5500mAh (típ)"
+      "5500 mAh (típ)"
      ],
      [
       "Carga rápida",
@@ -65211,7 +65211,7 @@
     [
      [
       "2G",
-      "GSM 850, 900, 1800, 1900MHz"
+      "GSM 850, 900, 1800, 1900 MHz"
      ],
      [
       "3G",
@@ -65272,7 +65272,7 @@
      ],
      [
       "Conector de audífonos",
-      "Conector para auriculares de 3.5mm"
+      "Conector para auriculares de 3.5 mm"
      ]
     ]
    ],
@@ -65285,7 +65285,7 @@
      ],
      [
       "Medidas",
-      "162.16 × 74.92 × 8.24mm · 180g"
+      "162.16 × 74.92 × 8.24 mm · 180g"
      ],
      [
       "Colores de la marca",
@@ -65421,11 +65421,11 @@
     [
      [
       "Frecuencia máxima de CPU",
-      "2.0GHz"
+      "2.0 GHz"
      ],
      [
       "Soporta almacenamiento expandible",
-      "hasta 1TB"
+      "hasta 1 TB"
      ],
      [
       "Procesador",
@@ -65433,7 +65433,7 @@
      ],
      [
       "Más",
-      "Octa-core · CPU · Cortex-A75 + Cortex-A55 · GPU · Mali-G52 MC2 · Hasta 16GB RAM con extensión de memoria"
+      "Octa-core · CPU · Cortex-A75 + Cortex-A55 · GPU · Mali-G52 MC2 · Hasta 16 GB RAM con extensión de memoria"
      ],
      [
       "Tipo de memoria",
@@ -65488,7 +65488,7 @@
     [
      [
       "Batería",
-      "6000mAh (típ)"
+      "6000 mAh (típ)"
      ],
      [
       "Carga rápida",
@@ -65525,7 +65525,7 @@
      ],
      [
       "Wi-Fi",
-      "2.4GHz | 5GHz"
+      "2.4 GHz | 5 GHz"
      ],
      [
       "SIM",
@@ -65546,7 +65546,7 @@
     [
      [
       "Conector de audífonos",
-      "Conector de 3.5mm para audífonos"
+      "Conector de 3.5 mm para audífonos"
      ],
      [
       "Más",
@@ -65559,15 +65559,15 @@
     [
      [
       "Altura",
-      "171.56mm"
+      "171.56 mm"
      ],
      [
       "Ancho",
-      "79.47mm"
+      "79.47 mm"
      ],
      [
       "Grosor",
-      "7.99mm"
+      "7.99 mm"
      ],
      [
       "Peso",
@@ -65711,7 +65711,7 @@
     [
      [
       "CPU",
-      "Qualcomm® Kryo™, hasta 2.8GHz"
+      "Qualcomm® Kryo™, hasta 2.8 GHz"
      ],
      [
       "GPU",
@@ -65723,7 +65723,7 @@
      ],
      [
       "Más",
-      "Proceso de 6nm, CPU de ocho núcleos · Admite hasta 16GB RAM con expansión de memoria · Almacenamiento ampliable hasta 2TB"
+      "Proceso de 6nm, CPU de ocho núcleos · Admite hasta 16 GB RAM con expansión de memoria · Almacenamiento ampliable hasta 2 TB"
      ],
      [
       "Tipo de memoria",
@@ -65778,7 +65778,7 @@
     [
      [
       "Batería",
-      "Batería de 7000mAh (típ)"
+      "Batería de 7000 mAh (típ)"
      ],
      [
       "Carga rápida",
@@ -65811,7 +65811,7 @@
      ],
      [
       "Wi-Fi",
-      "2.4GHz | 5GHz"
+      "2.4 GHz | 5 GHz"
      ],
      [
       "NFC",
@@ -65849,15 +65849,15 @@
     [
      [
       "Alto",
-      "169.48mm"
+      "169.48 mm"
      ],
      [
       "Ancho",
-      "80.45mm"
+      "80.45 mm"
      ],
      [
       "Grosor",
-      "8.40mm"
+      "8.40 mm"
      ],
      [
       "Peso",
@@ -66012,11 +66012,11 @@
     [
      [
       "Frecuencia máxima de CPU",
-      "2.0GHz"
+      "2.0 GHz"
      ],
      [
       "Admite almacenamiento expandible",
-      "hasta 2TB"
+      "hasta 2 TB"
      ],
      [
       "Procesador",
@@ -66024,7 +66024,7 @@
      ],
      [
       "Más",
-      "Proceso de 12nm, ocho núcleos · CPU: · Cortex-A75+Cortex-A55 · GPU: · Mali-G52 MC2 · Hasta 12GB de RAM con extensión de memoria"
+      "Proceso de 12nm, ocho núcleos · CPU: · Cortex-A75+Cortex-A55 · GPU: · Mali-G52 MC2 · Hasta 12 GB de RAM con extensión de memoria"
      ],
      [
       "Tipo de memoria",
@@ -66075,7 +66075,7 @@
     [
      [
       "Batería",
-      "7500mAh (típ)"
+      "7500 mAh (típ)"
      ],
      [
       "Carga rápida",
@@ -66112,7 +66112,7 @@
      ],
      [
       "Wi-Fi",
-      "2.4GHz | 5GHz"
+      "2.4 GHz | 5 GHz"
      ],
      [
       "Reproducción de audio",
@@ -66128,7 +66128,7 @@
      ],
      [
       "Más",
-      "Admite radio FM (con conector de auriculares) · Admite AAC / SBC / LDAC · GPS, GLONASS, Galileo, BeiDou · Reproducción de video y audio · Entrada de auriculares de 3.5mm · High Efficiency Video Coding (HEVC) · Sensor"
+      "Admite radio FM (con conector de auriculares) · Admite AAC / SBC / LDAC · GPS, GLONASS, Galileo, BeiDou · Reproducción de video y audio · Entrada de auriculares de 3.5 mm · High Efficiency Video Coding (HEVC) · Sensor"
      ],
      [
       "Más (cont.)",
@@ -66145,15 +66145,15 @@
     [
      [
       "Altura",
-      "170.12mm"
+      "170.12 mm"
      ],
      [
       "Ancho",
-      "78.42mm"
+      "78.42 mm"
      ],
      [
       "Grosor",
-      "8.8mm"
+      "8.8 mm"
      ],
      [
       "Peso",
@@ -66292,7 +66292,7 @@
     [
      [
       "CPU",
-      "procesador de ocho núcleos, hasta 2.9GHz"
+      "procesador de ocho núcleos, hasta 2.9 GHz"
      ],
      [
       "GPU",
@@ -66308,7 +66308,7 @@
      ],
      [
       "Memoria expandible",
-      "Almacenamiento expandible hasta 2TB"
+      "Almacenamiento expandible hasta 2 TB"
      ],
      [
       "Tipo de memoria",
@@ -66355,7 +66355,7 @@
     [
      [
       "Batería",
-      "Batería de 7700mAh (típ)"
+      "Batería de 7700 mAh (típ)"
      ],
      [
       "Carga rápida",
@@ -66372,7 +66372,7 @@
     [
      [
       "2G",
-      "GSM: 850 900 1800 1900MHz"
+      "GSM: 850 900 1800 1900 MHz"
      ],
      [
       "3G",
@@ -66408,7 +66408,7 @@
      ],
      [
       "Wi-Fi",
-      "Compatible con Wi-Fi de 2.4GHz, Wi-Fi de 5GHz · Compatible con Wi-Fi Direct"
+      "Compatible con Wi-Fi de 2.4 GHz, Wi-Fi de 5 GHz · Compatible con Wi-Fi Direct"
      ],
      [
       "Bluetooth",
@@ -66438,15 +66438,15 @@
     [
      [
       "Altura",
-      "169.70mm"
+      "169.70 mm"
      ],
      [
       "Ancho",
-      "79.14mm"
+      "79.14 mm"
      ],
      [
       "Grosor",
-      "8.45mm"
+      "8.45 mm"
      ],
      [
       "Peso",
@@ -66596,7 +66596,7 @@
     [
      [
       "CPU",
-      "Procesador de ocho núcleos, hasta 2.5GHz"
+      "Procesador de ocho núcleos, hasta 2.5 GHz"
      ],
      [
       "GPU",
@@ -66608,7 +66608,7 @@
      ],
      [
       "Más",
-      "Proceso de fabricación de 4nm · 8+256GB"
+      "Proceso de fabricación de 4nm · 8+256 GB"
      ],
      [
       "Tipo de memoria",
@@ -66675,7 +66675,7 @@
     [
      [
       "Batería",
-      "5110mAh (típ.)"
+      "5110 mAh (típ.)"
      ],
      [
       "Carga rápida",
@@ -66766,19 +66766,19 @@
     [
      [
       "Altura",
-      "162.53mm"
+      "162.53 mm"
      ],
      [
       "Anchura",
-      "74.67mm"
+      "74.67 mm"
      ],
      [
       "Negro Ocaso y Azul Escarcha",
-      "8.75mm"
+      "8.75 mm"
      ],
      [
       "Violeta Lavanda",
-      "8.85mm"
+      "8.85 mm"
      ],
      [
       "Negro Ocaso y Azul Escarcha",
@@ -66940,7 +66940,7 @@
     [
      [
       "CPU",
-      "Procesador de ocho núcleos, hasta 2.4GHz"
+      "Procesador de ocho núcleos, hasta 2.4 GHz"
      ],
      [
       "GPU",
@@ -66956,7 +66956,7 @@
      ],
      [
       "Tipo de memoria",
-      "LPDDR4X + UFS3.1 (256GB/512GB) / UFS2.2 (128GB)"
+      "LPDDR4X + UFS3.1 (256 GB/512 GB) / UFS2.2 (128 GB)"
      ],
      [
       "Versiones en Rocket Fix",
@@ -67011,7 +67011,7 @@
     [
      [
       "Batería",
-      "Batería de silicio-carbono de 8340mAh(típ)"
+      "Batería de silicio-carbono de 8340 mAh(típ)"
      ],
      [
       "Carga rápida",
@@ -67072,7 +67072,7 @@
      ],
      [
       "Wi-Fi",
-      "Admite Wi-Fi de 2.4GHz, Wi-Fi de 5GHz · Admite Wi-Fi Direct"
+      "Admite Wi-Fi de 2.4 GHz, Wi-Fi de 5 GHz · Admite Wi-Fi Direct"
      ],
      [
       "Bluetooth",
@@ -67102,15 +67102,15 @@
     [
      [
       "Altura",
-      "163.45mm"
+      "163.45 mm"
      ],
      [
       "Ancho",
-      "78.27mm"
+      "78.27 mm"
      ],
      [
       "Grosor",
-      "8.6mm"
+      "8.6 mm"
      ],
      [
       "Peso",
@@ -67270,7 +67270,7 @@
     [
      [
       "RAM",
-      "LPDDR5X 9600Mbps"
+      "LPDDR5X 9600 Mbps"
      ],
      [
       "Almacenamiento",
@@ -67286,7 +67286,7 @@
      ],
      [
       "Más",
-      "12+512GB, 12+1TB · Proceso de 3nm · CPU: · 1 × C1-Ultra, hasta 4.21GHz · 3 × C1-Premium, hasta 3.5GHz · 4 × C1-Pro, hasta 2.7GHz"
+      "12+512 GB, 12+1 TB · Proceso de 3nm · CPU: · 1 × C1-Ultra, hasta 4.21 GHz · 3 × C1-Premium, hasta 3.5 GHz · 4 × C1-Pro, hasta 2.7 GHz"
      ],
      [
       "Procesador",
@@ -67327,7 +67327,7 @@
      ],
      [
       "Más",
-      "Lente óptico Leica Summilux · Distancia focal equivalente a 23mm · Periscopio telefoto Leica de 115mm · Distancia focal equivalente a 115mm · Cámara ultra gran angular Leica de 15mm · Distancia focal equivalente a 15mm"
+      "Lente óptico Leica Summilux · Distancia focal equivalente a 23 mm · Periscopio telefoto Leica de 115 mm · Distancia focal equivalente a 115 mm · Cámara ultra gran angular Leica de 15 mm · Distancia focal equivalente a 15 mm"
      ],
      [
       "Más (cont.)",
@@ -67339,7 +67339,7 @@
      ],
      [
       "Más (cont.)",
-      "Modo retrato · Sistema de lente maestra (23mm, 28mm, 35mm, 46mm, 75mm, 115mm) · Exposición prolongada · Documentos · Disparo rápido · Modo Pro · Admite RAW en modo Pro · Detección automática de escenas · ShootSteady"
+      "Modo retrato · Sistema de lente maestra (23 mm, 28 mm, 35 mm, 46 mm, 75 mm, 115 mm) · Exposición prolongada · Documentos · Disparo rápido · Modo Pro · Admite RAW en modo Pro · Detección automática de escenas · ShootSteady"
      ],
      [
       "Más (cont.)",
@@ -67347,7 +67347,7 @@
      ],
      [
       "Cámaras",
-      "Cámara principal Leica 23mm"
+      "Cámara principal Leica 23 mm"
      ],
      [
       "Video",
@@ -67372,7 +67372,7 @@
      ],
      [
       "Cámara",
-      "Cámara frontal en pantalla de 32MP · distancia focal equivalente a 21mm"
+      "Cámara frontal en pantalla de 32MP · distancia focal equivalente a 21 mm"
      ],
      [
       "Más",
@@ -67393,7 +67393,7 @@
     [
      [
       "Batería",
-      "Batería de 7000mAh (típ) con silicio-carbono"
+      "Batería de 7000 mAh (típ) con silicio-carbono"
      ],
      [
       "Carga rápida",
@@ -67479,15 +67479,15 @@
     [
      [
       "Altura",
-      "162.2mm"
+      "162.2 mm"
      ],
      [
       "Ancho",
-      "77.5mm"
+      "77.5 mm"
      ],
      [
       "Grosor",
-      "8.25mm"
+      "8.25 mm"
      ],
      [
       "Peso",
@@ -67642,7 +67642,7 @@
     [
      [
       "Tipo de memoria",
-      "LPDDR5X 9600Mbps · UFS 4.1"
+      "LPDDR5X 9600 Mbps · UFS 4.1"
      ],
      [
       "Versiones en Rocket Fix",
@@ -67717,7 +67717,7 @@
     [
      [
       "Batería",
-      "8500mAh (típ)"
+      "8500 mAh (típ)"
      ],
      [
       "Carga rápida",
@@ -67780,15 +67780,15 @@
     [
      [
       "Altura",
-      "162.9mm"
+      "162.9 mm"
      ],
      [
       "Ancho",
-      "77.9mm"
+      "77.9 mm"
      ],
      [
       "Grosor",
-      "8.2mm"
+      "8.2 mm"
      ],
      [
       "Peso",
@@ -67800,7 +67800,7 @@
      ],
      [
       "Más",
-      "Conjunto de chips · MediaTek Dimensity 9500s · Proceso de fabricación de 3nm · 1 × Cortex-X925, hasta 3.73GHz · 3 × Cortex-X4, hasta 3.3GHz · 4 × Cortex-A720, hasta 2.4GHz · NPU 890"
+      "Conjunto de chips · MediaTek Dimensity 9500s · Proceso de fabricación de 3nm · 1 × Cortex-X925, hasta 3.73 GHz · 3 × Cortex-X4, hasta 3.3 GHz · 4 × Cortex-A720, hasta 2.4 GHz · NPU 890"
      ],
      [
       "Medidas",
@@ -67854,7 +67854,7 @@
     [
      [
       "Funciones de IA",
-      "Google Gemini, Circle to Search con Google · Escritura AI , Reconicimiento de voz AI, Intérprete AI, Asistente de creatividad AI, Búsqueda AI, AI Dynamic Wallpapers"
+      "Google Gemini, Circle to Search con Google · Escritura AI, Reconicimiento de voz AI, Intérprete AI, Asistente de creatividad AI, Búsqueda AI, AI Dynamic Wallpapers"
      ],
      [
       "Sistema operativo",
@@ -67973,7 +67973,7 @@
     [
      [
       "Frecuencia máxima de CPU",
-      "1.8GHz"
+      "1.8 GHz"
      ],
      [
       "GPU",
@@ -67981,11 +67981,11 @@
      ],
      [
       "RAM y ROM",
-      "3GB + 64GB, 4GB + 128GB"
+      "3 GB + 64 GB, 4 GB + 128 GB"
      ],
      [
       "Compatible con extensión de memoria",
-      "3GB hasta 6GB, 4GB hasta 8GB"
+      "3 GB hasta 6 GB, 4 GB hasta 8 GB"
      ],
      [
       "Procesador",
@@ -67993,7 +67993,7 @@
      ],
      [
       "Más",
-      "Procesamiento de 12nm y ocho núcleos · CPU: · 2×A75 a 1.8GHz + 6×A55 a 1.6GHz"
+      "Procesamiento de 12nm y ocho núcleos · CPU: · 2×A75 a 1.8 GHz + 6×A55 a 1.6 GHz"
      ],
      [
       "Tipo de memoria",
@@ -68044,7 +68044,7 @@
     [
      [
       "Batería",
-      "5200mAh (típ.)"
+      "5200 mAh (típ.)"
      ],
      [
       "Carga rápida",
@@ -68073,7 +68073,7 @@
      ],
      [
       "Wi-Fi",
-      "2.4GHz | 5GHz"
+      "2.4 GHz | 5 GHz"
      ],
      [
       "SIM",
@@ -68094,7 +68094,7 @@
     [
      [
       "Conector de audífonos",
-      "Entrada de auriculares de 3.5mm"
+      "Entrada de auriculares de 3.5 mm"
      ]
     ]
    ],
@@ -68103,15 +68103,15 @@
     [
      [
       "Altura",
-      "171.79mm"
+      "171.79 mm"
      ],
      [
       "Ancho",
-      "77.8mm"
+      "77.8 mm"
      ],
      [
       "Grosor",
-      "8.26mm"
+      "8.26 mm"
      ],
      [
       "Peso",
@@ -68396,7 +68396,7 @@
     [
      [
       "CPU",
-      "Procesador de ocho núcleos, hasta 2.7GHz"
+      "Procesador de ocho núcleos, hasta 2.7 GHz"
      ],
      [
       "GPU",
@@ -68463,7 +68463,7 @@
     [
      [
       "Batería",
-      "Batería de 6500mAh (típ)"
+      "Batería de 6500 mAh (típ)"
      ],
      [
       "Carga rápida",
@@ -68520,7 +68520,7 @@
      ],
      [
       "Wi-Fi",
-      "Admite Wi-Fi de 2.4GHz, Wi-Fi de 5GHz · Admite 2×2 MIMO, Wi-Fi Direct"
+      "Admite Wi-Fi de 2.4 GHz, Wi-Fi de 5 GHz · Admite 2×2 MIMO, Wi-Fi Direct"
      ]
     ]
    ],
@@ -68542,15 +68542,15 @@
     [
      [
       "Altura",
-      "163.34mm"
+      "163.34 mm"
      ],
      [
       "Ancho",
-      "78.31mm"
+      "78.31 mm"
      ],
      [
       "Grosor",
-      "8.31mm"
+      "8.31 mm"
      ],
      [
       "Peso",
@@ -69534,7 +69534,7 @@
     [
      [
       "Capacidad",
-      "5130mAh (valor nominal), 5260mAh (valor típico)"
+      "5130 mAh (valor nominal), 5260 mAh (valor típico)"
      ],
      [
       "Tipo",
@@ -69563,7 +69563,7 @@
      ],
      [
       "Wi-Fi",
-      "Soporte para 802.11 a/b/g/n/ac 2.4GHz y 5GHz, Zona Wi-Fi/Wi-Fi Direct"
+      "Soporte para 802.11 a/b/g/n/ac 2.4 GHz y 5 GHz, Zona Wi-Fi/Wi-Fi Direct"
      ],
      [
       "Bluetooth",
@@ -69601,15 +69601,15 @@
     [
      [
       "Altura",
-      "167.00mm"
+      "167.00 mm"
      ],
      [
       "Base",
-      "77.00mm"
+      "77.00 mm"
      ],
      [
       "Profundidad",
-      "7.89mm"
+      "7.89 mm"
      ],
      [
       "Peso",
@@ -69709,7 +69709,7 @@
      ],
      [
       "Dimensiones (AlxAnxProf)",
-      "167 × 77 × 7.9mm"
+      "167 × 77 × 7.9 mm"
      ],
      [
       "Batería",
@@ -69937,7 +69937,7 @@
      ],
      [
       "Frecuencia dominante de CPU",
-      "2xA75@2.0GHz + 6xA55@1.7GHz"
+      "2xA75@2.0 GHz + 6xA55@1.7 GHz"
      ],
      [
       "GPU",
@@ -70016,7 +70016,7 @@
     [
      [
       "Capacidad",
-      "5000mAh (valor típico)"
+      "5000 mAh (valor típico)"
      ],
      [
       "Tipo",
@@ -70041,7 +70041,7 @@
      ],
      [
       "Tarjeta SIM",
-      "Nano SIM card · Nano SIM card · Soporta tarjeta MicroSD (hasta 1TB)"
+      "Nano SIM card · Nano SIM card · Soporta tarjeta MicroSD (hasta 1 TB)"
      ],
      [
       "Wi-Fi",
@@ -70053,7 +70053,7 @@
      ],
      [
       "Otros",
-      "Soporta OTG USB: USB Tipo C, USB 2.0 Entrada de audio: 3.5mm Soporta llamadas en video (operadores y software de terceros)"
+      "Soporta OTG USB: USB Tipo C, USB 2.0 Entrada de audio: 3.5 mm Soporta llamadas en video (operadores y software de terceros)"
      ],
      [
       "Posicionamiento",
@@ -70066,15 +70066,15 @@
     [
      [
       "Altura",
-      "167.69mm"
+      "167.69 mm"
      ],
      [
       "Base",
-      "77.69mm"
+      "77.69 mm"
      ],
      [
       "Profundidad",
-      "8.55mm"
+      "8.55 mm"
      ],
      [
       "Peso",
@@ -72746,7 +72746,7 @@
     [
      [
       "Procesador",
-      "Unisoc T7250 Octa-Core 1.8GHz"
+      "Unisoc T7250 Octa-Core 1.8 GHz"
      ],
      [
       "Núcleos",
@@ -74385,7 +74385,7 @@
      ],
      [
       "Resolución Pantalla",
-      "720 * 1600"
+      "720 × 1600"
      ]
     ]
    ],
@@ -74626,7 +74626,7 @@
     [
      [
       "Tamaño y peso",
-      "Modelos Wi‑Fi : · 444 gramos · Modelos Wi‑Fi + Cellular : · 446 gramos"
+      "Modelos Wi‑Fi: · 444 gramos · Modelos Wi‑Fi + Cellular: · 446 gramos"
      ]
     ]
    ],
@@ -74871,7 +74871,7 @@
     [
      [
       "Tamaño y peso",
-      "Modelos Wi-Fi : · 464 g · Modelos Wi-Fi + Cellular : · 465 g"
+      "Modelos Wi-Fi: · 464 g · Modelos Wi-Fi + Cellular: · 465 g"
      ]
     ]
    ],
@@ -75654,7 +75654,7 @@
     [
      [
       "Velocidad de la CPU",
-      "2.3GHz, 1.8GHz"
+      "2.3 GHz, 1.8 GHz"
      ],
      [
       "Tipo CPU",
@@ -75667,7 +75667,7 @@
     [
      [
       "Tamaño (Pantalla principal)",
-      "10.4\" (263.1mm)"
+      "10.4\" (263.1 mm)"
      ],
      [
       "Resolución (Pantalla principal)",
@@ -75721,7 +75721,7 @@
      ],
      [
       "Soporte de almacenamiento externo",
-      "MicroSD (Hasta 1TB)"
+      "MicroSD (Hasta 1 TB)"
      ]
     ]
    ],
@@ -75738,7 +75738,7 @@
      ],
      [
       "Audífono",
-      "3.5mm estéreo"
+      "3.5 mm estéreo"
      ],
      [
       "MHL",
@@ -75746,7 +75746,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11 a/b/g/n/ac 2.4G+5GHz, VHT80 MIMO"
+      "802.11 a/b/g/n/ac 2.4G+5 GHz, VHT80 MIMO"
      ],
      [
       "Wi-Fi Directo",
@@ -76199,7 +76199,7 @@
     [
      [
       "Tamaño (Pantalla Principal)",
-      "220.5mm (8.7\" rectangulo completo) / 219.6mm (8.6\" esquinas redondeadas)"
+      "220.5 mm (8.7\" rectangulo completo) / 219.6 mm (8.6\" esquinas redondeadas)"
      ],
      [
       "Resolución (Pantalla principal)",
@@ -76253,7 +76253,7 @@
      ],
      [
       "Soporte de almacenamiento externo",
-      "MicroSD (Hasta 2TB)"
+      "MicroSD (Hasta 2 TB)"
      ]
     ]
    ],
@@ -76270,7 +76270,7 @@
      ],
      [
       "Audífono",
-      "3.5mm estéreo"
+      "3.5 mm estéreo"
      ],
      [
       "MHL",
@@ -76278,7 +76278,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac 2.4GHz+5GHz, VHT80"
+      "802.11a/b/g/n/ac 2.4 GHz+5 GHz, VHT80"
      ],
      [
       "Wi-Fi Directo",
@@ -76547,15 +76547,15 @@
     [
      [
       "Dimensiones",
-      "Alto: 254.58mm · Ancho: 166.04mm · Grosor: 7.36mm · Peso: 510g"
+      "Alto: 254.58 mm · Ancho: 166.04 mm · Grosor: 7.36 mm · Peso: 510g"
      ],
      [
       "Procesador",
-      "MediaTek Helio G100-Ultra Proceso de fabricación de 6nm CPU: A76+A55, 2×A76@2.2GHz + 6×A55@2.0GHz GPU: Mali-G57 MC2"
+      "MediaTek Helio G100-Ultra Proceso de fabricación de 6nm CPU: A76+A55, 2×A76@2.2 GHz + 6×A55@2.0 GHz GPU: Mali-G57 MC2"
      ],
      [
       "Almacenamiento y RAM",
-      "4GB + 128GB, 6GB + 128GB, 8GB + 256GB · LPDDR4X + UFS 2.2 · Soporta almacenamiento ampliable: hasta 2TB"
+      "4 GB + 128 GB, 6 GB + 128 GB, 8 GB + 256 GB · LPDDR4X + UFS 2.2 · Soporta almacenamiento ampliable: hasta 2 TB"
      ],
      [
       "Pantalla",
@@ -76576,7 +76576,7 @@
      ],
      [
       "Batería y carga",
-      "9000mAh (típ.) · Carga rápida de 18W (incluye cargador de 15W) · USB tipo C · PD2.0 / QC2.0"
+      "9000 mAh (típ.) · Carga rápida de 18W (incluye cargador de 15W) · USB tipo C · PD2.0 / QC2.0"
      ],
      [
       "Transferencia de datos",
@@ -80514,7 +80514,7 @@
      ],
      [
       "Dimensiones de un audífono",
-      "31mm x 21.4mm x 23.45mm"
+      "31 mm x 21.4 mm x 23.45 mm"
      ],
      [
       "Peso del estuche de carga",
@@ -80522,7 +80522,7 @@
      ],
      [
       "Dimensiones del estuche de carga",
-      "57mm x 55.95mm x 26.85mm"
+      "57 mm x 55.95 mm x 26.85 mm"
      ],
      [
       "Peso total",
@@ -80535,11 +80535,11 @@
     [
      [
       "Audífonos",
-      "45mAh"
+      "45 mAh"
      ],
      [
       "Estuche de carga",
-      "480mAh"
+      "480 mAh"
      ],
      [
       "Puerto de carga",
@@ -80791,7 +80791,7 @@
      ],
      [
       "Dimensiones de un audífono",
-      "Largo: 20.6mm; Ancho: 14.5mm; Alto: 22mm"
+      "Largo: 20.6 mm; Ancho: 14.5 mm; Alto: 22 mm"
      ],
      [
       "Peso del estuche de carga",
@@ -80799,7 +80799,7 @@
      ],
      [
       "Dimensiones del estuche de carga",
-      "Largo: 53.9mm; Ancho: 53.9mm; Alto: 27.4mm"
+      "Largo: 53.9 mm; Ancho: 53.9 mm; Alto: 27.4 mm"
      ],
      [
       "Peso total",
@@ -80812,7 +80812,7 @@
     [
      [
       "Capacidad de la batería",
-      "Audífonos · 57mAh · Estuche de carga · 600mAh"
+      "Audífonos · 57 mAh · Estuche de carga · 600 mAh"
      ],
      [
       "Puerto de carga",
@@ -81152,7 +81152,7 @@
      ],
      [
       "Dimensiones del producto",
-      "255 x 92 x 92mm"
+      "255 x 92 x 92 mm"
      ],
      [
       "Peso neto",
@@ -81172,7 +81172,7 @@
      ],
      [
       "Batería",
-      "Iones de litio, 7.3V, 5200mAh"
+      "Iones de litio, 7.3V, 5200 mAh"
      ],
      [
       "Carga de batería",
@@ -81714,7 +81714,7 @@
      ],
      [
       "Voltaje de salida (máx., carga rápida)",
-      "PDO : 9 V, 15 V, 20 V / PPS : 5-20 V"
+      "PDO: 9 V, 15 V, 20 V / PPS: 5-20 V"
      ],
      [
       "Corriente de salida (máx., carga normal)",
@@ -81722,7 +81722,7 @@
      ],
      [
       "Corriente de salida (máx., carga rápida)",
-      "PDO : 3 A(9 V, 15 V, 20 V) / PPS : 3 A(5-20 V)"
+      "PDO: 3 A(9 V, 15 V, 20 V) / PPS: 3 A(5-20 V)"
      ]
     ]
    ]
@@ -81801,7 +81801,7 @@
      ],
      [
       "Voltaje de salida (máx., carga rápida)",
-      "PDO : 9 V, 15 V, 20 V / PPS : 5.0-20.0 V"
+      "PDO: 9 V, 15 V, 20 V / PPS: 5.0-20.0 V"
      ],
      [
       "Corriente de salida (máx., carga normal)",
@@ -81809,7 +81809,7 @@
      ],
      [
       "Corriente de salida (máx., carga rápida)",
-      "PDO : 3 A(9 V, 15 V), 2.25 A(20 V) / PPS : 2.25 A(5.0-20.0 V)"
+      "PDO: 3 A(9 V, 15 V), 2.25 A(20 V) / PPS: 2.25 A(5.0-20.0 V)"
      ]
     ]
    ]
@@ -81900,7 +81900,7 @@
      ],
      [
       "Voltaje de salida (máx., carga rápida)",
-      "PDO : 9 V / PPS : 3.3-5.9 V or 3.3-11.0 V"
+      "PDO: 9 V / PPS: 3.3-5.9 V or 3.3-11.0 V"
      ],
      [
       "Corriente de salida (máx., carga normal)",
@@ -81908,7 +81908,7 @@
      ],
      [
       "Corriente de salida (máx., carga rápida)",
-      "PDO : 2.77 A(9 V) / PPS : 3.0 A(3.3-5.9 V) or 2.25 A(3.3-11.0 V)"
+      "PDO: 2.77 A(9 V) / PPS: 3.0 A(3.3-5.9 V) or 2.25 A(3.3-11.0 V)"
      ]
     ]
    ]
@@ -82847,7 +82847,7 @@
      ],
      [
       "Altura del conductor",
-      "140cm a 200cm"
+      "140 cm a 200 cm"
      ],
      [
       "Edad del conductor",
@@ -82958,7 +82958,7 @@
      ],
      [
       "Dimensiones (L/A/Al)",
-      "1140 × 512 × 1264mm (desplegado) 1140 × 512 × 555mm (plegado)"
+      "1140 × 512 × 1264 mm (desplegado) 1140 × 512 × 555 mm (plegado)"
      ],
      [
       "Velocidad máxima",
@@ -82998,7 +82998,7 @@
      ],
      [
       "Altura del conductor",
-      "140 a 200cm"
+      "140 a 200 cm"
      ],
      [
       "Edad del conductor",
@@ -83106,7 +83106,7 @@
      ],
      [
       "Dimensiones (L/W/H)",
-      "1274 x 595 x 1292mm (desplegado) 1274 x 595 x 619mm (plegado)"
+      "1274 x 595 x 1292 mm (desplegado) 1274 x 595 x 619 mm (plegado)"
      ],
      [
       "Velocidad máxima",
@@ -83146,7 +83146,7 @@
      ],
      [
       "Altura del conductor",
-      "140 a 200cm"
+      "140 a 200 cm"
      ],
      [
       "Edad del conductor",
@@ -83978,7 +83978,7 @@
      ],
      [
       "Capacidad de batería",
-      "Batería Li-Po de 233mAh"
+      "Batería Li-Po de 233 mAh"
      ],
      [
       "Tipo de carga",
@@ -83990,7 +83990,7 @@
      ],
      [
       "Compatibilidad de muñeca",
-      "Band 10 / Band 10 Ceramic Edition: 135–210mm · Band 10 Glimmer Edition: De 135 a 180 mm"
+      "Band 10 / Band 10 Ceramic Edition: 135–210 mm · Band 10 Glimmer Edition: De 135 a 180 mm"
      ]
     ]
    ],
@@ -84164,7 +84164,7 @@
     [
      [
       "Dimensiones",
-      "47.1mm × 39.6mm × 9.9mm"
+      "47.1 mm × 39.6 mm × 9.9 mm"
      ]
     ]
    ],
@@ -84182,7 +84182,7 @@
     [
      [
       "Correa de TPU",
-      "Tamaño: 135 a 205mm"
+      "Tamaño: 135 a 205 mm"
      ],
      [
       "Sensores",
@@ -84194,7 +84194,7 @@
      ],
      [
       "Batería",
-      "Uso ligero: 18 días · Uso normal: 12 días · Uso intensivo: 6 días · Capacidad: 470mAh"
+      "Uso ligero: 18 días · Uso normal: 12 días · Uso intensivo: 6 días · Capacidad: 470 mAh"
      ],
      [
       "Pantalla",
@@ -84397,7 +84397,7 @@
      ],
      [
       "Dimensiones de un audífono",
-      "Largo: 20.6mm; Ancho: 14.5mm; Alto: 22mm"
+      "Largo: 20.6 mm; Ancho: 14.5 mm; Alto: 22 mm"
      ],
      [
       "Peso del estuche de carga",
@@ -84405,7 +84405,7 @@
      ],
      [
       "Dimensiones del estuche de carga",
-      "Largo: 53.9mm; Ancho: 53.9mm; Alto: 27.4mm"
+      "Largo: 53.9 mm; Ancho: 53.9 mm; Alto: 27.4 mm"
      ],
      [
       "Peso total",
@@ -84418,7 +84418,7 @@
     [
      [
       "Capacidad de la batería",
-      "Audífonos · 57mAh · Estuche de carga · 600mAh"
+      "Audífonos · 57 mAh · Estuche de carga · 600 mAh"
      ],
      [
       "Puerto de carga",
@@ -84526,11 +84526,11 @@
     [
      [
       "Dimensiones de un solo audífono",
-      "30.6mm × 21.4mm × 24.5mm"
+      "30.6 mm × 21.4 mm × 24.5 mm"
      ],
      [
       "Dimensiones del estuche de carga",
-      "61.05mm × 48.28mm × 25.17mm"
+      "61.05 mm × 48.28 mm × 25.17 mm"
      ],
      [
       "Peso de un solo audífono",
@@ -84551,7 +84551,7 @@
     [
      [
       "Capacidad de la batería",
-      "Audífonos: · 54mAh · Estuche de carga: · 480mAh"
+      "Audífonos: · 54 mAh · Estuche de carga: · 480 mAh"
      ],
      [
       "Puerto de carga",
@@ -85830,11 +85830,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "NVMe 512GB"
+      "NVMe 512 GB"
      ],
      [
       "Gráfica",
@@ -85893,11 +85893,11 @@
      ],
      [
       "Memoria RAM",
-      "8GB DDR4"
+      "8 GB DDR4"
      ],
      [
       "Almacenamiento",
-      "SSD de 512GB"
+      "SSD de 512 GB"
      ],
      [
       "Pantalla",
@@ -86252,11 +86252,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR4"
+      "16 GB DDR4"
      ],
      [
       "Unidad de estado sólido",
-      "NVMe 512GB"
+      "NVMe 512 GB"
      ],
      [
       "Gráfica",
@@ -86439,7 +86439,7 @@
     [
      [
       "Tarjeta de video",
-      "RTX 5050 8GB"
+      "RTX 5050 8 GB"
      ],
      [
       "Capacidad memoria de adaptador gráfico",
@@ -91477,11 +91477,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR4"
+      "16 GB DDR4"
      ],
      [
       "Almacenamiento",
-      "SSD de 1TB"
+      "SSD de 1 TB"
      ],
      [
       "Pantalla",
@@ -93089,11 +93089,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR4"
+      "16 GB DDR4"
      ],
      [
       "Almacenamiento",
-      "SSD de 512GB"
+      "SSD de 512 GB"
      ],
      [
       "Pantalla",
@@ -94517,7 +94517,7 @@
     [
      [
       "Tarjeta de video",
-      "RTX 2050 4GB"
+      "RTX 2050 4 GB"
      ]
     ]
    ],
@@ -96039,11 +96039,11 @@
      ],
      [
       "Memoria RAM",
-      "DDR5 16GB."
+      "DDR5 16 GB."
      ],
      [
       "Unidad de estado sólido",
-      "NVMe 512GB."
+      "NVMe 512 GB."
      ],
      [
       "Monitor",
@@ -97023,11 +97023,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "M.2 NVMe 512GB"
+      "M.2 NVMe 512 GB"
      ],
      [
       "Pantalla",
@@ -98996,7 +98996,7 @@
     [
      [
       "Tarjeta de video",
-      "RTX 3050 4GB"
+      "RTX 3050 4 GB"
      ],
      [
       "Capacidad memoria de adaptador gráfico",
@@ -99376,7 +99376,7 @@
     [
      [
       "Tarjeta de video",
-      "RTX 3050 4GB"
+      "RTX 3050 4 GB"
      ],
      [
       "Capacidad memoria de adaptador gráfico",
@@ -101278,7 +101278,7 @@
     [
      [
       "Frecuencia máxima de CPU",
-      "1.8GHz"
+      "1.8 GHz"
      ],
      [
       "GPU",
@@ -101286,7 +101286,7 @@
      ],
      [
       "Admite extensión de memoria",
-      "de 3GB hasta 6GB"
+      "de 3 GB hasta 6 GB"
      ],
      [
       "Procesador",
@@ -101294,7 +101294,7 @@
      ],
      [
       "Más",
-      "Proceso de 12nm, ocho núcleos · CPU: · 2A75@1.8GHz+6A55@1.6GHz · 3+64GB · diferentes modelos. · sistema operativo y el software preinstalado en el dispositivo."
+      "Proceso de 12nm, ocho núcleos · CPU: · 2A75@1.8 GHz+6A55@1.6 GHz · 3+64 GB · diferentes modelos. · sistema operativo y el software preinstalado en el dispositivo."
      ],
      [
       "Tipo de memoria",
@@ -101345,7 +101345,7 @@
     [
      [
       "Batería",
-      "5200mAh (típ)"
+      "5200 mAh (típ)"
      ],
      [
       "Carga rápida",
@@ -101414,7 +101414,7 @@
      ],
      [
       "Wi-Fi",
-      "Compatible con Wi-Fi de 2.4GHz, Wi-Fi de 5GHz"
+      "Compatible con Wi-Fi de 2.4 GHz, Wi-Fi de 5 GHz"
      ]
     ]
    ],
@@ -101423,7 +101423,7 @@
     [
      [
       "Conector de audífonos",
-      "Entrada para audífonos de 3.5mm"
+      "Entrada para audífonos de 3.5 mm"
      ],
      [
       "Más",
@@ -101436,7 +101436,7 @@
     [
      [
       "Dimensiones",
-      "171.79mm × 77.8mm × 8.26mm"
+      "171.79 mm × 77.8 mm × 8.26 mm"
      ],
      [
       "Peso",
@@ -102017,7 +102017,7 @@
     [
      [
       "Capacidad",
-      "LBU-LX1: 7000mAh (valor típico) LBU-LX2&LBU-LX3: 7500mAh (valor típico) · LBU-LX1:"
+      "LBU-LX1: 7000 mAh (valor típico) LBU-LX2&LBU-LX3: 7500 mAh (valor típico) · LBU-LX1:"
      ],
      [
       "Tipo",
@@ -102076,15 +102076,15 @@
     [
      [
       "Altura",
-      "163.9mm"
+      "163.9 mm"
      ],
      [
       "Base",
-      "75.9mm"
+      "75.9 mm"
      ],
      [
       "Profundidad",
-      "8.29mm"
+      "8.29 mm"
      ],
      [
       "Peso",
@@ -102382,7 +102382,7 @@
     [
      [
       "Velocidad del procesador",
-      "(1x 3.2GHz/3 x 3.0GHz/4 x 2.1GHz)"
+      "(1x 3.2 GHz/3 x 3.0 GHz/4 x 2.1 GHz)"
      ]
     ]
    ],
@@ -103659,7 +103659,7 @@
     [
      [
       "CPU",
-      "procesador de ocho núcleos, hasta 2.2GHz"
+      "procesador de ocho núcleos, hasta 2.2 GHz"
      ],
      [
       "GPU",
@@ -103675,7 +103675,7 @@
      ],
      [
       "Memoria expandible",
-      "Almacenamiento expandible hasta 2TB"
+      "Almacenamiento expandible hasta 2 TB"
      ],
      [
       "Tipo de memoria",
@@ -103726,7 +103726,7 @@
     [
      [
       "Batería",
-      "Batería de 6500mAh(típ)"
+      "Batería de 6500 mAh(típ)"
      ],
      [
       "Carga rápida",
@@ -103747,7 +103747,7 @@
     [
      [
       "2G",
-      "GSM: 850 900 1800 1900MHz"
+      "GSM: 850 900 1800 1900 MHz"
      ],
      [
       "3G",
@@ -103787,7 +103787,7 @@
      ],
      [
       "Wi-Fi",
-      "Compatible con Wi-Fi 2.4GHz, Wi-Fi 5GHz · Wi-Fi Direct"
+      "Compatible con Wi-Fi 2.4 GHz, Wi-Fi 5 GHz · Wi-Fi Direct"
      ]
     ]
    ],
@@ -103809,15 +103809,15 @@
     [
      [
       "Altura",
-      "163.22mm"
+      "163.22 mm"
      ],
      [
       "Ancho",
-      "76.29mm"
+      "76.29 mm"
      ],
      [
       "Grosor",
-      "7.96mm"
+      "7.96 mm"
      ],
      [
       "Peso",
@@ -104246,7 +104246,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n 2.4GHz+5GHz"
+      "802.11a/b/g/n 2.4 GHz+5 GHz"
      ],
      [
       "Perfiles Bluetooth",
@@ -104676,7 +104676,7 @@
      ],
      [
       "Pantalla",
-      "Pantalla OLED Xiaomi HyperRGB de 6.9\" (174.5mm)"
+      "Pantalla OLED Xiaomi HyperRGB de 6.9\" (174.5 mm)"
      ],
      [
       "Más",
@@ -104717,7 +104717,7 @@
      ],
      [
       "Más",
-      "proceso de manufactura de 3nm · CPU: · 2× Prime Core, hasta 4.6GHz · 6× Performance Core, hasta 3.62GHz"
+      "proceso de manufactura de 3nm · CPU: · 2× Prime Core, hasta 4.6 GHz · 6× Performance Core, hasta 3.62 GHz"
      ],
      [
       "Versiones en Rocket Fix",
@@ -104738,15 +104738,15 @@
      ],
      [
       "Más",
-      "Lente óptico Leica Summilux · Sensor de imagen Light Fusion 1050L · Tamaño del sensor de 1\" · 3.2μm Super Pixel 4 en 1 · ƒ/1.67 · OIS · distancia focal equivalente de 23mm · sensor de imagen Samsung HPE"
+      "Lente óptico Leica Summilux · Sensor de imagen Light Fusion 1050L · Tamaño del sensor de 1\" · 3.2μm Super Pixel 4 en 1 · ƒ/1.67 · OIS · distancia focal equivalente de 23 mm · sensor de imagen Samsung HPE"
      ],
      [
       "Más (cont.)",
-      "Tamaño del sensor de 1/1.4\" · 2.24μm tamaño de píxel 16 en 1 · ƒ/2.39 a ƒ/2.96 · OIS · Distancia focal equivalente de 75-100mm · Cámara ultra gran angular Leica de 14mm · Sensor de imagen Samsung JN5"
+      "Tamaño del sensor de 1/1.4\" · 2.24μm tamaño de píxel 16 en 1 · ƒ/2.39 a ƒ/2.96 · OIS · Distancia focal equivalente de 75-100 mm · Cámara ultra gran angular Leica de 14 mm · Sensor de imagen Samsung JN5"
      ],
      [
       "Más (cont.)",
-      "Tamaño del sensor de 1/2.75\" · 1.28μm tamaño de píxel 4 en 1 · ƒ/2.2 · distancia focal equivalente de 14mm · Campo de visión 115° · Funciones de fotografía de la cámara trasera"
+      "Tamaño del sensor de 1/2.75\" · 1.28μm tamaño de píxel 4 en 1 · ƒ/2.2 · distancia focal equivalente de 14 mm · Campo de visión 115° · Funciones de fotografía de la cámara trasera"
      ],
      [
       "Más (cont.)",
@@ -104766,7 +104766,7 @@
      ],
      [
       "Cámaras",
-      "Cámara principal Leica de 23mm · 50MP · Telefoto Leica de 200MP de 75-100mm · 200MP · 50MP · 50MP (Gran angular/Ultra gran angular/Telefoto) · Modo 200MP (Telefoto)"
+      "Cámara principal Leica de 23 mm · 50MP · Telefoto Leica de 200MP de 75-100 mm · 200MP · 50MP · 50MP (Gran angular/Ultra gran angular/Telefoto) · Modo 200MP (Telefoto)"
      ],
      [
       "Video",
@@ -104787,7 +104787,7 @@
     [
      [
       "Cámara",
-      "Cámara de enfoque automático de 50MP · 50MP · sensor de imagen OV50M · Tamaño del sensor de 1/2.87\" · Distancia focal equivalente de 21mm"
+      "Cámara de enfoque automático de 50MP · 50MP · sensor de imagen OV50M · Tamaño del sensor de 1/2.87\" · Distancia focal equivalente de 21 mm"
      ],
      [
       "Más",
@@ -104808,7 +104808,7 @@
     [
      [
       "Batería",
-      "6000mAh (típ)"
+      "6000 mAh (típ)"
      ],
      [
       "Carga rápida",
@@ -104894,15 +104894,15 @@
     [
      [
       "Altura",
-      "162.9mm"
+      "162.9 mm"
      ],
      [
       "Ancho",
-      "77.6mm"
+      "77.6 mm"
      ],
      [
       "Grosor",
-      "8.29mm"
+      "8.29 mm"
      ],
      [
       "Peso",
@@ -105675,7 +105675,7 @@
     [
      [
       "Tamaño",
-      "171.3mm (6.7\" rectángulo completo) / 167.3mm (6.6\" bordes redondeados)"
+      "171.3 mm (6.7\" rectángulo completo) / 167.3 mm (6.6\" bordes redondeados)"
      ],
      [
       "Resolución",
@@ -105696,7 +105696,7 @@
     [
      [
       "Velocidad de la CPU",
-      "2.2GHz, 2GHz"
+      "2.2 GHz, 2 GHz"
      ],
      [
       "Tipo de CPU",
@@ -105704,7 +105704,7 @@
      ],
      [
       "Memoria externa",
-      "MicroSD (hasta 2TB)"
+      "MicroSD (hasta 2 TB)"
      ],
      [
       "Versiones en Rocket Fix",
@@ -105721,7 +105721,7 @@
      ],
      [
       "Apertura",
-      "F1.8 , F2.4"
+      "F1.8, F2.4"
      ],
      [
       "Enfoque automático",
@@ -105840,7 +105840,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac 2.4GHz+5GHz, VHT80"
+      "802.11a/b/g/n/ac 2.4 GHz+5 GHz, VHT80"
      ],
      [
       "Wi-Fi Direct",
@@ -105958,7 +105958,7 @@
     [
      [
       "Tamaño",
-      "193.2mm (7.6\" rectángulo completo) / 192.5mm (7.6\" esquinas redondeadas)"
+      "193.2 mm (7.6\" rectángulo completo) / 192.5 mm (7.6\" esquinas redondeadas)"
      ],
      [
       "Resolución",
@@ -105978,7 +105978,7 @@
      ],
      [
       "Tamaño (pantalla secundaria)",
-      "138.4mm (5.5\" rectángulo completo) / 137.5mm (5.4\" considerando esquinas redondeadas)"
+      "138.4 mm (5.5\" rectángulo completo) / 137.5 mm (5.4\" considerando esquinas redondeadas)"
      ],
      [
       "Resolución (pantalla secundaria)",
@@ -105999,7 +105999,7 @@
     [
      [
       "Velocidad de la CPU",
-      "4.74GHz, 3.6GHz"
+      "4.74 GHz, 3.6 GHz"
      ],
      [
       "Tipo de CPU",
@@ -106020,7 +106020,7 @@
      ],
      [
       "Número F",
-      "F1.8 , F1.9"
+      "F1.8, F1.9"
      ],
      [
       "Autoenfoque",
@@ -106032,7 +106032,7 @@
      ],
      [
       "Zoom",
-      "zoom de calidad óptica 2x (Enabled by Adaptive Pixel sensor) , Zoom digital hasta 10x"
+      "zoom de calidad óptica 2x (Enabled by Adaptive Pixel sensor), Zoom digital hasta 10x"
      ],
      [
       "Flash",
@@ -106155,7 +106155,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax/be 2.4GHz+5GHz+6GHz, EHT320, MIMO, 4096-QAM"
+      "802.11a/b/g/n/ac/ax/be 2.4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
      ],
      [
       "Wi-Fi Direct",
@@ -106517,7 +106517,7 @@
     [
      [
       "Tamaño y peso",
-      "Modelos Wi‑Fi : · 579 gramos · Modelos Wi‑Fi + Cellular : · 582 gramos"
+      "Modelos Wi‑Fi: · 579 gramos · Modelos Wi‑Fi + Cellular: · 582 gramos"
      ]
     ]
    ],
@@ -106762,7 +106762,7 @@
      ],
      [
       "Dimensiones (AlxAnxProf)",
-      "235.7 × 154.5 × 7.5mm"
+      "235.7 × 154.5 × 7.5 mm"
      ],
      [
       "Cuerpo",
@@ -107952,7 +107952,7 @@
      ],
      [
       "Capacidad",
-      "512GB"
+      "512 GB"
      ],
      [
       "Más",
@@ -108077,7 +108077,7 @@
     [
      [
       "Dimensiones (L x W x H)",
-      "140 x 150 x 86mm"
+      "140 x 150 x 86 mm"
      ],
      [
       "Clasificación Cybenetics",
@@ -111692,7 +111692,7 @@
     [
      [
       "Procesador",
-      "Unisoc T820 5G Octa-Core 2.7GHz Gaming Processor"
+      "Unisoc T820 5G Octa-Core 2.7 GHz Gaming Processor"
      ],
      [
       "Núcleos",
@@ -111870,7 +111870,7 @@
      ],
      [
       "Más",
-      "Proceso de fabricación de 3nm · CPU de ocho núcleos · 2 × Prime Core, hasta 4.6GHz · 6 × Performance Core, hasta 3.62GHz · GPU Adreno™ · Motor de AI de Qualcomm · Procesador VisionBoost D8 · Proceso de fabricación de 12nm"
+      "Proceso de fabricación de 3nm · CPU de ocho núcleos · 2 × Prime Core, hasta 4.6 GHz · 6 × Performance Core, hasta 3.62 GHz · GPU Adreno™ · Motor de AI de Qualcomm · Procesador VisionBoost D8 · Proceso de fabricación de 12nm"
      ],
      [
       "Más (cont.)",
@@ -111878,7 +111878,7 @@
      ],
      [
       "Tipo de memoria",
-      "Memoria LPDDR5X_9600Mbps ultrarrápida · UFS 4.1"
+      "Memoria LPDDR5X_9600 Mbps ultrarrápida · UFS 4.1"
      ],
      [
       "Versiones en Rocket Fix",
@@ -111911,7 +111911,7 @@
      ],
      [
       "Más",
-      "Super Pixel 16 en 1 de 2μm · lente 6P · distancia focal equivalente de 60mm · tamaño del sensor de 1/2.75\" · f/2.0 · OIS · Momento en vivo · captura del movimiento · Modo documentos · Enfoque con seguimiento de movimiento"
+      "Super Pixel 16 en 1 de 2μm · lente 6P · distancia focal equivalente de 60 mm · tamaño del sensor de 1/2.75\" · f/2.0 · OIS · Momento en vivo · captura del movimiento · Modo documentos · Enfoque con seguimiento de movimiento"
      ],
      [
       "Más (cont.)",
@@ -111969,7 +111969,7 @@
     [
      [
       "Batería",
-      "6330mAh (típ)"
+      "6330 mAh (típ)"
      ],
      [
       "Carga rápida",
@@ -112072,15 +112072,15 @@
     [
      [
       "Altura",
-      "157.49mm"
+      "157.49 mm"
      ],
      [
       "Ancho",
-      "75.25mm"
+      "75.25 mm"
      ],
      [
       "Grosor",
-      "8.79mm"
+      "8.79 mm"
      ],
      [
       "Peso",
@@ -112425,7 +112425,7 @@
     [
      [
       "Tamaño",
-      "169.1mm (6.7\" rectángulo completo) / 164.5mm (6.5\" bordes redondeados)"
+      "169.1 mm (6.7\" rectángulo completo) / 164.5 mm (6.5\" bordes redondeados)"
      ],
      [
       "Resolución",
@@ -112450,7 +112450,7 @@
     [
      [
       "Velocidad de la CPU",
-      "2.4GHz, 1.8GHz"
+      "2.4 GHz, 1.8 GHz"
      ],
      [
       "Tipo CPU",
@@ -112458,7 +112458,7 @@
      ],
      [
       "Soporte de almacenamiento externo",
-      "MicroSD (Hasta 2TB)"
+      "MicroSD (Hasta 2 TB)"
      ],
      [
       "Versiones en Rocket Fix",
@@ -112475,7 +112475,7 @@
      ],
      [
       "F número",
-      "F1.8 , F2.2 , F2.4"
+      "F1.8, F2.2, F2.4"
      ],
      [
       "Auto focus",
@@ -112606,7 +112606,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac 2.4GHz+5GHz, VHT80"
+      "802.11a/b/g/n/ac 2.4 GHz+5 GHz, VHT80"
      ],
      [
       "Wi-Fi Directo",
@@ -112867,7 +112867,7 @@
     [
      [
       "Batería",
-      "Batería de 8340mAh (típ) con silicio-carbono"
+      "Batería de 8340 mAh (típ) con silicio-carbono"
      ],
      [
       "Carga rápida",
@@ -113385,7 +113385,7 @@
      ],
      [
       "Wi-Fi",
-      "Soporte para 802.11a/b/g/n/ac 2.4GHz y 5GHz"
+      "Soporte para 802.11a/b/g/n/ac 2.4 GHz y 5 GHz"
      ],
      [
       "Bluetooth",
@@ -113667,7 +113667,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11 a/b/g/n/ac, soporte para WLAN de 2.4GHz y 5GHz, punto de acceso WLAN y WLAN Direct."
+      "802.11 a/b/g/n/ac, soporte para WLAN de 2.4 GHz y 5 GHz, punto de acceso WLAN y WLAN Direct."
      ],
      [
       "Bluetooth",
@@ -114084,7 +114084,7 @@
     [
      [
       "Batería",
-      "470mAh"
+      "470 mAh"
      ],
      [
       "Duración",
@@ -114197,7 +114197,7 @@
     [
      [
       "Batería",
-      "470mAh"
+      "470 mAh"
      ],
      [
       "Duración",
@@ -114316,7 +114316,7 @@
     [
      [
       "Batería",
-      "815mAh"
+      "815 mAh"
      ]
     ]
    ],
@@ -114458,7 +114458,7 @@
     [
      [
       "Batería",
-      "300mAh"
+      "300 mAh"
      ]
     ]
    ],
@@ -114800,7 +114800,7 @@
      ],
      [
       "Altura del conductor",
-      "120 a 200cm"
+      "120 a 200 cm"
      ],
      [
       "Edad del conductor",
@@ -115023,7 +115023,7 @@
      ],
      [
       "Supporting Chipsets",
-      "A620 , X670E , X670 , B650E , B650 , X870E , X870"
+      "A620, X670E, X670, B650E, B650, X870E, X870"
      ],
      [
       "CPU Boost Technology",
@@ -115035,7 +115035,7 @@
      ],
      [
       "Extensiones compatibles",
-      "AES , AMD-V , AVX , AVX2 , AVX512 , FMA3 , MMX-plus , SHA , SSE , SSE2 , SSE3 , SSE4.1 , SSE4.2 , SSE4A , SSSE3 , x86-64"
+      "AES, AMD-V, AVX, AVX2, AVX512, FMA3, MMX-plus, SHA, SSE, SSE2, SSE3, SSE4.1, SSE4.2, SSE4A, SSSE3, x86-64"
      ],
      [
       "Temperatura de funcionamiento máxima (Tjmax)",
@@ -115043,7 +115043,7 @@
      ],
      [
       "Compatibilidad con SO",
-      "Windows 11 – 64-Bit Edition , Windows 10 – 64-Bit Edition , RHEL x86 64-Bit , Ubuntu x86 64-Bit"
+      "Windows 11 – 64-Bit Edition, Windows 10 – 64-Bit Edition, RHEL x86 64-Bit, Ubuntu x86 64-Bit"
      ]
     ]
    ],
@@ -115068,7 +115068,7 @@
      ],
      [
       "Compatibilidad con NVMe",
-      "Boot , RAID0 , RAID1 , RAID5 , RAID10"
+      "Boot, RAID0, RAID1, RAID5, RAID10"
      ],
      [
       "Tipo de memoria del sistema",
@@ -117485,7 +117485,7 @@
      ],
      [
       "Panel de puertos",
-      "USB 3.2 Gen 2x1 (10Gbps) tipo C x 1, USB 3.0 Type-A x 2, 4 Pole Headset Audio Jack, RGB Button"
+      "USB 3.2 Gen 2x1 (10 Gbps) tipo C x 1, USB 3.0 Type-A x 2, 4 Pole Headset Audio Jack, RGB Button"
      ],
      [
       "Bahías de 3,5\"",
@@ -117501,31 +117501,31 @@
      ],
      [
       "Ventiladores frontales soportados",
-      "120mm x 3 / 140mm x 3"
+      "120 mm x 3 / 140 mm x 3"
      ],
      [
       "Superior",
-      "120mm x 3 / 140mm x 2"
+      "120 mm x 3 / 140 mm x 2"
      ],
      [
       "Trasero",
-      "120mm x 1"
+      "120 mm x 1"
      ],
      [
       "Ventiladores preinstalados (frontal)",
-      "140mm ARGB PWM ventilador x 3"
+      "140 mm ARGB PWM ventilador x 3"
      ],
      [
       "Superior",
-      "140mm ARGB PWM ventilador x 2"
+      "140 mm ARGB PWM ventilador x 2"
      ],
      [
       "Trasero",
-      "120mm ARGB PWM ventilador x 1"
+      "120 mm ARGB PWM ventilador x 1"
      ],
      [
       "Velocidad",
-      "140mm ARGB PWM: 600-1000 ± 10% RPM · 120mm ARGB PWM: 600-1200 ± 10% RPM"
+      "140 mm ARGB PWM: 600-1000 ± 10% RPM · 120 mm ARGB PWM: 600-1200 ± 10% RPM"
      ],
      [
       "Conector",
@@ -117537,15 +117537,15 @@
      ],
      [
       "Refrigeración líquida soportada (frontal)",
-      "* 360mm / 280mm / 240mm / 140mm / 120mm"
+      "* 360 mm / 280 mm / 240 mm / 140 mm / 120 mm"
      ],
      [
       "Superior",
-      "* 360mm / 280mm / 240mm / 140mm / 120mm"
+      "* 360 mm / 280 mm / 240 mm / 140 mm / 120 mm"
      ],
      [
       "Trasero",
-      "120mm"
+      "120 mm"
      ],
      [
       "Sincronización RGB con la placa base",
@@ -117636,23 +117636,23 @@
      ],
      [
       "Ventiladores frontales soportados",
-      "*120mm x 2 / *140mm x 2 / 160mm x 2"
+      "*120 mm x 2 / *140 mm x 2 / 160 mm x 2"
      ],
      [
       "Lado de la placa base",
-      "120mm x 3"
+      "120 mm x 3"
      ],
      [
       "Trasero",
-      "*120mm x 2 / *140mm x 2 / 160mm x 2"
+      "*120 mm x 2 / *140 mm x 2 / 160 mm x 2"
      ],
      [
       "Ventiladores preinstalados (frontal)",
-      "160mm ARGB PWM ventilador x 2 (Forward Blade)"
+      "160 mm ARGB PWM ventilador x 2 (Forward Blade)"
      ],
      [
       "Trasero",
-      "160mm ARGB PWM ventilador x 2 (Reverse Blade)"
+      "160 mm ARGB PWM ventilador x 2 (Reverse Blade)"
      ],
      [
       "Velocidad",
@@ -117668,15 +117668,15 @@
      ],
      [
       "Refrigeración líquida soportada (frontal)",
-      "*280mm / *240 mm / *140 mm / *120mm"
+      "*280 mm / *240 mm / *140 mm / *120 mm"
      ],
      [
       "Lado de la placa base",
-      "360mm / 240mm"
+      "360 mm / 240 mm"
      ],
      [
       "Trasero",
-      "*280mm / *240 mm / *140 mm / *120mm"
+      "*280 mm / *240 mm / *140 mm / *120 mm"
      ],
      [
       "Sincronización RGB con la placa base",
@@ -118014,7 +118014,7 @@
     [
      [
       "Características",
-      "Base de Fibra de carbono\nPalanca de ajuste, soporte de diadema y vaso\nPatas y soporte metálico\nIluminación RGB en los bordes\nSistema Eléctrico ajustable en altura desde 73cm hasta 105cm"
+      "Base de Fibra de carbono\nPalanca de ajuste, soporte de diadema y vaso\nPatas y soporte metálico\nIluminación RGB en los bordes\nSistema Eléctrico ajustable en altura desde 73 cm hasta 105 cm"
      ]
     ]
    ],
@@ -118023,7 +118023,7 @@
     [
      [
       "Medidas",
-      "Altura Base 73cm\nAltura Max 105cm\nLargo1.60cm\nAncho 60cm"
+      "Altura Base 73 cm\nAltura Max 105 cm\nLargo1.60 cm\nAncho 60 cm"
      ]
     ]
    ]
@@ -118162,11 +118162,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR4"
+      "16 GB DDR4"
      ],
      [
       "Unidad de estado sólido",
-      "NVMe 500GB"
+      "NVMe 500 GB"
      ],
      [
       "Chasis",
@@ -118204,11 +118204,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "NVMe 500GB"
+      "NVMe 500 GB"
      ],
      [
       "Chasis",
@@ -118246,11 +118246,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "NVMe 500GB"
+      "NVMe 500 GB"
      ],
      [
       "Chasis",
@@ -118288,11 +118288,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "NVMe 500GB"
+      "NVMe 500 GB"
      ],
      [
       "Chasis",
@@ -118330,11 +118330,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "NVMe 500GB"
+      "NVMe 500 GB"
      ],
      [
       "Chasis",
@@ -118932,7 +118932,7 @@
     [
      [
       "USB frontal (5 puertos en total)",
-      "1 conector USB 10 Gbps (compatible con USB Type-C ® )\n1 cabezal USB 5 Gbps que admite\n2 puertos USB 5 Gbps adicionales\n1 cabezal USB 2.0 que admite\n2 puertos USB 2.0 adicionales\nSalida de suministro de energía USB Type-C ® : máx.\n5 V/3 A"
+      "1 conector USB 10 Gbps (compatible con USB Type-C ® )\n1 cabezal USB 5 Gbps que admite\n2 puertos USB 5 Gbps adicionales\n1 cabezal USB 2.0 que admite\n2 puertos USB 2.0 adicionales\nSalida de suministro de energía USB Type-C ®: máx.\n5 V/3 A"
      ]
     ]
    ],
@@ -119227,7 +119227,7 @@
     [
      [
       "Capacidad",
-      "32GB (1 módulo, no es kit)"
+      "32 GB (1 módulo, no es kit)"
      ],
      [
       "Tipo",
@@ -119235,7 +119235,7 @@
      ],
      [
       "Frecuencia",
-      "5600MHz"
+      "5600 MHz"
      ],
      [
       "Voltaje",
@@ -119609,7 +119609,7 @@
     [
      [
       "Dimensiones (AnxPrxAl)",
-      "120x120x25mm"
+      "120x120x25 mm"
      ],
      [
       "Velocidad del ventilador",
@@ -119691,7 +119691,7 @@
      ],
      [
       "Memoria",
-      "16GB GDDR7"
+      "16 GB GDDR7"
      ],
      [
       "Bus de memoria",
@@ -119790,7 +119790,7 @@
      ],
      [
       "Configuración",
-      "2*12V/9Ah"
+      "2 × 12V/9Ah"
      ],
      [
       "Tiempo de recarga",
@@ -120520,7 +120520,7 @@
      ],
      [
       "Dimensiones",
-      "2×9.2×4.2cm"
+      "2×9.2×4.2 cm"
      ],
      [
       "Sistema de Pesas",
@@ -120687,11 +120687,11 @@
      ],
      [
       "Altura del producto principal (en mm)",
-      "137mm"
+      "137 mm"
      ],
      [
       "Ancho del producto principal (en mm)",
-      "74mm"
+      "74 mm"
      ],
      [
       "Peso total",
@@ -120703,7 +120703,7 @@
      ],
      [
       "Más",
-      "Profundidad del producto principal (en mm): 68mm"
+      "Profundidad del producto principal (en mm): 68 mm"
      ]
     ]
    ],
@@ -120911,11 +120911,11 @@
      ],
      [
       "Altura del producto principal (en mm)",
-      "120mm"
+      "120 mm"
      ],
      [
       "Ancho del producto principal (en mm)",
-      "63mm"
+      "63 mm"
      ],
      [
       "Peso de la unidad principal",
@@ -120923,7 +120923,7 @@
      ],
      [
       "Más",
-      "Profundidad del producto principal (en mm): 75mm"
+      "Profundidad del producto principal (en mm): 75 mm"
      ]
     ]
    ],
@@ -121839,11 +121839,11 @@
     [
      [
       "Traseros (8)",
-      "2 × USB 10Gbps (Type-A)\n2 × USB 5Gbps (Type-A)\n4 × USB 2.0 (Type-A)"
+      "2 × USB 10 Gbps (Type-A)\n2 × USB 5 Gbps (Type-A)\n4 × USB 2.0 (Type-A)"
      ],
      [
       "Frontales (7)",
-      "1 × USB 5Gbps (Type-C®)\n1 × USB 5Gbps header (2 puertos adicionales)\n2 × USB 2.0 headers (4 puertos adicionales)"
+      "1 × USB 5 Gbps (Type-C®)\n1 × USB 5 Gbps header (2 puertos adicionales)\n2 × USB 2.0 headers (4 puertos adicionales)"
      ],
      [
       "Power Delivery",
@@ -121873,7 +121873,7 @@
     [
      [
       "Panel Trasero",
-      "2 × USB 10Gbps (Type-A)\n2 × USB 5Gbps (Type-A)\n4 × USB 2.0 (Type-A)\n2 × DisplayPort\n1 × HDMI\n1 × Ethernet 2.5 Gb\n1 × Módulo Wi-Fi\n3 × jacks de audio\n1 × botón BIOS FlashBack™"
+      "2 × USB 10 Gbps (Type-A)\n2 × USB 5 Gbps (Type-A)\n4 × USB 2.0 (Type-A)\n2 × DisplayPort\n1 × HDMI\n1 × Ethernet 2.5 Gb\n1 × Módulo Wi-Fi\n3 × jacks de audio\n1 × botón BIOS FlashBack™"
      ]
     ]
    ],
@@ -122081,11 +122081,11 @@
     [
      [
       "Traseros (8)",
-      "2 × USB 10Gbps (1 × Type-A + 1 × Type-C®)\n3 × USB 5Gbps (Type-A)\n3 × USB 2.0 (Type-A)"
+      "2 × USB 10 Gbps (1 × Type-A + 1 × Type-C®)\n3 × USB 5 Gbps (Type-A)\n3 × USB 2.0 (Type-A)"
      ],
      [
       "Frontales (7)",
-      "1 × USB 20Gbps (Type-C®)\n1 × USB 5Gbps header (2 puertos adicionales)\n2 × USB 2.0 headers (4 puertos adicionales)"
+      "1 × USB 20 Gbps (Type-C®)\n1 × USB 5 Gbps header (2 puertos adicionales)\n2 × USB 2.0 headers (4 puertos adicionales)"
      ],
      [
       "Power Delivery",
@@ -122115,7 +122115,7 @@
     [
      [
       "Panel Trasero",
-      "2 × USB 10Gbps (Type-A + Type-C®)\n3 × USB 5Gbps (Type-A)\n3 × USB 2.0 (Type-A)\n1 × DisplayPort\n1 × HDMI\n1 × Ethernet 2.5 Gb\n1 × Módulo Wi-Fi\n3 × jacks de audio\n1 × botón BIOS FlashBack™"
+      "2 × USB 10 Gbps (Type-A + Type-C®)\n3 × USB 5 Gbps (Type-A)\n3 × USB 2.0 (Type-A)\n1 × DisplayPort\n1 × HDMI\n1 × Ethernet 2.5 Gb\n1 × Módulo Wi-Fi\n3 × jacks de audio\n1 × botón BIOS FlashBack™"
      ]
     ]
    ],
@@ -122313,7 +122313,7 @@
     [
      [
       "USB frontal (7 puertos en total)",
-      "1 conector USB 10 Gbps (compatible con USB Type-C ® )\n1 cabezal USB 5 Gbps que admite 2 puertos USB 5 Gbps adicionales\n2 cabezales USB 2.0 que admiten 4 puertos USB 2.0 adicionales\nSalida de suministro de energía USB Type-C ® : máx. 5 V/3 A"
+      "1 conector USB 10 Gbps (compatible con USB Type-C ® )\n1 cabezal USB 5 Gbps que admite 2 puertos USB 5 Gbps adicionales\n2 cabezales USB 2.0 que admiten 4 puertos USB 2.0 adicionales\nSalida de suministro de energía USB Type-C ®: máx. 5 V/3 A"
      ]
     ]
    ],
@@ -122509,7 +122509,7 @@
     [
      [
       "USB frontal (11 puertos en total)",
-      "1 conector USB 20 Gbps (compatible con USB Type-C ® )\n2 conectores USB 5 Gbps que admiten 4 puertos USB 5 Gbps adicionales\n3 conectores USB 2.0 que admiten 6 puertos USB 2.0 adicionales\nSalida de suministro de energía USB Type-C ® : 5 V/3 A\n** Salida de suministro de energía USB Type-C ® : 5 V/9 V máx. 3 A, 12 V máx. 2,5 A, 15 V máx. 2,0 A"
+      "1 conector USB 20 Gbps (compatible con USB Type-C ® )\n2 conectores USB 5 Gbps que admiten 4 puertos USB 5 Gbps adicionales\n3 conectores USB 2.0 que admiten 6 puertos USB 2.0 adicionales\nSalida de suministro de energía USB Type-C ®: 5 V/3 A\n** Salida de suministro de energía USB Type-C ®: 5 V/9 V máx. 3 A, 12 V máx. 2,5 A, 15 V máx. 2,0 A"
      ]
     ]
    ],
@@ -122754,7 +122754,7 @@
      ],
      [
       "Más",
-      "4x DDR5 UDIMM, hasta 256GB\nOverclocking máximo con Ryzen™ 9000 Series:\n1DPC 1R: hasta 8200+ MT/s\n1DPC 2R: hasta 6400+ MT/s\n2DPC 1R: hasta 6400+ MT/s\n2DPC 2R: hasta 6000+ MT/s\nCompatible con AMD POR Speed, JEDEC Speed, AMD EXPO™, Dual-Channel, Non-ECC y Un-buffered memory\nRanuras DIMM con doble seguro"
+      "4x DDR5 UDIMM, hasta 256 GB\nOverclocking máximo con Ryzen™ 9000 Series:\n1DPC 1R: hasta 8200+ MT/s\n1DPC 2R: hasta 6400+ MT/s\n2DPC 1R: hasta 6400+ MT/s\n2DPC 2R: hasta 6000+ MT/s\nCompatible con AMD POR Speed, JEDEC Speed, AMD EXPO™, Dual-Channel, Non-ECC y Un-buffered memory\nRanuras DIMM con doble seguro"
      ]
     ]
    ],
@@ -122810,7 +122810,7 @@
      ],
      [
       "Wireless",
-      "Wi-Fi 7 (MU-MIMO, 2.4GHz/5GHz/6GHz, hasta 5.8Gbps)"
+      "Wi-Fi 7 (MU-MIMO, 2.4 GHz/5 GHz/6 GHz, hasta 5.8 Gbps)"
      ],
      [
       "Más",
@@ -122823,11 +122823,11 @@
     [
      [
       "Traseros",
-      "4x USB 2.0, 2x USB 5Gbps Type-A, 2x USB 10Gbps Type-A, 1x USB 20Gbps Type-C, 1x USB 40Gbps Type-C"
+      "4x USB 2.0, 2x USB 5 Gbps Type-A, 2x USB 10 Gbps Type-A, 1x USB 20 Gbps Type-C, 1x USB 40 Gbps Type-C"
      ],
      [
       "Frontales",
-      "4x USB 2.0, 2x USB 5Gbps Type-A, 1x USB 10Gbps Type-C"
+      "4x USB 2.0, 2x USB 5 Gbps Type-A, 1x USB 10 Gbps Type-C"
      ]
     ]
    ],
@@ -122836,7 +122836,7 @@
     [
      [
       "Panel Trasero",
-      "Clear CMOS Button\nHDMI™\nUSB 40Gbps Type-C\nUSB 20Gbps Type-C\nUSB 10Gbps Type-A\nUSB 5Gbps Type-A\nUSB 2.0\n5G LAN\nWi-Fi / Bluetooth\nAudio connectors\nFlash BIOS Button"
+      "Clear CMOS Button\nHDMI™\nUSB 40 Gbps Type-C\nUSB 20 Gbps Type-C\nUSB 10 Gbps Type-A\nUSB 5 Gbps Type-A\nUSB 2.0\n5G LAN\nWi-Fi / Bluetooth\nAudio connectors\nFlash BIOS Button"
      ]
     ]
    ],
@@ -122906,7 +122906,7 @@
     [
      [
       "Gráficos",
-      "1 × DisplayPort 1.4 (hasta 4K@60Hz)\n1 × HDMI 2.1 (hasta 4K@60Hz)\n1 × USB Type-C® (20Gbps) con salida DisplayPort"
+      "1 × DisplayPort 1.4 (hasta 4K@60Hz)\n1 × HDMI 2.1 (hasta 4K@60Hz)\n1 × USB Type-C® (20 Gbps) con salida DisplayPort"
      ]
     ]
    ],
@@ -122954,11 +122954,11 @@
     [
      [
       "Traseros (8)",
-      "1 × USB Type-C® 20Gbps\n2 × USB 10Gbps (Type-A)\n3 × USB 5Gbps (Type-A)\n2 × USB 2.0 (Type-A)"
+      "1 × USB Type-C® 20 Gbps\n2 × USB 10 Gbps (Type-A)\n3 × USB 5 Gbps (Type-A)\n2 × USB 2.0 (Type-A)"
      ],
      [
       "Frontales (5)",
-      "1 × USB 10Gbps (Type-C®)\n1 × USB 5Gbps header (2 puertos adicionales)\n1 × USB 2.0 header (2 puertos adicionales)"
+      "1 × USB 10 Gbps (Type-C®)\n1 × USB 5 Gbps header (2 puertos adicionales)\n1 × USB 2.0 header (2 puertos adicionales)"
      ],
      [
       "Power Delivery",
@@ -122988,7 +122988,7 @@
     [
      [
       "Panel Trasero",
-      "1 × USB Type-C® 20Gbps con DP Alt Mode\n2 × USB 10Gbps (Type-A)\n3 × USB 5Gbps (Type-A)\n2 × USB 2.0 (Type-A)\n1 × DisplayPort\n1 × HDMI\n1 × Ethernet 2.5 Gb\n1 × Módulo Wi-Fi\n5 × jacks de audio + 1 × S/PDIF óptico\n1 × botón BIOS FlashBack™"
+      "1 × USB Type-C® 20 Gbps con DP Alt Mode\n2 × USB 10 Gbps (Type-A)\n3 × USB 5 Gbps (Type-A)\n2 × USB 2.0 (Type-A)\n1 × DisplayPort\n1 × HDMI\n1 × Ethernet 2.5 Gb\n1 × Módulo Wi-Fi\n5 × jacks de audio + 1 × S/PDIF óptico\n1 × botón BIOS FlashBack™"
      ]
     ]
    ],
@@ -123103,11 +123103,11 @@
      ],
      [
       "Capacidad",
-      "4TB"
+      "4 TB"
      ],
      [
       "Lectura/escrituras secuenciales",
-      "4TB 6.000/5.000MB/s"
+      "4 TB 6.000/5.000MB/s"
      ],
      [
       "NAND",
@@ -123115,7 +123115,7 @@
      ],
      [
       "Resistencia (total de bytes escritos)",
-      "4TB-1280TB"
+      "4 TB-1280 TB"
      ],
      [
       "Temperatura de almacenamiento",
@@ -123127,7 +123127,7 @@
      ],
      [
       "Dimensiones",
-      "22mm × 80mm × 2,3mm"
+      "22 mm × 80 mm × 2,3 mm"
      ],
      [
       "Peso",
@@ -124628,7 +124628,7 @@
      ],
      [
       "Capacidades",
-      "1TB"
+      "1 TB"
      ],
      [
       "Dimensiones",
@@ -126831,7 +126831,7 @@
      ],
      [
       "Frecuencias",
-      "3200MHz"
+      "3200 MHz"
      ],
      [
       "Latencias",
@@ -127100,11 +127100,11 @@
     [
      [
       "Frente",
-      "3x120mm"
+      "3x120 mm"
      ],
      [
       "Arriba",
-      "3x120mm"
+      "3x120 mm"
      ]
     ]
    ],
@@ -128883,7 +128883,7 @@
     [
      [
       "Velocidad de la CPU",
-      "3.8GHz, 3.26GHz, 2.76GHz"
+      "3.8 GHz, 3.26 GHz, 2.76 GHz"
      ],
      [
       "Tipo CPU",
@@ -128904,7 +128904,7 @@
      ],
      [
       "F número",
-      "F1.8 , F2.4 , F2.2"
+      "F1.8, F2.4, F2.2"
      ],
      [
       "Auto focus",
@@ -129027,7 +129027,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax/be 2.4GHz+5GHz+6GHz, EHT320, MIMO, 4096-QAM"
+      "802.11a/b/g/n/ac/ax/be 2.4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
      ],
      [
       "Wi-Fi Directo",
@@ -129213,7 +129213,7 @@
     [
      [
       "Tamaño",
-      "169.1mm (6.7\" rectángulo completo) / 164.5mm (6.5\" bordes redondeados)"
+      "169.1 mm (6.7\" rectángulo completo) / 164.5 mm (6.5\" bordes redondeados)"
      ],
      [
       "Resolución",
@@ -129234,7 +129234,7 @@
     [
      [
       "Velocidad de la CPU",
-      "2.2GHz, 2GHz"
+      "2.2 GHz, 2 GHz"
      ],
      [
       "Tipo CPU",
@@ -129242,7 +129242,7 @@
      ],
      [
       "Soporte de almacenamiento externo",
-      "MicroSD (Hasta 2TB)"
+      "MicroSD (Hasta 2 TB)"
      ],
      [
       "Versiones en Rocket Fix",
@@ -129259,7 +129259,7 @@
      ],
      [
       "F número",
-      "F1.8 , F2.2 , F2.4"
+      "F1.8, F2.2, F2.4"
      ],
      [
       "Auto focus",
@@ -129378,7 +129378,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac 2.4GHz+5GHz, VHT80"
+      "802.11a/b/g/n/ac 2.4 GHz+5 GHz, VHT80"
      ],
      [
       "Wi-Fi Directo",
@@ -130355,7 +130355,7 @@
      ],
      [
       "Referencia",
-      "T-TGK313GB-LIT"
+      "T-TGK313 GB-LIT"
      ]
     ]
    ],
@@ -130622,7 +130622,7 @@
     [
      [
       "Batería",
-      "350mAh"
+      "350 mAh"
      ]
     ]
    ],
@@ -131619,7 +131619,7 @@
     [
      [
       "Tamaño",
-      "203.1mm (8.0\" rectángulo completo) / 202.4mm (8.0\" esquinas redondeadas)"
+      "203.1 mm (8.0\" rectángulo completo) / 202.4 mm (8.0\" esquinas redondeadas)"
      ],
      [
       "Resolución",
@@ -131639,7 +131639,7 @@
      ],
      [
       "Tamaño (pantalla secundaria)",
-      "164.8mm (6.5\" rectángulo completo) / 164.1mm (6.5\" considerando esquinas redondeadas)"
+      "164.8 mm (6.5\" rectángulo completo) / 164.1 mm (6.5\" considerando esquinas redondeadas)"
      ],
      [
       "Resolución (pantalla secundaria)",
@@ -131660,7 +131660,7 @@
     [
      [
       "Velocidad de la CPU",
-      "4.74GHz, 3.6GHz"
+      "4.74 GHz, 3.6 GHz"
      ],
      [
       "Tipo de CPU",
@@ -131681,7 +131681,7 @@
      ],
      [
       "Número F",
-      "F1.7 , F1.9 , F2.4"
+      "F1.7, F1.9, F2.4"
      ],
      [
       "Autoenfoque",
@@ -131816,7 +131816,7 @@
      ],
      [
       "Wi-Fi",
-      "802.11a/b/g/n/ac/ax/be 2.4GHz+5GHz+6GHz, EHT320, MIMO, 4096-QAM"
+      "802.11a/b/g/n/ac/ax/be 2.4 GHz+5 GHz+6 GHz, EHT320, MIMO, 4096-QAM"
      ],
      [
       "Wi-Fi Direct",
@@ -132335,11 +132335,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "512GB"
+      "512 GB"
      ],
      [
       "Pantalla",
@@ -132395,11 +132395,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR4"
+      "16 GB DDR4"
      ],
      [
       "Unidad de estado sólido",
-      "512GB"
+      "512 GB"
      ],
      [
       "Pantalla",
@@ -132455,11 +132455,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "1TB"
+      "1 TB"
      ],
      [
       "Pantalla",
@@ -132467,7 +132467,7 @@
      ],
      [
       "Tarjeta gráfica",
-      "NVIDIA GeForce RTX 5060 8GB"
+      "NVIDIA GeForce RTX 5060 8 GB"
      ],
      [
       "Color",
@@ -132519,11 +132519,11 @@
      ],
      [
       "Memoria RAM",
-      "32GB DDR5"
+      "32 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "1TB"
+      "1 TB"
      ],
      [
       "Pantalla",
@@ -132531,7 +132531,7 @@
      ],
      [
       "Tarjeta gráfica",
-      "NVIDIA GeForce RTX 5060 8GB"
+      "NVIDIA GeForce RTX 5060 8 GB"
      ],
      [
       "Sistema operativo",
@@ -132753,11 +132753,11 @@
      ],
      [
       "Memoria RAM",
-      "8GB DDR4"
+      "8 GB DDR4"
      ],
      [
       "Unidad de estado sólido",
-      "512GB"
+      "512 GB"
      ],
      [
       "Pantalla",
@@ -132809,11 +132809,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR4"
+      "16 GB DDR4"
      ],
      [
       "Unidad de estado sólido",
-      "512GB"
+      "512 GB"
      ],
      [
       "Pantalla",
@@ -132869,11 +132869,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "512GB"
+      "512 GB"
      ],
      [
       "Pantalla",
@@ -132881,7 +132881,7 @@
      ],
      [
       "Tarjeta gráfica",
-      "NVIDIA GeForce RTX 4050 6GB"
+      "NVIDIA GeForce RTX 4050 6 GB"
      ],
      [
       "Color",
@@ -132929,11 +132929,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "512GB"
+      "512 GB"
      ],
      [
       "Pantalla",
@@ -132941,7 +132941,7 @@
      ],
      [
       "Tarjeta gráfica",
-      "NVIDIA GeForce RTX 5060 8GB"
+      "NVIDIA GeForce RTX 5060 8 GB"
      ],
      [
       "Sistema operativo",
@@ -132989,11 +132989,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "512GB"
+      "512 GB"
      ],
      [
       "Pantalla",
@@ -133001,7 +133001,7 @@
      ],
      [
       "Tarjeta gráfica",
-      "NVIDIA GeForce RTX 5050 8GB"
+      "NVIDIA GeForce RTX 5050 8 GB"
      ],
      [
       "Sistema operativo",
@@ -133053,11 +133053,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "1TB"
+      "1 TB"
      ],
      [
       "Pantalla",
@@ -133065,7 +133065,7 @@
      ],
      [
       "Tarjeta gráfica",
-      "NVIDIA GeForce RTX 5050 8GB"
+      "NVIDIA GeForce RTX 5050 8 GB"
      ],
      [
       "Sistema operativo",
@@ -133121,11 +133121,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "512GB"
+      "512 GB"
      ],
      [
       "Pantalla",
@@ -133133,7 +133133,7 @@
      ],
      [
       "Tarjeta gráfica",
-      "NVIDIA GeForce RTX 4050 6GB"
+      "NVIDIA GeForce RTX 4050 6 GB"
      ],
      [
       "Color",
@@ -133185,11 +133185,11 @@
      ],
      [
       "Memoria RAM",
-      "8GB LPDDR5"
+      "8 GB LPDDR5"
      ],
      [
       "Unidad de estado sólido",
-      "512GB"
+      "512 GB"
      ],
      [
       "Pantalla",
@@ -133395,11 +133395,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "1TB"
+      "1 TB"
      ],
      [
       "Pantalla",
@@ -133407,7 +133407,7 @@
      ],
      [
       "Tarjeta gráfica",
-      "NVIDIA GeForce RTX 5060 8GB"
+      "NVIDIA GeForce RTX 5060 8 GB"
      ],
      [
       "Color",
@@ -133455,11 +133455,11 @@
      ],
      [
       "Memoria RAM",
-      "16GB DDR5"
+      "16 GB DDR5"
      ],
      [
       "Unidad de estado sólido",
-      "1TB"
+      "1 TB"
      ],
      [
       "Pantalla",
@@ -133467,7 +133467,7 @@
      ],
      [
       "Tarjeta gráfica",
-      "NVIDIA GeForce RTX 5060 8GB"
+      "NVIDIA GeForce RTX 5060 8 GB"
      ],
      [
       "Color",
