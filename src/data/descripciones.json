@@ -49833,6 +49833,23 @@
       "Contra sobrecarga y ruido eléctrico"
      ]
     ]
+   ],
+   [
+    "Otros datos",
+    [
+     [
+      "Material",
+      "ABS retardador de llama"
+     ],
+     [
+      "Norma",
+      "RETIE – NOM"
+     ],
+     [
+      "Indicador",
+      "Interruptor de encendido con luz"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -70215,6 +70232,31 @@
       "4G"
      ]
     ]
+   ],
+   [
+    "Rendimiento y cámaras",
+    [
+     [
+      "Procesador",
+      "MediaTek de 8 núcleos (4 a 2,2 GHz + 4 a 1,8 GHz)"
+     ],
+     [
+      "Sistema",
+      "Android 15"
+     ],
+     [
+      "Cámara principal",
+      "50 MP + 2 MP, con flash"
+     ],
+     [
+      "Cámara frontal",
+      "5 MP"
+     ],
+     [
+      "Lector de huella",
+      "Lateral"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -72940,6 +72982,40 @@
       "Android 15 con XOS"
      ]
     ]
+   ],
+   [
+    "Pantalla y cámaras",
+    [
+     [
+      "Pantalla",
+      "AMOLED de 6,78\" con resolución 1.5K"
+     ],
+     [
+      "Cámara principal",
+      "Doble, de 50 MP, con flash"
+     ],
+     [
+      "Cámara frontal",
+      "13 MP"
+     ]
+    ]
+   ],
+   [
+    "Batería y diseño",
+    [
+     [
+      "Batería",
+      "6150 mAh"
+     ],
+     [
+      "Lector de huella",
+      "Lateral"
+     ],
+     [
+      "Núcleos",
+      "8 (4 a 2,4 GHz + 4 a 2,0 GHz)"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -73300,6 +73376,35 @@
       "IP68 al agua y al polvo"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Resolución",
+      "2344 × 1080"
+     ],
+     [
+      "Núcleos",
+      "8 (4 a 2,4 GHz + 4 a 2,0 GHz)"
+     ],
+     [
+      "Sistema",
+      "XOS 16 (Android)"
+     ],
+     [
+      "Memoria ampliable",
+      "Hasta 1 TB"
+     ],
+     [
+      "Flash frontal",
+      "Sí"
+     ],
+     [
+      "Lector de huella",
+      "Lateral"
+     ]
+    ]
    ]
   ],
   "cifras": [
@@ -73425,6 +73530,27 @@
      [
       "Sistema operativo",
       "Android"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Resolución",
+      "576 × 1280 (LCD IPS)"
+     ],
+     [
+      "Batería",
+      "5000 mAh"
+     ],
+     [
+      "Sistema",
+      "Android 14"
+     ],
+     [
+      "Flash trasero",
+      "Sí"
      ]
     ]
    ]
@@ -74430,6 +74556,40 @@
      [
       "Sistema operativo",
       "Android"
+     ]
+    ]
+   ],
+   [
+    "Pantalla y cámaras",
+    [
+     [
+      "Pantalla",
+      "AMOLED de 6,8\" (1080 × 2392)"
+     ],
+     [
+      "Cámaras traseras",
+      "Triple, principal de 50 MP, con flash"
+     ]
+    ]
+   ],
+   [
+    "Batería y diseño",
+    [
+     [
+      "Batería",
+      "5000 mAh"
+     ],
+     [
+      "Lector de huella",
+      "En la pantalla"
+     ],
+     [
+      "Sistema",
+      "Android 15"
+     ],
+     [
+      "SIM",
+      "Doble SIM"
      ]
     ]
    ]
@@ -80406,6 +80566,23 @@
       "iPhone Duo · iPhone 18 Pro · iPhone 18 Pro Max · iPhone 17 Pro · iPhone 17 Pro Max · iPhone Air · iPhone 17 · iPhone 17e · iPhone 16 Pro · iPhone 16 Pro Max · iPhone 16 · iPhone 16 Plus · iPhone 16e · iPhone 15 Pro · y 70 modelos más"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Resistencia",
+      "IPX4, a salpicaduras y sudor"
+     ],
+     [
+      "Control",
+      "Control remoto con micrófono para llamadas y música"
+     ],
+     [
+      "Tipo",
+      "In-ear, con cable"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -80463,6 +80640,27 @@
      [
       "Funciona con",
       "iPhone 14 Pro · iPhone 14 Pro Max · iPhone 14 · iPhone 14 Plus · iPhone 13 Pro · iPhone 13 Pro Max · iPhone 13 mini · iPhone 13 · iPhone SE (3.ª generación) · iPhone 12 Pro · iPhone 12 Pro Max · iPhone 12 mini · iPhone 12 · iPhone 11 Pro · y 83 modelos más"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Resistencia",
+      "IPX4, a salpicaduras y sudor"
+     ],
+     [
+      "Control",
+      "Control remoto con micrófono para llamadas y música"
+     ],
+     [
+      "Tipo",
+      "In-ear, con cable"
+     ],
+     [
+      "Requiere",
+      "iOS 10 o posterior"
      ]
     ]
    ]
@@ -82533,6 +82731,23 @@
      [
       "Funciona con",
       "iPhone Duo · iPhone 18 Pro · iPhone 18 Pro Max · iPhone 17 Pro · iPhone 17 Pro Max · iPhone Air · iPhone 17 · iPhone 17e · iPhone 16 Pro · iPhone 16 Pro Max · iPhone 16 · iPhone 16 Plus · iPhone 16e · iPhone 15 Pro · y 98 modelos más"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Carga rápida",
+      "iPhone 8 o posterior"
+     ],
+     [
+      "Recomendado para",
+      "iPad Pro y iPad Air"
+     ],
+     [
+      "Cable",
+      "Se vende por separado"
      ]
     ]
    ]
@@ -105466,6 +105681,19 @@
       "iPhone Duo · iPhone 18 Pro · iPhone 18 Pro Max · iPhone 17 Pro · iPhone 17 Pro Max · iPhone Air · iPhone 17 · iPhone 17e · iPhone 16 Pro · iPhone 16 Pro Max · iPhone 16 · iPhone 16 Plus · iPhone 16e · iPhone 15 Pro · y 91 modelos más"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Transferencia de datos",
+      "480 Mb/s"
+     ],
+     [
+      "Color",
+      "Blanco"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -105601,6 +105829,19 @@
      [
       "Funciona con",
       "MacBook Air (13 pulgadas, M4) · MacBook Air (15 pulgadas, M4) · MacBook Air (13 pulgadas, M3) · MacBook Air (15 pulgadas, M3) · MacBook Air (15 pulgadas, M2) · MacBook Air (13 pulgadas, M2) · MacBook Air (M1) · MacBook Air (Retina, 13 pulgadas, 2020) · MacBook Air (Retina, 13 pulgadas, 2018 - 2019) · MacBook (Retina, 12 pulgadas, principios del 2015-2017) · MacBook Pro de 14 pulgadas (M5) · MacBook Pro (14 pulgadas, 2024) · MacBook Pro (16 pulgadas, 2024) · MacBook Pro (14 pulgadas, 2023) · y 44 modelos más"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Carga rápida",
+      "Apple Watch Series 7 o posterior y Apple Watch Ultra"
+     ],
+     [
+      "Otros modelos",
+      "Carga a velocidad normal"
      ]
     ]
    ]
@@ -113938,6 +114179,31 @@
       "Consola portátil que también se conecta al televisor"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Procesador",
+      "NVIDIA personalizado"
+     ],
+     [
+      "Controles incluidos",
+      "2 Joy-Con 2"
+     ],
+     [
+      "Salida al televisor",
+      "Hasta 4K a 60 cuadros por segundo con la base"
+     ],
+     [
+      "Tarjetas de memoria",
+      "Solo microSD Express, hasta 2 TB"
+     ],
+     [
+      "Conectividad",
+      "Wi-Fi, Bluetooth y USB-C"
+     ]
+    ]
    ]
   ]
  },
@@ -114609,24 +114875,44 @@
   ],
   "secciones": [
    [
-    "Procesador",
+    "Pantalla",
     [
      [
-      "Procesador",
-      "UNISOC"
+      "Tamaño",
+      "6,56\" IPS"
      ],
      [
-      "Velocidad del procesador",
-      "1,6 GHz"
+      "Resolución",
+      "HD+ (720 × 1612)"
+     ],
+     [
+      "Táctil",
+      "Funciona con manos húmedas"
+     ],
+     [
+      "Protección",
+      "Vidrio Panda Glass"
      ]
     ]
    ],
    [
-    "Pantalla",
+    "Rendimiento",
     [
      [
-      "Tamaño de pantalla",
-      "6,5\""
+      "Procesador",
+      "Unisoc de 8 núcleos a 1,6 GHz"
+     ],
+     [
+      "Memoria RAM",
+      "4 GB"
+     ],
+     [
+      "Almacenamiento",
+      "128 GB, ampliable con microSD hasta 128 GB"
+     ],
+     [
+      "Sistema",
+      "Android 15"
      ]
     ]
    ],
@@ -114634,21 +114920,42 @@
     "Cámaras",
     [
      [
-      "Cámara frontal",
-      "5MP"
+      "Principal",
+      "Doble, de 13 MP, con flash"
      ],
      [
-      "Tipo de Cámara Principal",
-      "Dual"
+      "Frontal",
+      "5 MP"
      ]
     ]
    ],
    [
-    "Sistema",
+    "Batería y conexión",
     [
      [
-      "Sistema operativo",
-      "Android"
+      "Batería",
+      "5000 mAh"
+     ],
+     [
+      "Red",
+      "4G"
+     ],
+     [
+      "SIM",
+      "Doble SIM"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Lector de huella",
+      "Lateral"
+     ],
+     [
+      "Resistencia",
+      "Esquinas reforzadas y barras internas contra golpes"
      ]
     ]
    ]
@@ -133946,20 +134253,66 @@
   "resumen": "Micrófono Kalley K-MGE con luces RGB y brazo articulado, para streaming.",
   "secciones": [
    [
-    "Lo principal",
+    "Micrófono",
     [
      [
-      "Iluminación",
-      "RGB"
+      "Tipo",
+      "De condensador"
      ],
      [
-      "Incluye",
-      "brazo articulado"
+      "Patrón de captación",
+      "Cardioide"
+     ],
+     [
+      "Respuesta de frecuencia",
+      "30 Hz – 20 kHz"
+     ],
+     [
+      "Reducción de ruido",
+      "Sí, con filtro anti-pop"
+     ],
+     [
+      "Botón de silencio",
+      "Sí"
+     ],
+     [
+      "Iluminación",
+      "RGB dinámica"
+     ]
+    ]
+   ],
+   [
+    "Conexión",
+    [
+     [
+      "Conexión",
+      "Cable USB-C a USB-A de 1,8 m, plug and play"
+     ],
+     [
+      "Monitoreo",
+      "Salida de 3,5 mm para escuchar tu voz en tiempo real"
+     ],
+     [
+      "Uso",
+      "Computadores: gaming, streaming, videollamadas y grabación"
+     ]
+    ]
+   ],
+   [
+    "Soporte",
+    [
+     [
+      "Soportes incluidos",
+      "Base de escritorio y brazo articulado"
      ]
     ]
    ]
   ],
   "caja": [
+   "Micrófono Kalley K-MGE",
+   "Cable USB-C a USB-A de 1,8 m",
+   "Filtro anti-pop",
+   "Base de escritorio",
    "Brazo articulado"
   ]
  },
@@ -133967,18 +134320,86 @@
   "resumen": "Simulador de carreras Kalley K-SC con asiento, para volante y pedales.",
   "secciones": [
    [
-    "Lo principal",
+    "General",
     [
      [
-      "Incluye",
-      "estructura y asiento"
+      "Tipo",
+      "Simulador de carreras: estructura con asiento y soportes"
+     ],
+     [
+      "Material",
+      "Estructura de acero y asiento de fibra de vidrio con funda de algodón"
+     ],
+     [
+      "Color",
+      "Negro mate"
+     ],
+     [
+      "Ancho del asiento",
+      "46 cm"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Pantallas compatibles",
+      "Monitores o televisores de 32\" a 50\""
+     ],
+     [
+      "Peso máximo de la pantalla",
+      "30 kg"
+     ],
+     [
+      "Soporte VESA",
+      "75 × 75 hasta 400 × 200 mm"
+     ]
+    ]
+   ],
+   [
+    "Capacidad y ajustes",
+    [
+     [
+      "Peso máximo en el asiento",
+      "130 kg"
+     ],
+     [
+      "Peso máximo en la palanca de cambios",
+      "10 kg"
+     ],
+     [
+      "Asiento",
+      "Se desliza hacia adelante y hacia atrás"
+     ],
+     [
+      "Soporte de volante y pedales",
+      "Inclinable"
+     ],
+     [
+      "Cables",
+      "Gestor de cables integrado"
+     ]
+    ]
+   ],
+   [
+    "Compatibilidad",
+    [
+     [
+      "Volantes, pedales y palancas",
+      "Fanatec, Thrustmaster, Logitech, Simagic, MOZA y Azarcing (no incluidos)"
+     ],
+     [
+      "Instalación",
+      "Incluye manual y video guía"
      ]
     ]
    ]
   ],
   "caja": [
-   "Estructura",
-   "Asiento"
+   "Estructura del simulador",
+   "Asiento",
+   "Manual de instalación"
   ]
  },
  "switch2z": {
