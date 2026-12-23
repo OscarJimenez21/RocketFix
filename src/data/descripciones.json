@@ -539,6 +539,19 @@
   ],
   "secciones": [
    [
+    "Procesador y memoria",
+    [
+     [
+      "Ranuras de memoria",
+      "Soldada a la tarjeta, sin ranuras (no se puede ampliar)"
+     ],
+     [
+      "Ranuras de almacenamiento",
+      "Una ranura M.2 2242 PCIe 3.0 x2"
+     ]
+    ]
+   ],
+   [
     "Pantalla",
     [
      [
@@ -564,6 +577,106 @@
      [
       "Pantalla antirreflectante",
       "Sí"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
+     ],
+     [
+      "Parlantes",
+      "Estéreo, 1,5 W × 2, Dolby Audio"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad de batería",
+      "38 Wh"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Ethernet LAN, velocidad de transferencia de datos",
+      "100,1000 Mbit/s"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.3"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "324,2 mm"
+     ],
+     [
+      "Profundidad",
+      "215,2 mm"
+     ],
+     [
+      "Altura",
+      "19,9 mm"
+     ],
+     [
+      "Peso",
+      "1,37 kg"
+     ],
+     [
+      "Medidas",
+      "324,2 × 215,2 × 19,9 mm"
      ]
     ]
    ],
@@ -672,43 +785,6 @@
     ]
    ],
    [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Ethernet LAN, velocidad de transferencia de datos",
-      "100,1000 Mbit/s"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.3"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ]
-    ]
-   ],
-   [
     "Cámara",
     [
      [
@@ -764,36 +840,6 @@
      [
       "Dispositivo apuntador",
       "Touchpad"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de batería",
-      "38 Wh"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "324,2 mm"
-     ],
-     [
-      "Profundidad",
-      "215,2 mm"
-     ],
-     [
-      "Altura",
-      "19,9 mm"
-     ],
-     [
-      "Peso",
-      "1,37 kg"
      ]
     ]
    ],
@@ -95435,6 +95481,15 @@
   ],
   "secciones": [
    [
+    "Procesador y memoria",
+    [
+     [
+      "Ranuras de almacenamiento",
+      "Dos ranuras M.2 2242 PCIe 4.0 x4"
+     ]
+    ]
+   ],
+   [
     "Pantalla",
     [
      [
@@ -95460,6 +95515,106 @@
      [
       "Pantalla antirreflectante",
       "Sí"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "6 filas, teclas Fn multimedia, recorrido de 1,3 mm, teclado numérico, tecla Copilot"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 75 × 120 mm"
+     ],
+     [
+      "Parlantes",
+      "Estéreo, 2 W × 2, con Dolby Audio"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad de batería",
+      "50 Wh"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.2"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4, 1 × jack de 3,5 mm para audífonos y micrófono, lector de tarjetas SD"
+     ],
+     [
+      "Ethernet",
+      "No tiene puerto de red"
+     ],
+     [
+      "Lector de tarjetas",
+      "Lector de tarjetas SD"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "343,4 mm"
+     ],
+     [
+      "Profundidad",
+      "239,5 mm"
+     ],
+     [
+      "Altura (frente)",
+      "1,69 cm"
+     ],
+     [
+      "Altura (posterior)",
+      "1,79 cm"
+     ],
+     [
+      "Peso",
+      "1,59 kg"
+     ],
+     [
+      "Medidas",
+      "343,4 × 239,5 × 16,9-17,9 mm"
      ]
     ]
    ],
@@ -95584,35 +95739,6 @@
     ]
    ],
    [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.2"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ]
-    ]
-   ],
-   [
     "Cámara",
     [
      [
@@ -95672,40 +95798,6 @@
      [
       "Teclado numérico",
       "Sí"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de batería",
-      "50 Wh"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "343,4 mm"
-     ],
-     [
-      "Profundidad",
-      "239,5 mm"
-     ],
-     [
-      "Altura (frente)",
-      "1,69 cm"
-     ],
-     [
-      "Altura (posterior)",
-      "1,79 cm"
-     ],
-     [
-      "Peso",
-      "1,59 kg"
      ]
     ]
    ],
@@ -95851,6 +95943,15 @@
   ],
   "secciones": [
    [
+    "Procesador y memoria",
+    [
+     [
+      "Ranuras de almacenamiento",
+      "Una ranura M.2 2242 PCIe 4.0 x4"
+     ]
+    ]
+   ],
+   [
     "Pantalla",
     [
      [
@@ -95876,6 +95977,106 @@
      [
       "Pantalla antirreflectante",
       "Sí"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm, tecla Copilot"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
+     ],
+     [
+      "Parlantes",
+      "Estéreo, 1,5 W × 2"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad de batería",
+      "47 Wh"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Ethernet LAN, velocidad de transferencia de datos",
+      "100,1000 Mbit/s"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.2"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "324,2 mm"
+     ],
+     [
+      "Profundidad",
+      "215,2 mm"
+     ],
+     [
+      "Altura",
+      "17,9 mm"
+     ],
+     [
+      "Peso",
+      "1,37 kg"
+     ],
+     [
+      "Medidas",
+      "324,2 × 215,2 × 17,9 mm"
      ]
     ]
    ],
@@ -95984,43 +96185,6 @@
     ]
    ],
    [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Ethernet LAN, velocidad de transferencia de datos",
-      "100,1000 Mbit/s"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.2"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ]
-    ]
-   ],
-   [
     "Cámara",
     [
      [
@@ -96076,36 +96240,6 @@
      [
       "Dispositivo apuntador",
       "Touchpad"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de batería",
-      "47 Wh"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "324,2 mm"
-     ],
-     [
-      "Profundidad",
-      "215,2 mm"
-     ],
-     [
-      "Altura",
-      "17,9 mm"
-     ],
-     [
-      "Peso",
-      "1,37 kg"
      ]
     ]
    ],
@@ -96243,6 +96377,15 @@
   ],
   "secciones": [
    [
+    "Procesador y memoria",
+    [
+     [
+      "Ranuras de almacenamiento",
+      "Dos ranuras M.2 2242 PCIe 4.0 x4"
+     ]
+    ]
+   ],
+   [
     "Pantalla",
     [
      [
@@ -96268,6 +96411,106 @@
      [
       "Pantalla antirreflectante",
       "Sí"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "6 filas, teclas Fn multimedia, recorrido de 1,3 mm, teclado numérico, tecla Copilot"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 75 × 120 mm"
+     ],
+     [
+      "Parlantes",
+      "Estéreo, 2 W × 2, con Dolby Audio"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad de batería",
+      "50 Wh"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.3"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4, 1 × jack de 3,5 mm para audífonos y micrófono, lector de tarjetas SD"
+     ],
+     [
+      "Ethernet",
+      "No tiene puerto de red"
+     ],
+     [
+      "Lector de tarjetas",
+      "Lector de tarjetas SD"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "343,4 mm"
+     ],
+     [
+      "Profundidad",
+      "239,5 mm"
+     ],
+     [
+      "Altura (frente)",
+      "1,69 cm"
+     ],
+     [
+      "Altura (posterior)",
+      "1,79 cm"
+     ],
+     [
+      "Peso",
+      "1,59 kg"
+     ],
+     [
+      "Medidas",
+      "343,4 × 239,5 × 16,9-17,9 mm"
      ]
     ]
    ],
@@ -96384,35 +96627,6 @@
     ]
    ],
    [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.3"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ]
-    ]
-   ],
-   [
     "Cámara",
     [
      [
@@ -96468,40 +96682,6 @@
      [
       "Teclado numérico",
       "Sí"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de batería",
-      "50 Wh"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "343,4 mm"
-     ],
-     [
-      "Profundidad",
-      "239,5 mm"
-     ],
-     [
-      "Altura (frente)",
-      "1,69 cm"
-     ],
-     [
-      "Altura (posterior)",
-      "1,79 cm"
-     ],
-     [
-      "Peso",
-      "1,59 kg"
      ]
     ]
    ],
@@ -96643,6 +96823,66 @@
   ],
   "secciones": [
    [
+    "Procesador y memoria",
+    [
+     [
+      "Ranuras de memoria",
+      "Soldada a la tarjeta, sin ranuras (no se puede ampliar)"
+     ],
+     [
+      "Ranuras de almacenamiento",
+      "Una ranura M.2 2242 PCIe 3.0 x2"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, teclado numérico, recorrido de 1,3 mm"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
+     ],
+     [
+      "Parlantes",
+      "Estéreo, 1,5 W × 2, Dolby Audio"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
+     ],
+     [
+      "Ethernet",
+      "Gigabit (RJ-45)"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "359,2 × 235,8 × 19,9 mm"
+     ]
+    ]
+   ],
+   [
     "Características",
     [
      [
@@ -96771,6 +97011,15 @@
   ],
   "secciones": [
    [
+    "Procesador y memoria",
+    [
+     [
+      "Ranuras de almacenamiento",
+      "Una ranura M.2 2242 PCIe 4.0 x4"
+     ]
+    ]
+   ],
+   [
     "Pantalla",
     [
      [
@@ -96800,6 +97049,114 @@
      [
       "Razón de contraste (típica)",
       "500:1"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm, tecla Copilot"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
+     ],
+     [
+      "Parlantes",
+      "Estéreo, 1,5 W × 2"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Tecnología de batería",
+      "Ión de litio"
+     ],
+     [
+      "Capacidad de batería",
+      "47 Wh"
+     ],
+     [
+      "Carga rápida",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Ethernet LAN, velocidad de transferencia de datos",
+      "1000,100 Mbit/s"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.2"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "324,2 mm"
+     ],
+     [
+      "Profundidad",
+      "215,2 mm"
+     ],
+     [
+      "Altura",
+      "17,9 mm"
+     ],
+     [
+      "Peso",
+      "1,37 kg"
+     ],
+     [
+      "Medidas",
+      "324,2 × 215,2 × 17,9 mm"
      ]
     ]
    ],
@@ -96952,43 +97309,6 @@
     ]
    ],
    [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Ethernet LAN, velocidad de transferencia de datos",
-      "1000,100 Mbit/s"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.2"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ]
-    ]
-   ],
-   [
     "Cámara",
     [
      [
@@ -97056,44 +97376,6 @@
      [
       "Tecla Copilot",
       "Sí"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Tecnología de batería",
-      "Ión de litio"
-     ],
-     [
-      "Capacidad de batería",
-      "47 Wh"
-     ],
-     [
-      "Carga rápida",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "324,2 mm"
-     ],
-     [
-      "Profundidad",
-      "215,2 mm"
-     ],
-     [
-      "Altura",
-      "17,9 mm"
-     ],
-     [
-      "Peso",
-      "1,37 kg"
      ]
     ]
    ],
@@ -97252,6 +97534,15 @@
   ],
   "secciones": [
    [
+    "Procesador y memoria",
+    [
+     [
+      "Ranuras de almacenamiento",
+      "Una ranura M.2 2242 PCIe 4.0 x4"
+     ]
+    ]
+   ],
+   [
     "Pantalla",
     [
      [
@@ -97277,6 +97568,106 @@
      [
       "Pantalla antirreflectante",
       "Sí"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm, tecla Copilot"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
+     ],
+     [
+      "Parlantes",
+      "Estéreo, 1,5 W × 2"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad de batería",
+      "47 Wh"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Ethernet LAN, velocidad de transferencia de datos",
+      "100,1000 Mbit/s"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.2"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "324,2 mm"
+     ],
+     [
+      "Profundidad",
+      "215,2 mm"
+     ],
+     [
+      "Altura",
+      "17,9 mm"
+     ],
+     [
+      "Peso",
+      "1,37 kg"
+     ],
+     [
+      "Medidas",
+      "324,2 × 215,2 × 17,9 mm"
      ]
     ]
    ],
@@ -97385,43 +97776,6 @@
     ]
    ],
    [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Ethernet LAN, velocidad de transferencia de datos",
-      "100,1000 Mbit/s"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.2"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ]
-    ]
-   ],
-   [
     "Cámara",
     [
      [
@@ -97477,36 +97831,6 @@
      [
       "Dispositivo apuntador",
       "Touchpad"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de batería",
-      "47 Wh"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "324,2 mm"
-     ],
-     [
-      "Profundidad",
-      "215,2 mm"
-     ],
-     [
-      "Altura",
-      "17,9 mm"
-     ],
-     [
-      "Peso",
-      "1,37 kg"
      ]
     ]
    ],
@@ -97863,6 +98187,15 @@
   ],
   "secciones": [
    [
+    "Procesador y memoria",
+    [
+     [
+      "Ranuras de almacenamiento",
+      "Una ranura M.2 2280 PCIe 4.0 x4"
+     ]
+    ]
+   ],
+   [
     "Pantalla",
     [
      [
@@ -97888,6 +98221,106 @@
      [
       "Pantalla antirreflectante",
       "Sí"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm, tecla Copilot"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 70 × 105 mm"
+     ],
+     [
+      "Parlantes",
+      "Estéreo, 2 W × 2"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad de batería",
+      "47 Wh"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Ethernet LAN, velocidad de transferencia de datos",
+      "100,1000 Mbit/s"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.2"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 10 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "324,2 mm"
+     ],
+     [
+      "Profundidad",
+      "215,2 mm"
+     ],
+     [
+      "Altura",
+      "19,9 mm"
+     ],
+     [
+      "Peso",
+      "1,37 kg"
+     ],
+     [
+      "Medidas",
+      "324,2 × 215,2 × 19,9 mm"
      ]
     ]
    ],
@@ -98040,43 +98473,6 @@
     ]
    ],
    [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Ethernet LAN, velocidad de transferencia de datos",
-      "100,1000 Mbit/s"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.2"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ]
-    ]
-   ],
-   [
     "Cámara",
     [
      [
@@ -98136,36 +98532,6 @@
      [
       "Superficie táctil incorporada",
       "Sí"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de batería",
-      "47 Wh"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "324,2 mm"
-     ],
-     [
-      "Profundidad",
-      "215,2 mm"
-     ],
-     [
-      "Altura",
-      "19,9 mm"
-     ],
-     [
-      "Peso",
-      "1,37 kg"
      ]
     ]
    ],
@@ -98319,6 +98685,15 @@
   ],
   "secciones": [
    [
+    "Procesador y memoria",
+    [
+     [
+      "Ranuras de almacenamiento",
+      "Una ranura M.2 2242 PCIe 4.0 x4"
+     ]
+    ]
+   ],
+   [
     "Pantalla",
     [
      [
@@ -98344,6 +98719,106 @@
      [
       "Pantalla antirreflectante",
       "Sí"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, teclado numérico, recorrido de 1,3 mm, tecla Copilot"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
+     ],
+     [
+      "Parlantes",
+      "Estéreo, 1,5 W × 2"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad de batería",
+      "47 Wh"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Ethernet LAN, velocidad de transferencia de datos",
+      "100,1000 Mbit/s"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.2"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "359,2 mm"
+     ],
+     [
+      "Profundidad",
+      "235,8 mm"
+     ],
+     [
+      "Altura",
+      "18,3 mm"
+     ],
+     [
+      "Peso",
+      "1,61 kg"
+     ],
+     [
+      "Medidas",
+      "359,2 × 235,8 × 18,3 mm"
      ]
     ]
    ],
@@ -98484,43 +98959,6 @@
     ]
    ],
    [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Ethernet LAN, velocidad de transferencia de datos",
-      "100,1000 Mbit/s"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.2"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ]
-    ]
-   ],
-   [
     "Cámara",
     [
      [
@@ -98580,36 +99018,6 @@
      [
       "Teclado numérico",
       "Sí"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de batería",
-      "47 Wh"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "359,2 mm"
-     ],
-     [
-      "Profundidad",
-      "235,8 mm"
-     ],
-     [
-      "Altura",
-      "18,3 mm"
-     ],
-     [
-      "Peso",
-      "1,61 kg"
      ]
     ]
    ],
@@ -98759,6 +99167,15 @@
   ],
   "secciones": [
    [
+    "Procesador y memoria",
+    [
+     [
+      "Ranuras de almacenamiento",
+      "Una ranura M.2 2242 PCIe 4.0 x4"
+     ]
+    ]
+   ],
+   [
     "Pantalla",
     [
      [
@@ -98780,6 +99197,122 @@
      [
       "Pantalla antirreflectante",
       "Sí"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm, tecla Copilot"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
+     ],
+     [
+      "Parlantes",
+      "Estéreo, 1,5 W × 2"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Tecnología de batería",
+      "Ión de litio"
+     ],
+     [
+      "Capacidad de batería",
+      "47 Wh"
+     ],
+     [
+      "Autonomía",
+      "9,3 h"
+     ],
+     [
+      "Tiempo continuo de reproducción de video (max)",
+      "11,4 h"
+     ],
+     [
+      "Carga rápida",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6 (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Ethernet LAN, velocidad de transferencia de datos",
+      "100,1000 Mbit/s"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.2"
+     ],
+     [
+      "WWAN",
+      "Sin instalar"
+     ],
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "324,2 mm"
+     ],
+     [
+      "Profundidad",
+      "215,2 mm"
+     ],
+     [
+      "Altura",
+      "17,9 mm"
+     ],
+     [
+      "Peso",
+      "1,37 kg"
+     ],
+     [
+      "Medidas",
+      "324,2 × 215,2 × 17,9 mm"
      ]
     ]
    ],
@@ -98932,43 +99465,6 @@
     ]
    ],
    [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Ethernet LAN, velocidad de transferencia de datos",
-      "100,1000 Mbit/s"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.2"
-     ],
-     [
-      "WWAN",
-      "Sin instalar"
-     ]
-    ]
-   ],
-   [
     "Cámara",
     [
      [
@@ -99032,52 +99528,6 @@
      [
       "Tecla Copilot",
       "Sí"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Tecnología de batería",
-      "Ión de litio"
-     ],
-     [
-      "Capacidad de batería",
-      "47 Wh"
-     ],
-     [
-      "Autonomía",
-      "9,3 h"
-     ],
-     [
-      "Tiempo continuo de reproducción de video (max)",
-      "11,4 h"
-     ],
-     [
-      "Carga rápida",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "324,2 mm"
-     ],
-     [
-      "Profundidad",
-      "215,2 mm"
-     ],
-     [
-      "Altura",
-      "17,9 mm"
-     ],
-     [
-      "Peso",
-      "1,37 kg"
      ]
     ]
    ],
@@ -99226,6 +99676,15 @@
   ],
   "secciones": [
    [
+    "Procesador y memoria",
+    [
+     [
+      "Ranuras de almacenamiento",
+      "Dos ranuras M.2 2280 PCIe 4.0 x4"
+     ]
+    ]
+   ],
+   [
     "Pantalla",
     [
      [
@@ -99251,6 +99710,102 @@
      [
       "Pantalla antirreflectante",
       "Sí"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,5 mm, tecla Copilot"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 75 × 120 mm"
+     ],
+     [
+      "Parlantes",
+      "Estéreo, 2 W × 2, Dolby Audio"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Capacidad de batería",
+      "45 Wh"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 6E (802.11ax)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 6E (802.11ax)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Ethernet LAN, velocidad de transferencia de datos",
+      "100,1000 Mbit/s"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.3"
+     ],
+     [
+      "Puertos",
+      "1 × USB-A 5 Gbps, 1 × USB-A 5 Gbps (siempre encendido), 1 × USB-C 10 Gbps (carga USB PD 45-65 W y DisplayPort 1.4), 1 × USB-C Thunderbolt 4 (carga USB PD 45-65 W y DisplayPort 2.1), 1 × HDMI 2.1 (hasta 4K a 60 Hz), 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45, lector de tarjetas SD"
+     ],
+     [
+      "Lector de tarjetas",
+      "Lector de tarjetas SD"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "313,5 mm"
+     ],
+     [
+      "Profundidad",
+      "224 mm"
+     ],
+     [
+      "Altura",
+      "17,5 mm"
+     ],
+     [
+      "Peso",
+      "1,36 kg"
+     ],
+     [
+      "Medidas",
+      "313,5 × 224 × 17,5 mm"
      ]
     ]
    ],
@@ -99383,39 +99938,6 @@
     ]
    ],
    [
-    "Conectividad",
-    [
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6E (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6E (802.11ax)"
-     ],
-     [
-      "Tipo de antena",
-      "2x2"
-     ],
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Ethernet LAN, velocidad de transferencia de datos",
-      "100,1000 Mbit/s"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.3"
-     ]
-    ]
-   ],
-   [
     "Cámara",
     [
      [
@@ -99475,36 +99997,6 @@
      [
       "Retroiluminación de teclado",
       "Sí"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de batería",
-      "45 Wh"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "313,5 mm"
-     ],
-     [
-      "Profundidad",
-      "224 mm"
-     ],
-     [
-      "Altura",
-      "17,5 mm"
-     ],
-     [
-      "Peso",
-      "1,36 kg"
      ]
     ]
    ],
@@ -117785,6 +118277,66 @@
   "resumen": "Portátil Lenovo V14 G5 de 14 pulgadas con 8 GB de RAM y SSD de 256 GB. El procesador depende del lote: pregúntanos por WhatsApp cuál está disponible.",
   "secciones": [
    [
+    "Procesador y memoria",
+    [
+     [
+      "Ranuras de almacenamiento",
+      "Una ranura M.2 2242 PCIe 4.0 x4"
+     ]
+    ]
+   ],
+   [
+    "Teclado, audio y cámara",
+    [
+     [
+      "Teclado",
+      "6 filas, resistente a derrames, teclas Fn multimedia, recorrido de 1,3 mm, tecla Copilot"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
+     ],
+     [
+      "Parlantes",
+      "Estéreo, 1,5 W × 2"
+     ],
+     [
+      "Micrófono",
+      "Doble micrófono"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Puertos",
+      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga USB PD 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm para audífonos y micrófono, 1 × RJ-45"
+     ],
+     [
+      "Ethernet",
+      "Gigabit (RJ-45)"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Medidas",
+      "324,2 × 215,2 × 17,9 mm"
+     ],
+     [
+      "Peso",
+      "Desde 1,37 kg"
+     ]
+    ]
+   ],
+   [
     "Configuración",
     [
      [
@@ -133430,6 +133982,10 @@
      [
       "Micrófono",
       "Doble micrófono"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
      ]
     ]
    ],
@@ -133447,19 +134003,6 @@
     ]
    ],
    [
-    "Sistema",
-    [
-     [
-      "Sistema operativo",
-      "Sin sistema operativo"
-     ],
-     [
-      "Seguridad",
-      "TPM 2.0 por firmware, ranura de seguridad Kensington Nano"
-     ]
-    ]
-   ],
-   [
     "Conectividad",
     [
      [
@@ -133473,6 +134016,23 @@
      [
       "Puertos",
       "1 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga 45-65 W y DisplayPort 1.2), 1 × USB 2.0, 1 × HDMI 1.4b, 1 × jack de 3,5 mm, 1 × RJ-45"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo",
+      "Sin sistema operativo"
+     ],
+     [
+      "Seguridad",
+      "TPM 2.0 por firmware, ranura de seguridad Kensington Nano"
      ]
     ]
    ],
@@ -134877,6 +135437,10 @@
      [
       "Almacenamiento",
       "SSD de 512 GB M.2 2242 PCIe 4.0 x4 NVMe"
+     ],
+     [
+      "Ranuras de almacenamiento",
+      "Una ranura M.2 2242 PCIe 4.0 x4"
      ]
     ]
    ],
@@ -134907,6 +135471,10 @@
      [
       "Micrófono",
       "Doble micrófono"
+     ],
+     [
+      "Touchpad",
+      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
      ]
     ]
    ],
@@ -134924,19 +135492,6 @@
     ]
    ],
    [
-    "Sistema",
-    [
-     [
-      "Sistema operativo",
-      "Sin sistema operativo"
-     ],
-     [
-      "Seguridad",
-      "TPM 2.0, ranura de seguridad Kensington Nano"
-     ]
-    ]
-   ],
-   [
     "Conectividad",
     [
      [
@@ -134950,6 +135505,23 @@
      [
       "Puertos",
       "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm, 1 × RJ-45"
+     ],
+     [
+      "Lector de tarjetas",
+      "No tiene"
+     ]
+    ]
+   ],
+   [
+    "Sistema",
+    [
+     [
+      "Sistema operativo",
+      "Sin sistema operativo"
+     ],
+     [
+      "Seguridad",
+      "TPM 2.0, ranura de seguridad Kensington Nano"
      ]
     ]
    ],
