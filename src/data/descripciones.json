@@ -87,7 +87,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Funciones",
+    "titulo": "Componentes del equipo",
     "texto": "Unidad de estado sólido: M.2 NVMe 512 GB. Fuente: 600W BZ. Board: B760M WiFi. Monitor: ASUS 27″ IPS FHD 1ms-146Hz."
    },
    {
@@ -172,7 +172,7 @@
     [
      [
       "Procesador",
-      "AMD RYZ 5 9600X"
+      "AMD Ryzen 5 9600X"
      ],
      [
       "Memoria RAM",
@@ -218,13 +218,13 @@
   ],
   "destacados": [
    {
-    "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: 2 NVMe 512 GB. Fuente: 750W. Board: B650EM-A. Monitor: GIGABYTE 24.5″ SS IPS FHD 1ms-144Hz.",
+    "titulo": "Componentes del equipo",
+    "texto": "Unidad de estado sólido: M.2 NVMe 512 GB. Fuente: 750W. Board: B650EM-A. Monitor: GIGABYTE 24.5″ SS IPS FHD 1ms-144Hz.",
     "foto": 1
    },
    {
-    "titulo": "AMD RYZ 5 9600X",
-    "texto": "Procesador: AMD RYZ 5 9600X.",
+    "titulo": "AMD Ryzen 5 9600X",
+    "texto": "Procesador: AMD Ryzen 5 9600X.",
     "foto": 2
    },
    {
@@ -329,7 +329,7 @@
     "texto": "Procesador: Intel Core i7 14700."
    },
    {
-    "titulo": "Sensor de precisión",
+    "titulo": "Monitor incluido",
     "texto": "Monitor: ASUS 27″ IPS FHD 1ms-146Hz."
    }
   ]
@@ -418,8 +418,8 @@
   ],
   "destacados": [
    {
-    "titulo": "Funciones",
-    "texto": "Unidad de estado sólido: 2 NVMe 512 GB. Fuente: 750W BZ. Board: B760GP WiFi. Monitor: Gigabyte 24″ IPS FHD 1ms-144Hz.",
+    "titulo": "Componentes del equipo",
+    "texto": "Unidad de estado sólido: M.2 NVMe 512 GB. Fuente: 750W BZ. Board: B760GP WiFi. Monitor: Gigabyte 24″ IPS FHD 1ms-144Hz.",
     "foto": 1
    },
    {
@@ -1050,7 +1050,7 @@
     [
      [
       "Procesador",
-      "AMD Ryz 9 8940HX"
+      "AMD Ryzen 9 8940HX"
      ],
      [
       "Memoria RAM",
@@ -1085,8 +1085,8 @@
   ],
   "destacados": [
    {
-    "titulo": "AMD Ryz 9 8940HX",
-    "texto": "Procesador: AMD Ryz 9 8940HX. Gráfica: 8 GB RTX-5060.",
+    "titulo": "AMD Ryzen 9 8940HX",
+    "texto": "Procesador: AMD Ryzen 9 8940HX. Gráfica: 8 GB RTX-5060.",
     "foto": 1
    },
    {
@@ -1100,7 +1100,7 @@
     "foto": 3
    },
    {
-    "titulo": "Funciones",
+    "titulo": "Almacenamiento",
     "texto": "Unidad de estado sólido: M.2 NVMe 512 GB.",
     "foto": 4
    }
@@ -1204,7 +1204,7 @@
     "texto": "Memoria RAM: 64 GB DDR5."
    },
    {
-    "titulo": "Funciones",
+    "titulo": "Almacenamiento",
     "texto": "Unidad de estado sólido: M.2 NVMe 2 TB."
    }
   ],
@@ -1403,7 +1403,7 @@
     "foto": 1
    },
    {
-    "titulo": "Funciones",
+    "titulo": "Almacenamiento",
     "texto": "Unidad de estado sólido: M.2 NVMe 512 GB. Accesorio: Morral.",
     "foto": 2
    },
@@ -3015,7 +3015,7 @@
     "texto": "Compensaciones de voltaje del optimizador de curva."
    },
    {
-    "titulo": "Teclado y switches",
+    "titulo": "Formato",
     "texto": "Formato: Computadoras de escritorio , Procesador en caja."
    }
   ]
@@ -7671,7 +7671,7 @@
     "foto": 2
    },
    {
-    "titulo": "Teclado y switches",
+    "titulo": "Formato",
     "texto": "Formato: UDIMM.",
     "foto": 3
    },
@@ -8019,7 +8019,7 @@
     "foto": 1
    },
    {
-    "titulo": "Funciones",
+    "titulo": "Formato",
     "texto": "Factor de forma: CSODIMM. Velocidad: 3200 MHz. Temperatura de operación: 0 °C a 85 °C.",
     "foto": 2
    },
@@ -8094,7 +8094,7 @@
     "foto": 4
    },
    {
-    "titulo": "Funciones",
+    "titulo": "Formato",
     "texto": "Factor de forma: 2,5 “."
    }
   ]
@@ -8517,7 +8517,7 @@
     "foto": 5
    },
    {
-    "titulo": "Teclado y switches",
+    "titulo": "Formato",
     "texto": "Formato: M.2 2280."
    }
   ],
@@ -9474,7 +9474,7 @@
     "foto": 4
    },
    {
-    "titulo": "Funciones",
+    "titulo": "Formato",
     "texto": "Factor de forma: Mini Tower. Más: Longitud máxima de PSU (incluyendo cables): ≤160 mm.",
     "foto": 5
    }
@@ -10570,7 +10570,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
+    "titulo": "Panel lateral",
     "texto": "Panel lateral izquierdo: Cristal templado. Panel lateral derecho: Acero. 1 x F_PANEL.",
     "foto": 1
    },
@@ -10653,7 +10653,7 @@
     "foto": 1
    },
    {
-    "titulo": "Pantalla",
+    "titulo": "Panel lateral",
     "texto": "Panel lateral: Vidrio templado.",
     "foto": 2
    },
@@ -10796,12 +10796,12 @@
     "foto": 2
    },
    {
-    "titulo": "Pantalla",
+    "titulo": "Puertos frontales",
     "texto": "Panel de puertos: USB 3.2 Gen 2 tipo C x1, USB 3.0 Type-A x 2, 4 Pole Headset Audio Jack x 1, RGB Button.",
     "foto": 3
    },
    {
-    "titulo": "Teclado y switches",
+    "titulo": "Formato",
     "texto": "Formato de la caja: Media torre."
    }
   ]
@@ -10924,12 +10924,12 @@
     "foto": 2
    },
    {
-    "titulo": "Pantalla",
+    "titulo": "Puertos frontales",
     "texto": "Panel de puertos: USB 3.2 Gen 2x1 tipo C x 1, USB 3.0 Type-A x 2, 4 Pole Headset Audio Jack x 1, RGB Button.",
     "foto": 3
    },
    {
-    "titulo": "Teclado y switches",
+    "titulo": "Formato",
     "texto": "Formato de la caja: Media torre.",
     "foto": 4
    }
@@ -11080,7 +11080,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
+    "titulo": "Puertos frontales",
     "texto": "Panel de puertos: Type C Gen 2 (Key A 20-pin connector) x 1, USB 3.0 x 2,, USB 2.0 x 1, 4 Pole Headset Audio Jack x 1, RGB Button. Panel izquierdo transparente: Vidrio templado.",
     "foto": 2
    },
@@ -11682,7 +11682,7 @@
     "foto": 4
    },
    {
-    "titulo": "Funciones",
+    "titulo": "Formato",
     "texto": "Factor de forma: ATX, Micro-ATX, Mini-ITX. 2x 3.5”. 2x 2.5”. Más: Soporte de radiadores.",
     "foto": 5
    },
@@ -15024,7 +15024,7 @@
     "texto": "Capacidad: 32 GB. Lectura: Hasta 100 MB/s. Escritura: Hasta 10 MB/s."
    },
    {
-    "titulo": "Teclado y switches",
+    "titulo": "Formato",
     "texto": "Formato: MicroSD (UHS-I)."
    }
   ]
@@ -28525,7 +28525,7 @@
     "foto": 1
    },
    {
-    "titulo": "Capacidad y velocidad",
+    "titulo": "Batería",
     "texto": "Capacidad de batería: 2000 mAh.",
     "foto": 4
    },
@@ -34129,7 +34129,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Capacidad y velocidad",
+    "titulo": "Batería",
     "texto": "Capacidad de batería auriculares: 54 mAh. Capacidad de batería estuche: 475 mAh.",
     "foto": 1
    },
@@ -34256,7 +34256,7 @@
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
+    "titulo": "Batería",
     "texto": "Capacidad de la batería: Audífonos:, 54 mAh, Estuche de carga:, 480 mAh.",
     "foto": 3
    },
@@ -35220,7 +35220,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Funciones",
+    "titulo": "Componentes del equipo",
     "texto": "Unidad de estado sólido: M.2 NVMe 512 GB. Fuente: 600W BZ. Board: A520M WiFi. Monitor: ASUS 24″ IPS FHD (1ms – 146Hz).",
     "foto": 1
    },
@@ -35317,7 +35317,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Funciones",
+    "titulo": "Componentes del equipo",
     "texto": "Unidad de estado sólido: NVMe 512 GB. Fuente: 750W BZ. Board: B840M WiFi. Monitor: MSI 24″ IPS FHD 1ms-144Hz.",
     "foto": 1
    },
@@ -35596,7 +35596,7 @@
     "foto": 4
    },
    {
-    "titulo": "Funciones",
+    "titulo": "Almacenamiento",
     "texto": "Unidad de estado sólido: NVMe 512 GB.",
     "foto": 6
    }
@@ -36165,7 +36165,7 @@
     "foto": 4
    },
    {
-    "titulo": "Funciones",
+    "titulo": "Almacenamiento",
     "texto": "Unidad de estado sólido: NVMe 1 TB.",
     "foto": 5
    }
@@ -40883,7 +40883,7 @@
     "foto": 1
    },
    {
-    "titulo": "Capacidad y velocidad",
+    "titulo": "Almacenamiento",
     "texto": "Almacenamiento: 1 zócalo 3 M.2_1, con clave M, tipo 2242/2260/2280/22110 (modos PCIE 4.0 x4 y SATA) los dispositivos de almacenamiento son compatibles con los. Almacenamiento: 1 x M.2_1 socket 3, con tecla M, tipo 2242/2260/2280/22110 (PCIE 3.0 x4 y modos SATA) dispositivos de almacenamiento compatibles con.",
     "foto": 3
    },
@@ -43359,7 +43359,7 @@
     "foto": 3
    },
    {
-    "titulo": "Teclado y switches",
+    "titulo": "Formato",
     "texto": "Formato: 2,5 pulgadas.",
     "foto": 4
    },
@@ -45124,7 +45124,7 @@
     "foto": 1
    },
    {
-    "titulo": "Conectividad",
+    "titulo": "Puertos frontales",
     "texto": "Puertos frontales: 2 × USB 3.0, 1 × USB 2.0.",
     "foto": 2
    },
@@ -45453,12 +45453,12 @@
     "foto": 2
    },
    {
-    "titulo": "Pantalla",
+    "titulo": "Panel lateral",
     "texto": "Panel lateral: 4 mm vidrio templado.",
     "foto": 3
    },
    {
-    "titulo": "Teclado y switches",
+    "titulo": "Formato",
     "texto": "Formato: Mini torre.",
     "foto": 4
    }
@@ -45511,7 +45511,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
+    "titulo": "Panel lateral",
     "texto": "Panel lateral: Vidrio templado con vista panorámica.",
     "foto": 1
    },
@@ -45521,7 +45521,7 @@
     "foto": 2
    },
    {
-    "titulo": "Conectividad",
+    "titulo": "Puertos frontales",
     "texto": "Puertos frontales: 1 × USB 3.0, 2 × USB 2.0, audio.",
     "foto": 3
    },
@@ -45600,7 +45600,7 @@
     "foto": 5
    },
    {
-    "titulo": "Conectividad",
+    "titulo": "Puertos frontales",
     "texto": "Puertos frontales: USB 3.0, USB-C 3.2 Gen 2, audio combinado."
    }
   ],
@@ -46333,7 +46333,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
+    "titulo": "Panel lateral",
     "texto": "Panel lateral izquierdo: Vidrio templado. Panel lateral derecho: Acero. 1 x F_PANEL.",
     "foto": 1
    },
@@ -46459,12 +46459,12 @@
     "foto": 2
    },
    {
-    "titulo": "Pantalla",
+    "titulo": "Puertos frontales",
     "texto": "Panel de puertos: USB 3.0 x 1, USB 2.0 x 2, Mic x 1 / Audio x 1, botón de reinicio.",
     "foto": 4
    },
    {
-    "titulo": "Teclado y switches",
+    "titulo": "Formato",
     "texto": "Formato de la caja: Media torre."
    }
   ]
@@ -46599,12 +46599,12 @@
     "foto": 2
    },
    {
-    "titulo": "Pantalla",
+    "titulo": "Puertos frontales",
     "texto": "Panel de puertos: USB 3.0 Type-A x 2, 4 Pole Headset Audio Jack x 1, botón de reinicio.",
     "foto": 3
    },
    {
-    "titulo": "Teclado y switches",
+    "titulo": "Formato",
     "texto": "Formato de la caja: Media torre.",
     "foto": 4
    }
@@ -46744,12 +46744,12 @@
     "foto": 2
    },
    {
-    "titulo": "Pantalla",
+    "titulo": "Puertos frontales",
     "texto": "Panel de puertos: USB 3.2 Gen 2 tipo C x1, USB 3.0 Type-A x 2, 4 Pole Headset Audio Jack x 1, RGB Button.",
     "foto": 3
    },
    {
-    "titulo": "Teclado y switches",
+    "titulo": "Formato",
     "texto": "Formato de la caja: Media torre.",
     "foto": 4
    }
@@ -46887,7 +46887,7 @@
     "foto": 3
    },
    {
-    "titulo": "Pantalla",
+    "titulo": "Puertos frontales",
     "texto": "Panel de puertos: USB 3.2 Gen 2 tipo C x 1, USB 3.0 Type-A x 2, 4 Pole Headset Audio Jack x 1, RGB Button.",
     "foto": 4
    },
@@ -47144,7 +47144,7 @@
     "foto": 3
    },
    {
-    "titulo": "Pantalla",
+    "titulo": "Puertos frontales",
     "texto": "Panel de puertos: Type C Gen 2 x 1, USB 3.0 x 2, 4 Pole Headset Audio Jack, botón de reinicio.",
     "foto": 4
    },
@@ -49406,7 +49406,7 @@
     "foto": 1
    },
    {
-    "titulo": "Teclado y switches",
+    "titulo": "Formato",
     "texto": "Formato: 2,5 pulgadas, portátil.",
     "foto": 2
    },
@@ -52577,7 +52577,7 @@
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
+    "titulo": "Batería",
     "texto": "Capacidad de batería: 1000 mAh.",
     "foto": 3
    },
@@ -58291,7 +58291,7 @@
     "foto": 3
    },
    {
-    "titulo": "Diseño y medidas",
+    "titulo": "Formato",
     "texto": "Factor de forma: estándar. Peso total: 121 gramos. Peso de la unidad principal: 121 gramos. Ancho del producto principal (en mm): 77 milímetros."
    }
   ]
@@ -58523,7 +58523,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
+    "titulo": "Puertos frontales",
     "texto": "Panel de puertos: USB 3.0 x 1 / USB 2.0 x 1 / 3.5 mm Audio jack x 2 / RGB button.",
     "foto": 1
    },
@@ -73872,7 +73872,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Memoria y almacenamiento",
+    "titulo": "Almacenamiento",
     "texto": "Almacenamiento: 256 GB. Memoria RAM: 8 + 12 GB.",
     "foto": 1
    }
@@ -74077,7 +74077,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Memoria y almacenamiento",
+    "titulo": "Almacenamiento",
     "texto": "Almacenamiento: 256 GB. Memoria RAM: 20 GB.",
     "foto": 1
    }
@@ -79102,7 +79102,7 @@
     "foto": 2
    },
    {
-    "titulo": "Sensor de precisión",
+    "titulo": "Sensores",
     "texto": "Sensores: Sensor de frecuencia cardíaca (con sensor de oxígeno en la sangre) | Acelerómetro | Giroscopio.",
     "foto": 4
    },
@@ -79250,7 +79250,7 @@
     "foto": 2
    },
    {
-    "titulo": "Sensor de precisión",
+    "titulo": "Sensores",
     "texto": "Sensores: Sensor de frecuencia cardíaca (con sensor de oxígeno en la sangre) | Acelerómetro.",
     "foto": 3
    },
@@ -80298,7 +80298,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Capacidad y velocidad",
+    "titulo": "Batería",
     "texto": "Capacidad de batería: 45 mAh. Capacidad de la batería (estuche de carga): 515 mAh.",
     "foto": 1
    },
@@ -80974,7 +80974,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Capacidad y velocidad",
+    "titulo": "Batería",
     "texto": "Capacidad de batería: 65 mAh. Capacidad de la batería (estuche de carga): 500 mAh.",
     "foto": 2
    },
@@ -81402,7 +81402,7 @@
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
+    "titulo": "Batería",
     "texto": "Capacidad de la batería: Audífonos, 57 mAh, Estuche de carga, 600 mAh.",
     "foto": 3
    },
@@ -81632,7 +81632,7 @@
     "texto": "Forma de Conectividad: Bluetooth. Rango de Bluetooth: 10 Metro(s). Conexión: Inalámbrica. Tipos de Puertos Entradas y Salidas: No Tiene."
    },
    {
-    "titulo": "Energía y protección",
+    "titulo": "Potencia de sonido",
     "texto": "Potencia RMS: 35 Watts."
    },
    {
@@ -82033,7 +82033,7 @@
     "foto": 2
    },
    {
-    "titulo": "Energía y protección",
+    "titulo": "Potencia de sonido",
     "texto": "Potencia RMS: 30 Watts.",
     "foto": 4
    },
@@ -84342,7 +84342,7 @@
     "texto": "Procesador: Cuatro núcleos Cortex-A55, GPU Mali-G31 MP2."
    },
    {
-    "titulo": "Capacidad y velocidad",
+    "titulo": "Almacenamiento",
     "texto": "Almacenamiento: 8 GB."
    },
    {
@@ -84740,7 +84740,7 @@
     "foto": 2
    },
    {
-    "titulo": "Sensor de precisión",
+    "titulo": "Sensores",
     "texto": "Sensores: Sensor de frecuencia cardíaca (con sensor de oxígeno en la sangre) | Acelerómetro | Giroscopio.",
     "foto": 4
    },
@@ -84883,7 +84883,7 @@
     "foto": 2
    },
    {
-    "titulo": "Sensor de precisión",
+    "titulo": "Sensores",
     "texto": "Sensores: Sensor de frecuencia cardíaca (con sensor de oxígeno en sangre).",
     "foto": 3
    },
@@ -85107,7 +85107,7 @@
     "foto": 3
    },
    {
-    "titulo": "Capacidad y velocidad",
+    "titulo": "Batería",
     "texto": "Capacidad de la batería: Audífonos, 57 mAh, Estuche de carga, 600 mAh.",
     "foto": 4
    },
@@ -85229,7 +85229,7 @@
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
+    "titulo": "Batería",
     "texto": "Capacidad de la batería: Audífonos:, 54 mAh, Estuche de carga:, 480 mAh.",
     "foto": 3
    },
@@ -86483,7 +86483,7 @@
     "foto": 3
    },
    {
-    "titulo": "Funciones",
+    "titulo": "Almacenamiento",
     "texto": "Unidad de estado sólido: NVMe 512 GB.",
     "foto": 4
    }
@@ -86943,7 +86943,7 @@
     "foto": 4
    },
    {
-    "titulo": "Funciones",
+    "titulo": "Almacenamiento",
     "texto": "Unidad de estado sólido: NVMe 512 GB.",
     "foto": 5
    }
@@ -96740,7 +96740,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Funciones",
+    "titulo": "Componentes del equipo",
     "texto": "Unidad de estado sólido: NVMe 512 GB. Monitor: 15″ FULL HD.",
     "foto": 1
    },
@@ -108553,7 +108553,7 @@
     "foto": 1
    },
    {
-    "titulo": "Teclado y switches",
+    "titulo": "Formato",
     "texto": "Formato: 2,5 pulgadas.",
     "foto": 2
    },
@@ -108670,7 +108670,7 @@
     "foto": 1
    },
    {
-    "titulo": "Teclado y switches",
+    "titulo": "Formato",
     "texto": "Formato: 2,5 pulgadas.",
     "foto": 2
    },
@@ -108820,7 +108820,7 @@
     "foto": 1
    },
    {
-    "titulo": "Teclado y switches",
+    "titulo": "Formato",
     "texto": "Formato: 3,5 pulgadas.",
     "foto": 3
    },
@@ -110098,7 +110098,7 @@
     "foto": 2
    },
    {
-    "titulo": "Capacidad y velocidad",
+    "titulo": "Batería",
     "texto": "Capacidad de batería: 1 mAh.",
     "foto": 3
    },
@@ -113040,7 +113040,7 @@
     "texto": "Forma de Conectividad: Bluetooth. Rango de Bluetooth: 10 Metro(s). Conexión: Inalámbrica. Tipos de Puertos Entradas y Salidas: No Tiene."
    },
    {
-    "titulo": "Energía y protección",
+    "titulo": "Potencia de sonido",
     "texto": "Potencia RMS: 45 Watts."
    },
    {
@@ -113143,7 +113143,7 @@
     "texto": "Forma de Conectividad: Bluetooth. Rango de Bluetooth: 10 Metro(s). Conexión: Inalámbrica. Tipos de Puertos Entradas y Salidas: No Tiene."
    },
    {
-    "titulo": "Energía y protección",
+    "titulo": "Potencia de sonido",
     "texto": "Potencia RMS: 7 Watts."
    },
    {
@@ -118365,7 +118365,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Pantalla",
+    "titulo": "Panel lateral",
     "texto": "Panel lateral: Vidrio templado de 4 mm. Accesos frontales:. Botón de encendido.",
     "foto": 1
    },
@@ -118522,12 +118522,12 @@
     "foto": 2
    },
    {
-    "titulo": "Pantalla",
+    "titulo": "Puertos frontales",
     "texto": "Panel de puertos: USB 3.2 Gen 2x1 (10 Gbps) tipo C x 1, USB 3.0 Type-A x 2, 4 Pole Headset Audio Jack, RGB Button.",
     "foto": 3
    },
    {
-    "titulo": "Teclado y switches",
+    "titulo": "Formato",
     "texto": "Formato de la caja: Media torre.",
     "foto": 4
    }
@@ -118658,12 +118658,12 @@
     "foto": 2
    },
    {
-    "titulo": "Pantalla",
+    "titulo": "Puertos frontales",
     "texto": "Panel de puertos: USB 3.2 Gen 2 tipo C x 2, USB 3.0 Type-A x 4, 4 Pole Headset Audio Jack x 1, RGB Button.",
     "foto": 3
    },
    {
-    "titulo": "Teclado y switches",
+    "titulo": "Formato",
     "texto": "Formato de la caja: Media torre.",
     "foto": 4
    }
@@ -127829,7 +127829,7 @@
   ],
   "destacados": [
    {
-    "titulo": "Capacidad y velocidad",
+    "titulo": "Almacenamiento",
     "texto": "Almacenamiento: 256 GB.",
     "foto": 1
    },
