@@ -82098,43 +82098,67 @@
   "resumen": "Parlante Bluetooth Xiaomi de 5 W, compacto y portátil.",
   "secciones": [
    [
-    "Especificaciones",
+    "General",
     [
      [
-      "Modelo",
+      "Nombre",
       "Xiaomi Sound Pocket"
      ],
      [
-      "Potencia",
-      "5 W RMS"
+      "Modelo",
+      "MDZ-37-DB"
      ],
      [
-      "Respuesta de frecuencia",
-      "100 Hz – 20 kHz"
+      "Dimensiones del producto",
+      "90,8mm × 74,4mm × 42,6mm"
+     ],
+     [
+      "Peso neto",
+      "Aprox. 200g"
+     ],
+     [
+      "Potencia de salida nominal",
+      "5W"
+     ],
+     [
+      "Rango de frecuencias",
+      "De 100Hz a 20KHz"
+     ],
+     [
+      "Relación señal/ruido",
+      "≥70dB"
      ],
      [
       "Batería",
-      "Hasta 10 horas · carga en unas 3 horas"
+      "Iones de litio, 3,7V, 1000mAh"
      ],
      [
-      "Resistencia",
+      "Carga de la batería",
+      "5V ⎓ 1A, 3 horas"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.4"
+     ],
+     [
+      "Distancia de transmisión",
+      "25m"
+     ],
+     [
+      "Tiempo de reproducción",
+      "Aprox. 10 horas (al 40% de volumen)"
+     ],
+     [
+      "Resistencia al agua",
       "IP67"
+     ],
+     [
+      "Par estéreo (TWS)",
+      "Sí"
      ],
      [
       "Micrófono",
       "Sí"
-     ],
-     [
-      "Medidas",
-      "7,4 × 4,3 × 9,1 cm"
-     ],
-     [
-      "Peso",
-      "200 g"
-     ],
-     [
-      "Referencia",
-      "MDZ-37-DB"
      ]
     ]
    ]
@@ -82176,6 +82200,11 @@
     "titulo": "Materiales y resistencia",
     "texto": "Resistencia: IP67."
    }
+  ],
+  "caja": [
+   "1 Xiaomi Sound Pocket",
+   "1 cable de carga",
+   "1 manual de usuario"
   ]
  },
  "xbtmini": {
@@ -85033,6 +85062,11 @@
     "titulo": "Materiales y resistencia",
     "texto": "Marco: Plástico (NCVM)."
    }
+  ],
+  "caja": [
+   "Redmi Watch 5 Lite",
+   "Cable de carga magnético",
+   "Manual del usuario"
   ]
  },
  "p45630": {
@@ -115516,46 +115550,99 @@
   ],
   "secciones": [
    [
-    "Conectividad",
+    "General",
+    [
+     [
+      "Tipo de producto",
+      "Audífonos Bluetooth verdaderamente inalámbricos semi-in-ear"
+     ]
+    ]
+   ],
+   [
+    "Dimensiones y peso",
+    [
+     [
+      "Dimensiones de un solo audífono",
+      "30,59mm×21,33mm×23,2mm (almohadilla M)"
+     ],
+     [
+      "Peso de un solo audífono",
+      "5,0g (±0,1g)"
+     ],
+     [
+      "Peso total",
+      "44,5g (±1g)"
+     ]
+    ]
+   ],
+   [
+    "Carga",
+    [
+     [
+      "Capacidad de la batería",
+      "Audífonos: 54mAh · Estuche de carga: 475mAh"
+     ],
+     [
+      "Puerto de carga",
+      "Tipo C"
+     ],
+     [
+      "Parámetros de entrada de los audífonos",
+      "5V ⎓ 150mA MAX"
+     ],
+     [
+      "Parámetros de entrada del estuche de carga",
+      "5V ⎓ 500mA MAX"
+     ],
+     [
+      "Parámetros de salida del estuche de carga",
+      "5V ⎓ 300mA MAX"
+     ],
+     [
+      "Duración de la batería de un solo audífono (ANC desactivado)",
+      "11 horas"
+     ],
+     [
+      "Duración de la batería con el estuche de carga (ANC desactivado)",
+      "44 horas"
+     ],
+     [
+      "Duración de la batería de un solo audífono (ANC activado)",
+      "6,5 horas"
+     ],
+     [
+      "Duración de la batería con el estuche de carga (ANC activado)",
+      "28 horas"
+     ]
+    ]
+   ],
+   [
+    "Conexión",
+    [
+     [
+      "Conexión inalámbrica",
+      "Bluetooth 5.4"
+     ],
+     [
+      "Protocolos de Bluetooth",
+      "SBC / AAC / LHDC"
+     ],
+     [
+      "Rango de comunicación",
+      "10m (espacio abierto sin obstáculos)"
+     ]
+    ]
+   ],
+   [
+    "Otros datos",
     [
      [
       "Versión de Bluetooth",
       "5.4"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Batería",
-      "Hasta 44 h con el estuche"
      ],
-     [
-      "Batería del estuche",
-      "475 mAh"
-     ]
-    ]
-   ],
-   [
-    "Resistencia",
-    [
      [
       "Resistencia",
       "IP54"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
-     [
-      "Accesorios incluidos",
-      "Cable de carga USB-C y manual"
-     ],
-     [
-      "Formato",
-      "In-ear"
      ],
      [
       "Micrófono",
@@ -115573,8 +115660,13 @@
    ]
   ],
   "caja": [
-   "Cable de carga USB-C",
-   "Manual"
+   "REDMI Buds 8",
+   "Estuche de carga",
+   "Cable de carga tipo C",
+   "Manual del usuario",
+   "Almohadillas S 2pzas",
+   "Almohadillas L 2pzas",
+   "Almohadillas M 2pzas (preinstaladas)"
   ],
   "cifras": [
    [
@@ -115975,12 +116067,81 @@
   ],
   "secciones": [
    [
-    "Otras características",
+    "Correa de la banda",
     [
      [
-      "Material de la Correa",
-      "Poliuretano"
+      "Longitud ajustable",
+      "135–215mm"
      ],
+     [
+      "Material",
+      "TPU"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Pantalla",
+      "pantalla TFT de 1,47\""
+     ],
+     [
+      "Resolución",
+      "172×320 píxeles, 247PPI"
+     ],
+     [
+      "Material",
+      "Cubierta de vidrio reforzado"
+     ],
+     [
+      "Carátulas",
+      "100+"
+     ]
+    ]
+   ],
+   [
+    "Sensores",
+    [
+     [
+      "Sensores",
+      "sensor PPG | acelerómetro | motor: ERM"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Tipo de carga",
+      "carga magnética"
+     ],
+     [
+      "Tiempo de carga",
+      "Menos de 120 minutos"
+     ],
+     [
+      "Duración en uso ligero",
+      "Hasta 21 días"
+     ],
+     [
+      "Capacidad",
+      "300mAh"
+     ]
+    ]
+   ],
+   [
+    "Fitness",
+    [
+     [
+      "Fitness",
+      "50 modos de fitness"
+     ]
+    ]
+   ],
+   [
+    "Otros datos",
+    [
      [
       "Resistencia al agua y polvo",
       "5 ATM"
@@ -115992,36 +116153,19 @@
      [
       "Recepción de llamadas",
       "Sí"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Batería",
-      "300 mAh"
-     ]
-    ]
-   ],
-   [
-    "Sistema",
-    [
+     ],
      [
       "Sistema operativo compatible",
       "Android e iOS"
      ]
     ]
-   ],
-   [
-    "Pantalla",
-    [
-     [
-      "Tipo de pantalla",
-      "LCD"
-     ]
-    ]
    ]
+  ],
+  "caja": [
+   "Cuerpo de la banda",
+   "Correa de la banda",
+   "Cable de carga magnético",
+   "manual del usuario"
   ]
  },
  "xtag": {
@@ -117919,24 +118063,52 @@
   "resumen": "Power bank Xiaomi de 20.000 mAh y 33 W con cable USB-C integrado, más un puerto USB-C y uno USB-A para cargar varios equipos a la vez.",
   "secciones": [
    [
-    "Batería",
+    "General",
     [
      [
-      "Capacidad",
-      "20000 mAh (7,4 V · 74 Wh)"
+      "Modelo",
+      "PB2030MI"
      ],
      [
-      "Tipo",
-      "Iones de litio"
+      "Tipo de batería",
+      "Batería de iones de litio"
+     ],
+     [
+      "Potencia nominal de la batería",
+      "74 Wh (7,4V, 10000mAh)"
+     ],
+     [
+      "Potencia estándar de la batería",
+      "75,48 Wh (7,4V, 10200mAh)"
      ],
      [
       "Capacidad nominal",
-      "12000 mAh (5 V/3 A)"
+      "12000mAh (5V/3A)"
+     ],
+     [
+      "Puerto de entrada",
+      "USB-C®/cable USB-C"
+     ],
+     [
+      "Puerto de salida",
+      "USB-C®/cable USB-C/USB-A"
+     ],
+     [
+      "Parámetros de entrada",
+      "IN1: 5V ⎓ 3A, 9V ⎓ 2,5A, 12V ⎓ 2,5A IN2: 5V ⎓ 3A, 9V ⎓ 2,5A, 12V ⎓ 2,5A"
+     ],
+     [
+      "Parámetros de salida",
+      "Puertos múltiples, máximo de 33W, 5V ⎓ 3A OUT1: 5V ⎓ 3A, 9V ⎓ 3A, 11V ⎓ 3A, 12V ⎓ 2,5A, 15V ⎓ 2A, 20V ⎓ 1,5A máx. OUT2: 5V ⎓ 3A, 9V ⎓ 3A, 11V ⎓ 3A, 12V ⎓ 2,5A, 15V ⎓ 2A, 20V ⎓ 1,5A máx. OUT3: 5V ⎓ 3A, 9V ⎓ 2,23A, 10V ⎓ 2"
+     ],
+     [
+      "Dimensiones",
+      "127 × 70,5 × 30,5 mm"
      ]
     ]
    ],
    [
-    "Carga",
+    "Otros datos",
     [
      [
       "Potencia máxima",
@@ -117951,24 +118123,11 @@
       "USB-C y cable USB-C integrado"
      ]
     ]
-   ],
-   [
-    "Diseño",
-    [
-     [
-      "Medidas",
-      "127 × 70,5 × 30,5 mm"
-     ],
-     [
-      "Modelo",
-      "PB2030MI"
-     ]
-    ]
    ]
   ],
   "caja": [
-   "Power bank",
-   "Manual de usuario"
+   "Xiaomi 33W Power Bank 20000mAh (Integrated Cable)",
+   "1 manual del usuario"
   ],
   "cifras": [
    [
@@ -118007,60 +118166,55 @@
   "resumen": "Power bank Xiaomi de 165 W con cable USB-C integrado: entrega hasta 120 W por el cable y 45 W por el USB-C, suficiente para cargar celulares y portátiles.",
   "secciones": [
    [
-    "Carga",
+    "General",
     [
      [
-      "Potencia máxima",
-      "165 W (120 W por el cable + 45 W por USB-C)"
+      "Modelo del producto",
+      "PB1165M"
      ],
      [
-      "Salidas",
-      "Cable USB-C integrado y USB-C"
-     ],
-     [
-      "Entradas",
-      "Cable USB-C integrado y USB-C"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad",
-      "Equivalente a 10000 mAh (4 celdas de 2500 mAh)"
-     ],
-     [
-      "Energía",
-      "36 Wh"
+      "Tipo de batería",
+      "Batería de iones de litio"
      ],
      [
       "Capacidad nominal",
-      "5500 mAh (5 V/4 A)"
+      "5500mAh (5V⎓4A)"
      ],
      [
-      "Tipo",
-      "Iones de litio"
+      "Dimensiones del producto",
+      "143 x 48 x 36 mm"
+     ],
+     [
+      "Potencia máxima",
+      "165 W (120 W por el cable integrado + 45 W por USB-C)"
+     ],
+     [
+      "Puertos",
+      "Cable USB-C integrado y puerto USB-C, ambos de entrada y salida"
+     ],
+     [
+      "Celdas",
+      "4 baterías de 2500 mAh"
+     ],
+     [
+      "Entrada máxima",
+      "Hasta 90 W por el cable integrado (20 V ⎓ 4,5 A)"
      ]
     ]
    ],
    [
-    "Diseño",
+    "Otros datos",
     [
      [
-      "Medidas",
-      "143 × 48 × 36 mm"
-     ],
-     [
-      "Modelo",
-      "PB1165M"
+      "Energía",
+      "36 Wh"
      ]
     ]
    ]
   ],
   "caja": [
-   "Power bank",
-   "Manual de usuario"
+   "Xiaomi 165W Power Bank 10000 (Integrated Cable)",
+   "1 manual del usuario"
   ],
   "cifras": [
    [
@@ -132658,6 +132812,12 @@
      ]
     ]
    ]
+  ],
+  "caja": [
+   "Cuerpo de la pulsera",
+   "Correa de la pulsera",
+   "Cable de carga",
+   "Manual del usuario"
   ]
  },
  "p34341": {
@@ -133053,9 +133213,11 @@
    ]
   ],
   "caja": [
-   "10 hojas",
-   "Cartucho",
-   "Cable USB-C"
+   "1 impresora",
+   "1 cable de carga USB tipo C",
+   "1 paquete de papel fotográfico (10 hojas)",
+   "1 cartucho de tinta (para imprimir 10 fotos)",
+   "1 manual del usuario"
   ]
  },
  "p15468": {
@@ -134227,9 +134389,9 @@
    ]
   ],
   "caja": [
-   "Almohadillas",
-   "Estuche de carga",
-   "Manual"
+   "2 audífonos",
+   "1 estuche de carga",
+   "1 manual de usuario"
   ]
  },
  "misspk": {
