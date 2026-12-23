@@ -849,6 +849,23 @@
     "texto": "Unidad de estado sólido: M.2 NVMe 512 GB.",
     "foto": 5
    }
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,6",
+    "\"",
+    "De pantalla"
+   ]
   ]
  },
  "p52399": {
@@ -939,6 +956,28 @@
     "texto": "Unidad de estado sólido: M.2 NVMe 512 GB.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "Gráfica RTX 5060"
+   ],
+   [
+    "16",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "16",
+    "\"",
+    "De pantalla WUXGA"
+   ]
   ]
  },
  "p52400": {
@@ -1020,6 +1059,28 @@
     "titulo": "Funciones",
     "texto": "Unidad de estado sólido: M.2 NVMe 2 TB."
    }
+  ],
+  "cifras": [
+   [
+    "24",
+    "GB",
+    "Gráfica RTX 5090"
+   ],
+   [
+    "64",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "2",
+    "TB",
+    "De SSD"
+   ],
+   [
+    "16",
+    "\"",
+    "De pantalla OLED"
+   ]
   ]
  },
  "p52339": {
@@ -1098,6 +1159,28 @@
     "texto": "Color: Cosmos Gray.",
     "foto": 5
    }
+  ],
+  "cifras": [
+   [
+    "4",
+    "GB",
+    "Gráfica RTX 3050"
+   ],
+   [
+    "16",
+    "GB",
+    "De RAM DDR4"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,6",
+    "\"",
+    "De pantalla FHD"
+   ]
   ]
  },
  "p52393": {
@@ -1185,6 +1268,28 @@
     "titulo": "Capacidad y velocidad",
     "texto": "Memoria RAM: 16 GB DDR5."
    }
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "Gráfica RTX 5060"
+   ],
+   [
+    "16",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,6",
+    "\"",
+    "De pantalla FHD"
+   ]
   ]
  },
  "p2109": {
@@ -35303,6 +35408,23 @@
     "texto": "Unidad de estado sólido: NVMe 512 GB.",
     "foto": 6
    }
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,6",
+    "\"",
+    "De pantalla FHD"
+   ]
   ]
  },
  "p52383": {
@@ -35775,6 +35897,23 @@
     "titulo": "Pantalla de 14\"",
     "texto": "Pantalla: 14″ OLED WUXGA."
    }
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "1",
+    "TB",
+    "De SSD"
+   ],
+   [
+    "14",
+    "\"",
+    "De pantalla OLED"
+   ]
   ]
  },
  "p52403": {
@@ -35838,6 +35977,28 @@
     "texto": "Unidad de estado sólido: NVMe 1 TB.",
     "foto": 5
    }
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "Gráfica RTX 5070"
+   ],
+   [
+    "16",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "1",
+    "TB",
+    "De SSD"
+   ],
+   [
+    "16",
+    "\"",
+    "De pantalla WUXGA"
+   ]
   ]
  },
  "pporttilgig": {
@@ -85997,6 +86158,23 @@
     "texto": "Unidad de estado sólido: NVMe 512 GB.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM LPDDR5"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,6",
+    "\"",
+    "De pantalla FHD"
+   ]
   ]
  },
  "acal1543pr6gw": {
@@ -86046,6 +86224,23 @@
     "texto": "Procesador: Ryzen 7 5825U.",
     "foto": 3
    }
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "De RAM DDR4"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,6",
+    "\"",
+    "De pantalla FHD"
+   ]
   ]
  },
  "acal1572p71th": {
@@ -86423,6 +86618,23 @@
     "texto": "Unidad de estado sólido: NVMe 512 GB.",
     "foto": 5
    }
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM DDR4"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,6",
+    "\"",
+    "De pantalla FHD"
+   ]
   ]
  },
  "acanv155258ht": {
@@ -93242,6 +93454,23 @@
     "texto": "Procesador: Ryzen 7 7730U.",
     "foto": 3
    }
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM DDR4"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "14",
+    "\"",
+    "De pantalla HD"
+   ]
   ]
  },
  "hp15fc0275la": {
@@ -96196,6 +96425,23 @@
     "texto": "Memoria RAM: DDR5 16 GB.",
     "foto": 3
    }
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM LPDDR5"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,6",
+    "\"",
+    "De pantalla FHD"
+   ]
   ]
  },
  "lnv14g5c5": {
@@ -97190,6 +97436,23 @@
     "texto": "Unidad de estado sólido: M.2 NVMe 512 GB.",
     "foto": 4
    }
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,3",
+    "\"",
+    "De pantalla WUXGA"
+   ]
   ]
  },
  "lnv14g6arp": {
@@ -132432,6 +132695,23 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM DDR4"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "14",
+    "\"",
+    "De pantalla FHD"
+   ]
   ]
  },
  "hp200g2ar7": {
@@ -132491,6 +132771,23 @@
       "E49DCAT#ABM"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "16",
+    "\"",
+    "De pantalla WUXGA"
    ]
   ]
  },
@@ -132552,6 +132849,23 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM DDR4"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,6",
+    "\"",
+    "De pantalla HD"
+   ]
   ]
  },
  "asfx608jmitu265": {
@@ -132611,6 +132925,28 @@
       "Gray"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "Gráfica RTX 5060"
+   ],
+   [
+    "16",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "1",
+    "TB",
+    "De SSD"
+   ],
+   [
+    "16",
+    "\"",
+    "De pantalla WUXGA"
    ]
   ]
  },
@@ -132679,6 +133015,28 @@
       "Black"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "Gráfica RTX 5060"
+   ],
+   [
+    "32",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "1",
+    "TB",
+    "De SSD"
+   ],
+   [
+    "15,1",
+    "\"",
+    "De pantalla WQXGA"
    ]
   ]
  },
@@ -132854,6 +133212,28 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "Gráfica RTX 5060"
+   ],
+   [
+    "32",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "1",
+    "TB",
+    "De SSD"
+   ],
+   [
+    "15,3",
+    "\"",
+    "De pantalla WUXGA"
+   ]
   ]
  },
  "acal1546pr7d4": {
@@ -132905,6 +133285,23 @@
       "Light Silver"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "De RAM DDR4"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,6",
+    "\"",
+    "De pantalla FHD"
    ]
   ]
  },
@@ -132966,6 +133363,23 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM DDR4"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,6",
+    "\"",
+    "De pantalla FHD"
+   ]
   ]
  },
  "acanv155251mb": {
@@ -133025,6 +133439,28 @@
       "Black"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "6",
+    "GB",
+    "Gráfica RTX 4050"
+   ],
+   [
+    "16",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,6",
+    "\"",
+    "De pantalla FHD"
    ]
   ]
  },
@@ -133086,6 +133522,28 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "Gráfica RTX 5060"
+   ],
+   [
+    "16",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,6",
+    "\"",
+    "De pantalla FHD"
+   ]
   ]
  },
  "msicyborgc13we093": {
@@ -133145,6 +133603,28 @@
       "Windows 11"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "Gráfica RTX 5050"
+   ],
+   [
+    "16",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,6",
+    "\"",
+    "De pantalla"
    ]
   ]
  },
@@ -133214,6 +133694,28 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "Gráfica RTX 5050"
+   ],
+   [
+    "16",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "1",
+    "TB",
+    "De SSD"
+   ],
+   [
+    "15,6",
+    "\"",
+    "De pantalla FHD"
+   ]
   ]
  },
  "dellaw15r5": {
@@ -133282,6 +133784,28 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "6",
+    "GB",
+    "Gráfica RTX 4050"
+   ],
+   [
+    "16",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,3",
+    "\"",
+    "De pantalla WUXGA"
+   ]
   ]
  },
  "hp255rg10a7120": {
@@ -133341,6 +133865,23 @@
       "D1LB9LA#ABM"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "De RAM LPDDR5"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,6",
+    "\"",
+    "De pantalla FHD"
    ]
   ]
  },
@@ -133492,6 +134033,23 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "512",
+    "GB",
+    "De SSD"
+   ],
+   [
+    "15,6",
+    "\"",
+    "De pantalla FHD"
+   ]
   ]
  },
  "asv3607vmrp011": {
@@ -133552,6 +134110,28 @@
      ]
     ]
    ]
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "Gráfica RTX 5060"
+   ],
+   [
+    "16",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "1",
+    "TB",
+    "De SSD"
+   ],
+   [
+    "16",
+    "\"",
+    "De pantalla WUXGA"
+   ]
   ]
  },
  "lnlegion515ahp10": {
@@ -133611,6 +134191,28 @@
       "Black"
      ]
     ]
+   ]
+  ],
+  "cifras": [
+   [
+    "8",
+    "GB",
+    "Gráfica RTX 5060"
+   ],
+   [
+    "16",
+    "GB",
+    "De RAM DDR5"
+   ],
+   [
+    "1",
+    "TB",
+    "De SSD"
+   ],
+   [
+    "15,1",
+    "\"",
+    "De pantalla WQXGA"
    ]
   ]
  },
