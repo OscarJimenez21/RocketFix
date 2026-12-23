@@ -61,7 +61,9 @@ export function EsencialProducto({ cifras, filas, total }: { cifras: [string, st
     return s.length <= 32 && !s.includes("\n") && !/^(s[ií]|no)$/i.test(s) && !/^(referencia|modelo|modelo alfanum[eé]rico)$/i.test(String(k).trim());
   });
   const fuente = cortas.length >= 2 ? cortas : filas;
-  const datos = cifras.length ? cifras.slice(0, 4).map(([v, u, t]) => ({ grande: `${v} ${u}`.trim(), chico: t }))
+  // Pulgadas, porcentajes, grados y relaciones van pegados al número (27", 95%, 3000:1)
+  const unir = (v: string, u: string) => (/^(["″%°]|:1)$/.test(u.trim()) ? `${v}${u.trim()}` : `${v} ${u}`.trim());
+  const datos = cifras.length ? cifras.slice(0, 4).map(([v, u, t]) => ({ grande: unir(v, u), chico: t }))
     : fuente.slice(0, 4).map(([k, v]) => ({ grande: v, chico: k }));
   if (datos.length < 2) return null;
   return (
