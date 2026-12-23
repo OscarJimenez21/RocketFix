@@ -61313,6 +61313,23 @@
       "Activo de fibra óptica"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Conectores exactos",
+      "HDMI tipo A macho en ambos extremos"
+     ],
+     [
+      "Señal",
+      "Audio y video digital en un solo cable"
+     ],
+     [
+      "Ventaja",
+      "La fibra óptica mantiene la señal en distancias largas"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -61350,6 +61367,23 @@
      [
       "Recubrimiento",
       "Encauchetado"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Conectores exactos",
+      "HDMI tipo A macho en ambos extremos"
+     ],
+     [
+      "Señal",
+      "Audio y video digital en un solo cable"
+     ],
+     [
+      "Uso",
+      "TV, monitor, consola, PC o decodificador"
      ]
     ]
    ]
@@ -61391,6 +61425,23 @@
       "Encauchetado"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Conectores",
+      "HDMI tipo A macho en ambos extremos"
+     ],
+     [
+      "Señal",
+      "Audio y video digital en un solo cable"
+     ],
+     [
+      "Uso",
+      "TV, monitor, consola, PC o decodificador"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -61427,6 +61478,23 @@
      [
       "Conductor",
       "Cobre"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Conectores exactos",
+      "DisplayPort macho en ambos extremos"
+     ],
+     [
+      "Señal",
+      "Audio y video digital"
+     ],
+     [
+      "Uso",
+      "Tarjeta de video o PC a monitor"
      ]
     ]
    ]
@@ -61466,6 +61534,23 @@
      [
       "Conductor",
       "Cobre"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Conectores exactos",
+      "DisplayPort macho en ambos extremos"
+     ],
+     [
+      "Señal",
+      "Audio y video digital"
+     ],
+     [
+      "Uso",
+      "Tarjeta de video o PC a monitor"
      ]
     ]
    ]
@@ -61509,6 +61594,23 @@
      [
       "Conductor",
       "Cobre"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Conectores exactos",
+      "DisplayPort macho en ambos extremos"
+     ],
+     [
+      "Señal",
+      "Audio y video digital"
+     ],
+     [
+      "Uso",
+      "Tarjeta de video o PC a monitor de alta frecuencia"
      ]
     ]
    ]
@@ -61699,6 +61801,27 @@
       "2 m"
      ]
     ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Velocidad",
+      "Hasta 1 Gb/s (10 Gb/s en tramos de hasta 55 m)"
+     ],
+     [
+      "Ancho de banda",
+      "250 MHz"
+     ],
+     [
+      "Conectores",
+      "RJ45 en ambos extremos"
+     ],
+     [
+      "Uso",
+      "Conectar PC, consola, TV o cámara al router o switch"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -61728,6 +61851,27 @@
      [
       "Longitud",
       "5 m"
+     ]
+    ]
+   ],
+   [
+    "Más datos",
+    [
+     [
+      "Velocidad",
+      "Hasta 1 Gb/s (10 Gb/s en tramos de hasta 55 m)"
+     ],
+     [
+      "Ancho de banda",
+      "250 MHz"
+     ],
+     [
+      "Conectores",
+      "RJ45 en ambos extremos"
+     ],
+     [
+      "Uso",
+      "Conectar PC, consola, TV o cámara al router o switch"
      ]
     ]
    ]
