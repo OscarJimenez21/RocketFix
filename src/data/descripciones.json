@@ -7880,10 +7880,6 @@
       "6000 MHz"
      ],
      [
-      "Disipador",
-      "Sí"
-     ],
-     [
       "Iluminación",
       "RGB"
      ],
@@ -7898,6 +7894,31 @@
      [
       "Voltaje",
       "1,35 V"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Disipador",
+      "Aluminio"
+     ],
+     [
+      "LED",
+      "10 RGB direccionables por módulo, en barra panorámica"
+     ],
+     [
+      "Perfiles",
+      "AMD EXPO e Intel XMP"
+     ],
+     [
+      "Software",
+      "iCUE, con regulación de voltaje integrada"
+     ],
+     [
+      "Compatibilidad",
+      "AMD series 600 y 800; Intel series 600, 700 y 800"
      ]
     ]
    ]
@@ -8048,6 +8069,23 @@
      [
       "Compatible con",
       "Portátiles con ranura DDR4 SO-DIMM"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Latencia",
+      "CL22"
+     ],
+     [
+      "Tipo de módulo",
+      "Sin ECC y sin búfer"
+     ],
+     [
+      "Contactos",
+      "Dorados"
      ]
     ]
    ]
@@ -8370,6 +8408,18 @@
      [
       "Interfaz",
       "SATA"
+     ],
+     [
+      "Capacidad",
+      "512 GB"
+     ],
+     [
+      "Comando TRIM",
+      "Compatible"
+     ],
+     [
+      "S.M.A.R.T.",
+      "Sí, para ver el estado del disco"
      ]
     ]
    ]
@@ -13999,6 +14049,14 @@
      [
       "Presentación",
       "Jeringa"
+     ],
+     [
+      "Espátula",
+      "Incluida"
+     ],
+     [
+      "Almacenamiento",
+      "Hasta 8 años sin abrir"
      ]
     ]
    ],
@@ -14101,6 +14159,18 @@
      [
       "Presentación",
       "Jeringa de 2 g"
+     ],
+     [
+      "Conductividad eléctrica",
+      "No conduce electricidad y no es capacitiva"
+     ],
+     [
+      "Durabilidad",
+      "No se seca con el tiempo"
+     ],
+     [
+      "Almacenamiento",
+      "Hasta 8 años sin abrir"
      ]
     ]
    ],
@@ -14180,6 +14250,18 @@
      [
       "Presentación",
       "Jeringa de 4 g"
+     ],
+     [
+      "Conductividad eléctrica",
+      "No conduce electricidad y no es capacitiva"
+     ],
+     [
+      "Durabilidad",
+      "No se seca con el tiempo"
+     ],
+     [
+      "Almacenamiento",
+      "Hasta 8 años sin abrir"
      ]
     ]
    ],
@@ -14249,6 +14331,18 @@
      [
       "Presentación",
       "Jeringa de 8 g"
+     ],
+     [
+      "Conductividad eléctrica",
+      "No conduce electricidad y no es capacitiva"
+     ],
+     [
+      "Durabilidad",
+      "No se seca con el tiempo"
+     ],
+     [
+      "Almacenamiento",
+      "Hasta 8 años sin abrir"
      ]
     ]
    ],
@@ -16087,6 +16181,23 @@
      [
       "Temperatura de almacenamiento",
       "-20 a 85 °C"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Conector",
+      "USB-A"
+     ],
+     [
+      "Llavero",
+      "Argolla grande"
+     ],
+     [
+      "Color",
+      "Negra con tapa roja"
      ]
     ]
    ]
@@ -20543,6 +20654,31 @@
       "24 horas de reproducción a 78 dB\nBase de carga o puerto de carga con cable USB-C"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Batería",
+      "Unas 24 h"
+     ],
+     [
+      "Alcance",
+      "Hasta 12 m (LIGHTSPEED)"
+     ],
+     [
+      "PLAYSYNC",
+      "Xbox, PS5 y PC/Mac a la vez; cambia con un toque"
+     ],
+     [
+      "Drivers",
+      "40 mm PRO-G GRAPHENE"
+     ],
+     [
+      "Audio inalámbrico",
+      "24 bits / 48 kHz"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -21752,6 +21888,19 @@
      [
       "Referencia",
       "CA-9011167"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Peso",
+      "1 kg"
+     ],
+     [
+      "Compatibilidad",
+      "Cualquier diadema analógica de 3,5 mm"
      ]
     ]
    ]
@@ -26729,6 +26878,27 @@
       "PS5 · PC con Windows y Mac · celulares y tablets Android e iOS (por cable USB-C o Bluetooth)"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Peso",
+      "Unos 280 g"
+     ],
+     [
+      "Medidas",
+      "160 × 66 × 106 mm"
+     ],
+     [
+      "Conexión",
+      "Bluetooth (2,4 GHz) y cable USB-C"
+     ],
+     [
+      "Funciones",
+      "Retroalimentación háptica, gatillos adaptables y micrófono integrado"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -30761,10 +30931,6 @@
     "Medidas y peso",
     [
      [
-      "Peso neto",
-      "19.9 (kg)"
-     ],
-     [
       "Medidas sin empaque (largo × ancho × alto)",
       "680 x 675 x 1145 (mm)"
      ],
@@ -30800,6 +30966,30 @@
      [
       "Asiento",
       "51,5 cm de ancho y 48 cm de fondo"
+     ],
+     [
+      "Reposabrazos",
+      "2D, abatibles"
+     ],
+     [
+      "Cilindro",
+      "Gas clase 4, certificado TÜV"
+     ],
+     [
+      "Ruedas",
+      "75 mm, con funda para reducir ruido"
+     ],
+     [
+      "Soporte lumbar",
+      "Ajustable 4 cm en altura"
+     ],
+     [
+      "Profundidad del asiento",
+      "Ajustable 5 cm"
+     ],
+     [
+      "Certificación",
+      "TÜV, normas BIFMA"
      ]
     ]
    ]
@@ -30837,15 +31027,6 @@
  "p61197": {
   "resumen": "La Cougar PRYME está disponible en acabados premium de cuero PVC o tela tipo lino, con apoyabrazos 3D, soporte lumbar ajustable y capacidad de hasta 120 kg, ofreciendo ergonomía y estilo para setups gaming y profesionales.",
   "secciones": [
-   [
-    "Modelos disponibles",
-    [
-     [
-      "Pryme Gold",
-      "superficie en cuero PVC"
-     ]
-    ]
-   ],
    [
     "Estructura y diseño",
     [
@@ -30899,6 +31080,18 @@
      [
       "Referencia",
       "CGR-PRM-GLB"
+     ],
+     [
+      "Reclinación",
+      "De 90° a 115°"
+     ],
+     [
+      "Cilindro",
+      "Gas clase 4"
+     ],
+     [
+      "Medidas del empaque",
+      "62,7 × 102 × 31,5 cm"
      ]
     ]
    ]
@@ -31266,6 +31459,18 @@
      [
       "Referencia",
       "CGR-RAE-GEB"
+     ],
+     [
+      "Estructura",
+      "Acero"
+     ],
+     [
+      "Reposapiés",
+      "Plegable"
+     ],
+     [
+      "Medidas del empaque",
+      "77 × 68 × 53 cm"
      ]
     ]
    ],
@@ -31866,6 +32071,15 @@
      [
       "Medidas",
       "Alto 196 mm · ancho 115 mm · fondo 115 mm"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Cable",
+      "USB-C a USB-A de 2 m"
      ]
     ]
    ]
@@ -32584,6 +32798,27 @@
       "USB, con cable"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Sensor de dirección",
+      "Efecto Hall"
+     ],
+     [
+      "Pedal de freno",
+      "No lineal"
+     ],
+     [
+      "Base de los pedales",
+      "Alfombra antideslizante, autocalibración"
+     ],
+     [
+      "Conexión para palanca",
+      "DB-9 (palanca opcional)"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -33227,6 +33462,19 @@
      [
       "Peso aproximado",
       "5 kg"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Motor",
+      "Servo de 20 polos, baja inercia"
+     ],
+     [
+      "Encoder",
+      "Magnético de 24 bits"
      ]
     ]
    ]
@@ -46407,6 +46655,35 @@
       "No incluida"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Tarjeta de video",
+      "Hasta 410 mm"
+     ],
+     [
+      "Altura máxima del disipador",
+      "160 mm"
+     ],
+     [
+      "Radiadores",
+      "360 mm abajo y 240 mm al lado, a la vez"
+     ],
+     [
+      "Fuente de poder (largo)",
+      "Hasta 240 mm con cables"
+     ],
+     [
+      "Bahías",
+      "1 de 3,5\" y 2 de 2,5\""
+     ],
+     [
+      "Medidas",
+      "43,6 × 29 × 37 cm"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -46481,6 +46758,27 @@
      [
       "Incluye",
       "3 ventiladores ARGB y filtro de polvo"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Altura máxima del disipador",
+      "160 mm"
+     ],
+     [
+      "Radiadores",
+      "Arriba hasta 360 mm y al lado hasta 240 mm"
+     ],
+     [
+      "Tarjeta con radiador lateral",
+      "Hasta 270 mm"
+     ],
+     [
+      "Fuente de poder (largo)",
+      "Hasta 210 mm con la jaula de discos, 270 mm sin ella"
      ]
     ]
    ]
@@ -48988,6 +49286,10 @@
      [
       "Espátula",
       "Incluida"
+     ],
+     [
+      "Almacenamiento",
+      "Hasta 8 años sin abrir"
      ]
     ]
    ],
@@ -49430,6 +49732,43 @@
       "Canvas Go! Plus (SDCG4)"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Formato",
+      "exFAT"
+     ],
+     [
+      "Medidas de la tarjeta",
+      "11 × 15 × 1 mm"
+     ],
+     [
+      "Adaptador SD",
+      "24 × 32 × 2,1 mm"
+     ],
+     [
+      "Temperatura de uso",
+      "-25 a 85 °C"
+     ],
+     [
+      "Temperatura de almacenamiento",
+      "-40 a 85 °C"
+     ],
+     [
+      "Resistente al agua",
+      "IPX7 (1 m durante 30 min)"
+     ],
+     [
+      "Rayos X",
+      "Protegida (ISO 7816-1)"
+     ],
+     [
+      "Voltaje",
+      "3,3 V"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -49630,6 +49969,15 @@
      [
       "Peso",
       "8,72 g"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Color",
+      "Negro, con tapa negra"
      ]
     ]
    ]
@@ -49961,6 +50309,19 @@
       "Windows 11, macOS 13.7.6+, Linux 4.4+ y Chrome OS"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Color",
+      "Negro, con tapa turquesa"
+     ],
+     [
+      "Temperatura de almacenamiento",
+      "-20 a 85 °C"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -50034,6 +50395,19 @@
      [
       "Compatible con",
       "Windows 11, macOS 13.7.6+, Linux 4.4+ y Chrome OS"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Color",
+      "Negro, con tapa naranja"
+     ],
+     [
+      "Temperatura de almacenamiento",
+      "-20 a 85 °C"
      ]
     ]
    ]
@@ -51373,6 +51747,35 @@
      [
       "Sincronización",
       "FreeSync"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Calibración",
+      "De fábrica, Delta E < 2 (Calman Verified)"
+     ],
+     [
+      "USB-C",
+      "DisplayPort Alt Mode y carga de 96 W"
+     ],
+     [
+      "Puertos",
+      "DisplayPort 1.4, HDMI 2.1, 3 USB-A 3.2 y 1 USB-C"
+     ],
+     [
+      "KVM",
+      "Automático, para 2 computadores"
+     ],
+     [
+      "Parlantes",
+      "2 × 2 W"
+     ],
+     [
+      "Peso",
+      "5,91 kg con base"
      ]
     ]
    ]
@@ -57251,6 +57654,15 @@
       "0,39 kg"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Gatillos con impulso",
+      "Sí"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -57346,6 +57758,10 @@
      [
       "Conexión",
       "USB-C, con cable"
+     ],
+     [
+      "Gatillos con impulso",
+      "Sí"
      ]
     ]
    ]
@@ -57420,6 +57836,35 @@
      [
       "Peso",
       "0,30 kg"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Botones traseros",
+      "2, reasignables"
+     ],
+     [
+      "Audio",
+      "Conector de 3,5 mm con mezcla juego/chat, volumen y silencio del micrófono"
+     ],
+     [
+      "Vibración",
+      "Motores de vibración y gatillos con impulso"
+     ],
+     [
+      "Zonas RGB",
+      "8, con 4 modos"
+     ],
+     [
+      "App",
+      "Control Hub"
+     ],
+     [
+      "Conector",
+      "USB-C"
      ]
     ]
    ]
@@ -59323,10 +59768,6 @@
       "27,1 kg"
      ],
      [
-      "Peso neto",
-      "27.1(kg)"
-     ],
-     [
       "Medidas sin empaque (ancho × alto × fondo)",
       "700 x 590 x 1310 (mm)"
      ]
@@ -59358,6 +59799,22 @@
      [
       "Referencia",
       "CGR-ARX-BLB"
+     ],
+     [
+      "Reclinación",
+      "De 90° a 150°"
+     ],
+     [
+      "Mecanismo",
+      "Inclinación con control de tensión (RocX!)"
+     ],
+     [
+      "Cilindro",
+      "Gas clase 4"
+     ],
+     [
+      "Base",
+      "Acero, de 5 puntas"
      ]
     ]
    ]
@@ -59492,10 +59949,6 @@
      [
       "Peso neto",
       "31.3 (kg)"
-     ],
-     [
-      "Medidas sin empaque (ancho × alto × fondo)",
-      "1250 x 810 x 740 (mm)"
      ]
     ]
    ],
@@ -59521,6 +59974,18 @@
      [
       "Sincronización",
       "ASUS Aura Sync, Gigabyte RGB Fusion, MSI Mystic Light y ASRock Polychrome Sync"
+     ],
+     [
+      "Carga máxima",
+      "150 kg"
+     ],
+     [
+      "Altura",
+      "Fija, 81 cm"
+     ],
+     [
+      "Estructura",
+      "Acero soldado de alta resistencia"
      ]
     ]
    ]
@@ -61508,6 +61973,19 @@
      [
       "Referencia",
       "RC81-03630101"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Exterior",
+      "Poliéster resistente a desgarros y al agua"
+     ],
+     [
+      "Correas MOLLE",
+      "Para sumar bolsillos"
      ]
     ]
    ]
@@ -83861,6 +84339,23 @@
      [
       "Corriente de salida (máx., carga rápida)",
       "PDO: 3 A (9 V, 15 V), 2,25 A (20 V) / PPS: 2,25 A (5,0-20,0 V)"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Color",
+      "Negro"
+     ],
+     [
+      "Protecciones",
+      "Sobrecorriente, cortocircuito y temperatura"
+     ],
+     [
+      "Referencia",
+      "EP-T4510"
      ]
     ]
    ]
@@ -110479,14 +110974,6 @@
     "Características",
     [
      [
-      "Capacidad",
-      "16 GB"
-     ],
-     [
-      "Velocidad",
-      "5600MT/s"
-     ],
-     [
       "Latencia",
       "CL40"
      ],
@@ -110501,6 +110988,31 @@
      [
       "Dimensiones",
       "133,35 mm x 42,23 mm x 7,11 mm"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Capacidad",
+      "16 GB"
+     ],
+     [
+      "Velocidad",
+      "5600 MT/s"
+     ],
+     [
+      "On-Die ECC",
+      "Sí"
+     ],
+     [
+      "Subcanales",
+      "2 de 32 bits"
+     ],
+     [
+      "Plug N Play",
+      "No (se configura con XMP o EXPO)"
      ]
     ]
    ]
@@ -110568,14 +111080,6 @@
     "Características",
     [
      [
-      "Capacidad",
-      "32 GB"
-     ],
-     [
-      "Velocidad",
-      "5600MT/s"
-     ],
-     [
       "Latencia",
       "CL40"
      ],
@@ -110590,6 +111094,31 @@
      [
       "Dimensiones",
       "133,35 mm x 42,23 mm x 7,11 mm"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Capacidad",
+      "32 GB"
+     ],
+     [
+      "Velocidad",
+      "5600 MT/s"
+     ],
+     [
+      "On-Die ECC",
+      "Sí"
+     ],
+     [
+      "Subcanales",
+      "2 de 32 bits"
+     ],
+     [
+      "Plug N Play",
+      "No (se configura con XMP o EXPO)"
      ]
     ]
    ]
@@ -124761,16 +125290,8 @@
     "Características",
     [
      [
-      "Nombre del producto",
-      "Silla para juegos COUGAR ARMOUR ELITE"
-     ],
-     [
       "Soporte de peso",
       "120 kg"
-     ],
-     [
-      "Peso del Producto",
-      "20 kg"
      ]
     ]
    ],
@@ -124805,6 +125326,30 @@
      [
       "Asiento",
       "55 cm de ancho y 49 cm de fondo"
+     ],
+     [
+      "Reposabrazos",
+      "2D (altura y lado)"
+     ],
+     [
+      "Cilindro",
+      "Gas clase 4"
+     ],
+     [
+      "Base",
+      "Acero, de 5 puntas"
+     ],
+     [
+      "Ruedas",
+      "2 pulgadas"
+     ],
+     [
+      "Estructura",
+      "Acero completa"
+     ],
+     [
+      "Inclinación",
+      "Perilla bajo el asiento para la tensión"
      ]
     ]
    ]
@@ -124912,10 +125457,6 @@
     "Características",
     [
      [
-      "Nombre del producto",
-      "COUGAR Ranger Elite Gaming Sofa"
-     ],
-     [
       "Superficie",
       "Cuero PVC"
      ],
@@ -124948,6 +125489,22 @@
      [
       "Referencia",
       "CGR-RAE"
+     ],
+     [
+      "Estructura",
+      "Acero"
+     ],
+     [
+      "Reposapiés",
+      "Plegable"
+     ],
+     [
+      "Medidas del empaque",
+      "77 × 68 × 53 cm"
+     ],
+     [
+      "Peso con empaque",
+      "28 kg"
      ]
     ]
    ],
@@ -128654,6 +129211,31 @@
       "Ranura M.2 para SSD NVMe PCIe Gen4 de 250 GB a 4 TB"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Procesador",
+      "AMD Ryzen Zen 2, 8 núcleos / 16 hilos, hasta 3,5 GHz"
+     ],
+     [
+      "Gráficos",
+      "AMD Radeon RDNA 2 con trazado de rayos, hasta 2,23 GHz (10,3 TFLOPS)"
+     ],
+     [
+      "Lectura del SSD",
+      "5,5 GB/s"
+     ],
+     [
+      "Medidas con lector",
+      "358 × 96 × 216 mm, unos 3,2 kg"
+     ],
+     [
+      "Medidas digital",
+      "358 × 80 × 216 mm, unos 2,6 kg"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -129034,6 +129616,30 @@
      [
       "Sensibilidad",
       "114 dB"
+     ],
+     [
+      "Impedancia",
+      "32 kΩ a 1 kHz"
+     ],
+     [
+      "Peso",
+      "282 g"
+     ],
+     [
+      "Sensibilidad del micrófono",
+      "-41 dB ± 3 dB"
+     ],
+     [
+      "Respuesta del micrófono",
+      "100 Hz – 10 kHz"
+     ],
+     [
+      "Patrón del micrófono",
+      "Omnidireccional"
+     ],
+     [
+      "Sonido envolvente",
+      "Dolby Audio 7.1 y SoundID con el adaptador USB e iCUE (PC y Mac)"
      ]
     ]
    ]
@@ -129619,6 +130225,31 @@
      [
       "Compatibilidad",
       "Optimizado para placas Intel Z690/Z790 y AMD serie 600; en ranuras PCIe 4.0 funciona con menor velocidad"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Lectura aleatoria",
+      "Hasta 1,7 millones de IOPS (QD32)"
+     ],
+     [
+      "Resistencia",
+      "3.000 TBW"
+     ],
+     [
+      "MTBF",
+      "1.600.000 horas"
+     ],
+     [
+      "Memoria",
+      "NAND 3D TLC"
+     ],
+     [
+      "Temperatura de uso",
+      "0 a 70 °C"
      ]
     ]
    ]
@@ -130729,6 +131360,27 @@
       "1,8 m"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Batería",
+      "4000 mAh, hasta 20 días sin luces"
+     ],
+     [
+      "Carga",
+      "Unas 6 h por USB"
+     ],
+     [
+      "Rollover",
+      "N-Key y anti-ghosting de 26 teclas"
+     ],
+     [
+      "Pantalla",
+      "1,06\" de estado"
+     ]
+    ]
    ]
   ]
  },
@@ -131004,6 +131656,23 @@
      [
       "Dimensiones",
       "133,35 mm x 34,1 mm x 7,2 mm"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Tipo",
+      "DDR4 DIMM, para computador de escritorio"
+     ],
+     [
+      "Perfiles",
+      "Intel XMP y listo para AMD Ryzen"
+     ],
+     [
+      "Disipador",
+      "Perfil bajo (34,1 mm de alto)"
      ]
     ]
    ]
@@ -134313,6 +134982,23 @@
       "CT-9010010-WW"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Temperatura de uso",
+      "-40 a 150 °C"
+     ],
+     [
+      "Viscosidad",
+      "Baja"
+     ],
+     [
+      "Recomendada para",
+      "Procesadores de 250 W o más"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -134728,6 +135414,31 @@
      [
       "Iluminación",
       "No"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Respuesta de frecuencia",
+      "20 Hz – 20 kHz"
+     ],
+     [
+      "Impedancia",
+      "32 Ω a 1 kHz"
+     ],
+     [
+      "Sensibilidad",
+      "113 dB ± 3 dB"
+     ],
+     [
+      "Impedancia del micrófono",
+      "2,2 kΩ"
+     ],
+     [
+      "Respuesta del micrófono",
+      "100 Hz – 10 kHz"
      ]
     ]
    ]
@@ -135551,6 +136262,19 @@
      [
       "Referencia",
       "CT-9010016-WW"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Viscosidad",
+      "Baja"
+     ],
+     [
+      "Corrosión",
+      "No corrosiva"
      ]
     ]
    ]
