@@ -23636,6 +23636,30 @@
      [
       "Batería",
       "No tiene; funciona con cable"
+     ],
+     [
+      "Rapid Trigger",
+      "Sí"
+     ],
+     [
+      "DKS",
+      "Hasta 4 acciones por tecla"
+     ],
+     [
+      "Antighosting",
+      "100 %, N-key rollover"
+     ],
+     [
+      "Switches intercambiables",
+      "Sí, en caliente (solo switches magnéticos)"
+     ],
+     [
+      "Software",
+      "Redragon HE"
+     ],
+     [
+      "Medidas",
+      "29,6 × 10,6 × 3,4 cm aprox."
      ]
     ]
    ]
@@ -27056,6 +27080,19 @@
      [
       "Software",
       "No requiere software."
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Gatillos",
+      "Analógicos (función exclusiva en PS5)"
+     ],
+     [
+      "Incluye",
+      "Cable de conexión, base de carga, 3 crucetas y manual"
      ]
     ]
    ]
@@ -32806,6 +32843,15 @@
       "Plástico ABS y metal"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Mac",
+      "Hay instalador para macOS"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -32873,6 +32919,19 @@
      [
       "Peso",
       "212 g sin el cable"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Color",
+      "Negro"
+     ],
+     [
+      "Cambio automático de perfiles",
+      "Sí"
      ]
     ]
    ]
@@ -44717,6 +44776,10 @@
      [
       "Garantía del fabricante",
       "Limitada de por vida"
+     ],
+     [
+      "Línea",
+      "Patriot Signature Line"
      ]
     ]
    ]
@@ -47974,10 +48037,6 @@
       "EATX (12″ × 10,9″), ATX, Micro-ATX y Mini-ITX"
      ],
      [
-      "Puertos de E/S frontales",
-      "1 × Conector para auriculares / micrófono\n2 × USB 3.2 Gen 1\n2 × USB 3.2 Gen 2×2 Tipo C"
-     ],
-     [
       "Longitud máxima de tarjeta gráfica",
       "368 mm"
      ],
@@ -48013,6 +48072,10 @@
      [
       "Fuente de poder",
       "Hasta 190 mm de largo"
+     ],
+     [
+      "Puertos frontales",
+      "Audífonos/micrófono, 2 × USB 3.2 Gen 1 y 2 × USB 3.2 Gen 2x2 tipo C"
      ]
     ]
    ]
@@ -51318,12 +51381,49 @@
       "2,5 pulgadas, portátil"
      ],
      [
-      "Conexión",
-      "USB 3.0"
-     ],
-     [
       "Referencia",
       "HDTP340XK3CA"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Interfaz",
+      "USB 3.2 Gen 1 (USB 3.0), conector USB-A"
+     ],
+     [
+      "Transferencia",
+      "Hasta 5 Gb/s (USB 3.0) · hasta 480 Mb/s (USB 2.0)"
+     ],
+     [
+      "Sistema de archivos",
+      "NTFS para Windows; en Mac hay que reformatearlo"
+     ],
+     [
+      "Medidas",
+      "78 × 109 × 19,5 mm"
+     ],
+     [
+      "Peso",
+      "206 g"
+     ],
+     [
+      "Acabado",
+      "Negro mate"
+     ],
+     [
+      "Compatible con",
+      "PC con Windows 11 y Mac (reformateando)"
+     ],
+     [
+      "Garantía del fabricante",
+      "1 año limitada"
+     ],
+     [
+      "Uso",
+      "Portátiles y computadores de escritorio"
      ]
     ]
    ]
@@ -58578,6 +58678,14 @@
      [
       "Gatillos con impulso",
       "Sí"
+     ],
+     [
+      "Iluminación",
+      "Everglow: el diseño se ilumina al conectarlo"
+     ],
+     [
+      "Incluye",
+      "Control, cable USB-C de 2,5 m y guía rápida"
      ]
     ]
    ]
@@ -58868,6 +58976,27 @@
       "0,36 kg"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Batería",
+      "Recargable, hasta 40 horas por carga"
+     ],
+     [
+      "Botones traseros",
+      "2 programables"
+     ],
+     [
+      "Controles de movimiento",
+      "Sí"
+     ],
+     [
+      "Licencia",
+      "Oficial de Nintendo"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -58938,6 +59067,27 @@
      [
       "Licencia",
       "Oficial de Nintendo"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Alcance inalámbrico",
+      "Hasta 9 m"
+     ],
+     [
+      "Medidas",
+      "160 × 135 × 65 mm"
+     ],
+     [
+      "Peso",
+      "0,36 kg"
+     ],
+     [
+      "Incluye",
+      "Control, cable USB-C de 1 m y guía rápida"
      ]
     ]
    ]
@@ -63058,6 +63208,10 @@
      [
       "Compatible con",
       "Razer Blade 14 y portátiles de tamaño similar"
+     ],
+     [
+      "Garantía del fabricante",
+      "Hasta 1 año"
      ]
     ]
    ]
@@ -113998,6 +114152,15 @@
       "943-000783"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Superficie",
+      "Tela tratada con calor a 200 °C para un deslizamiento constante"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -133188,14 +133351,6 @@
     "General",
     [
      [
-      "Conexión",
-      "Cable 3,5 mm de 1,8 m"
-     ],
-     [
-      "Micrófono",
-      "Desmontable"
-     ],
-     [
       "Parlantes",
       "53 mm"
      ],
@@ -133211,10 +133366,6 @@
      [
       "Respuesta de frecuencia",
       "20 Hz – 20 kHz"
-     ],
-     [
-      "Cable",
-      "1,8 m, desmontable"
      ],
      [
       "Accesorios incluidos",
@@ -133235,6 +133386,30 @@
      [
       "Peso",
       "253 g aprox."
+     ],
+     [
+      "Conexión",
+      "Jack 3,5 mm (TRRS) + adaptador en Y incluido"
+     ],
+     [
+      "Cable",
+      "2 m, de goma resistente"
+     ],
+     [
+      "Micrófono",
+      "Unidireccional, flexible y desmontable"
+     ],
+     [
+      "Salida",
+      "Estéreo analógica"
+     ],
+     [
+      "Materiales",
+      "Diadema metálica y almohadillas de tela"
+     ],
+     [
+      "Software",
+      "No necesita (plug and play)"
      ]
     ]
    ]
