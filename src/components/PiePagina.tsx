@@ -98,7 +98,8 @@ function RutaCohete() {
 
 /** Grupos de las formas de pago del pie (idea 40), por nombre en pagos.json. Una forma que no esté en ningún grupo va en «Otras» */
 const GRUPOS_PAGO: { titulo: string; nombres: string[] }[] = [
-  { titulo: "Tarjetas", nombres: ["Visa", "Mastercard", "Bold, pago en línea"] },
+  // 24/12/2026: + American Express y Crédito Fácil Codensa, que Bold también recibe en pagos en línea
+  { titulo: "Tarjetas", nombres: ["Visa", "Mastercard", "American Express", "Crédito Fácil Codensa", "Bold, pago en línea"] },
   { titulo: "Transferencias y billeteras", nombres: ["PSE", "Bre-B", "DaviPlata", "Nu", "Grupo Aval"] },
   { titulo: "Contra entrega", nombres: ["Efectivo"] }
 ];

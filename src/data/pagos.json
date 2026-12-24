@@ -19,6 +19,18 @@
    "alt": "Mastercard"
   },
   {
+   "nombre": "American Express",
+   "archivo": "pagos/american-express.png",
+   "icono": null,
+   "alt": "American Express"
+  },
+  {
+   "nombre": "Crédito Fácil Codensa",
+   "archivo": "pagos/codensa.png",
+   "icono": null,
+   "alt": "Tarjeta Crédito Fácil Codensa"
+  },
+  {
    "nombre": "PSE",
    "archivo": "pagos/pse.png",
    "icono": null,
