@@ -7630,6 +7630,14 @@
      [
       "Perfil de overclock",
       "Intel XMP 2.0"
+     ],
+     [
+      "Formato",
+      "UDIMM, 1 módulo"
+     ],
+     [
+      "Garantía del fabricante",
+      "Limitada de por vida"
      ]
     ]
    ]
@@ -35300,6 +35308,35 @@
       "Blanca"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Drivers",
+      "12,4 mm con diafragma de titanio + unidad piezocerámica de 5,5 mm"
+     ],
+     [
+      "Cancelación de ruido",
+      "Activa, hasta 49 dB"
+     ],
+     [
+      "Autonomía",
+      "Hasta 10 h; 42 h con el estuche"
+     ],
+     [
+      "Carga rápida",
+      "10 minutos dan unas 4 horas de uso"
+     ],
+     [
+      "Resistencia",
+      "IP54 (los audífonos)"
+     ],
+     [
+      "Peso",
+      "5 g cada audífono; 43,2 g con el estuche"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -44300,6 +44337,10 @@
      [
       "Formato",
       "UDIMM, 1 módulo de 16 GB"
+     ],
+     [
+      "Garantía del fabricante",
+      "Limitada de por vida"
      ]
     ]
    ]
@@ -50035,12 +50076,41 @@
       "30 g en jeringa"
      ],
      [
-      "Color",
-      "Plateado"
-     ],
-     [
       "Uso",
       "Procesadores, tarjetas de video, consolas y portátiles"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Color",
+      "Gris"
+     ],
+     [
+      "Conductividad térmica",
+      "1,93 W/m·K o más"
+     ],
+     [
+      "Temperatura de uso",
+      "-30 a 280 °C"
+     ],
+     [
+      "Impedancia térmica",
+      "Menos de 0,225 °C·in²/W"
+     ],
+     [
+      "Densidad",
+      "Más de 2 g/cm³"
+     ],
+     [
+      "Conductividad eléctrica",
+      "No conduce (aislante)"
+     ],
+     [
+      "Modelo",
+      "HY510"
      ]
     ]
    ]
@@ -57692,22 +57762,6 @@
      [
       "Fondo (Grosor)",
       "3 mm"
-     ],
-     [
-      "Efecto de iluminación",
-      "No aplica"
-     ],
-     [
-      "Tipo de conector",
-      "No aplica"
-     ],
-     [
-      "Longitud del cable",
-      "No aplica"
-     ],
-     [
-      "Voltaje",
-      "No aplica"
      ]
     ]
    ],
@@ -57717,6 +57771,31 @@
      [
       "Color",
       "Blanco"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Iluminación",
+      "No tiene"
+     ],
+     [
+      "Base",
+      "Caucho antideslizante"
+     ],
+     [
+      "Bordes",
+      "Costuras reforzadas que evitan que se deshilache"
+     ],
+     [
+      "Línea",
+      "FRONTLINE XL Saga Series"
+     ],
+     [
+      "Garantía del fabricante",
+      "2 años"
      ]
     ]
    ]
@@ -82928,6 +83007,15 @@
       "In-ear, con cable"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Garantía del fabricante",
+      "1 año (Apple)"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -83006,6 +83094,15 @@
      [
       "Requiere",
       "iOS 10 o posterior"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Garantía del fabricante",
+      "1 año (Apple)"
      ]
     ]
    ]
@@ -85212,6 +85309,15 @@
       "Se vende por separado"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Garantía del fabricante",
+      "1 año (Apple)"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -86086,6 +86192,23 @@
       "60 g"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Chip E-Marker",
+      "Sí, controla la corriente para cargar de forma segura"
+     ],
+     [
+      "Carga rápida",
+      "USB PD 3.0 y QC 3.0, hasta 100 W"
+     ],
+     [
+      "Garantía del fabricante",
+      "1 año"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -86119,6 +86242,71 @@
   "distintas": [
    0,
    1
+  ],
+  "secciones": [
+   [
+    "Batería",
+    [
+     [
+      "Capacidad",
+      "5.000 mAh (3,87 V · 19,35 Wh)"
+     ],
+     [
+      "Capacidad nominal",
+      "3.000 mAh a 5 V"
+     ]
+    ]
+   ],
+   [
+    "Carga",
+    [
+     [
+      "Salida por cable",
+      "Hasta 22,5 W (5 V⎓3 A · 9 V⎓2,22 A · 10 V⎓2,25 A)"
+     ],
+     [
+      "Carga inalámbrica magnética",
+      "5 W, 7,5 W (iPhone), 10 W (Xiaomi 13 o posterior) y 15 W (EPP)"
+     ],
+     [
+      "Entrada",
+      "Hasta 20 W por USB-C"
+     ],
+     [
+      "Puerto",
+      "1 USB-C de entrada y salida"
+     ],
+     [
+      "Carga simultánea",
+      "Por cable e inalámbrica al mismo tiempo"
+     ],
+     [
+      "Compatible con",
+      "iPhone con carga magnética y teléfonos con carga inalámbrica Qi"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Medidas",
+      "102 × 69,6 × 8,7 mm"
+     ],
+     [
+      "Peso",
+      "122 g"
+     ],
+     [
+      "Color",
+      "Morado"
+     ],
+     [
+      "Modelo",
+      "Xiaomi Super Slim Magnetic Power Bank 5000 (WPB0507S)"
+     ]
+    ]
+   ]
   ]
  },
  "tecipad11": {
@@ -88756,6 +88944,14 @@
      [
       "Protección",
       "Contra sobrecarga"
+     ],
+     [
+      "Batería",
+      "Polímero de litio"
+     ],
+     [
+      "Linterna",
+      "Sí, integrada"
      ]
     ]
    ]
@@ -111752,10 +111948,6 @@
       "20 W"
      ],
      [
-      "Salida",
-      "5 V⎓3 A · 9 V⎓2,22 A · 12 V⎓1,67 A"
-     ],
-     [
       "Entrada",
       "100 – 240 V, 50/60 Hz, 0,5 A"
      ],
@@ -111766,6 +111958,31 @@
      [
       "Carga rápida",
       "Power Delivery (PD)"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Salida",
+      "5 V⎓3 A · 9 V⎓2,22 A · 12 V⎓1,67 A"
+     ],
+     [
+      "Modelo",
+      "AD201"
+     ],
+     [
+      "Peso",
+      "43,8 g"
+     ],
+     [
+      "Temperatura de uso",
+      "0 a 40 °C"
+     ],
+     [
+      "Agua",
+      "No es resistente al agua"
      ]
     ]
    ]
@@ -125792,6 +126009,10 @@
      [
       "Bordes",
       "Cosidos"
+     ],
+     [
+      "Construcción",
+      "Superficie firme y base suave, no se enrolla"
      ]
     ]
    ]
@@ -131869,6 +132090,19 @@
       "CT2000P510SSD8"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Garantía del fabricante",
+      "5 años o hasta el TBW, lo que ocurra primero"
+     ],
+     [
+      "Consumo",
+      "Cerca de 25 % menos que las SSD Gen5 anteriores de Crucial"
+     ]
+    ]
    ]
   ],
   "cifras": [
@@ -137628,6 +137862,22 @@
      [
       "Accesorios incluidos",
       "Extractor de teclas y de switches, 5 switches de repuesto y cable"
+     ],
+     [
+      "Teclas",
+      "87"
+     ],
+     [
+      "Switches intercambiables",
+      "Sí, en caliente (hot-swap)"
+     ],
+     [
+      "Switch rojo",
+      "Lineal, 45 g de fuerza"
+     ],
+     [
+      "Conector del cable",
+      "Micro-USB a USB-A"
      ]
     ]
    ]
@@ -139460,6 +139710,15 @@
       "Base de escritorio y brazo articulado"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Garantía",
+      "12 meses"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -140152,6 +140411,51 @@
      [
       "Control",
       "Por voz y con los botones de la parte de arriba"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Parlante",
+      "2,5\" (63,5 mm) de rango completo"
+     ],
+     [
+      "Procesador de sonido",
+      "Texas Instruments TAS5805M"
+     ],
+     [
+      "Micrófonos",
+      "2 de campo lejano, con botón para apagarlos"
+     ],
+     [
+      "Wi-Fi",
+      "2,4 GHz y 5 GHz"
+     ],
+     [
+      "Bluetooth",
+      "4.2 (A2DP)"
+     ],
+     [
+      "Compatible con",
+      "Android 4.4 o iOS 9.0 en adelante"
+     ],
+     [
+      "Alimentación",
+      "12 V⎓1,5 A"
+     ],
+     [
+      "Medidas",
+      "131 × 104 × 151 mm"
+     ],
+     [
+      "Peso",
+      "853 g"
+     ],
+     [
+      "Modelo",
+      "L09G"
      ]
     ]
    ]
@@ -142492,30 +142796,16 @@
      ],
      [
       "Tamaño del portátil",
-      "Hasta 15,6\""
+      "Hasta 15,6\" (sirve hasta 16\")"
      ],
      [
-      "Color",
-      "Negro"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Medidas",
-      "39 × 29 × 10 cm"
+      "Capacidad",
+      "16 L"
      ],
      [
       "Peso",
-      "380 g"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
+      "Aprox. 0,4 kg"
+     ],
      [
       "Material",
       "Poliéster y malla"
@@ -142523,6 +142813,14 @@
      [
       "Bolsillos",
       "5, uno para botella"
+     ],
+     [
+      "Color",
+      "Negro"
+     ],
+     [
+      "Referencia",
+      "TSB966GL"
      ]
     ]
    ]
@@ -142969,6 +143267,15 @@
      [
       "Control de calidad",
       "Probada a mano y validada para compatibilidad"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Garantía del fabricante",
+      "Limitada de por vida"
      ]
     ]
    ]
