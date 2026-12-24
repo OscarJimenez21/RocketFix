@@ -30102,6 +30102,19 @@
       "ST-MO-91"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Botón de encendido",
+      "Sí, para ahorrar batería"
+     ],
+     [
+      "Conexión automática",
+      "Tecnología Smart Link"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -34373,6 +34386,31 @@
      [
       "Color",
       "Negro"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Voltaje del conector",
+      "300 V mínimo"
+     ],
+     [
+      "Encabezados compatibles",
+      "RGB de 4 pines y RGBW de 5 pines, sin adaptador"
+     ],
+     [
+      "Conexión",
+      "En cadena, 1 entrada a 3 salidas"
+     ],
+     [
+      "Referencia",
+      "R4-ACCY-RGBS-R2"
+     ],
+     [
+      "Garantía del fabricante",
+      "2 años"
      ]
     ]
    ]
@@ -64013,6 +64051,10 @@
      [
       "Línea",
       "MasterAccessory Riser Cable V2"
+     ],
+     [
+      "Garantía del fabricante",
+      "1 año"
      ]
     ]
    ]
@@ -64091,6 +64133,10 @@
      [
       "Línea",
       "MasterAccessory Riser Cable V2"
+     ],
+     [
+      "Color",
+      "Negro"
      ]
     ]
    ]
