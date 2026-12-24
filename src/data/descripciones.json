@@ -29913,8 +29913,36 @@
     "Características",
     [
      [
-      "Características",
-      "Tecnología inalambrica 2,4 GHz\nReceptor micro USB\nResolución 1200 DPI\nCuenta con botón de encendido y apagado\nTecnología Smart link para conexión automática."
+      "Tipo",
+      "Mouse óptico inalámbrico"
+     ],
+     [
+      "Conexión",
+      "2,4 GHz con receptor USB, plug and play"
+     ],
+     [
+      "Resolución",
+      "Hasta 1200 DPI"
+     ],
+     [
+      "Alimentación",
+      "1 pila AA (no incluida)"
+     ],
+     [
+      "Ahorro de energía",
+      "Sí"
+     ],
+     [
+      "Compatible con",
+      "Windows y macOS"
+     ],
+     [
+      "Color",
+      "Negro"
+     ],
+     [
+      "Modelo",
+      "ST-MO-91"
      ]
     ]
    ]
@@ -54604,6 +54632,49 @@
   "distintas": [
    0,
    1
+  ],
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Modelo",
+      "Cooler Master MasterAccessory GEM"
+     ],
+     [
+      "Tipo",
+      "Soporte magnético para periféricos: diadema, control y más"
+     ],
+     [
+      "Montaje",
+      "Imanes potentes con material antideslizante"
+     ],
+     [
+      "Superficies",
+      "Materiales magnéticos y no magnéticos de la caja del PC"
+     ],
+     [
+      "Carga máxima",
+      "Hasta 2 kg"
+     ],
+     [
+      "Brazos",
+      "Con recubrimiento de goma que protege los equipos"
+     ],
+     [
+      "Cables",
+      "Canales para pasar el cable y cargar mientras cuelga"
+     ],
+     [
+      "Diseño",
+      "Hexagonal"
+     ],
+     [
+      "Personalización",
+      "Piezas imprimibles en 3D (archivos oficiales en Printables)"
+     ]
+    ]
+   ]
   ]
  },
  "p20280": {
@@ -62985,6 +63056,35 @@
      [
       "Referencia",
       "ST-SL-005"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Medidas",
+      "35 × 26 cm"
+     ],
+     [
+      "Forro interior",
+      "Tela"
+     ],
+     [
+      "Cierre",
+      "Cremallera"
+     ],
+     [
+      "Resistente al agua",
+      "Sí"
+     ],
+     [
+      "Protección",
+      "Interior acolchado contra golpes, líquidos y rayones"
+     ],
+     [
+      "Color",
+      "Negro"
      ]
     ]
    ]
@@ -123655,17 +123755,40 @@
     "Características",
     [
      [
-      "Características",
-      "Base de Fibra de carbono\nPalanca de ajuste, soporte de diadema y vaso\nPatas y soporte metálico\nIluminación RGB en los bordes\nSistema Eléctrico ajustable en altura desde 73 cm hasta 105 cm"
-     ]
-    ]
-   ],
-   [
-    "Medidas",
-    [
+      "Tipo",
+      "Escritorio gamer"
+     ],
+     [
+      "Modelo",
+      "AY-1"
+     ],
+     [
+      "Superficie",
+      "Fibra de carbono"
+     ],
      [
       "Medidas",
-      "Altura Base 73 cm\nAltura Max 105 cm\nLargo1,60 cm\nAncho 60 cm"
+      "160 × 60 cm"
+     ],
+     [
+      "Altura",
+      "Ajustable eléctricamente de 73 a 105 cm"
+     ],
+     [
+      "Iluminación",
+      "RGB en los laterales"
+     ],
+     [
+      "Portavasos",
+      "Sí"
+     ],
+     [
+      "Soporte para diadema",
+      "Sí"
+     ],
+     [
+      "Estructura",
+      "Patas y soporte metálicos"
      ]
     ]
    ]
@@ -126069,6 +126192,23 @@
      [
       "Número total de salidas",
       "8 (NEMA 5-15R)"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Medidas",
+      "Aprox. 12 × 32 × 18 cm"
+     ],
+     [
+      "Garantía",
+      "1 año"
+     ],
+     [
+      "Uso",
+      "Hogar u oficina"
      ]
     ]
    ]
@@ -139806,23 +139946,43 @@
   "resumen": "Escritorio gamer Power Group AY-1 de 160 cm con acabado en fibra de carbono, altura eléctrica y luces RGB.",
   "secciones": [
    [
-    "Lo principal",
+    "Características",
     [
      [
-      "Ancho",
-      "160 cm"
+      "Tipo",
+      "Escritorio gamer"
+     ],
+     [
+      "Modelo",
+      "AY-1"
+     ],
+     [
+      "Superficie",
+      "Fibra de carbono"
+     ],
+     [
+      "Medidas",
+      "160 × 60 cm"
      ],
      [
       "Altura",
-      "eléctrica"
-     ],
-     [
-      "Acabado",
-      "fibra de carbono"
+      "Ajustable eléctricamente de 73 a 105 cm"
      ],
      [
       "Iluminación",
-      "RGB"
+      "RGB en los laterales"
+     ],
+     [
+      "Portavasos",
+      "Sí"
+     ],
+     [
+      "Soporte para diadema",
+      "Sí"
+     ],
+     [
+      "Estructura",
+      "Patas y soporte metálicos"
      ]
     ]
    ]
