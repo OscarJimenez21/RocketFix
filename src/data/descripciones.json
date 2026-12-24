@@ -8118,6 +8118,14 @@
      [
       "Contactos",
       "Dorados"
+     ],
+     [
+      "Temperatura de uso",
+      "0 a 85 °C"
+     ],
+     [
+      "Garantía del fabricante",
+      "Limitada de por vida"
      ]
     ]
    ]
@@ -16298,6 +16306,14 @@
      [
       "Color",
       "Negra con tapa roja"
+     ],
+     [
+      "Línea",
+      "DataTraveler Exodia"
+     ],
+     [
+      "Garantía del fabricante",
+      "5 años"
      ]
     ]
    ]
@@ -27388,6 +27404,14 @@
      [
       "Alimentación",
       "Adaptador de corriente"
+     ],
+     [
+      "Respuesta de frecuencia",
+      "80 Hz – 20 kHz"
+     ],
+     [
+      "Garantía del fabricante",
+      "1 año, limitada al hardware"
      ]
     ]
    ]
@@ -32588,12 +32612,20 @@
     "Más detalles",
     [
      [
-      "Touch Points",
-      "2"
-     ],
-     [
       "Infobar",
       "Muestra la hora, la página de acciones y más"
+     ],
+     [
+      "Cable",
+      "USB-C 2.0 trenzado de 90 cm, fijo"
+     ],
+     [
+      "Peso con soporte",
+      "270 g"
+     ],
+     [
+      "Accesorio compatible",
+      "Elgato Network Dock"
      ]
     ]
    ]
@@ -32831,6 +32863,10 @@
      [
       "Montaje",
       "Abrazaderas integradas para mesa o simulador"
+     ],
+     [
+      "Garantía del fabricante",
+      "2 años, limitada al hardware"
      ]
     ]
    ]
@@ -44241,16 +44277,20 @@
       "UDIMM de 288 pines"
      ],
      [
-      "Tecnología",
-      "PMIC en el módulo y ODECC"
-     ],
-     [
       "Uso",
       "Juegos y overclocking"
      ],
      [
       "Garantía del fabricante",
       "Limitada de por vida"
+     ],
+     [
+      "PMIC",
+      "En el módulo"
+     ],
+     [
+      "ODECC",
+      "Sí, corrección de errores en el chip"
      ]
     ]
    ]
@@ -44520,6 +44560,10 @@
      [
       "Tipo de módulo",
       "Sin ECC y sin búfer"
+     ],
+     [
+      "Garantía del fabricante",
+      "Limitada de por vida"
      ]
     ]
    ]
@@ -58757,6 +58801,10 @@
      [
       "Conexión",
       "USB-A, para energía y audio"
+     ],
+     [
+      "Garantía del fabricante",
+      "1 año, limitada al hardware"
      ]
     ]
    ],
@@ -60651,6 +60699,10 @@
      [
       "Estructura",
       "Acero soldado de alta resistencia"
+     ],
+     [
+      "Garantía del fabricante",
+      "1 año"
      ]
     ]
    ]
@@ -62122,6 +62174,10 @@
      [
       "Compatibilidad",
       "Solo PC"
+     ],
+     [
+      "Cambio de volante",
+      "Acople rápido para usar otros volantes PXN compatibles"
      ]
     ]
    ]
@@ -87821,10 +87877,6 @@
       "tamaño: 135 mm ~ 205 mm"
      ],
      [
-      "Dorado claro: Correa de TPU",
-      "tamaño: 135 mm ~ 205 mm"
-     ],
-     [
       "Sensores",
       "Sensor de frecuencia cardíaca (con sensor de oxígeno en la sangre) | Acelerómetro | Giroscopio"
      ],
@@ -87852,6 +87904,27 @@
      [
       "Color",
       "Negro"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Resistencia al agua",
+      "5 ATM (piscina y aguas poco profundas)"
+     ],
+     [
+      "Modos deportivos",
+      "Más de 150"
+     ],
+     [
+      "Llamadas",
+      "Por Bluetooth, con 2 micrófonos con reducción de ruido"
+     ],
+     [
+      "Compatible con",
+      "Android e iOS, con la app Mi Fitness"
      ]
     ]
    ]
@@ -96963,6 +97036,14 @@
      [
       "Wi-Fi",
       "Wi-Fi 6 y Bluetooth 5.3"
+     ],
+     [
+      "Salida de video",
+      "HDMI 1.4b"
+     ],
+     [
+      "Puerto USB-C",
+      "Solo datos (no carga el portátil ni da video)"
      ]
     ]
    ]
@@ -109713,6 +109794,14 @@
      [
       "Brillo",
       "440 nits"
+     ],
+     [
+      "Medidas",
+      "257,1 × 168,67 × 7,58 mm"
+     ],
+     [
+      "Ranura de memoria",
+      "Sí, tarjeta microSD (T-Flash)"
      ]
     ]
    ]
@@ -119236,46 +119325,11 @@
   ],
   "secciones": [
    [
-    "Sistema",
-    [
-     [
-      "Compatible con",
-      "Android 14 o superior e iOS 13 o superior"
-     ]
-    ]
-   ],
-   [
     "Conectividad",
     [
      [
       "Alcance",
       "10 m"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Batería",
-      "Incluida"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Peso",
-      "6 g"
-     ],
-     [
-      "Diámetro",
-      "3,5 cm"
-     ],
-     [
-      "Grosor",
-      "8 mm"
      ]
     ]
    ],
@@ -119301,6 +119355,26 @@
      [
       "Sensores",
       "Acelerómetro y zumbador"
+     ],
+     [
+      "Peso",
+      "10 g"
+     ],
+     [
+      "Medidas",
+      "46,5 × 31 × 7,2 mm"
+     ],
+     [
+      "Compatible con",
+      "iPhone o iPad con iOS/iPadOS 14.5 o posterior, o Android 9 o posterior"
+     ],
+     [
+      "Batería",
+      "CR2032 cambiable, más de un año"
+     ],
+     [
+      "Temperatura de uso",
+      "-20 a 60 °C"
      ]
     ]
    ]
@@ -122032,6 +122106,15 @@
      [
       "Peso",
       "10 g"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Garantía del fabricante",
+      "5 años"
      ]
     ]
    ]
