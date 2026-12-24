@@ -12273,6 +12273,43 @@
       "Negro"
      ]
     ]
+   ],
+   [
+    "Rendimiento",
+    [
+     [
+      "Velocidad",
+      "1.200 rpm ± 10 %"
+     ],
+     [
+      "Flujo de aire",
+      "45,3 CFM"
+     ],
+     [
+      "Presión estática",
+      "0,68 mmH₂O"
+     ],
+     [
+      "Ruido",
+      "21 dBA en promedio"
+     ],
+     [
+      "Rodamiento",
+      "Rifle bearing"
+     ],
+     [
+      "Voltaje",
+      "12 V (funciona de 5 a 12,6 V)"
+     ],
+     [
+      "Vida útil (MTTF)",
+      "60.000 horas a 40 °C"
+     ],
+     [
+      "Garantía del fabricante",
+      "2 años"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -26155,8 +26192,16 @@
     "Más detalles",
     [
      [
-      "Apoyamuñecas",
-      "Sí"
+      "Grosor",
+      "16 mm"
+     ],
+     [
+      "Peso",
+      "167 g"
+     ],
+     [
+      "Superficie",
+      "Suave, con apoyamuñecas de gel ergonómico"
      ]
     ]
    ]
@@ -34824,6 +34869,23 @@
      [
       "Referencia",
       "HSEJ03JY"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Peso",
+      "14 g"
+     ],
+     [
+      "Respuesta de frecuencia",
+      "20 Hz – 20 kHz"
+     ],
+     [
+      "Diafragma",
+      "Metal y PET"
      ]
     ]
    ]
@@ -44441,10 +44503,6 @@
       "6000 MHz"
      ],
      [
-      "Disipador",
-      "Sí"
-     ],
-     [
       "Iluminación",
       "RGB"
      ]
@@ -44468,6 +44526,18 @@
      [
       "Circuitos",
       "Seleccionados y examinados para overclock"
+     ],
+     [
+      "Disipador",
+      "Aluminio, 43 mm de alto"
+     ],
+     [
+      "Garantía del fabricante",
+      "Limitada de por vida"
+     ],
+     [
+      "Iluminación sincronizable",
+      "Con el software RGB de la tarjeta madre"
      ]
     ]
    ]
@@ -44637,6 +44707,23 @@
      [
       "Compatible con",
       "Portátiles con ranura DDR4 SO-DIMM"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Latencia",
+      "CL22 (22-22-22)"
+     ],
+     [
+      "Tipo de módulo",
+      "Sin búfer"
+     ],
+     [
+      "Garantía del fabricante",
+      "Limitada de por vida"
      ]
     ]
    ]
@@ -59004,6 +59091,22 @@
      [
       "Iluminación",
       "LED RGB"
+     ],
+     [
+      "Potencia RMS",
+      "6 W (12 W pico)"
+     ],
+     [
+      "Respuesta de frecuencia",
+      "20 Hz – 20 kHz"
+     ],
+     [
+      "Drivers",
+      "40 mm, uno por parlante"
+     ],
+     [
+      "Cables",
+      "Alimentación 140 cm, audio 140 cm y entre parlantes 90 cm, todos fijos"
      ]
     ]
    ]
@@ -63268,6 +63371,27 @@
       "112 g"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Cubierta",
+      "Recubrimiento de caucho ultraflexible"
+     ],
+     [
+      "Blindaje",
+      "EMI en cada cable"
+     ],
+     [
+      "Corriente por pin",
+      "1,1 A, máx. 30 V"
+     ],
+     [
+      "Línea",
+      "MasterAccessory Riser Cable V2"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -63319,6 +63443,31 @@
      [
       "Corriente",
       "12 V, 5 A"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Blindaje",
+      "EMI en cada cable"
+     ],
+     [
+      "Corriente por pin",
+      "1,1 A, máx. 30 V"
+     ],
+     [
+      "Peso",
+      "98 g"
+     ],
+     [
+      "Referencia",
+      "MCA-U002R-KPCI40-300 (negro)"
+     ],
+     [
+      "Línea",
+      "MasterAccessory Riser Cable V2"
      ]
     ]
    ]
@@ -88156,6 +88305,18 @@
      [
       "Micrófono",
       "Sí"
+     ],
+     [
+      "Driver",
+      "12,4 mm"
+     ],
+     [
+      "Sensibilidad",
+      "≥ 108 dB SPL (3 mW, 1 kHz)"
+     ],
+     [
+      "Peso",
+      "13,5 g"
      ]
     ]
    ],
@@ -139303,6 +139464,34 @@
      [
       "Salida a TV",
       "Hasta 4K con el dock"
+     ],
+     [
+      "Medidas",
+      "116 × 272 × 13,9 mm con los Joy-Con 2"
+     ],
+     [
+      "Procesador",
+      "Personalizado, fabricado por NVIDIA"
+     ],
+     [
+      "Conectividad",
+      "Wi-Fi 6 y Bluetooth; LAN por el dock"
+     ],
+     [
+      "Puertos",
+      "2 USB-C (carga/dock y accesorios) y audio de 3,5 mm"
+     ],
+     [
+      "Audio",
+      "Parlantes estéreo"
+     ],
+     [
+      "Micrófono",
+      "Integrado"
+     ],
+     [
+      "Dock",
+      "2 puertos USB 2.0 y LAN"
      ]
     ]
    ]
