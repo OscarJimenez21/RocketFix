@@ -7638,6 +7638,18 @@
      [
       "Garantía del fabricante",
       "Limitada de por vida"
+     ],
+     [
+      "Referencia",
+      "PVSR48G320C8"
+     ],
+     [
+      "Altura",
+      "44 mm"
+     ],
+     [
+      "Tasa de transferencia",
+      "25,6 GB/s"
      ]
     ]
    ]
@@ -9862,6 +9874,18 @@
      [
       "Puertos frontales",
       "1 USB 3.0, 2 USB 2.0 y audio"
+     ],
+     [
+      "Modelo",
+      "Antec VCX100 RGB Elite"
+     ],
+     [
+      "Refrigeración",
+      "Por aire, hasta 5 ventiladores"
+     ],
+     [
+      "Botones",
+      "Encendido, reinicio y control de luces RGB"
      ]
     ]
    ]
@@ -16796,20 +16820,52 @@
     "Características",
     [
      [
-      "Producto",
-      "Base para portátil."
+      "Tipo",
+      "Base giratoria para portátil con refrigeración"
      ],
      [
       "Modelo",
-      "LX15F/S."
+      "LX15F/S"
      ],
      [
-      "Tipo de accesorio",
-      "Soporte para computador portátil."
+      "Portátiles compatibles",
+      "De 14\" a 16\""
      ],
      [
-      "Más",
-      "Tamaño compatible indicado en el nombre del producto: 16 pulgadas."
+      "Ventiladores",
+      "2"
+     ],
+     [
+      "Material",
+      "Metal"
+     ],
+     [
+      "Medidas",
+      "20 × 24 cm"
+     ],
+     [
+      "Peso",
+      "1,5 kg"
+     ],
+     [
+      "Color",
+      "Plateado"
+     ],
+     [
+      "Antideslizante",
+      "Sí"
+     ],
+     [
+      "Giratoria",
+      "Sí, para orientar el equipo"
+     ],
+     [
+      "Uso",
+      "Trabajo, estudio o entretenimiento en sesiones largas"
+     ],
+     [
+      "Garantía",
+      "12 meses"
      ]
     ]
    ]
@@ -16831,20 +16887,52 @@
     "Características",
     [
      [
-      "Producto",
-      "Base para portátil."
+      "Tipo",
+      "Base para portátil"
      ],
      [
       "Modelo",
-      "LX11/G."
+      "LX11/G"
      ],
      [
-      "Tipo de accesorio",
-      "Base para portátil."
+      "Portátiles compatibles",
+      "De 14\" a 16\""
      ],
      [
-      "Más",
-      "Tamaño compatible indicado en el nombre del producto: 16 pulgadas."
+      "Material",
+      "Metal"
+     ],
+     [
+      "Medidas",
+      "20 × 26 cm"
+     ],
+     [
+      "Peso",
+      "2 kg"
+     ],
+     [
+      "Color",
+      "Gris"
+     ],
+     [
+      "Antideslizante",
+      "Sí"
+     ],
+     [
+      "Ventiladores",
+      "No tiene"
+     ],
+     [
+      "Apoyo para mouse",
+      "No tiene"
+     ],
+     [
+      "Uso",
+      "Estudio, oficina u hogar"
+     ],
+     [
+      "Garantía",
+      "12 meses"
      ]
     ]
    ]
@@ -22178,6 +22266,18 @@
      [
       "Software",
       "CORSAIR iCUE, para las luces y el sonido 7.1"
+     ],
+     [
+      "Color",
+      "Negro"
+     ],
+     [
+      "Acabado",
+      "Aluminio anodizado"
+     ],
+     [
+      "Antideslizante",
+      "Sí, base con agarre"
      ]
     ]
    ]
@@ -44765,6 +44865,18 @@
      [
       "Iluminación sincronizable",
       "Con el software RGB de la tarjeta madre"
+     ],
+     [
+      "Referencia",
+      "PVVR532G600C36K"
+     ],
+     [
+      "Latencia",
+      "CL36"
+     ],
+     [
+      "Voltaje",
+      "1,35 V"
      ]
     ]
    ]
@@ -48161,6 +48273,10 @@
      [
       "Puertos frontales",
       "Audífonos/micrófono, 2 × USB 3.2 Gen 1 y 2 × USB 3.2 Gen 2x2 tipo C"
+     ],
+     [
+      "Color",
+      "Negro"
      ]
     ]
    ]
@@ -53560,6 +53676,15 @@
       "negro"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Modelo",
+      "North Bayou A5 B"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -54729,6 +54854,19 @@
      [
       "Personalización",
       "Piezas imprimibles en 3D (archivos oficiales en Printables)"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "MCA-U000R-KPHK00"
+     ],
+     [
+      "Color",
+      "Blanco"
      ]
     ]
    ]
@@ -57723,10 +57861,6 @@
     "Más detalles",
     [
      [
-      "Botones",
-      "7 programables"
-     ],
-     [
       "Niveles de DPI",
       "5 (500 / 1000 / 2000 / 3000 / 5000)"
      ],
@@ -57741,6 +57875,26 @@
      [
       "Software",
       "Sí, para ajustar DPI y macros"
+     ],
+     [
+      "Botones",
+      "8 programables"
+     ],
+     [
+      "Modelo",
+      "M711 V3 (M711W)"
+     ],
+     [
+      "Medidas",
+      "12,7 × 6,6 × 4 cm"
+     ],
+     [
+      "Peso",
+      "130 g"
+     ],
+     [
+      "Velocidad máxima",
+      "100 IPS"
      ]
     ]
    ],
@@ -57950,8 +58104,20 @@
       "Poliéster"
      ],
      [
+      "Superficie",
+      "Tejido fino de baja fricción, deslizamiento silencioso"
+     ],
+     [
+      "Salpicaduras",
+      "Recubrimiento que resiste líquidos, fácil de limpiar"
+     ],
+     [
       "Base",
-      "Antideslizante"
+      "Caucho natural antideslizante"
+     ],
+     [
+      "Uso",
+      "Oficina y hogar"
      ]
     ]
    ]
@@ -114362,6 +114528,14 @@
      [
       "Superficie",
       "Tela tratada con calor a 200 °C para un deslizamiento constante"
+     ],
+     [
+      "Fricción",
+      "Moderada, pensada para jugar con DPI bajos"
+     ],
+     [
+      "Sensores",
+      "Optimizada para sensores Logitech G"
      ]
     ]
    ]
@@ -123898,6 +124072,19 @@
       "Patas y soporte metálicos"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Capacidad de carga",
+      "120 kg"
+     ],
+     [
+      "Armado",
+      "Requiere armado (cerca de 1 hora), incluye manual"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -126229,6 +126416,27 @@
      [
       "Función de arranque en frío",
       "Sí"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Tipo",
+      "Interactiva (line-interactive) con regulación automática de voltaje"
+     ],
+     [
+      "Frecuencia",
+      "50/60 Hz, detección automática"
+     ],
+     [
+      "Voltaje de salida",
+      "110–120 V ± 10 %"
+     ],
+     [
+      "Uso",
+      "Computadores, estaciones de trabajo y equipos sensibles"
      ]
     ]
    ]
@@ -131061,6 +131269,15 @@
      [
       "Compatibilidad",
       "Optimizado para sensores ópticos y láser"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "FRONTLINE III XL-BKCWW"
      ]
     ]
    ]
@@ -139185,6 +139402,14 @@
      [
       "Materiales",
       "Superficie de tejido de punto, espuma SlimFlex y bordes cosidos"
+     ],
+     [
+      "Línea",
+      "Logitech G PRO X CONTROL"
+     ],
+     [
+      "Uso",
+      "Gaming competitivo, sesiones largas"
      ]
     ]
    ]
@@ -140111,6 +140336,19 @@
      [
       "Estructura",
       "Patas y soporte metálicos"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Capacidad de carga",
+      "120 kg"
+     ],
+     [
+      "Armado",
+      "Requiere armado (cerca de 1 hora), incluye manual"
      ]
     ]
    ]
