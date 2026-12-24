@@ -75900,6 +75900,27 @@
       "8 (4 a 2,4 GHz + 4 a 2,0 GHz)"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Frecuencia de pantalla",
+      "120 Hz"
+     ],
+     [
+      "Carga rápida",
+      "45 W"
+     ],
+     [
+      "Carga inversa",
+      "10 W por cable"
+     ],
+     [
+      "Grosor",
+      "7,2 mm"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -77790,29 +77811,41 @@
   "resumen": "Nokia 105, el clásico celular básico: resistente, con radio FM, linterna y batería que dura días.",
   "secciones": [
    [
-    "Conectividad",
+    "Pantalla y diseño",
     [
      [
-      "Red",
-      "4G"
+      "Modelo",
+      "Nokia 105 4G (2021)"
      ],
      [
-      "SIM",
-      "Doble SIM"
+      "Pantalla",
+      "1,8\" QQVGA"
      ],
      [
-      "Conector de carga",
-      "Micro-USB"
+      "Medidas",
+      "121 × 50 × 14,5 mm"
      ],
      [
-      "radio",
-      "Sí"
+      "Peso",
+      "80,2 g (doble SIM)"
+     ],
+     [
+      "Color",
+      "Negro"
      ]
     ]
    ],
    [
-    "Procesador y memoria",
+    "Rendimiento",
     [
+     [
+      "Procesador",
+      "Unisoc T107"
+     ],
+     [
+      "Sistema",
+      "Series 30+"
+     ],
      [
       "Almacenamiento",
       "128 MB"
@@ -77820,10 +77853,6 @@
      [
       "RAM",
       "48 MB"
-     ],
-     [
-      "Procesador",
-      "MediaTek MT6572M"
      ]
     ]
    ],
@@ -77831,16 +77860,54 @@
     "Batería",
     [
      [
-      "Capacidad",
-      "1.020 mAh"
+      "Batería",
+      "1.020 mAh, removible"
      ],
      [
       "En espera",
-      "8 días"
+      "Hasta 12 días (doble SIM, 4G)"
      ],
      [
       "Conversación",
-      "5 h"
+      "Hasta 5 h en 4G · 16 h en GSM"
+     ],
+     [
+      "Música",
+      "Hasta 36 h"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Red",
+      "4G, 3G y GSM"
+     ],
+     [
+      "SIM",
+      "Doble nano SIM"
+     ],
+     [
+      "Conector",
+      "Micro-USB (USB 2.0)"
+     ],
+     [
+      "Radio",
+      "FM, con y sin audífonos"
+     ],
+     [
+      "Funciones",
+      "Linterna, juegos e internet"
+     ]
+    ]
+   ],
+   [
+    "En la caja",
+    [
+     [
+      "Incluye",
+      "Audífonos, cargador micro-USB, batería y guía rápida"
      ]
     ]
    ]
@@ -78472,28 +78539,59 @@
   ],
   "secciones": [
    [
-    "Lo principal",
+    "Características",
     [
      [
       "Pantalla",
-      "2\""
+      "2,0\" QQVGA (128 × 160)"
      ],
      [
       "Batería",
-      "1030 mAh"
+      "1.030 mAh"
+     ],
+     [
+      "Carga",
+      "USB-C, unas 2,5 horas"
      ],
      [
       "Red",
-      "4G"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
+      "4G LTE con VoLTE, también 3G y 2G"
+     ],
+     [
+      "SIM",
+      "Doble SIM"
+     ],
+     [
+      "Procesador",
+      "Unisoc T127"
+     ],
+     [
+      "RAM",
+      "64 MB"
+     ],
+     [
+      "Almacenamiento",
+      "128 MB, ampliable con microSD"
+     ],
+     [
+      "Audio",
+      "Conector de audífonos de 3,5 mm"
+     ],
      [
       "Conexiones",
-      "Bluetooth, USB"
+      "Bluetooth y USB"
+     ],
+     [
+      "Peso",
+      "80 g"
+     ],
+     [
+      "Medidas",
+      "114,8 × 48,12 × 14,65 mm"
+     ],
+     [
+      "Tapa",
+      "Trasera removible"
      ]
     ]
    ]
