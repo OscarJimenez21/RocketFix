@@ -96,7 +96,9 @@ function Contador({ valor }: { valor: number }) {
       if (p < 1) cuadro = requestAnimationFrame(paso);
     };
     cuadro = requestAnimationFrame(paso);
-    return () => cancelAnimationFrame(cuadro);
+    // 24/12/2026: seguro por si el navegador frena los cuadros: al terminar el tiempo queda el número real
+    const fin = window.setTimeout(() => { cancelAnimationFrame(cuadro); setN(valor); }, 1100);
+    return () => { cancelAnimationFrame(cuadro); window.clearTimeout(fin); };
   }, [cuenta, visto, valor]);
   return <span ref={caja} className="tabular-nums">{n}</span>;
 }

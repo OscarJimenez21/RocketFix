@@ -67,7 +67,10 @@ function Cuenta({ valor }: { valor: number }) {
       if (p < 1) cuadro = requestAnimationFrame(paso);
     };
     cuadro = requestAnimationFrame(paso);
-    return () => cancelAnimationFrame(cuadro);
+    // Seguro: si el navegador frena los cuadros (pestaña en segundo plano, ahorro de batería), al terminar el tiempo
+    // queda siempre el número real, nunca uno a medio contar
+    const fin = window.setTimeout(() => { cancelAnimationFrame(cuadro); setN(valor); }, 1300);
+    return () => { cancelAnimationFrame(cuadro); window.clearTimeout(fin); };
   }, [cuenta, visto, valor]);
   return <span ref={caja}>{enMiles(n)}</span>;
 }
