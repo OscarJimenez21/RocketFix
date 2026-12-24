@@ -6504,7 +6504,9 @@
  "lgmk220": [
   "fotos/galeria/lgmk220-m1.jpg",
   "fotos/galeria/lgmk220-m2.jpg",
-  "fotos/galeria/lgmk220-m3.jpg"
+  "fotos/galeria/lgmk220-m3.jpg",
+  "fotos/galeria/lgmk220-r1.jpg",
+  "fotos/galeria/lgmk220-r2.jpg"
  ],
  "sa16": [
   "fotos/galeria/sa16-c1.jpg",
@@ -6563,7 +6565,8 @@
  "p18035": [
   "fotos/galeria/p18035-r1.jpg",
   "fotos/galeria/p18035-r2.jpg",
-  "fotos/galeria/p18035-r3.jpg"
+  "fotos/galeria/p18035-r3.jpg",
+  "fotos/galeria/p18035-r4.jpg"
  ],
  "p45647": [
   "fotos/galeria/p45647-r1.jpg",
@@ -6588,7 +6591,11 @@
  "p52402": [
   "fotos/galeria/p52402-r1.jpg",
   "fotos/galeria/p52402-r2.jpg",
-  "fotos/galeria/p52402-r3.jpg"
+  "fotos/galeria/p52402-r3.jpg",
+  "fotos/galeria/p52402-r4.jpg",
+  "fotos/galeria/p52402-r5.jpg",
+  "fotos/galeria/p52402-r6.jpg",
+  "fotos/galeria/p52402-r7.jpg"
  ],
  "p5382": [
   "fotos/galeria/p5382-r1.jpg",
@@ -6634,5 +6641,10 @@
  "p5552": [
   "fotos/galeria/p5552-r1.jpg",
   "fotos/galeria/p5552-r2.jpg"
+ ],
+ "p18034": [
+  "fotos/galeria/p18034-r1.jpg",
+  "fotos/galeria/p18034-r2.jpg",
+  "fotos/galeria/p18034-r3.jpg"
  ]
 }
