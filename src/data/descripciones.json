@@ -8452,6 +8452,10 @@
      [
       "Capacidad",
       "500 GB"
+     ],
+     [
+      "Garantía del fabricante",
+      "3 años limitada"
      ]
     ]
    ]
@@ -15479,12 +15483,49 @@
       "Hasta 10 MB/s"
      ],
      [
-      "Clase",
-      "Clase 10 · U1"
-     ],
-     [
       "Video",
       "Full HD"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Clase",
+      "Clase 10 · UHS-I U1 · V10 · A1"
+     ],
+     [
+      "Medidas",
+      "15 × 11 × 1 mm"
+     ],
+     [
+      "Peso",
+      "0,2 g"
+     ],
+     [
+      "Temperatura de uso",
+      "0 a 70 °C"
+     ],
+     [
+      "Temperatura de almacenamiento",
+      "-25 a 85 °C"
+     ],
+     [
+      "Modelo",
+      "Biwin MS100"
+     ],
+     [
+      "Garantía del fabricante",
+      "3 años limitada"
+     ],
+     [
+      "Voltaje",
+      "3,3 V"
+     ],
+     [
+      "Durabilidad",
+      "Resistente a temperaturas extremas, polvo, golpes y rayos X"
      ]
     ]
    ]
@@ -15686,16 +15727,32 @@
       "MS100"
      ],
      [
-      "Escritura",
-      "Hasta 30 MB/s"
-     ],
-     [
       "Clase",
       "Clase 10, UHS-I U3"
      ],
      [
       "Video",
       "Hasta 4K"
+     ],
+     [
+      "Temperatura de uso",
+      "0 a 70 °C"
+     ],
+     [
+      "Temperatura de almacenamiento",
+      "-25 a 85 °C"
+     ],
+     [
+      "Garantía del fabricante",
+      "3 años limitada"
+     ],
+     [
+      "Voltaje",
+      "3,3 V"
+     ],
+     [
+      "Durabilidad",
+      "Resistente a temperaturas extremas, polvo, golpes y rayos X"
      ]
     ]
    ]
@@ -76235,15 +76292,6 @@
   ],
   "secciones": [
    [
-    "Lo principal",
-    [
-     [
-      "Seguridad",
-      "Lector de huella y reconocimiento facial"
-     ]
-    ]
-   ],
-   [
     "Procesador y memoria",
     [
      [
@@ -76288,6 +76336,23 @@
      [
       "Cámara",
       "Triple trasera con IA, principal de 13 MP"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Seguridad",
+      "Lector de huella y reconocimiento facial"
+     ],
+     [
+      "Memoria",
+      "Hasta 12 GB de RAM (4 + 8 virtual) y 64 o 128 GB"
+     ],
+     [
+      "CPU",
+      "Octa-core, con 2 núcleos Cortex-A75"
      ]
     ]
    ]
@@ -83268,6 +83333,10 @@
      [
       "Garantía del fabricante",
       "1 año (Apple)"
+     ],
+     [
+      "También funciona con",
+      "iPad con USB-C (iPadOS 16.4 o posterior) e iPhone con USB-C (iOS 17 o posterior)"
      ]
     ]
    ]
@@ -86272,6 +86341,23 @@
      [
       "Cable incluido",
       "USB-C de 2 m"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Medidas del cargador",
+      "35 × 30 × 48,4 mm"
+     ],
+     [
+      "Peso del cargador",
+      "87,5 g"
+     ],
+     [
+      "Garantía del fabricante",
+      "1 año"
      ]
     ]
    ]
@@ -109155,6 +109241,23 @@
       "Blanco"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Diseño",
+      "Trenzado"
+     ],
+     [
+      "Adaptador",
+      "Se vende por separado"
+     ],
+     [
+      "Garantía del fabricante",
+      "1 año (Apple)"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -119193,6 +119296,10 @@
      [
       "Grosor",
       "8,2 mm"
+     ],
+     [
+      "Video doble",
+      "Graba con la cámara frontal y la trasera a la vez"
      ]
     ]
    ]
@@ -132330,6 +132437,19 @@
       "Intel XMP 3.0 y AMD EXPO"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Medidas",
+      "133,3 × 44 × 8 mm"
+     ],
+     [
+      "Garantía del fabricante",
+      "Limitada de por vida"
+     ]
+    ]
    ]
   ],
   "cifras": [
@@ -133953,6 +134073,10 @@
      [
       "Disipador",
       "Perfil bajo (34,1 mm de alto)"
+     ],
+     [
+      "Garantía del fabricante",
+      "Limitada de por vida"
      ]
     ]
    ]
@@ -137393,6 +137517,10 @@
      [
       "Recomendada para",
       "Procesadores de 250 W o más"
+     ],
+     [
+      "Aplicador compatible con",
+      "Intel LGA 115x, 1200 y 1700 · AMD AM4 y AM5"
      ]
     ]
    ]
