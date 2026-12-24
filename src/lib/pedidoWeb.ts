@@ -46,6 +46,45 @@ export async function consultarSeguimiento(numero: string, tel: string, c?: stri
   return j as Seguimiento;
 }
 
+/* 24/12/2026 (usuario): «Mis pedidos». El cliente escribe su correo, le llega un código de 6 números y ve todos los
+   pedidos que hizo con ese correo, sin crear cuenta ni contraseña. La sesión (una llave al azar que da el panel) se guarda
+   en este navegador 30 días; «Salir» la borra aquí y en el panel. */
+export interface PedidoCliente extends Seguimiento {
+  lineas: { id?: string; nombre: string; cantidad: number; total?: number }[];
+  /** Clave del enlace «Seguir mi pedido» (abre el seguimiento sin escribir el celular) */
+  clave?: string;
+}
+const SESION = "rf-mis-pedidos";
+export function sesionGuardada(): { token: string; correo: string } | null {
+  try { const s = JSON.parse(localStorage.getItem(SESION) || "null") as { token?: string; correo?: string } | null; return s?.token && s.correo ? { token: s.token, correo: s.correo } : null; } catch { return null; }
+}
+const guardarSesion = (token: string, correo: string) => { try { localStorage.setItem(SESION, JSON.stringify({ token, correo })); } catch { /* sin almacenamiento */ } };
+const olvidarSesion = () => { try { localStorage.removeItem(SESION); } catch { /* sin almacenamiento */ } };
+export class SesionVencida extends Error {}
+async function llamarCuenta<T>(ruta: string, cuerpo: object): Promise<T> {
+  const r = await fetch(`${URL_PANEL}cuenta/${ruta}`, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(cuerpo) });
+  const j = (await r.json().catch(() => ({}))) as T & { error?: string };
+  if (r.status === 401 && ruta === "pedidos") { olvidarSesion(); throw new SesionVencida(j.error || "Tu sesión terminó. Vuelve a entrar con tu correo."); }
+  if (!r.ok) throw new SinPedido(j.error || `Error ${r.status}`);
+  return j;
+}
+/** Pide el código. El panel responde igual si el correo tiene pedidos o no (no se puede averiguar quién compró) */
+export async function pedirCodigo(correo: string) {
+  const turnstile = await paseTurnstile();
+  await llamarCuenta("pin", { correo: correo.trim(), ...(turnstile ? { turnstile } : {}) });
+}
+export async function entrarConCodigo(correo: string, pin: string) {
+  const j = await llamarCuenta<{ token: string; correo: string; pedidos: PedidoCliente[] }>("entrar", { correo: correo.trim(), pin: pin.replace(/\D/g, "") });
+  guardarSesion(j.token, j.correo);
+  return j;
+}
+export const misPedidos = (token: string) => llamarCuenta<{ correo: string; pedidos: PedidoCliente[] }>("pedidos", { token });
+export async function salirDeMisPedidos() {
+  const s = sesionGuardada();
+  olvidarSesion();
+  if (s) await llamarCuenta("salir", { token: s.token }).catch(() => {});
+}
+
 /** Envía el pedido. Devuelve el número con que quedó guardado */
 export async function enviarPedidoWeb(cuerpo: ReturnType<typeof cuerpoPedido>): Promise<string> {
   // 09/12/2026 (seguridad): pase de Cloudflare Turnstile (persona, no programa); vacío si no hay Turnstile

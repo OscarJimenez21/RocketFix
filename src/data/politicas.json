@@ -138,6 +138,7 @@
      "bloques": [
       "Solo los que nos das para atender tu compra o tu solicitud de servicio: tu nombre, tu número de WhatsApp, la dirección y la ciudad de entrega, el producto o servicio que te interesa y lo que nos cuentes en la conversación. No pedimos datos sensibles.",
       "Si envías tu pedido desde la página con el botón «Enviar pedido», guardamos tu nombre, tu celular, tu correo (para enviarte la confirmación del pedido), tu tipo y número de documento (para hacer tu factura), la dirección y la ciudad de entrega, los productos, la forma de pago y tu nota en un servicio nuestro alojado en Cloudflare, solo para atender ese pedido. Si usas los formularios de servicio, no se guarda nada en un servidor: se arma un mensaje que tú decides enviar. El carrito queda guardado solo en tu navegador.",
+      "Si entras a «Mis pedidos», usamos el correo con el que compraste para enviarte un código de un solo uso y mostrarte los pedidos hechos con ese correo. No creamos una cuenta ni te pedimos contraseña: guardamos el código por 10 minutos y una llave de sesión en tu navegador por 30 días, que se borra al tocar «Salir».",
       "Si calificas tu experiencia desde la página, guardamos tu nombre, tu calificación, tu comentario y qué compraste o qué servicio recibiste en un servicio nuestro alojado en Cloudflare. No guardamos tu teléfono, tu correo ni tu dirección IP. Solo publicamos las calificaciones que nos autorizas, con tu nombre y la inicial de tu apellido, y puedes pedirnos que las borremos.",
       "Los pagos en línea se hacen en la plataforma de Bold, que trata los datos de pago según sus propias políticas.",
       "Para saber cuántas personas visitan la página y qué secciones se ven más, usamos Cloudflare Web Analytics, que cuenta visitas sin cookies y sin identificarte: no conocemos tu nombre, tu número ni nada que diga quién eres."
@@ -149,6 +150,7 @@
       { "lista": [
        "Atender tu pedido o tu solicitud y responder tus preguntas.",
        "Coordinar el pago, la entrega o el envío.",
+       "Mostrarte tus pedidos y en qué va cada uno en «Mis pedidos» y en «Sigue tu pedido».",
        "Atender garantías, cambios, devoluciones, peticiones, quejas y reclamos.",
        "Cumplir obligaciones legales, como la facturación.",
        "Enviarte información de productos y promociones, solo si nos autorizas.",

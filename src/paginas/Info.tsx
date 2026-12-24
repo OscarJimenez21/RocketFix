@@ -3,16 +3,16 @@
      · glosario (63) · guia-de-originales (48) · cuidado-de-tus-equipos (70) · antes-de-tu-reparacion (60)
      · diagnostico (56) · empresas (98)
    Los formularios no guardan ni envían nada: arman el mensaje y abren WhatsApp, y la persona lo envía. */
-import { Fragment, useEffect, useMemo, useState } from "react";
-import { CONFIG, LOGOS_MARCAS, MAS_VENDIDOS, PRODUCTOS, TIENDA_VISTA, VISTAS, conPrecioPrimero, nombreCat } from "../data/catalogo";
+import { Fragment, useEffect, useMemo, useRef, useState } from "react";
+import { CONFIG, LOGOS_MARCAS, MAS_VENDIDOS, PRODUCTOS, TIENDA_VISTA, VISTAS, conPrecioPrimero, nombreCat, porId } from "../data/catalogo";
 import { EncabezadoVista } from "../components/EncabezadoVista";
 import { FormularioWhatsApp, type CampoForm } from "../components/FormularioWhatsApp";
 import { IconoBuscar, IconoWhatsApp } from "../components/Iconos";
 import { TarjetaProducto } from "../components/TarjetaProducto";
 import { GLOSARIO, PREGUNTAS, USOS, paginaAyuda, plano, rellenar, trozos, type PaginaAyuda } from "../lib/ayuda";
 import { dinero, norm, recurso, slug } from "../lib/formato";
-import { SinPedido, consultarSeguimiento, telefonoLimpio, type Seguimiento } from "../lib/pedidoWeb";
-import { hrefDe, hrefMarca } from "../lib/rutas";
+import { SesionVencida, SinPedido, consultarSeguimiento, correoValido, entrarConCodigo, misPedidos, pedirCodigo, salirDeMisPedidos, sesionGuardada, telefonoLimpio, type PedidoCliente, type Seguimiento } from "../lib/pedidoWeb";
+import { hrefDe, hrefMarca, hrefProducto } from "../lib/rutas";
 import { waLink } from "../lib/whatsapp";
 import type { Producto, TiendaId } from "../types";
 import { NoEncontrada } from "./NoEncontrada";
@@ -245,6 +245,123 @@ function SigueTuPedido() {
   );
 }
 
+/* ---------- Mis pedidos (24/12/2026, pedido del dueño) ----------
+   Correo → código de 6 números que llega al correo → todos los pedidos hechos con ese correo. Sin cuenta ni contraseña.
+   El panel solo envía el código si el correo tiene pedidos, y responde igual en los dos casos. */
+type PasoCuenta = { paso: "correo" | "codigo" | "lista" | "cargando"; correo: string; pedidos: PedidoCliente[]; error?: string; aviso?: string; ocupado?: boolean };
+
+function TarjetaMiPedido({ p }: { p: PedidoCliente }) {
+  const productos = p.lineas.flatMap(l => { const prod = l.id ? porId[l.id] : undefined; return prod ? [prod] : []; });
+  return (
+    <li>
+      <EstadoPedido s={p} />
+      <div className="-mt-px flex flex-wrap items-center gap-x-5 gap-y-2 rounded-b-xl border border-t-0 border-linea bg-fondo px-5 py-3 text-sm">
+        {p.clave && <a href={`${hrefDe("sigue-tu-pedido")}?n=${encodeURIComponent(p.numero)}&c=${p.clave}`} className="enlace font-semibold">Ver el seguimiento</a>}
+        {productos.slice(0, 2).map(prod => <a key={prod.id} href={hrefProducto(prod.id)} className="enlace">Comprar otra vez: {prod.nombre}</a>)}
+      </div>
+    </li>
+  );
+}
+
+function MisPedidos() {
+  const [e, setE] = useState<PasoCuenta>(() => ({ paso: sesionGuardada() ? "cargando" : "correo", correo: sesionGuardada()?.correo ?? "", pedidos: [] }));
+  const [codigo, setCodigo] = useState("");
+  const campoCodigo = useRef<HTMLInputElement>(null);
+  // Con una sesión guardada en este navegador, la lista se carga sola
+  useEffect(() => {
+    const s = sesionGuardada();
+    if (!s) return;
+    let vigente = true;
+    misPedidos(s.token)
+      .then(j => { if (vigente) setE({ paso: "lista", correo: j.correo, pedidos: j.pedidos }); })
+      .catch(err => { if (vigente) setE({ paso: "correo", correo: s.correo, pedidos: [], error: err instanceof SesionVencida ? err.message : "No pudimos cargar tus pedidos. Revisa tu conexión e inténtalo de nuevo." }); });
+    return () => { vigente = false; };
+  }, []);
+  useEffect(() => { if (e.paso === "codigo") campoCodigo.current?.focus(); }, [e.paso]);
+
+  async function enviarCorreo(ev: React.FormEvent) {
+    ev.preventDefault();
+    if (!correoValido(e.correo)) { setE({ ...e, error: "Escribe el correo con el que hiciste tus pedidos." }); return; }
+    setE({ ...e, ocupado: true, error: undefined });
+    try { await pedirCodigo(e.correo); setCodigo(""); setE({ ...e, paso: "codigo", ocupado: false, error: undefined, aviso: undefined }); }
+    catch (err) { setE({ ...e, ocupado: false, error: err instanceof SinPedido ? err.message : "No pudimos enviar el código. Revisa tu conexión e inténtalo de nuevo." }); }
+  }
+  async function entrar(ev: React.FormEvent) {
+    ev.preventDefault();
+    if (codigo.replace(/\D/g, "").length !== 6) { setE({ ...e, error: "Escribe los 6 números del código." }); return; }
+    setE({ ...e, ocupado: true, error: undefined });
+    try { const j = await entrarConCodigo(e.correo, codigo); setE({ paso: "lista", correo: j.correo, pedidos: j.pedidos }); }
+    catch (err) { setE({ ...e, ocupado: false, error: err instanceof SinPedido ? err.message : "No pudimos revisar el código. Revisa tu conexión e inténtalo de nuevo." }); }
+  }
+  async function reenviar() {
+    setE({ ...e, ocupado: true, error: undefined });
+    try { await pedirCodigo(e.correo); setE({ ...e, ocupado: false, aviso: "Te enviamos un código nuevo. Usa el último que te llegue." }); }
+    catch (err) { setE({ ...e, ocupado: false, error: err instanceof SinPedido ? err.message : "No pudimos enviar el código." }); }
+  }
+  async function salir() { await salirDeMisPedidos(); setCodigo(""); setE({ paso: "correo", correo: "", pedidos: [] }); }
+
+  const lado = (
+    <div className="text-sm leading-relaxed text-tinta-2">
+      <h2 className="text-lg font-extrabold text-tinta">Sin cuenta ni contraseña</h2>
+      <p className="mt-2">Escribe el correo que usaste al comprar y te enviamos un código de 6 números. Con él ves todos tus pedidos y en qué va cada uno.</p>
+      <p className="mt-2">El código vence en 10 minutos y sirve una sola vez. En este navegador quedas dentro por 30 días, hasta que toques «Salir».</p>
+      <p className="mt-2">¿Compraste sin correo? Sigue tu pedido con el número y tu celular en <a href={hrefDe("sigue-tu-pedido")} className="enlace">Sigue tu pedido</a>.</p>
+    </div>
+  );
+
+  if (e.paso === "cargando") return <p className="tarjeta p-6 text-tinta-2" aria-live="polite">Cargando tus pedidos…</p>;
+
+  if (e.paso === "lista") return (
+    <section aria-labelledby="t-mis" aria-live="polite">
+      <div className="flex flex-wrap items-end justify-between gap-3">
+        <div>
+          <h2 id="t-mis" className="font-display text-2xl font-extrabold">{e.pedidos.length === 1 ? "Tu pedido" : `Tus ${e.pedidos.length} pedidos`}</h2>
+          <p className="mt-1 text-sm text-tinta-2">Hechos con <b className="[overflow-wrap:anywhere]">{e.correo}</b></p>
+        </div>
+        <button type="button" onClick={salir} className="btn btn-borde btn-sm">Salir</button>
+      </div>
+      {e.pedidos.length
+        ? <ul className="mt-2 grid gap-6">{e.pedidos.map(p => <TarjetaMiPedido key={p.numero} p={p} />)}</ul>
+        : <p className="tarjeta mt-6 p-6 text-tinta-2">Todavía no hay pedidos con este correo. <a href={hrefDe("categorias")} className="enlace">Mira la tienda</a>.</p>}
+    </section>
+  );
+
+  return (
+    <div className="grid gap-8 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,1fr)]">
+      {e.paso === "correo" ? (
+        <form onSubmit={enviarCorreo} noValidate className="tarjeta grid gap-4 self-start p-5 sm:p-6">
+          <div>
+            <label htmlFor="mis-correo" className="rotulo">Tu correo</label>
+            <input id="mis-correo" className="campo" type="email" inputMode="email" autoComplete="email" enterKeyHint="send" value={e.correo}
+              onChange={x => setE({ ...e, correo: x.target.value, error: undefined })} placeholder="tucorreo@ejemplo.com" spellCheck={false} />
+          </div>
+          <div>
+            <button type="submit" className="btn btn-marca w-full sm:w-auto" disabled={e.ocupado}>{e.ocupado ? "Enviando…" : "Enviarme el código"}</button>
+            {e.error && <p role="alert" className="mt-3 text-sm font-semibold text-red-700">{e.error}</p>}
+          </div>
+        </form>
+      ) : (
+        <form onSubmit={entrar} noValidate className="tarjeta grid gap-4 self-start p-5 sm:p-6">
+          <p className="text-[15px] text-tinta-2" aria-live="polite">Si <b className="text-tinta [overflow-wrap:anywhere]">{e.correo}</b> tiene pedidos en {CONFIG.nombre}, te acabamos de enviar un código de 6 números. Revisa también la carpeta de spam o promociones.</p>
+          <div>
+            <label htmlFor="mis-codigo" className="rotulo">Código</label>
+            <input id="mis-codigo" ref={campoCodigo} className="campo max-w-[220px] text-center font-mono text-2xl tracking-[0.4em]" inputMode="numeric" autoComplete="one-time-code" maxLength={6}
+              enterKeyHint="done" value={codigo} onChange={x => { setCodigo(x.target.value.replace(/\D/g, "").slice(0, 6)); setE({ ...e, error: undefined }); }} placeholder="000000" />
+          </div>
+          <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
+            <button type="submit" className="btn btn-marca" disabled={e.ocupado}>{e.ocupado ? "Revisando…" : "Ver mis pedidos"}</button>
+            <button type="button" onClick={reenviar} disabled={e.ocupado} className="text-sm font-semibold text-marca underline-offset-2 hover:underline">Enviar otro código</button>
+            <button type="button" onClick={() => setE({ ...e, paso: "correo", error: undefined, aviso: undefined })} className="text-sm font-semibold text-tinta-2 underline-offset-2 hover:underline">Cambiar el correo</button>
+          </div>
+          {e.aviso && <p className="text-sm font-semibold text-marca" aria-live="polite">{e.aviso}</p>}
+          {e.error && <p role="alert" className="text-sm font-semibold text-red-700">{e.error}</p>}
+        </form>
+      )}
+      {lado}
+    </div>
+  );
+}
+
 /* ---------- Preguntas frecuentes ---------- */
 function PreguntasFrecuentes() {
   const [q, setQ] = useState("");
@@ -460,6 +577,7 @@ export function Info({ id }: { id: string }) {
       case "busca-por-uso": return <BuscaPorUso />;
       case "todas-las-marcas": return <TodasLasMarcas />;
       case "sigue-tu-pedido": return <SigueTuPedido />;
+      case "mis-pedidos": return <MisPedidos />;
       case "preguntas-frecuentes": return <PreguntasFrecuentes />;
       case "glosario": return <Glosario />;
       case "diagnostico": return <Diagnostico />;

@@ -3,6 +3,7 @@
  "paginas": [
   { "id": "busca-por-uso", "menu": "Busca por uso", "titulo": "Busca por uso", "lead": "¿No sabes qué modelo buscar? Empieza por lo que vas a hacer con el equipo y te mostramos por dónde mirar." },
   { "id": "todas-las-marcas", "menu": "Todas las marcas", "titulo": "Todas las marcas", "lead": "Las marcas que tenemos en la tienda, de la A a la Z, con cuántos productos hay de cada una." },
+  { "id": "mis-pedidos", "menu": "Mis pedidos", "titulo": "Mis pedidos", "lead": "Escribe el correo con el que compraste y te enviamos un código para ver todos tus pedidos. Sin crear cuenta ni contraseña." },
   { "id": "sigue-tu-pedido", "menu": "Sigue tu pedido o reparación", "titulo": "Sigue tu pedido o tu reparación", "lead": "Escribe tu número de pedido y tu celular y mira en qué va. Para reparaciones e instalaciones, escríbenos." },
   { "id": "preguntas-frecuentes", "menu": "Preguntas frecuentes", "titulo": "Preguntas frecuentes", "lead": "Envíos, pagos, equipos usados, garantía y servicio técnico. Escribe tu duda para encontrarla más rápido." },
   { "id": "glosario", "menu": "Glosario", "titulo": "Glosario de tecnología", "lead": "Qué significan las palabras y siglas que ves en las fichas: eSIM, RAM, SSD, Hz y más, explicadas en corto." },

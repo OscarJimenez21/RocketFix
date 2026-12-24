@@ -54,6 +54,7 @@ const AYUDA: Enlace[] = [
   { texto: "Todas las categorías", href: hrefDe("categorias") },
   { texto: "Todas las marcas", href: hrefDe("todas-las-marcas") },
   { texto: "Preguntas frecuentes", href: hrefDe("preguntas-frecuentes") },
+  { texto: "Mis pedidos", href: hrefDe("mis-pedidos") },
   { texto: "Sigue tu pedido", href: hrefDe("sigue-tu-pedido") },
   { texto: "Así entregamos", href: hrefDe("asi-entregamos") },
   { texto: "Compras para empresas", href: hrefDe("empresas") },
