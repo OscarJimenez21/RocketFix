@@ -19,6 +19,7 @@ import { FotoProducto } from "./FotoProducto";
 import { Pesos } from "./Pesos";
 import { IconoCerrar, IconoCheck, IconoImprimir, IconoTarjeta } from "./Iconos";
 import { Cohete } from "./Logo";
+import { LogosPago } from "./LogosPago";
 
 /** Cantidad de un producto en el carrito: al sumar, el número nuevo entra desde arriba; al restar, desde abajo */
 function Cantidad({ valor, vivo }: { valor: number; vivo: boolean }) {
@@ -568,6 +569,8 @@ export function Carrito() {
                 {conBold && (
                   <button type="button" onClick={pagarConBold} className="btn btn-marca w-full"><IconoTarjeta />Pagar {dinero(bruto)} con Bold</button>
                 )}
+                {/* 24/12/2026: con qué se puede pagar en Bold, a la vista justo antes de pagar */}
+                {conBold && <LogosPago className="justify-center" />}
                 {/* 05/12/2026 (usuario): los pedidos llegan solo por la página al panel de Rocket Fix; sin WhatsApp */}
                 {!conBold && (
                   <button type="button" onClick={enviarDesdePagina} disabled={enviando} aria-busy={enviando || undefined} className={`btn btn-marca barrido w-full${listo ? " barrido-enviar" : ""}`}>

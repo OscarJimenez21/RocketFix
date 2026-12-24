@@ -6,7 +6,10 @@
    - Historia: fechas reales (tienda nueva 27/10, redes 14/11, dominio 15/11, S.A.S. 02/12, lanzamiento 05/12, entregas 23/12).
    - Cifras: se cuentan del catálogo (productos, marcas y categorías), así nunca quedan desactualizadas.
    - Empresa: razón social y NIT salen de politicas.json; matrícula mercantil de la Cámara de Comercio de Bogotá. */
+import { useEffect, useRef, useState } from "react";
 import { CATEGORIAS, CONFIG, marcasDe, PRODUCTOS } from "../data/catalogo";
+import { activa, reducirMovimiento } from "../lib/animaciones";
+import { useVisto } from "../lib/enPantalla";
 import { IconoBolsa, IconoCamion, IconoCheck, IconoEscudo, IconoReloj, IconoWhatsApp } from "../components/Iconos";
 import { Cohete } from "../components/Logo";
 import { TextoLegal } from "../components/TextoLegal";
@@ -47,14 +50,36 @@ const ENTREGAS = [
 
 const enMiles = (n: number) => n.toLocaleString("es-CO");
 
+/** Las cifras cuentan desde 0 la primera vez que se ven (la misma animación 30 del mosaico de categorías de la portada).
+    Con «reducir movimiento» o la animación apagada, se muestran de una vez */
+function Cuenta({ valor }: { valor: number }) {
+  const caja = useRef<HTMLSpanElement>(null);
+  const visto = useVisto(caja);
+  const [cuenta] = useState(() => activa(30) && !reducirMovimiento());
+  const [n, setN] = useState(cuenta ? 0 : valor);
+  useEffect(() => {
+    if (!cuenta || !visto) return;
+    let cuadro = 0;
+    const inicio = performance.now();
+    const paso = (t: number) => {
+      const p = Math.min(1, (t - inicio) / 1100);
+      setN(Math.round(valor * (1 - (1 - p) ** 3)));
+      if (p < 1) cuadro = requestAnimationFrame(paso);
+    };
+    cuadro = requestAnimationFrame(paso);
+    return () => cancelAnimationFrame(cuadro);
+  }, [cuenta, visto, valor]);
+  return <span ref={caja}>{enMiles(n)}</span>;
+}
+
 export function Conocenos({ pagina }: { pagina: PaginaAyuda }) {
   const [quienes, hacemos, elegirnos, valores, vision] = pagina.secciones ?? [];
   const [origen, mision] = quienes?.parrafos ?? [];
-  const cifras = [
-    { valor: enMiles(PRODUCTOS.length), texto: "productos nuevos en la tienda" },
-    { valor: enMiles(marcasDe(PRODUCTOS).length), texto: "marcas" },
-    { valor: enMiles(Object.values(CATEGORIAS).flat().length), texto: "categorías" },
-    { valor: "100 %", texto: "nuevos y en caja sellada" }
+  const cifras: { valor: React.ReactNode; texto: string }[] = [
+    { valor: <Cuenta valor={PRODUCTOS.length} />, texto: "productos nuevos en la tienda" },
+    { valor: <Cuenta valor={marcasDe(PRODUCTOS).length} />, texto: "marcas" },
+    { valor: <Cuenta valor={Object.values(CATEGORIAS).flat().length} />, texto: "categorías" },
+    { valor: <><Cuenta valor={100} /> %</>, texto: "nuevos y en caja sellada" }
   ];
 
   return (
@@ -105,7 +130,7 @@ export function Conocenos({ pagina }: { pagina: PaginaAyuda }) {
       <section aria-label="Rocket Fix en cifras" className="border-b border-linea bg-superficie">
         <ul className="contenedor grid grid-cols-2 gap-px py-2 md:grid-cols-4">
           {cifras.map(c => (
-            <li key={c.texto} className="px-3 py-6 text-center md:py-8">
+            <li key={c.texto} className="min-w-0 px-3 py-6 text-center md:py-8">
               <p className="font-display text-4xl font-extrabold tabular-nums text-marca-texto sm:text-5xl">{c.valor}</p>
               <p className="mt-1.5 text-[14.5px] text-tinta-2">{c.texto}</p>
             </li>

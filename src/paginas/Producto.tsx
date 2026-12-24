@@ -25,6 +25,7 @@ import { volarAlCarrito } from "../lib/vuelo";
 import { anotarVisto, useVistos } from "../lib/vistos";
 import { waLink } from "../lib/whatsapp";
 import { AsesorProducto } from "../components/AsesorProducto";
+import { LogosPago } from "../components/LogosPago";
 import type { Producto as TipoProducto } from "../types";
 import { NoEncontrada } from "./NoEncontrada";
 import { hrefDe, useDespuesDePintar } from "../lib/rutas";
@@ -325,6 +326,8 @@ export default function Producto({ id }: { id: string }) {
                 <a href={waLink(`Hola ${CONFIG.nombre}, tengo una pregunta sobre ${nombreItem(p, o.nombre)} (${dinero(o.precio)}): ${typeof location === "undefined" ? "" : `\n${location.origin}${import.meta.env.BASE_URL}p/${p.id}/`}`)} target="_blank" rel="noopener"
                   className="btn btn-borde w-full sm:col-span-2 md:col-span-1 lg:col-span-2"><IconoWhatsApp className="h-[18px] w-[18px] text-wa" />Preguntar por WhatsApp</a>
               </div>
+              {/* 24/12/2026: las tarjetas que se reciben en línea, a la vista junto a los botones */}
+              <LogosPago className="mt-3.5" />
               {q > 0 && <p className="mt-3 text-sm font-semibold text-marca"><span key={q} className="inline-block motion-safe:animate-entrar">{q} en el carrito</span> ·<button type="button" onClick={abrirCarrito} className="underline underline-offset-2">Ver carrito</button></p>}
             </div>
           )}
@@ -340,6 +343,17 @@ export default function Producto({ id }: { id: string }) {
           </ul>
           {/* 26/11/2026: «Habla con un asesor», como en la tienda de Apple */}
           <AsesorProducto producto={p} version={o.nombre} />
+          {/* 24/12/2026: una entrega real (foto propia de «Así entregamos») para mostrar cómo llega el pedido */}
+          {p.estado === "Nuevo" && (
+            <a href={hrefDe("asi-entregamos")} className="group mt-3 flex items-center gap-3.5 rounded-2xl border border-linea bg-superficie p-2.5 pr-4 transition-colors hover:border-marca/50">
+              <img src={recurso("fotos/entregas/entrega-moto-640.webp")} alt="" loading="lazy" decoding="async" width={64} height={64}
+                className="h-16 w-16 shrink-0 rounded-xl object-cover" />
+              <span className="min-w-0">
+                <span className="block font-display text-[15.5px] font-extrabold leading-tight text-tinta">Así llega tu pedido</span>
+                <span className="mt-0.5 block text-[13px] leading-snug text-tinta-2">Nuevo y sellado, en moto por Bogotá o por envío a toda Colombia. <span className="font-semibold text-marca group-hover:underline">Ver entregas reales</span></span>
+              </span>
+            </a>
+          )}
           {/* Idea 23: las dudas de siempre, respondidas con los datos de config.json y las políticas (nada nuevo) */}
           <div className="mt-5 grid gap-1.5 text-sm">
             <details className="desplegable rounded border border-linea bg-superficie">

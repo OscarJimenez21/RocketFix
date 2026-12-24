@@ -30,7 +30,7 @@ export const OPCIONES = [
   { icono: IconoEdificio, titulo: "Equipos para tu empresa", texto: "Varios equipos para tu oficina o colegio, con cotización.", href: hrefDe("empresas"), accion: "Pedir cotización" }
 ];
 
-const DATOS = ["Más de mil productos con precio a la vista", "Servicio técnico propio", "Envíos a todo Colombia", "Garantía por escrito"];
+const DATOS = ["Cerca de mil productos con precio a la vista", "Servicio técnico propio", "Envíos a todo Colombia", "Garantía por escrito"];
 
 /** Presentación de la empresa debajo de la portada: quiénes somos en dos líneas y qué puede hacer aquí el cliente */
 export function Presentacion() {

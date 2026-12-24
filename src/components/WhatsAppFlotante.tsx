@@ -1,6 +1,7 @@
 /* Botón flotante de WhatsApp (abajo a la derecha, en todas las páginas): abre el chat de la tienda. Lleva un cohetico
    como el del logo. A los pocos segundos de la visita, cuando la persona ya bajó por la página, sale un mensaje invitando a escribir:
-     · En computador: una tarjeta tipo chat con el logo, el estado de atención (según el horario), el mensaje y «Iniciar chat».
+     · En computador: una tarjeta tipo chat con el logo, el estado de atención (según el horario), el mensaje y «Iniciar chat»
+       (desde el 24/12/2026 se va sola a los 15 s).
      · En celular: una burbuja corta, para no tapar la página.
    El mensaje se puede cerrar con la X; cerrado, no vuelve a salir en 3 días. Sale una sola vez por visita.
    Animación 55: la entrada del mensaje, la onda del botón y el cohetico que despega con el mouse encima. */
@@ -55,10 +56,11 @@ export function WhatsAppFlotante() {
     return () => { window.clearTimeout(t); window.removeEventListener("scroll", alBajar); };
   }, []);
 
-  // En celular la burbuja se va sola a los 12 s (en computador se queda hasta que la cierren)
+  // En celular la burbuja se va sola a los 12 s. 24/12/2026: en computador la tarjeta también se va sola, a los 15 s
+  // (antes se quedaba hasta que la cerraran y tapaba las tarjetas de productos mientras la persona miraba la tienda)
   useEffect(() => {
-    if (!aviso || window.matchMedia("(min-width: 768px)").matches) return;
-    const t = window.setTimeout(() => setAviso(false), 12000);
+    if (!aviso) return;
+    const t = window.setTimeout(() => setAviso(false), window.matchMedia("(min-width: 768px)").matches ? 15000 : 12000);
     return () => window.clearTimeout(t);
   }, [aviso]);
 

@@ -56,7 +56,9 @@ const MOSAICO: { tienda: TiendaId; frase: string; tema: keyof typeof TEMAS; foto
 export function Atajos() {
   return (
     <nav aria-label="Secciones de la tienda" className="border-b border-linea bg-superficie">
-      <ul className="contenedor sin-barra flex gap-1 overflow-x-auto py-4 sm:gap-2 lg:justify-between lg:overflow-visible">
+      {/* 24/12/2026: los 12 círculos (unos 1.100 px) solo caben completos desde xl; entre 1024 y 1280 px se desbordaban y
+          la página entera se corría de lado. Hasta xl se deslizan dentro de su fila */}
+      <ul className="contenedor sin-barra flex gap-1 overflow-x-auto py-4 sm:gap-2 xl:justify-between xl:overflow-visible">
         {MOSAICO.map(m => {
           const t = tiendaPorId(m.tienda);
           if (!t) return null;
