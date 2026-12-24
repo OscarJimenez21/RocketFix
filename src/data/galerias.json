@@ -652,10 +652,20 @@
   "fotos/galeria/ismart20-f3.jpg"
  ],
  "itela100": [
-  "fotos/galeria/itela100-2.jpg"
+  "fotos/galeria/itela100-2.jpg",
+  "fotos/galeria/itela100-r1.jpg",
+  "fotos/galeria/itela100-r2.jpg",
+  "fotos/galeria/itela100-r3.jpg",
+  "fotos/galeria/itela100-r4.jpg",
+  "fotos/galeria/itela100-r5.jpg"
  ],
  "itela200": [
-  "fotos/galeria/itela200-2.jpg"
+  "fotos/galeria/itela200-2.jpg",
+  "fotos/galeria/itela200-r1.jpg",
+  "fotos/galeria/itela200-r2.jpg",
+  "fotos/galeria/itela200-r3.jpg",
+  "fotos/galeria/itela200-r4.jpg",
+  "fotos/galeria/itela200-r5.jpg"
  ],
  "jblcharge6": [
   "fotos/galeria/jblcharge6-2.jpg",
@@ -6702,5 +6712,24 @@
   "fotos/galeria/p51286-r6.jpg",
   "fotos/galeria/p51286-r7.jpg",
   "fotos/galeria/p51286-r8.jpg"
+ ],
+ "itelw020": [
+  "fotos/galeria/itelw020-r1.jpg",
+  "fotos/galeria/itelw020-r2.jpg",
+  "fotos/galeria/itelw020-r3.jpg",
+  "fotos/galeria/itelw020-r4.jpg",
+  "fotos/galeria/itelw020-r5.jpg",
+  "fotos/galeria/itelw020-r6.jpg",
+  "fotos/galeria/itelw020-r7.jpg"
+ ],
+ "itelw023": [
+  "fotos/galeria/itelw023-r1.jpg",
+  "fotos/galeria/itelw023-r2.jpg",
+  "fotos/galeria/itelw023-r3.jpg",
+  "fotos/galeria/itelw023-r4.jpg",
+  "fotos/galeria/itelw023-r5.jpg",
+  "fotos/galeria/itelw023-r6.jpg",
+  "fotos/galeria/itelw023-r7.jpg",
+  "fotos/galeria/itelw023-r8.jpg"
  ]
 }
