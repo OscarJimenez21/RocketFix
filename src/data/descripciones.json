@@ -134979,10 +134979,6 @@
       "3200 MHz"
      ],
      [
-      "Latencias",
-      "CL18"
-     ],
-     [
       "Voltaje",
       "1,35 V"
      ],
@@ -135014,6 +135010,18 @@
      [
       "Garantía del fabricante",
       "Limitada de por vida"
+     ],
+     [
+      "Perfil de memoria",
+      "3200 MT/s, 16-18-18, 1,35 V (CL16)"
+     ],
+     [
+      "Formato",
+      "1 módulo de 16 GB"
+     ],
+     [
+      "Color",
+      "Negro"
      ]
     ]
    ]
