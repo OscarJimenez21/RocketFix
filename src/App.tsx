@@ -4,7 +4,7 @@ import { TiendaProvider, useTienda } from "./estado/TiendaContext";
 import { Aviso } from "./components/Aviso";
 import { SinConexion } from "./components/SinConexion";
 import { Cabecera } from "./components/Cabecera";
-import { Carrito } from "./components/Carrito";
+import { CarritoDiferido } from "./components/CarritoDiferido";
 import { FranjaTemporada } from "./components/FranjaTemporada";
 import { FranjaBeneficios } from "./components/FranjaBeneficios";
 import { NavInferior } from "./components/NavInferior";
@@ -207,7 +207,8 @@ function Marco() {
       </div>
       <SubirFlotante />
       <WhatsAppFlotante />
-      <Carrito />
+      {/* 25/12/2026: el panel del carrito se baja aparte (ver CarritoDiferido.tsx) */}
+      <CarritoDiferido />
       {/* 26/11/2026: bandeja «Comparar» (aparece al marcar «Comparar» en las tarjetas) */}
       <BandejaComparar />
       <Aviso />

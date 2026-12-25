@@ -8,7 +8,7 @@ import { dinero, lista } from "../lib/formato";
 import { usePanelModal } from "../lib/panel";
 import { FRANJAS, TIPOS_DOC, docValido, envioDe, leerDatosPedido, mensajePedido, nuevoNumeroPedido, reglaEnvio, subtotalDe, type DatosPedido } from "../lib/pedido";
 import { PAGO_BOLD, calcularTotales, envioGratisPorCodigo, pagoConDescuento, revisarCodigo } from "../lib/descuentos";
-import { enlaceCarrito, leerCarritoCompartido } from "../lib/carritoCompartido";
+import { enlaceCarrito } from "../lib/carritoCompartido";
 import { alCambiarPagina, hrefProducto, hrefDe } from "../lib/rutas";
 import type { ZonaEntrega } from "../types";
 import { activa } from "../lib/animaciones";
@@ -86,11 +86,8 @@ const numeroInicial = () => {
   } catch { /* sin almacenamiento */ }
   return nuevoNumeroPedido();
 };
-/** Los avisos al abrir la tienda (carrito compartido o carrito guardado) salen una sola vez */
-let avisoInicial = false;
-
 export function Carrito() {
-  const { lineas, unidades, carritoAbierto, cerrarCarrito, abrirCarrito, cambiar, quitar, vaciar, reponer, avisar } = useTienda();
+  const { lineas, unidades, carritoAbierto, cerrarCarrito, cambiar, quitar, vaciar, reponer, avisar } = useTienda();
   const [d, setD] = useState<DatosPedido>(datosIniciales);
   const [numero, setNumero] = useState(numeroInicial);
   useEffect(() => { try { sessionStorage.setItem(NUMERO, numero); } catch { /* sin almacenamiento */ } }, [numero]);
@@ -98,26 +95,7 @@ export function Carrito() {
   const usado = useRef(false);
   useEffect(() => { if (usado.current) { usado.current = false; setNumero(nuevoNumeroPedido()); } }, [lineas]);
 
-  // Idea 38: al abrir un enlace con ?carrito=, se pregunta antes de agregar esos productos.
-  // Idea 41: si no, y la persona vuelve con productos en el carrito, se le recuerda una vez por visita
-  useEffect(() => {
-    if (avisoInicial) return;
-    avisoInicial = true;
-    const compartido = leerCarritoCompartido(location.search);
-    const n = Object.values(compartido).reduce((s, q) => s + q, 0);
-    if (n) {
-      const url = new URL(location.href);
-      url.searchParams.delete("carrito");
-      history.replaceState(history.state, "", url.pathname + url.search + url.hash);
-      window.setTimeout(() => avisar(`Te compartieron un carrito con ${n} ${n === 1 ? "producto" : "productos"}`, { texto: "Agregarlos", hacer: () => { reponer(compartido); abrirCarrito(); } }), 900);
-      return;
-    }
-    let yaAvisado = false;
-    try { yaAvisado = sessionStorage.getItem("rf-aviso-carrito") === "1"; sessionStorage.setItem("rf-aviso-carrito", "1"); } catch { yaAvisado = true; }
-    if (!yaAvisado && unidades > 0) {
-      window.setTimeout(() => avisar(`Tienes ${unidades} ${unidades === 1 ? "producto" : "productos"} en tu carrito`, { texto: "Ver carrito", hacer: abrirCarrito }), 1500);
-    }
-  }, []); // eslint-disable-line react-hooks/exhaustive-deps
+  // Los avisos al abrir la tienda (carrito compartido o guardado) están en CarritoDiferido.tsx desde el 25/12/2026
   const [errores, setErrores] = useState<{ nombre?: boolean; tel?: boolean; correo?: boolean; doc?: boolean; dir?: boolean; texto?: string }>({});
   // 05/12/2026: pedido enviado desde la página (sin WhatsApp): número con que quedó guardado y si se está enviando
   const [recibido, setRecibido] = useState<{ numero: string; tel: string; correo: string } | null>(null);
