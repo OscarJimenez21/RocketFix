@@ -5903,7 +5903,9 @@
  "xcar20": [
   "fotos/galeria/xcar20-2.jpg",
   "fotos/galeria/xcar20-b1.jpg",
-  "fotos/galeria/xcar20-r1.jpg"
+  "fotos/galeria/xcar20-r1.jpg",
+  "fotos/galeria/xcar20-r2.jpg",
+  "fotos/galeria/xcar20-r3.jpg"
  ],
  "xcar67": [
   "fotos/galeria/xcar67-2.jpg",
@@ -6751,5 +6753,14 @@
   "fotos/galeria/p45635-r3.jpg",
   "fotos/galeria/p45635-r4.jpg",
   "fotos/galeria/p45635-r5.jpg"
+ ],
+ "p45662": [
+  "fotos/galeria/p45662-r1.jpg",
+  "fotos/galeria/p45662-r2.jpg",
+  "fotos/galeria/p45662-r3.jpg",
+  "fotos/galeria/p45662-r4.jpg",
+  "fotos/galeria/p45662-r5.jpg",
+  "fotos/galeria/p45662-r6.jpg",
+  "fotos/galeria/p45662-r7.jpg"
  ]
 }

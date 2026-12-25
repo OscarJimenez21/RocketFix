@@ -8064,6 +8064,14 @@
      [
       "Garantía del fabricante",
       "Limitada de por vida"
+     ],
+     [
+      "Referencia",
+      "AD4S320016G22-SGN"
+     ],
+     [
+      "Organización",
+      "2048 × 8"
      ]
     ]
    ]
@@ -44623,6 +44631,18 @@
      [
       "Garantía del fabricante",
       "Limitada de por vida"
+     ],
+     [
+      "Pines",
+      "288, sin ECC y sin búfer"
+     ],
+     [
+      "Estándar",
+      "PC4-25600"
+     ],
+     [
+      "Frecuencia base (sin XMP)",
+      "2133 MHz"
      ]
     ]
    ]
@@ -47174,48 +47194,89 @@
   "resumen": "Caja para PC Antec AX1000 Elite con vidrio templado y 4 ventiladores ARGB de 120 mm incluidos.",
   "secciones": [
    [
-    "Especificaciones",
+    "General",
     [
+     [
+      "Modelo",
+      "Antec AX1000 ARGB"
+     ],
      [
       "Tipo",
       "Torre media"
      ],
      [
       "Placas compatibles",
-      "ATX, Micro-ATX y Mini-ITX"
+      "E-ATX, ATX, Micro-ATX e ITX"
      ],
      [
       "Materiales",
       "Acero y plástico"
      ],
      [
+      "Panel lateral",
+      "Vidrio templado de vista completa"
+     ],
+     [
       "Puertos frontales",
-      "2 × USB 3.0 · 1 × USB 2.0"
+      "Encendido, reinicio, botón de luces, 2 × USB 3.0, 1 × USB-C 3.2 Gen 2 (10 Gbps) y audio/micrófono"
      ],
      [
-      "Refrigeración",
-      "Por aire o líquida, hasta 6 ventiladores"
+      "Medidas",
+      "480 × 235 × 470 mm (fondo × ancho × alto)"
      ],
      [
-      "Incluye",
-      "Ventiladores y filtro de polvo"
+      "Peso",
+      "7,7 kg"
      ]
     ]
    ],
    [
-    "Más detalles",
+    "Refrigeración",
     [
      [
-      "Referencia",
-      "AX1000"
+      "Ventiladores incluidos",
+      "4 de 140 mm ARGB PWM (3 al frente y 1 atrás) con controlador de 6 puertos"
      ],
      [
-      "Ventiladores",
-      "Hasta 6"
+      "Ventiladores máximos",
+      "Hasta 9"
      ],
      [
-      "Filtro de polvo",
-      "Incluido"
+      "Radiadores",
+      "Frente y techo hasta 360 mm; atrás 120 o 140 mm"
+     ],
+     [
+      "Filtros de polvo",
+      "Superior, lateral derecho e inferior"
+     ]
+    ]
+   ],
+   [
+    "Espacio interno",
+    [
+     [
+      "Disipador de CPU",
+      "Hasta 185 mm de alto"
+     ],
+     [
+      "Tarjeta de video",
+      "Hasta 420 mm de largo"
+     ],
+     [
+      "Fuente de poder",
+      "Hasta 240 mm con cables"
+     ],
+     [
+      "Bahías",
+      "1 de 3,5\"/2,5\", 1 de 3,5\" y 2 de 2,5\""
+     ],
+     [
+      "Ranuras de expansión",
+      "7"
+     ],
+     [
+      "Garantía del fabricante",
+      "1 año"
      ]
     ]
    ]
@@ -86421,6 +86482,30 @@
      [
       "Cable",
       "Incluido"
+     ],
+     [
+      "Modelo",
+      "Xiaomi 120W HyperCharge Combo (Type-A), MDY-14-EE"
+     ],
+     [
+      "Material",
+      "Policarbonato (PC)"
+     ],
+     [
+      "Medidas",
+      "56,1 × 77,2 × 28,8 mm (sin las patas)"
+     ],
+     [
+      "Peso",
+      "170 g"
+     ],
+     [
+      "Temperatura de uso",
+      "-10 a 40 °C"
+     ],
+     [
+      "Incluye",
+      "Cargador, cable USB-C y manual"
      ]
     ]
    ]
@@ -86499,6 +86584,14 @@
      [
       "Carcasa",
       "Material ignífugo UL94-V0"
+     ],
+     [
+      "Modelo",
+      "Xiaomi 67W HyperCharge Combo (Type-A), MDY-12-EH"
+     ],
+     [
+      "Medidas",
+      "49,3 × 73 × 28 mm (sin las patas)"
      ]
     ]
    ]
@@ -112632,8 +112725,16 @@
   ],
   "secciones": [
    [
-    "Especificaciones",
+    "Características",
     [
+     [
+      "Nombre oficial",
+      "Mi 20W Charger (Type-C)"
+     ],
+     [
+      "Modelo",
+      "AD201"
+     ],
      [
       "Potencia máxima",
       "20 W"
@@ -112647,21 +112748,16 @@
       "1 × USB-C"
      ],
      [
-      "Carga rápida",
-      "Power Delivery (PD)"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
-     [
       "Salida",
       "5 V⎓3 A · 9 V⎓2,22 A · 12 V⎓1,67 A"
      ],
      [
-      "Modelo",
-      "AD201"
+      "Carga rápida",
+      "Power Delivery (PD)"
+     ],
+     [
+      "Medidas",
+      "30 × 22,5 × 43 mm"
      ],
      [
       "Peso",
@@ -112674,6 +112770,10 @@
      [
       "Agua",
       "No es resistente al agua"
+     ],
+     [
+      "Incluye",
+      "Solo el cargador (sin cable)"
      ]
     ]
    ]
@@ -120695,6 +120795,10 @@
      [
       "Temperatura de uso",
       "-20 a 60 °C"
+     ],
+     [
+      "Incluye",
+      "1 Xiaomi Tag y manual de usuario"
      ]
     ]
    ]
@@ -139710,6 +139814,43 @@
       "10 hojas, cartucho y cable USB-C"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Bandeja de papel",
+      "10 hojas de foto o 5 de foto adhesiva"
+     ],
+     [
+      "Formatos",
+      "JPEG y PNG"
+     ],
+     [
+      "Foto AR",
+      "Sí"
+     ],
+     [
+      "Varios usuarios",
+      "Hasta 3 por Bluetooth (con cuenta Xiaomi Home)"
+     ],
+     [
+      "Compatible con",
+      "Android 8.0 o iOS 13.0 en adelante, app Xiaomi Home"
+     ],
+     [
+      "Batería",
+      "Ion de litio recargable de 880 mAh, 7,4 V"
+     ],
+     [
+      "Puerto",
+      "USB-C 2.0"
+     ],
+     [
+      "Modelo",
+      "Xiaomi Portable Photo Printer Pro"
+     ]
+    ]
    ]
   ],
   "caja": [
@@ -144266,6 +144407,22 @@
      [
       "Garantía del fabricante",
       "Limitada de por vida"
+     ],
+     [
+      "Latencia (CAS)",
+      "CL16"
+     ],
+     [
+      "Voltaje",
+      "1,35 V"
+     ],
+     [
+      "Pines",
+      "288, sin ECC y sin búfer"
+     ],
+     [
+      "Estándar",
+      "PC4-25600"
      ]
     ]
    ]
