@@ -76814,16 +76814,24 @@
     "Más detalles",
     [
      [
-      "Seguridad",
-      "Lector de huella y reconocimiento facial"
-     ],
-     [
       "Memoria",
       "Hasta 12 GB de RAM (4 + 8 virtual) y 64 o 128 GB"
      ],
      [
       "CPU",
       "Octa-core, con 2 núcleos Cortex-A75"
+     ],
+     [
+      "Seguridad",
+      "Lector de huella y reconocimiento facial"
+     ],
+     [
+      "Sistema operativo",
+      "Android 15"
+     ],
+     [
+      "SIM",
+      "Dual SIM"
      ]
     ]
    ]
@@ -120339,6 +120347,34 @@
      [
       "Video doble",
       "Graba con la cámara frontal y la trasera a la vez"
+     ],
+     [
+      "Bluetooth",
+      "5.4"
+     ],
+     [
+      "NFC",
+      "Sí"
+     ],
+     [
+      "Cámara frontal",
+      "8 MP"
+     ],
+     [
+      "Memoria ampliable",
+      "Hasta 1 TB con microSD"
+     ],
+     [
+      "Seguridad",
+      "Huella dactilar en el costado"
+     ],
+     [
+      "Medidas",
+      "167,6 × 77,1 × 8,2 mm"
+     ],
+     [
+      "Peso",
+      "203 g"
      ]
     ]
    ]
