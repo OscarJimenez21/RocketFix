@@ -8340,6 +8340,10 @@
      [
       "Garantía del fabricante",
       "Limitada de por vida"
+     ],
+     [
+      "Referencia",
+      "AD4S320032G22-SGN"
      ]
     ]
    ]
@@ -12555,7 +12559,7 @@
     ]
    ],
    [
-    "M?s datos",
+    "Más datos",
     [
      [
       "Peso",
@@ -29695,6 +29699,15 @@
      [
       "Color",
       "Negro"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "910-005493"
      ]
     ]
    ]
@@ -55058,12 +55071,28 @@
     "Más detalles",
     [
      [
-      "Referencia",
-      "MCA-U000R-KPHK00"
-     ],
-     [
       "Color",
       "Blanco"
+     ],
+     [
+      "Referencia",
+      "MCA-U000R-WPHK00 (blanco)"
+     ],
+     [
+      "Medidas",
+      "91 × 84 × 115 mm"
+     ],
+     [
+      "Peso",
+      "240 g"
+     ],
+     [
+      "Materiales",
+      "Plástico, acero, silicona e imanes"
+     ],
+     [
+      "Garantía del fabricante",
+      "2 años"
      ]
     ]
    ]
@@ -115056,44 +115085,55 @@
   ],
   "secciones": [
    [
-    "Especificaciones",
+    "Características",
     [
      [
       "Material",
-      "Tela"
+      "Tela con base de goma"
      ],
      [
       "Medidas",
-      "34 × 28 cm"
+      "34 × 28 cm (tamaño clásico)"
      ],
      [
       "Grosor",
-      "1 mm"
+      "1 mm, perfil ultrabajo"
+     ],
+     [
+      "Peso",
+      "90 g"
+     ],
+     [
+      "Superficie",
+      "Tela tratada con calor a 200 °C"
+     ],
+     [
+      "Fricción",
+      "Moderada, ideal para jugar con DPI altos"
+     ],
+     [
+      "Textura",
+      "Suave y uniforme para un rastreo preciso"
+     ],
+     [
+      "Sensores",
+      "Optimizada para los mouse Logitech G"
      ],
      [
       "Base",
       "Antideslizante"
      ],
      [
+      "Color",
+      "Negro"
+     ],
+     [
       "Referencia",
       "943-000783"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
-     [
-      "Superficie",
-      "Tela tratada con calor a 200 °C para un deslizamiento constante"
      ],
      [
-      "Fricción",
-      "Moderada, pensada para jugar con DPI bajos"
-     ],
-     [
-      "Sensores",
-      "Optimizada para sensores Logitech G"
+      "Garantía del fabricante",
+      "1 año"
      ]
     ]
    ]
@@ -125845,7 +125885,7 @@
     ]
    ],
    [
-    "M?s datos",
+    "Más datos",
     [
      [
       "Configuraciones de PCI Express",
@@ -127291,6 +127331,18 @@
      [
       "Construcción",
       "Superficie firme y base suave, no se enrolla"
+     ],
+     [
+      "Referencia",
+      "P006A"
+     ],
+     [
+      "Nombre",
+      "Redragon Kunlun L"
+     ],
+     [
+      "Formato",
+      "Extendido XXL: cabe el teclado y el mouse"
      ]
     ]
    ]
@@ -134711,32 +134763,32 @@
      [
       "Botón compartir",
       "Sí"
+     ],
+     [
+      "Respuesta háptica",
+      "Sí"
+     ],
+     [
+      "Gatillos adaptativos",
+      "Sí"
+     ],
+     [
+      "Micrófono",
+      "Integrado"
+     ],
+     [
+      "Botón Crear",
+      "Sí"
+     ],
+     [
+      "Conector de audífonos",
+      "3,5 mm"
      ]
     ]
    ],
    [
-    "M?s datos",
+    "Más datos",
     [
-     [
-      "Respuesta h?ptica",
-      "S?"
-     ],
-     [
-      "Gatillos adaptativos",
-      "S?"
-     ],
-     [
-      "Micr?fono",
-      "Integrado"
-     ],
-     [
-      "Bot?n Crear",
-      "S?"
-     ],
-     [
-      "Conector de aud?fonos",
-      "3,5 mm"
-     ],
      [
       "Carga",
       "USB-C"
@@ -139817,6 +139869,22 @@
      [
       "Corrosión",
       "No corrosiva"
+     ],
+     [
+      "Medidas del empaque",
+      "110 × 22 × 13 mm"
+     ],
+     [
+      "Aplicación",
+      "Se esparce fácil y parejo, en capa delgada"
+     ],
+     [
+      "Uso",
+      "Procesadores y tarjetas de video en PC de escritorio, portátiles y consolas"
+     ],
+     [
+      "Estabilidad",
+      "Transferencia de calor confiable a largo plazo"
      ]
     ]
    ]
@@ -141139,6 +141207,14 @@
      [
       "Garantía",
       "12 meses"
+     ],
+     [
+      "Incluye",
+      "Cable USB-C a USB-A de 1,8 m, filtro antirruido, base de escritorio y brazo articulado"
+     ],
+     [
+      "Código EAN",
+      "7705946482158"
      ]
     ]
    ]
@@ -143998,7 +144074,7 @@
     ]
    ],
    [
-    "M?s datos",
+    "Más datos",
     [
      [
       "Medidas del teclado",
@@ -144013,7 +144089,7 @@
       "M150, ambidiestro"
      ],
      [
-      "Instalaci?n",
+      "Instalación",
       "Sin software: se conecta el receptor USB de 2,4 GHz"
      ]
     ]

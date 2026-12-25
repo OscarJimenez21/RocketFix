@@ -5153,7 +5153,9 @@
  "p61181": [
   "fotos/galeria/p61181-2.jpg",
   "fotos/galeria/p61181-3.jpg",
-  "fotos/galeria/p61181-4.jpg"
+  "fotos/galeria/p61181-4.jpg",
+  "fotos/galeria/p61181-r1.jpg",
+  "fotos/galeria/p61181-r2.jpg"
  ],
  "p61196": [
   "fotos/galeria/p61196-2.jpg",
@@ -6782,5 +6784,15 @@
   "fotos/galeria/p52400-r5.jpg",
   "fotos/galeria/p52400-r6.jpg",
   "fotos/galeria/p52400-r7.jpg"
+ ],
+ "p10115": [
+  "fotos/galeria/p10115-r1.jpg",
+  "fotos/galeria/p10115-r2.jpg",
+  "fotos/galeria/p10115-r3.jpg",
+  "fotos/galeria/p10115-r4.jpg",
+  "fotos/galeria/p10115-r5.jpg",
+  "fotos/galeria/p10115-r6.jpg",
+  "fotos/galeria/p10115-r7.jpg",
+  "fotos/galeria/p10115-r8.jpg"
  ]
 }
