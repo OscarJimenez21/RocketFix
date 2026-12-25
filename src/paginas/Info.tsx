@@ -13,6 +13,7 @@ import { GLOSARIO, PREGUNTAS, USOS, paginaAyuda, plano, rellenar, trozos, type P
 import { dinero, norm, recurso, slug } from "../lib/formato";
 import { SesionVencida, SinPedido, consultarSeguimiento, correoValido, entrarConCodigo, misPedidos, pedirCodigo, salirDeMisPedidos, sesionGuardada, telefonoLimpio, type PedidoCliente, type Seguimiento } from "../lib/pedidoWeb";
 import { hrefDe, hrefMarca, hrefProducto } from "../lib/rutas";
+import { confirmarAviso, quitarAviso } from "../lib/alertasPrecio";
 import { waLink } from "../lib/whatsapp";
 import type { Producto, TiendaId } from "../types";
 import { NoEncontrada } from "./NoEncontrada";
@@ -559,6 +560,69 @@ function Empresas() {
   );
 }
 
+/** 25/12/2026: a esta página llegan los enlaces de los correos de «Avísame si baja de precio»: ?confirmar=… activa el
+    aviso y ?quitar=… lo borra. Cada enlace se usa una vez (en local React corre el efecto dos veces: por eso se recuerda) */
+const enlacesAviso = new Map<string, Promise<{ producto: string; nombre: string; precio: number | null; quitar: string } | null>>();
+function AvisosDePrecio() {
+  const [estado, setEstado] = useState<{ tipo: "" | "cargando" | "activo" | "quitado" | "error"; nombre?: string; precio?: number | null; producto?: string; quitar?: string; texto?: string }>(() => {
+    const q = new URLSearchParams(location.search);
+    return { tipo: q.get("confirmar") || q.get("quitar") ? "cargando" : "" };
+  });
+  useEffect(() => {
+    const q = new URLSearchParams(location.search);
+    const confirmar = q.get("confirmar") ?? "", quitar = q.get("quitar") ?? "";
+    if (!confirmar && !quitar) return;
+    // El enlace sale de la dirección (si recarga, ya no lo vuelve a usar)
+    history.replaceState(history.state, "", location.pathname);
+    const clave = confirmar ? `c:${confirmar}` : `q:${quitar}`;
+    let p = enlacesAviso.get(clave);
+    if (!p) { p = confirmar ? confirmarAviso(confirmar) : quitarAviso(quitar).then(() => null); enlacesAviso.set(clave, p); }
+    p.then(r => setEstado(r ? { tipo: "activo", ...r } : { tipo: "quitado" }))
+      .catch((e: unknown) => setEstado({ tipo: "error", texto: e instanceof Error && !/^Error \d/.test(e.message) ? e.message : "No pudimos completar la acción. Inténtalo otra vez en un momento." }));
+  }, []);
+  const cancelar = async () => {
+    if (!estado.quitar) return;
+    try { await quitarAviso(estado.quitar); setEstado({ tipo: "quitado" }); }
+    catch { setEstado(s => ({ ...s, texto: "No pudimos cancelarlo. Inténtalo otra vez." })); }
+  };
+  const prod = estado.producto ? porId[estado.producto] : undefined;
+  return (
+    <div className="max-w-2xl">
+      {estado.tipo === "cargando" && <p role="status" className="text-tinta-2">Un momento…</p>}
+      {estado.tipo === "activo" && (
+        <div role="status" className="tarjeta p-5">
+          <p className="font-display text-[22px] font-extrabold leading-tight">Listo, tu aviso quedó activo</p>
+          <p className="mt-2 text-tinta-2">
+            Te escribimos una sola vez {estado.precio ? <>cuando <b>{estado.nombre}</b> baje de <b>{dinero(estado.precio)}</b></> : <>cuando <b>{estado.nombre}</b> tenga precio en la tienda</>}.
+            Revisamos los precios todas las noches. El aviso dura 180 días.
+          </p>
+          <div className="mt-4 flex flex-wrap gap-2.5">
+            {prod && <a href={hrefProducto(prod.id)} className="btn btn-marca">Ver el producto</a>}
+            <button type="button" onClick={() => void cancelar()} className="btn btn-borde">Cancelar este aviso</button>
+          </div>
+          {estado.texto && <p role="alert" className="alerta mt-3">{estado.texto}</p>}
+        </div>
+      )}
+      {estado.tipo === "quitado" && (
+        <div role="status" className="tarjeta p-5">
+          <p className="font-display text-[22px] font-extrabold leading-tight">Borramos tu aviso</p>
+          <p className="mt-2 text-tinta-2">No te escribiremos más por ese producto y borramos tu correo de ese aviso.</p>
+        </div>
+      )}
+      {estado.tipo === "error" && <p role="alert" className="alerta">{estado.texto}</p>}
+      <div className="mt-8 grid gap-3 text-tinta-2">
+        <h2 className="font-display text-xl font-extrabold text-tinta">Cómo funciona</h2>
+        <ol className="grid list-decimal gap-2 pl-5">
+          <li>En la página de un producto toca <b>«Avísame si baja de precio»</b> (o «Avísame cuando tenga precio») y escribe tu correo.</li>
+          <li>Te llega un correo para confirmar el aviso: así nadie puede inscribir tu correo sin que lo sepas.</li>
+          <li>Todas las noches comparamos el precio publicado. Si baja, te escribimos una sola vez con el precio nuevo.</li>
+          <li>Cada correo trae un enlace para cancelar el aviso. Usamos tu correo solo para esto (<a href={hrefDe("datos-personales")} className="enlace">tratamiento de datos</a>).</li>
+        </ol>
+      </div>
+    </div>
+  );
+}
+
 export function Info({ id }: { id: string }) {
   const pagina = paginaAyuda(id);
   useEffect(() => { if (pagina) document.title = `${pagina.titulo} · ${CONFIG.nombre}`; }, [pagina]);
@@ -578,6 +642,7 @@ export function Info({ id }: { id: string }) {
       case "todas-las-marcas": return <TodasLasMarcas />;
       case "sigue-tu-pedido": return <SigueTuPedido />;
       case "mis-pedidos": return <MisPedidos />;
+      case "avisos-de-precio": return <AvisosDePrecio />;
       case "preguntas-frecuentes": return <PreguntasFrecuentes />;
       case "glosario": return <Glosario />;
       case "diagnostico": return <Diagnostico />;

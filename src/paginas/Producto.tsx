@@ -31,6 +31,7 @@ import type { Producto as TipoProducto } from "../types";
 import { NoEncontrada } from "./NoEncontrada";
 import { hrefDe, useDespuesDePintar } from "../lib/rutas";
 import { BotonFavorito } from "../components/Favorito";
+import { AvisoPrecio } from "../components/AvisoPrecio";
 
 /** Tiendas cuyos productos vienen en varios colores: el color no es una versión, se pregunta por WhatsApp */
 const CON_COLOR = new Set(["cel", "tab", "rel"]);
@@ -321,6 +322,7 @@ export default function Producto({ id }: { id: string }) {
               <a href={waLink(textoConsulta(p, o.nombre))} target="_blank" rel="noopener" className="btn btn-wa mt-4 w-full sm:w-auto">
                 <IconoWhatsApp className="h-[18px] w-[18px]" />Preguntar disponibilidad por WhatsApp
               </a>
+              <AvisoPrecio key={p.id} producto={p.id} precio={null} className="mt-3 block" />
             </div>
           ) : (
             <div className="tarjeta mt-6 p-5">
@@ -339,6 +341,8 @@ export default function Producto({ id }: { id: string }) {
               </div>
               {/* 24/12/2026: las tarjetas que se reciben en línea, a la vista junto a los botones */}
               <LogosPago className="mt-3.5" />
+              {/* 25/12/2026: aviso por correo si baja el precio */}
+              <AvisoPrecio key={p.id} producto={p.id} precio={desde(p)} className="mt-2" />
               {q > 0 && <p className="mt-3 text-sm font-semibold text-marca"><span key={q} className="inline-block motion-safe:animate-entrar">{q} en el carrito</span> ·<button type="button" onClick={abrirCarrito} className="underline underline-offset-2">Ver carrito</button></p>}
             </div>
           )}
