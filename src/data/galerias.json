@@ -6286,9 +6286,14 @@
   "fotos/galeria/hp250rg10c5-z4.jpg"
  ],
  "asfx608jmitu265": [
-  "fotos/galeria/asfx608jmitu265-z1.jpg",
   "fotos/galeria/asfx608jmitu265-z2.jpg",
-  "fotos/galeria/asfx608jmitu265-z3.jpg"
+  "fotos/galeria/asfx608jmitu265-z3.jpg",
+  "fotos/galeria/asfx608jmitu265-r1.jpg",
+  "fotos/galeria/asfx608jmitu265-r2.jpg",
+  "fotos/galeria/asfx608jmitu265-r3.jpg",
+  "fotos/galeria/asfx608jmitu265-r4.jpg",
+  "fotos/galeria/asfx608jmitu265-r5.jpg",
+  "fotos/galeria/asfx608jmitu265-r6.jpg"
  ],
  "lnlegion515iax10": [
   "fotos/galeria/lnlegion515iax10-z1.jpg",
@@ -6768,5 +6773,14 @@
   "fotos/galeria/p45662-r5.jpg",
   "fotos/galeria/p45662-r6.jpg",
   "fotos/galeria/p45662-r7.jpg"
+ ],
+ "p52400": [
+  "fotos/galeria/p52400-r1.jpg",
+  "fotos/galeria/p52400-r2.jpg",
+  "fotos/galeria/p52400-r3.jpg",
+  "fotos/galeria/p52400-r4.jpg",
+  "fotos/galeria/p52400-r5.jpg",
+  "fotos/galeria/p52400-r6.jpg",
+  "fotos/galeria/p52400-r7.jpg"
  ]
 }

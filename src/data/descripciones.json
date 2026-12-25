@@ -1245,31 +1245,89 @@
   ],
   "secciones": [
    [
-    "Características",
+    "Rendimiento",
     [
      [
+      "Modelo",
+      "ASUS ROG Zephyrus Duo (2026), GX651AX-SR134W"
+     ],
+     [
       "Procesador",
-      "Intel Ultra 386H"
+      "Intel Core Ultra 9 386H, 2,1 GHz (hasta 4,9 GHz), 16 núcleos, 18 MB de caché; NPU de hasta 50 TOPS"
+     ],
+     [
+      "Tarjeta gráfica",
+      "NVIDIA GeForce RTX 5090 Laptop de 24 GB GDDR7, con MUX Switch"
      ],
      [
       "Memoria RAM",
-      "64 GB DDR5"
+      "64 GB LPDDR5X integrada (no se puede ampliar)"
      ],
      [
-      "Unidad de estado sólido",
-      "M.2 NVMe 2 TB"
-     ],
-     [
-      "Pantalla",
-      "16″ OLED 3K"
-     ],
-     [
-      "Gráfica",
-      "24 GB RTX-5090"
+      "Almacenamiento",
+      "SSD M.2 NVMe PCIe 4.0 de 2 TB; 2 ranuras M.2"
      ],
      [
       "Sistema operativo",
       "Windows 11 Home"
+     ]
+    ]
+   ],
+   [
+    "Pantallas y diseño",
+    [
+     [
+      "Pantallas",
+      "2 pantallas OLED táctiles 3K (2880 × 1800) 16:10, 120 Hz, 100 % DCI-P3, validadas por Pantone y compatibles con lápiz"
+     ],
+     [
+      "Teclado",
+      "Retroiluminado RGB de 1 zona, con tecla Copilot"
+     ],
+     [
+      "Iluminación",
+      "Slash Lighting"
+     ],
+     [
+      "Medidas",
+      "35,5 × 24,7 × 1,99–2,49 cm"
+     ],
+     [
+      "Peso",
+      "2,82 kg"
+     ]
+    ]
+   ],
+   [
+    "Conexiones y más",
+    [
+     [
+      "Puertos",
+      "HDMI 2.1, 2 × USB-A 3.2 Gen 2, 2 × Thunderbolt 4 (DisplayPort, carga y XG Mobile) y jack de 3,5 mm"
+     ],
+     [
+      "Inalámbrico",
+      "Wi-Fi 7 triple banda 2×2 y Bluetooth 6.0"
+     ],
+     [
+      "Cámara",
+      "1080p FHD con IR para Windows Hello"
+     ],
+     [
+      "Audio",
+      "4 parlantes con woofers dual-force y 2 tweeters, Dolby Atmos y micrófono con cancelación de ruido por IA"
+     ],
+     [
+      "Batería",
+      "90 Wh, 4 celdas de ion de litio"
+     ],
+     [
+      "Cargador",
+      "250 W"
+     ],
+     [
+      "Seguridad",
+      "TPM, Secured-core PC (nivel 3) y procesador Pluton"
      ]
     ]
    ]
@@ -83778,6 +83836,18 @@
      [
       "También funciona con",
       "iPad con USB-C (iPadOS 16.4 o posterior) e iPhone con USB-C (iOS 17 o posterior)"
+     ],
+     [
+      "Referencia",
+      "MYQY3AM/A"
+     ],
+     [
+      "Diseño",
+      "Forma definida por la geometría del oído, cómoda para más personas"
+     ],
+     [
+      "Incluye",
+      "EarPods con conector USB-C"
      ]
     ]
    ]
@@ -83867,6 +83937,22 @@
      [
       "Garantía del fabricante",
       "1 año (Apple)"
+     ],
+     [
+      "Referencia",
+      "MWTY3AM/A"
+     ],
+     [
+      "Diseño",
+      "Forma definida por la geometría del oído, cómoda para más personas"
+     ],
+     [
+      "Incluye",
+      "EarPods con conector Lightning"
+     ],
+     [
+      "Compatible con",
+      "Todo equipo con conector Lightning e iOS 10 o posterior: iPhone, iPad y iPod touch"
      ]
     ]
    ]
@@ -86009,6 +86095,26 @@
      [
       "Garantía del fabricante",
       "1 año (Apple)"
+     ],
+     [
+      "Nombre oficial",
+      "40W Dynamic Power Adapter with 60W Max"
+     ],
+     [
+      "Referencia",
+      "MGKN4AM/A"
+     ],
+     [
+      "Código UPC",
+      "195950665963"
+     ],
+     [
+      "Velocidad",
+      "50 % en unos 20 min (iPhone 17, 17 Pro y 17 Pro Max), 30 min (iPhone Air) y 35 min (iPad Pro 13\")"
+     ],
+     [
+      "Incluye",
+      "Adaptador de corriente dinámico de 40 W"
      ]
     ]
    ]
@@ -86104,6 +86210,22 @@
      [
       "Garantía del fabricante",
       "1 año (Apple)"
+     ],
+     [
+      "Nombre oficial",
+      "Apple 20W USB-C Power Adapter"
+     ],
+     [
+      "Referencia",
+      "MWVV3AM/A"
+     ],
+     [
+      "Velocidad",
+      "Hasta 50 % de batería en unos 35 minutos (iPhone 8 o posterior)"
+     ],
+     [
+      "Incluye",
+      "Adaptador de corriente USB-C de 20 W"
      ]
     ]
    ]
@@ -87150,33 +87272,55 @@
   "resumen": "Teclado para el iPad de 11\" con chip A16, que convierte la tablet en una herramienta de trabajo y estudio.",
   "secciones": [
    [
-    "Lo principal",
+    "Características",
     [
      [
-      "Tipo de teclado",
-      "Membrana, con teclas tipo tijera (perfil bajo)"
+      "Nombre oficial",
+      "Magic Keyboard Folio para iPad (A16)"
      ],
      [
-      "Características",
-      "Experiencia de escritura cómoda gracias al mecanismo de tijera con un recorrido de 1 mm. · Trackpad amplio que te permite hacer clic en cualquier parte, y es compatible con gestos Multi-Touch y el cursor de iPadOS. · Fila de 14 teclas de función para acceder fácilmente a los atajos. · Diseño versátil de dos piezas que protege tu dispositivo por ambos lados y tiene un teclado desmontable. · Base ajustable para adaptar el ángulo de visión."
-     ]
-    ]
-   ],
-   [
-    "Requisitos del sistema",
-    [
+      "Tipo de teclado",
+      "Teclas tipo tijera de perfil bajo"
+     ],
+     [
+      "Recorrido de las teclas",
+      "1 mm"
+     ],
+     [
+      "Trackpad",
+      "Grande, se puede hacer clic en cualquier parte; gestos Multi-Touch y cursor de iPadOS"
+     ],
+     [
+      "Teclas de función",
+      "Fila de 14 teclas para atajos"
+     ],
+     [
+      "Diseño",
+      "Dos piezas: teclado desmontable y panel trasero"
+     ],
+     [
+      "Fijación",
+      "Ambas piezas se unen al iPad con imanes"
+     ],
+     [
+      "Soporte",
+      "Ajustable, con ángulo de visión continuo"
+     ],
+     [
+      "Protección",
+      "Frontal y trasera"
+     ],
      [
       "Requiere",
-      "Requiere iPadOS 18.3 o posterior."
-     ]
-    ]
-   ],
-   [
-    "Compatibilidad",
-    [
+      "iPadOS 18.3 o posterior"
+     ],
      [
       "Funciona con",
-      "iPad (A16) · iPad (10.ª generación)"
+      "iPad (A16) e iPad (10.ª generación)"
+     ],
+     [
+      "Garantía del fabricante",
+      "1 año (Apple)"
      ]
     ]
    ]
@@ -109657,6 +109801,22 @@
      [
       "Garantía del fabricante",
       "1 año (Apple)"
+     ],
+     [
+      "Nombre oficial",
+      "Apple 240W USB-C Charge Cable (2 m)"
+     ],
+     [
+      "Referencia",
+      "MYQT3AM/A"
+     ],
+     [
+      "Uso",
+      "Cargar, sincronizar y pasar datos entre equipos USB-C"
+     ],
+     [
+      "Incluye",
+      "Cable de carga USB-C de 2 m"
      ]
     ]
    ]
@@ -109761,6 +109921,18 @@
      [
       "Garantía del fabricante",
       "1 año (Apple)"
+     ],
+     [
+      "Nombre oficial",
+      "Apple 60W USB-C Charge Cable (1 m)"
+     ],
+     [
+      "Referencia",
+      "MW493AM/A"
+     ],
+     [
+      "Uso",
+      "Cargar, sincronizar y pasar datos entre equipos USB-C"
      ]
     ]
    ]
@@ -109849,6 +110021,26 @@
      [
       "Garantía del fabricante",
       "1 año (Apple)"
+     ],
+     [
+      "Nombre oficial",
+      "Apple USB-C to Lightning Cable (1 m)"
+     ],
+     [
+      "Referencia",
+      "MUQ93AM/A"
+     ],
+     [
+      "Puertos compatibles",
+      "USB-C y Thunderbolt 3 (USB-C)"
+     ],
+     [
+      "Incluye",
+      "Cable USB-C a Lightning de 1 m"
+     ],
+     [
+      "Color",
+      "Blanco"
      ]
     ]
    ]
@@ -109936,6 +110128,26 @@
      [
       "Garantía del fabricante",
       "1 año (Apple)"
+     ],
+     [
+      "Nombre oficial",
+      "Apple Watch Magnetic Fast Charger to USB-C Cable (1 m)"
+     ],
+     [
+      "Referencia",
+      "ML434AM/A"
+     ],
+     [
+      "Velocidad",
+      "15 min de carga dan 8 h al Watch SE 3, 12 h al Series 12 y 18 h al Ultra 4 (con adaptador Apple de 20 W)"
+     ],
+     [
+      "Colocación",
+      "Imanes que lo ajustan solo a la parte trasera del reloj"
+     ],
+     [
+      "Incluye",
+      "Cable cargador magnético rápido a USB-C de 1 m"
      ]
     ]
    ]
@@ -142047,31 +142259,77 @@
   ],
   "secciones": [
    [
-    "Características",
+    "Rendimiento",
     [
      [
+      "Modelo",
+      "ASUS TUF Gaming F16 (2025), FX608JMI-TU265"
+     ],
+     [
       "Procesador",
-      "Intel Core i7 14650HX"
-     ],
-     [
-      "Memoria RAM",
-      "16 GB DDR5"
-     ],
-     [
-      "Unidad de estado sólido",
-      "1 TB"
-     ],
-     [
-      "Pantalla",
-      "16\" WUXGA"
+      "Intel Core i7-14650HX, 2,2 GHz (hasta 5,2 GHz), 16 núcleos, 24 hilos, 30 MB de caché"
      ],
      [
       "Tarjeta gráfica",
-      "NVIDIA GeForce RTX 5060 8 GB"
+      "NVIDIA GeForce RTX 5060 Laptop de 8 GB GDDR7, hasta 115 W (100 W + 15 W)"
+     ],
+     [
+      "Memoria RAM",
+      "16 GB DDR5-5600 SO-DIMM, ampliable hasta 64 GB, doble canal"
+     ],
+     [
+      "Almacenamiento",
+      "SSD de 1 TB"
+     ]
+    ]
+   ],
+   [
+    "Pantalla y diseño",
+    [
+     [
+      "Pantalla",
+      "16\" WUXGA (1920 × 1200) 16:10, IPS, antirreflejo, 100 % sRGB, G-Sync, MUX Switch + NVIDIA Advanced Optimus"
+     ],
+     [
+      "Teclado",
+      "Retroiluminado RGB de 1 zona, con tecla Copilot"
+     ],
+     [
+      "Medidas",
+      "35,4 × 26,9 × 1,79–2,73 cm"
+     ],
+     [
+      "Peso",
+      "2,2 kg"
      ],
      [
       "Color",
-      "Gray"
+      "Gris (Jaeger Gray)"
+     ]
+    ]
+   ],
+   [
+    "Conexiones y más",
+    [
+     [
+      "Puertos",
+      "HDMI 2.1, 3 × USB-A 3.2 Gen 2, USB-C 3.2 Gen 2 con DisplayPort y carga, RJ45 y jack de 3,5 mm"
+     ],
+     [
+      "Inalámbrico",
+      "Wi-Fi 6E 2×2 y Bluetooth"
+     ],
+     [
+      "Cámara",
+      "1080p FHD con IR para Windows Hello"
+     ],
+     [
+      "Audio",
+      "Dolby Atmos, certificación Hi-Res para audífonos, 2 parlantes y micrófono con cancelación de ruido por IA"
+     ],
+     [
+      "Batería",
+      "90 Wh, 4 celdas de ion de litio"
      ]
     ]
    ]
