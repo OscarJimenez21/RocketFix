@@ -308,6 +308,42 @@
    "ps5",
    "playstation 5"
   ],
+  "ps5": [
+   "ps5",
+   "playstation 5"
+  ],
+  "ps4": [
+   "ps4",
+   "playstation 4"
+  ],
+  "gamer": [
+   "gamer",
+   "gaming"
+  ],
+  "gaming": [
+   "gaming",
+   "gamer"
+  ],
+  "audifonos": [
+   "audifono",
+   "buds",
+   "airpods",
+   "diadema",
+   "auricular",
+   "headset"
+  ],
+  "auriculares": [
+   "auricular",
+   "audifono",
+   "buds",
+   "airpods",
+   "diadema",
+   "headset"
+  ],
+  "diadema": [
+   "diadema",
+   "headset"
+  ],
   "xbox": [
    "xbox"
   ]

@@ -46,6 +46,28 @@ describe("buscador", () => {
     expect(buscarProductos("samsung").map(p => p.id)).toEqual(una);
   });
 
+  it("«cargador iphone» encuentra los cargadores Apple (el equipo se cambia por su marca, 25/12/2026)", () => {
+    const hay = PRODUCTOS.some(p => /^cargador/i.test(p.nombre) && p.marca === "Apple");
+    if (!hay) return;
+    const r = buscarProductos("cargador iphone");
+    expect(r.length).toBeGreaterThan(0);
+    expect(r.every(p => /cargador/i.test(norm(p.nombre)))).toBe(true);
+  });
+
+  it("una palabra metida dentro de otra («play» en «Display») queda después de las que empiezan así", () => {
+    const r = buscarProductos("play 5");
+    const ps5 = r.findIndex(p => /playstation 5/i.test(p.nombre));
+    const display = r.findIndex(p => /display/i.test(p.nombre) && !/playstation/i.test(p.nombre));
+    if (ps5 < 0 || display < 0) return;
+    expect(ps5).toBeLessThan(display);
+  });
+
+  it("«gamer» también encuentra lo que dice «gaming»", () => {
+    const gaming = PRODUCTOS.find(p => /gaming/i.test(p.nombre) && !/gamer/i.test(p.nombre));
+    if (!gaming) return;
+    expect(buscarProductos("gamer").map(p => p.id)).toContain(gaming.id);
+  });
+
   it("un signo raro no rompe el buscador", () => {
     expect(() => buscarProductos("c++ (a) [b] $ ^ *")).not.toThrow();
   });

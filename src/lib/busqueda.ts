@@ -12,14 +12,30 @@ const escRegex = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const VENDIDOS = new Set(MAS_VENDIDOS);
 const NOMBRE = new Map(PRODUCTOS.map(p => [p.id, norm(p.nombre)]));
 const MARCA = new Map(PRODUCTOS.map(p => [p.id, p.marca ? norm(p.marca) : ""]));
+// 25/12/2026: el texto del producto sin el nombre de su sección («Periféricos y gaming»): si una palabra solo aparece
+// ahí, el producto baja (así «mouse gamer» muestra primero los mouse gamer y no todos los de la sección)
+const PROPIO = new Map(PRODUCTOS.map(p => [p.id, norm([p.nombre, p.marca ?? "", p.nota ?? "", ...p.specs, ...p.opciones.map(o => o.nombre)].join(" "))]));
+
+/* 25/12/2026: los accesorios se llaman por la marca («Cargador Apple 20 W»), pero la gente busca por el equipo
+   («cargador iphone»). Si la búsqueda no encuentra nada, se intenta otra vez cambiando el equipo por su marca */
+const MARCA_DE_EQUIPO: Record<string, string> = {
+  iphone: "apple", ipad: "apple", macbook: "apple", airpods: "apple", imac: "apple",
+  galaxy: "samsung", redmi: "xiaomi", poco: "xiaomi"
+};
 
 export function buscarProductos(q: string): Producto[] {
   const palabras = palabrasDe(q);
   if (!palabras.length) return [];
+  const directos = buscarPalabras(palabras);
+  if (directos.length || palabras.length < 2 || !palabras.some(w => MARCA_DE_EQUIPO[w])) return directos;
+  return buscarPalabras(palabras.map(w => MARCA_DE_EQUIPO[w] ?? w));
+}
+
+function buscarPalabras(palabras: string[]): Producto[] {
   // Las variantes y sus expresiones se arman una vez por búsqueda, no una vez por cada uno de los productos
   const grupos = palabras.map(w => {
     const vs = variantes(w);
-    return { vs, inicioDePalabra: vs.map(v => new RegExp(`\\b${escRegex(v)}`)) };
+    return { vs, numero: /^\d+$/.test(w), inicioDePalabra: vs.map(v => new RegExp(`\\b${escRegex(v)}`)) };
   });
   const resultados: { p: Producto; puntos: number }[] = [];
   for (const p of PRODUCTOS) {
@@ -27,12 +43,17 @@ export function buscarProductos(q: string): Producto[] {
     if (!grupos.every(g => g.vs.some(v => texto.includes(v)))) continue;
     const n = NOMBRE.get(p.id) ?? "";
     const marca = MARCA.get(p.id) ?? "";
+    const propio = PROPIO.get(p.id) ?? "";
     let puntos = VENDIDOS.has(p.id) ? 2 : 0;
     for (const g of grupos) {
       if (g.vs.some(v => n.startsWith(v))) puntos += 6;
       else if (g.inicioDePalabra.some(r => r.test(n))) puntos += 4;
       else if (g.vs.some(v => n.includes(v))) puntos += 2;
       if (marca && g.vs.includes(marca)) puntos += 3;
+      // 25/12/2026: la palabra solo aparece dentro de otra («play» en «Display»): ese producto baja al final
+      // (los números no: «5» va pegado en «PS5» y «1tb» en «1TB»)
+      if (!g.numero && !g.inicioDePalabra.some(r => r.test(texto))) puntos -= 5;
+      else if (!g.vs.some(v => propio.includes(v))) puntos -= 3;
     }
     resultados.push({ p, puntos });
   }
