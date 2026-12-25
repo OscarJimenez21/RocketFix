@@ -110281,6 +110281,87 @@
   "distintas": [
    0,
    1
+  ],
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Modelo",
+      "HONOR CHOICE Headphones Pro (ROS-ME00)"
+     ],
+     [
+      "Tipo",
+      "Audífonos de diadema inalámbricos"
+     ],
+     [
+      "Cancelación de ruido",
+      "Activa (ANC) adaptativa"
+     ],
+     [
+      "Bluetooth",
+      "5.4, alcance de unos 10 m"
+     ],
+     [
+      "Parlantes",
+      "40 mm"
+     ],
+     [
+      "Sensibilidad",
+      "100 dB SPL a 1 kHz"
+     ],
+     [
+      "Respuesta de frecuencia",
+      "20 Hz – 20 kHz"
+     ],
+     [
+      "Impedancia",
+      "32 Ω"
+     ],
+     [
+      "Perfiles",
+      "HFP, A2DP y AVRCP"
+     ],
+     [
+      "Conexión por cable",
+      "Jack de 3,5 mm bañado en oro"
+     ],
+     [
+      "Color",
+      "Negro"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Música",
+      "Hasta 80 h (solo Bluetooth) o 40 h con ANC"
+     ],
+     [
+      "Llamadas",
+      "Hasta 40 h sin ANC o 30 h con ANC"
+     ],
+     [
+      "Batería",
+      "3,7 V, 800 mAh"
+     ],
+     [
+      "Carga",
+      "USB-C, 5 V 1 A, hasta 2 horas"
+     ]
+    ]
+   ],
+   [
+    "En la caja",
+    [
+     [
+      "Incluye",
+      "Audífonos, bolsa de franela, cable USB-C de 1 m, cable auxiliar de 3,5 mm de 1,2 m y garantía"
+     ]
+    ]
+   ]
   ]
  },
  "ztebafle": {
@@ -124839,6 +124920,14 @@
      [
       "Armado",
       "Requiere armado (cerca de 1 hora), incluye manual"
+     ],
+     [
+      "Color",
+      "Negro"
+     ],
+     [
+      "Control",
+      "Palanca para ajustar la altura"
      ]
     ]
    ]
@@ -141287,6 +141376,14 @@
      [
       "Armado",
       "Requiere armado (cerca de 1 hora), incluye manual"
+     ],
+     [
+      "Color",
+      "Negro"
+     ],
+     [
+      "Control",
+      "Palanca para ajustar la altura"
      ]
     ]
    ]
