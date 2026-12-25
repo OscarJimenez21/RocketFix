@@ -20,6 +20,7 @@ import { Pesos } from "./Pesos";
 import { IconoCerrar, IconoCheck, IconoImprimir, IconoTarjeta } from "./Iconos";
 import { Cohete } from "./Logo";
 import { LogosPago } from "./LogosPago";
+import { CuandoLlega } from "./CuandoLlega";
 
 /** Cantidad de un producto en el carrito: al sumar, el número nuevo entra desde arriba; al restar, desde abajo */
 function Cantidad({ valor, vivo }: { valor: number; vivo: boolean }) {
@@ -437,13 +438,15 @@ export function Carrito() {
                 </fieldset>
                 <fieldset>
                   <legend className="rotulo">Entrega</legend>                  <OpcionesEntrega zona={zona} nombre={`${id}-entrega`} elegir={v => poner("entrega", v)} />
+                  {/* 25/12/2026: en Bogotá, cuándo llega si envía el pedido ahora (regla de entrega el mismo día) */}
+                  {!nacional && <CuandoLlega className="mt-2.5" verbo="envías el pedido" />}
                 </fieldset>
                 <div>
                   <label htmlFor={`${id}-dir`} className="rotulo">{nacional ? "Ciudad, dirección y barrio" : "Dirección y barrio"}</label>
                   <input id={`${id}-dir`} name="direccion" className={campo("dir")} autoComplete="street-address" enterKeyHint="next" value={d.dir} aria-required="true"
                     placeholder={nacional ? "Ciudad, calle, número y barrio" : "Calle, número y barrio"}
                     aria-invalid={errores.dir || undefined} aria-describedby={[errores.dir && `${id}-error`, `${id}-dir-ayuda`].filter(Boolean).join(" ")} onChange={e => poner("dir", e.target.value)} />
-                  <p id={`${id}-dir-ayuda`} className="mt-1.5 text-xs text-tinta-2">{nacional ? CONFIG.envio : CONFIG.domicilio} {reglaEnvio(zona)}</p>
+                  <p id={`${id}-dir-ayuda`} className="mt-1.5 text-xs text-tinta-2">{nacional ? `${CONFIG.envio} ` : ""}{reglaEnvio(zona)}</p>
                 </div>
                 {/* Idea 34: en Bogotá, a qué hora prefiere recibirlo (se confirma por WhatsApp) */}
                 {!nacional && (
