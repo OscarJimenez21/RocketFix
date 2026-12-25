@@ -26441,6 +26441,26 @@
      [
       "Superficie",
       "Suave, con apoyamuñecas de gel ergonómico"
+     ],
+     [
+      "Superficie superior",
+      "Microfibra suave"
+     ],
+     [
+      "Sensores compatibles",
+      "Láser y ópticos"
+     ],
+     [
+      "Forma",
+      "Ergonómica, con apoyamuñecas relleno de gel"
+     ],
+     [
+      "Enrollable",
+      "No"
+     ],
+     [
+      "Iluminación",
+      "No"
      ]
     ]
    ]
@@ -35226,6 +35246,26 @@
      [
       "Diafragma",
       "Metal y PET"
+     ],
+     [
+      "Bobina",
+      "De cobre, duradera"
+     ],
+     [
+      "Amortiguación",
+      "Doble sistema que reduce el rebote del sonido en la cámara"
+     ],
+     [
+      "Cable",
+      "Con fibras de Kevlar recubiertas en TPE, menos enredos y roturas"
+     ],
+     [
+      "Control remoto",
+      "Contesta llamadas, cambia canciones y sube o baja el volumen (en iPhone no funciona el volumen)"
+     ],
+     [
+      "Carcasa",
+      "Policarbonato reforzado, liviana"
      ]
     ]
    ]
@@ -58170,17 +58210,12 @@
   "resumen": "Pad de mouse Logitech The Studio Series, de tela suave y antideslizante, para trabajar con más comodidad.",
   "secciones": [
    [
-    "Materiales",
+    "Características",
     [
      [
-      "Materiales",
-      "100% POLIÉSTER RECICLADO\nSuperficie y capa interior\nBASE ANTIDESLIZANTE\n72% caucho natural\nBORDES QUE NO SE DESHILACHAN\nNylon + Poliéster"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
+      "Línea",
+      "Logitech Studio Series"
+     ],
      [
       "Medidas",
       "23 × 20 cm"
@@ -58192,31 +58227,38 @@
      [
       "Peso",
       "73 g"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
+     ],
      [
       "Material",
-      "Poliéster"
+      "100 % poliéster reciclado"
      ],
      [
       "Superficie",
       "Tejido fino de baja fricción, deslizamiento silencioso"
      ],
      [
+      "Bordes",
+      "Cosidos planos de nailon y poliéster, no se deshilachan"
+     ],
+     [
       "Salpicaduras",
-      "Recubrimiento que resiste líquidos, fácil de limpiar"
+      "Recubrimiento que resiste líquidos; limpiar con paño húmedo antes de 2 minutos"
      ],
      [
       "Base",
       "Caucho natural antideslizante"
      ],
      [
+      "Aviso",
+      "El caucho natural puede causar alergia a algunas personas"
+     ],
+     [
       "Uso",
       "Oficina y hogar"
+     ],
+     [
+      "Garantía del fabricante",
+      "1 año"
      ]
     ]
    ]
@@ -58289,6 +58331,22 @@
      [
       "Garantía del fabricante",
       "2 años"
+     ],
+     [
+      "Diseño",
+      "SAGA 03, inspirado en los personajes de XPG y el tótem Exoskeleton"
+     ],
+     [
+      "Superficie",
+      "Tejido de microfibra para movimientos precisos"
+     ],
+     [
+      "Comodidad",
+      "Acolchado que reduce la fatiga de muñeca y mano"
+     ],
+     [
+      "Tamaño",
+      "XL, cabe todo el equipo de juego"
      ]
     ]
    ]
@@ -63634,6 +63692,18 @@
      [
       "Garantía del fabricante",
       "Hasta 1 año"
+     ],
+     [
+      "Referencia",
+      "RC81-03630116-0000"
+     ],
+     [
+      "Bolsillo frontal",
+      "Con tiradores de cremallera de acceso rápido"
+     ],
+     [
+      "Ranura del portátil",
+      "Acolchada y forrada en tela tejida suave"
      ]
     ]
    ]
@@ -89364,6 +89434,14 @@
      [
       "Peso",
       "13,5 g"
+     ],
+     [
+      "Cable",
+      "TPE"
+     ],
+     [
+      "Incluye",
+      "Audífonos y manual de usuario"
      ]
     ]
    ],
@@ -126900,46 +126978,52 @@
     "Características",
     [
      [
-      "Altura",
-      "280 mm"
+      "Tipo",
+      "Rígido"
      ],
      [
-      "Anchura",
-      "340 mm"
+      "Medidas",
+      "34 × 28 cm"
      ],
      [
-      "Profundidad",
+      "Grosor",
       "3 mm"
      ],
      [
       "Peso",
       "229 g, aproximadamente"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Medidas",
-      "34 × 28 cm"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
-     [
-      "Tipo",
-      "Rígido"
      ],
      [
       "Superficie",
-      "Polietileno de baja fricción"
+      "Polietileno de muy baja fricción"
      ],
      [
       "Base",
       "Caucho natural unido a un núcleo de poliestireno de alto impacto"
+     ],
+     [
+      "Ideal para",
+      "Jugar con DPI altos: movimientos sutiles y giros rápidos"
+     ],
+     [
+      "Textura",
+      "Uniforme y sin diseños que confundan al sensor"
+     ],
+     [
+      "Sensores",
+      "Textura igual a la de las pruebas de los mouse Logitech G"
+     ],
+     [
+      "Color",
+      "Negro"
+     ],
+     [
+      "Huella de carbono",
+      "3,08 kg de CO2e"
+     ],
+     [
+      "Garantía del fabricante",
+      "1 año"
      ]
     ]
    ]
@@ -131642,6 +131726,14 @@
      [
       "Referencia",
       "FRONTLINE III XL-BKCWW"
+     ],
+     [
+      "Garantía del fabricante",
+      "2 años"
+     ],
+     [
+      "Iluminación",
+      "No tiene"
      ]
     ]
    ]
@@ -139774,6 +139866,22 @@
      [
       "Uso",
       "Gaming competitivo, sesiones largas"
+     ],
+     [
+      "Color",
+      "Negro"
+     ],
+     [
+      "Tejido",
+      "Punto omnidireccional: fricción pareja en todas las direcciones"
+     ],
+     [
+      "Ideal para",
+      "Jugar con DPI bajos"
+     ],
+     [
+      "Garantía del fabricante",
+      "1 año"
      ]
     ]
    ]
