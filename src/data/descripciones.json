@@ -33229,6 +33229,18 @@
      [
       "Cambio automático de perfiles",
       "Sí"
+     ],
+     [
+      "Macros",
+      "Teclas rápidas para ejecutar macros y secuencias complejas"
+     ],
+     [
+      "Funciones",
+      "Cambiar escenas, abrir multimedia, ajustar el audio e interactuar con la audiencia"
+     ],
+     [
+      "Complementos",
+      "Docenas de complementos y paquetes de iconos de su tienda de apps"
      ]
     ]
    ]
@@ -45236,6 +45248,14 @@
      [
       "Garantía del fabricante",
       "Limitada de por vida"
+     ],
+     [
+      "ECC",
+      "No"
+     ],
+     [
+      "Reloj",
+      "1600 MHz (3200 MT/s)"
      ]
     ]
    ]
@@ -86580,6 +86600,23 @@
      [
       "Corriente de salida (máx., carga rápida)",
       "PDO: 2,77 A (9 V) / PPS: 3,0 A (3,3-5,9 V) o 2,25 A (3,3-11,0 V)"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Modelo",
+      "Samsung EP-T2510N (sin cable)"
+     ],
+     [
+      "Color",
+      "Negro"
+     ],
+     [
+      "Consumo en espera",
+      "Bajo (Low Standby)"
      ]
     ]
    ]
@@ -140788,6 +140825,27 @@
       "Portátiles y mini PC con ranura DDR5 SO-DIMM"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Latencia (CAS)",
+      "CL40"
+     ],
+     [
+      "Tipo de módulo",
+      "Sin búfer y sin ECC de sistema"
+     ],
+     [
+      "Reloj",
+      "2400 MHz (4800 MT/s)"
+     ],
+     [
+      "Formato",
+      "1 módulo de 16 GB"
+     ]
+    ]
    ]
   ],
   "cifras": [
@@ -140847,6 +140905,27 @@
       "Portátiles y mini PC con ranura DDR5 SO-DIMM"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Latencia (CAS)",
+      "CL46"
+     ],
+     [
+      "Organización",
+      "1 rango (1Rx8)"
+     ],
+     [
+      "Tipo de módulo",
+      "Sin búfer y sin ECC de sistema"
+     ],
+     [
+      "Referencia",
+      "M425R2GA3BB0-CWM (o sus variantes EB0/PB0)"
+     ]
+    ]
    ]
   ],
   "cifras": [
@@ -140904,6 +140983,27 @@
      [
       "Compatible con",
       "Portátiles y mini PC con ranura DDR5 SO-DIMM"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Latencia (CAS)",
+      "CL46"
+     ],
+     [
+      "Tipo de módulo",
+      "Sin búfer y sin ECC de sistema"
+     ],
+     [
+      "Reloj",
+      "2800 MHz (5600 MT/s)"
+     ],
+     [
+      "Formato",
+      "1 módulo de 32 GB"
      ]
     ]
    ]
@@ -144923,6 +145023,31 @@
      [
       "Compatible con",
       "Portátiles y mini PC con ranura DDR5 SO-DIMM"
+     ]
+    ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Latencia (CAS)",
+      "CL46"
+     ],
+     [
+      "Tipo de módulo",
+      "Sin búfer y sin ECC de sistema"
+     ],
+     [
+      "Reloj",
+      "2800 MHz (5600 MT/s)"
+     ],
+     [
+      "Formato",
+      "1 módulo de 8 GB"
+     ],
+     [
+      "Marca de los chips",
+      "Samsung"
      ]
     ]
    ]
