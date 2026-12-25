@@ -87131,6 +87131,31 @@
       "130 g"
      ]
     ]
+   ],
+   [
+    "Más detalles",
+    [
+     [
+      "Referencia",
+      "CHARGERU-0653-QCPDBK (negro) o CHARGERU-0653-QCPDWH (blanco)"
+     ],
+     [
+      "Salida por puerto",
+      "Cada USB-C hasta 65 W; USB-A hasta 60 W"
+     ],
+     [
+      "Carga simultánea",
+      "3 equipos a la vez, hasta 60 W en total"
+     ],
+     [
+      "Carga inteligente",
+      "PPS: ajusta la potencia según el equipo"
+     ],
+     [
+      "Protecciones",
+      "Sobrecorriente, sobrevoltaje, sobretemperatura y cortocircuito"
+     ]
+    ]
    ]
   ],
   "distintas": [
@@ -133422,6 +133447,14 @@
      [
       "Garantía del fabricante",
       "Limitada de por vida"
+     ],
+     [
+      "Latencia",
+      "CL30 (30-36-36-76)"
+     ],
+     [
+      "Voltaje",
+      "1,35 V"
      ]
     ]
    ]
@@ -133498,6 +133531,14 @@
      [
       "Consumo",
       "Cerca de 25 % menos que las SSD Gen5 anteriores de Crucial"
+     ],
+     [
+      "Escritura aleatoria",
+      "Hasta 1.500.000 IOPS"
+     ],
+     [
+      "Caché",
+      "Sin DRAM; usa HMB (memoria del sistema)"
      ]
     ]
    ]
@@ -144323,7 +144364,7 @@
      ],
      [
       "Tamaño del portátil",
-      "Hasta 15,6\" (sirve hasta 16\")"
+      "Hasta 16\" (15,6\")"
      ],
      [
       "Capacidad",
@@ -144334,8 +144375,28 @@
       "Poliéster resistente al agua"
      ],
      [
+      "Bolsillo frontal",
+      "Con organizador para tener a mano lo importante"
+     ],
+     [
+      "Correa para maleta",
+      "Se ajusta a la manija de una maleta con ruedas"
+     ],
+     [
+      "Espalda",
+      "Panel acolchado de malla que deja circular el aire"
+     ],
+     [
+      "Correas",
+      "Contorneadas y cómodas"
+     ],
+     [
+      "Medidas",
+      "29,8 × 11,4 × 43,2 cm"
+     ],
+     [
       "Peso",
-      "Aprox. 0,46 kg"
+      "0,48 kg"
      ],
      [
       "Color",
@@ -144344,6 +144405,10 @@
      [
       "Referencia",
       "TSB968GL"
+     ],
+     [
+      "Código UPC",
+      "092636336271"
      ],
      [
       "Garantía del fabricante",
@@ -144477,23 +144542,39 @@
      ],
      [
       "Tamaño del portátil",
-      "Hasta 15,6\" (sirve hasta 16\")"
+      "Hasta 16\" (15,6\")"
      ],
      [
       "Capacidad",
       "16 L"
      ],
      [
-      "Peso",
-      "Aprox. 0,4 kg"
+      "Compartimentos",
+      "3, uno exclusivo para el portátil con carga por arriba"
+     ],
+     [
+      "Bolsillos",
+      "5, uno para botella"
      ],
      [
       "Material",
       "Poliéster y malla"
      ],
      [
-      "Bolsillos",
-      "5, uno para botella"
+      "Espalda",
+      "Panel acolchado de malla que deja circular el aire"
+     ],
+     [
+      "Correas",
+      "Contorneadas y cómodas"
+     ],
+     [
+      "Medidas",
+      "42,5 × 31 × 14,5 cm"
+     ],
+     [
+      "Peso",
+      "0,42 kg"
      ],
      [
       "Color",
@@ -144502,6 +144583,14 @@
      [
       "Referencia",
       "TSB966GL"
+     ],
+     [
+      "Código UPC",
+      "092636336257"
+     ],
+     [
+      "Garantía del fabricante",
+      "Limitada de por vida"
      ]
     ]
    ]
