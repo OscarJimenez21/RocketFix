@@ -164,7 +164,7 @@ export function FichaInteractiva({ secciones }: { secciones: [string, [string, s
             return (
               <button key={t} ref={el => { pestanas.current[i] = el; }} type="button" role="tab" id={`${base}-p${i}`} aria-selected={sel} aria-controls={`${base}-panel`}
                 tabIndex={sel || (q && i === 0) ? 0 : -1} onClick={() => elegir(i)} onKeyDown={e => mover(e, i)}
-                className={`flex min-h-[44px] shrink-0 items-center gap-2.5 rounded-md border px-3 py-2 text-left text-sm font-semibold transition-colors lg:w-full ${sel ? "border-marca bg-marca-suave text-marca" : "border-linea bg-superficie text-tinta-2 hover:border-linea-fuerte hover:text-tinta"}`}>
+                className={`flex min-h-[44px] shrink-0 items-center gap-2.5 rounded-md border px-3 py-2 text-left text-sm font-semibold transition-colors lg:w-full ${sel ? "border-marca bg-marca-suave text-marca-texto" :"border-linea bg-superficie text-tinta-2 hover:border-linea-fuerte hover:text-tinta"}`}>
                 {tipo ? <IconoCaracteristica tipo={tipo} className="h-4 w-4 shrink-0" /> : <span aria-hidden="true" className="h-1.5 w-1.5 shrink-0 rounded-full bg-current" />}
                 <span className="whitespace-nowrap lg:flex-1 lg:whitespace-normal">{t}</span>
                 <span className="text-xs font-normal tabular-nums text-tinta-3">{n}</span>
@@ -230,7 +230,7 @@ export function NavProducto({ nombre, precio, partes, vigilar, alAgregar, etique
             <li key={p.id}>
               <button type="button" onClick={() => document.getElementById(p.id)?.scrollIntoView({ behavior: "smooth", block: "start" })}
                 aria-current={actual === p.id ? "true" : undefined}
-                className={`rounded-full px-3 py-1.5 text-sm font-semibold transition-colors ${actual === p.id ? "bg-marca-suave text-marca" : "text-tinta-2 hover:text-tinta"}`}>{p.texto}</button>
+                className={`rounded-full px-3 py-1.5 text-sm font-semibold transition-colors ${actual === p.id ? "bg-marca-suave text-marca-texto" : "text-tinta-2 hover:text-tinta"}`}>{p.texto}</button>
             </li>
           ))}
         </ul>

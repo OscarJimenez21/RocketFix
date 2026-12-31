@@ -76,14 +76,14 @@ export function BandejaComparar() {
   );
 }
 
-function AccionProducto({ p }: { p: Producto }) {
+function AccionProducto({ p, cerrar }: { p: Producto; cerrar: () => void }) {
   const { agregar } = useTienda();
   const [listo, setListo] = useState(false);
   const clase = "mt-3 inline-flex min-h-[40px] w-full max-w-[200px] items-center justify-center gap-1.5 rounded-full px-4 text-[13.5px] font-semibold transition-colors";
   if (p.consultar)
     return <a href={waLink(textoConsulta(p, p.opciones[0]?.nombre ?? ""))} target="_blank" rel="noopener" className={`${clase} border border-linea-fuerte hover:border-tinta`}>Preguntar</a>;
   if (p.opciones.length > 1)
-    return <a href={hrefProducto(p.id)} className={`${clase} border border-linea-fuerte hover:border-tinta`}>Elegir versión</a>;
+    return <a href={hrefProducto(p.id)} onClick={cerrar} className={`${clase} border border-linea-fuerte hover:border-tinta`}>Elegir versión</a>;
   return (
     <button type="button" onClick={() => { if (agregar(p.id, 0)) { setListo(true); window.setTimeout(() => setListo(false), 2200); } }}
       className={`${clase} bg-marca text-white hover:bg-marca-oscuro`}>
@@ -109,9 +109,11 @@ function Comparacion({ productos, cerrar }: { productos: Producto[]; cerrar: () 
     caja.current?.focus();
     const alTecla = (e: KeyboardEvent) => { if (e.key === "Escape") cerrar(); };
     document.addEventListener("keydown", alTecla);
+    // Con el botón «Atrás» del navegador la comparación se cierra (no se queda encima de la otra página)
+    window.addEventListener("popstate", cerrar);
     const antes = document.body.style.overflow;
     document.body.style.overflow = "hidden";
-    return () => { document.removeEventListener("keydown", alTecla); document.body.style.overflow = antes; };
+    return () => { document.removeEventListener("keydown", alTecla); window.removeEventListener("popstate", cerrar); document.body.style.overflow = antes; };
   }, [cerrar]);
   // Las características en el orden del primer producto y luego las que solo traen los otros
   const claves: string[] = [];
@@ -170,14 +172,14 @@ function Comparacion({ productos, cerrar }: { productos: Producto[]; cerrar: () 
                   <IconoCerrar className="h-4 w-4" />
                 </button>
                 <img src={recurso(p.imagen ?? "")} alt="" width={140} height={140} className="h-28 w-auto object-contain sm:h-36" />
-                <a href={hrefProducto(p.id)} className="mt-3 text-balance font-display text-[16px] font-extrabold leading-tight hover:text-marca">{p.nombre}</a>
+                <a href={hrefProducto(p.id)} onClick={cerrar} className="mt-3 text-balance font-display text-[16px] font-extrabold leading-tight hover:text-marca">{p.nombre}</a>
                 {p.consultar
                   ? <p className="mt-1 text-[13.5px] font-semibold text-tinta-2">Preguntar disponibilidad</p>
                   : <p className="mt-1 text-[13.5px] text-tinta-3">{p.opciones.length > 1 ? "Desde " : ""}<span className="font-semibold tabular-nums text-tinta">{dinero(desde(p))}</span></p>}
                 {minimo !== null && !p.consultar && desde(p) === minimo && (
                   <span className="mt-1.5 rounded-full bg-marca-suave px-2.5 py-0.5 text-[12px] font-semibold text-marca-oscuro">Precio más bajo</span>
                 )}
-                <AccionProducto p={p} />
+                <AccionProducto p={p} cerrar={cerrar} />
               </div>
             ))}
             {visibles.map((k, n) => {

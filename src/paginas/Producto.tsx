@@ -291,9 +291,9 @@ export default function Producto({ id }: { id: string }) {
             </ul>
           )}
           {/* Idea 29: «5G» a la vista cuando el producto lo dice en el nombre o una versión, pero no en las características */}
-          {con5G && <p className="mt-2 inline-flex items-center rounded-sm bg-marca-suave px-2 py-1 text-[13px] font-semibold text-marca">Compatible con 5G</p>}
+          {con5G && <p className="mt-2 inline-flex items-center rounded-sm bg-marca-suave px-2 py-1 text-[13px] font-semibold text-marca-texto">Compatible con 5G</p>}
           {/* 20/12/2026: en teclados y combos, si el teclado es mecánico o de membrana (el detalle va en la ficha) */}
-          {p.teclado && <p className="mt-2 inline-flex items-center rounded-sm bg-marca-suave px-2 py-1 text-[13px] font-semibold text-marca">{textoTeclado(p.teclado)}</p>}
+          {p.teclado && <p className="mt-2 inline-flex items-center rounded-sm bg-marca-suave px-2 py-1 text-[13px] font-semibold text-marca-texto">{textoTeclado(p.teclado)}</p>}
           {p.nota && <NotaProducto nota={p.nota} className="mt-3" />}
           {/* Idea 22: qué quiere decir CPO, Open box o Usado, sin salir del producto */}
           {estadoTexto && (

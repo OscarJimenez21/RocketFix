@@ -103,7 +103,7 @@ export function Entregas({ pagina }: { pagina: PaginaAyuda }) {
             <nav aria-label="Estás en" className="text-sm text-marca-menta-clara">
               <a href={hrefDe("inicio")} className="hover:text-white">Inicio</a> <span aria-hidden="true">›</span> {pagina.menu}
             </nav>
-            <h1 className="mt-5 font-display text-[44px] font-extrabold leading-none tracking-tight sm:text-6xl lg:text-7xl">
+            <h1 className="mt-5 font-display text-[44px] font-extrabold leading-none tracking-tight text-white sm:text-6xl lg:text-7xl">
               Así llega <span className="text-marca-menta">tu pedido</span>
             </h1>
             <p className="mt-4 max-w-[30ch] text-lg leading-relaxed text-white/85">{pagina.lead}</p>
@@ -238,7 +238,7 @@ export function Entregas({ pagina }: { pagina: PaginaAyuda }) {
       <section className="contenedor pb-14 lg:pb-20">
         <div className="grid items-center gap-6 rounded-[30px] bg-marca-oscuro p-8 text-white sm:p-11 md:grid-cols-[1fr_auto]">
           <div>
-            <h2 className="font-display text-[28px] font-extrabold leading-tight sm:text-4xl">Tu próximo pedido puede ser el siguiente</h2>
+            <h2 className="font-display text-[28px] font-extrabold leading-tight text-white sm:text-4xl">Tu próximo pedido puede ser el siguiente</h2>
             <p className="mt-2.5 text-[16.5px] text-white/80">Arma tu carrito, envía el pedido y te confirmamos el total y la entrega.</p>
           </div>
           <a href={hrefDe("categorias")} className="btn btn-primario justify-self-start rounded-full px-6">Ir a la tienda</a>
