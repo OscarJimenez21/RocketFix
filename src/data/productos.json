@@ -58,10 +58,6 @@
    {
     "nombre": "512 GB",
     "precio": 10150000
-   },
-   {
-    "nombre": "1 TB",
-    "precio": 12200000
    }
   ]
  },
@@ -271,31 +267,11 @@
   "estado": "Nuevo",
   "opciones": [
    {
-    "nombre": "256 GB",
-    "precio": 1850000
-   },
-   {
     "nombre": "512 GB · 12 GB RAM",
     "precio": 2350000
    }
   ],
   "linea": "50 MP · 5.000 mAh · 5G"
- },
- {
-  "id": "ss25fe",
-  "tienda": "cel",
-  "marca": "Samsung",
-  "nombre": "Samsung Galaxy S25 FE",
-  "imagen": "fotos/ss25fe.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "256 GB",
-    "precio": 2350000
-   }
-  ],
-  "linea": "6,7\" · 50 MP · 4.900 mAh"
  },
  {
   "id": "ss25u",
@@ -388,10 +364,6 @@
   "imagen": "fotos/szflip8.jpg",
   "estado": "Nuevo",
   "opciones": [
-   {
-    "nombre": "256 GB",
-    "precio": 4100000
-   },
    {
     "nombre": "512 GB",
     "precio": 4800000
@@ -502,10 +474,6 @@
    },
    {
     "nombre": "128 GB · 6 + 6 GB RAM · 5G",
-    "precio": 930000
-   },
-   {
-    "nombre": "256 GB · 4 + 4 GB RAM",
     "precio": 930000
    },
    {
@@ -664,10 +632,6 @@
    {
     "nombre": "64 GB",
     "precio": 450000
-   },
-   {
-    "nombre": "128 GB",
-    "precio": 510000
    }
   ],
   "linea": "6,88\" · 32 MP · 5.200 mAh"
@@ -755,10 +719,6 @@
   "specs": [],
   "opciones": [
    {
-    "nombre": "256 GB",
-    "precio": 930000
-   },
-   {
     "nombre": "512 GB",
     "precio": 1150000
    }
@@ -836,24 +796,6 @@
    {
     "nombre": "",
     "precio": 730000
-   }
-  ]
- },
- {
-  "id": "mg17",
-  "tienda": "cel",
-  "marca": "Motorola",
-  "nombre": "Moto G17",
-  "imagen": "fotos/mg17.jpg",
-  "estado": "Nuevo",
-  "specs": [
-   "256 GB",
-   "4 GB RAM"
-  ],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 670000
    }
   ]
  },
@@ -1493,25 +1435,6 @@
   ]
  },
  {
-  "id": "nfocus2",
-  "tienda": "cel",
-  "marca": "ZTE",
-  "nombre": "Nubia Focus 2 5G",
-  "specs": [
-   "256 GB",
-   "8 + 12 GB RAM",
-   "5G"
-  ],
-  "imagen": "fotos/nfocus2.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 580000
-   }
-  ]
- },
- {
   "id": "nfocuspro",
   "tienda": "cel",
   "marca": "ZTE",
@@ -1746,23 +1669,6 @@
   ]
  },
  {
-  "id": "unnectof1r",
-  "tienda": "cel",
-  "marca": "Unnecto",
-  "nombre": "Unnecto Bolt F1R",
-  "imagen": "fotos/unnectof1r.jpg",
-  "estado": "Nuevo",
-  "specs": [
-   "Celular básico"
-  ],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 160000
-   }
-  ]
- },
- {
   "id": "flyfy200",
   "tienda": "cel",
   "marca": "Fly",
@@ -1773,25 +1679,6 @@
   ],
   "ilustracion": "basico",
   "imagen": "fotos/flyfy200.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 85000
-   }
-  ]
- },
- {
-  "id": "corngt50",
-  "tienda": "cel",
-  "marca": "Corn",
-  "nombre": "Corn GT 50 4G",
-  "specs": [
-   "4G",
-   "Celular básico"
-  ],
-  "ilustracion": "basico",
-  "imagen": "fotos/corngt50.jpg",
   "estado": "Nuevo",
   "opciones": [
    {
@@ -1892,24 +1779,6 @@
   ]
  },
  {
-  "id": "szfold8u",
-  "tienda": "cel",
-  "marca": "Samsung",
-  "nombre": "Samsung Galaxy Z Fold 8 Ultra",
-  "imagen": "fotos/szfold8u.jpg",
-  "specs": [
-   "1 TB",
-   "16 GB RAM"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 9200000
-   }
-  ]
- },
- {
   "id": "xrn15pp",
   "tienda": "cel",
   "marca": "Xiaomi",
@@ -1918,10 +1787,6 @@
   "specs": [],
   "estado": "Nuevo",
   "opciones": [
-   {
-    "nombre": "256 GB",
-    "precio": 1500000
-   },
    {
     "nombre": "512 GB",
     "precio": 1850000
@@ -2146,21 +2011,6 @@
   ]
  },
  {
-  "id": "flyfy100",
-  "tienda": "cel",
-  "marca": "Fly",
-  "nombre": "Fly FY100 4G",
-  "imagen": "fotos/flyfy100.jpg",
-  "specs": [],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 110000
-   }
-  ]
- },
- {
   "id": "ularmorx13",
   "tienda": "cel",
   "marca": "Ulefone",
@@ -2229,40 +2079,6 @@
   "linea": "11\" · 8 núcleos · 12 GB"
  },
  {
-  "id": "ipadair13",
-  "tienda": "tab",
-  "categoria": "ipad",
-  "marca": "Apple",
-  "nombre": "iPad Air 13\" chip M4",
-  "imagen": "fotos/ipadair13.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "128 GB",
-    "precio": 3850000
-   }
-  ]
- },
- {
-  "id": "ipadpro13",
-  "tienda": "tab",
-  "categoria": "ipad",
-  "marca": "Apple",
-  "nombre": "iPad Pro 13\" chip M5",
-  "imagen": "fotos/ipadpro13.jpg",
-  "specs": [
-   "256 GB"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 5600000
-   }
-  ]
- },
- {
   "id": "tabs6l",
   "tienda": "tab",
   "categoria": "tablets",
@@ -2329,10 +2145,6 @@
    {
     "nombre": "128 GB",
     "precio": 720000
-   },
-   {
-    "nombre": "64 GB",
-    "precio": 570000
    }
   ],
   "linea": "4 GB · 9000 mAh · 8 MP"
@@ -2592,41 +2404,6 @@
    {
     "nombre": "",
     "precio": 160000
-   }
-  ]
- },
- {
-  "id": "rw6active",
-  "tienda": "rel",
-  "categoria": "relojes",
-  "marca": "Xiaomi",
-  "nombre": "Redmi Watch 6 Active",
-  "imagen": "fotos/rw6active.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 200000
-   }
-  ]
- },
- {
-  "id": "apmax",
-  "tienda": "aud",
-  "categoria": "audio-diadema",
-  "marca": "Apple",
-  "nombre": "AirPods Max",
-  "specs": [
-   "USB-C"
-  ],
-  "ilustracion": "diadema",
-  "imagen": "fotos/apmax.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1800000
    }
   ]
  },
@@ -3021,22 +2798,6 @@
   ]
  },
  {
-  "id": "jblcharge6",
-  "tienda": "par",
-  "categoria": "parlantes",
-  "marca": "JBL",
-  "nombre": "JBL Charge 6",
-  "imagen": "fotos/jblcharge6.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 680000
-   }
-  ]
- },
- {
   "id": "jblxtreme4",
   "tienda": "par",
   "categoria": "parlantes",
@@ -3065,38 +2826,6 @@
    {
     "nombre": "",
     "precio": 1850000
-   }
-  ]
- },
- {
-  "id": "jblpbee2",
-  "tienda": "par",
-  "categoria": "parlantes",
-  "marca": "JBL",
-  "nombre": "JBL PartyBox Encore Essential 2",
-  "imagen": "fotos/jblpbee2.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1150000
-   }
-  ]
- },
- {
-  "id": "boses1pp",
-  "tienda": "par",
-  "categoria": "parlantes",
-  "marca": "Bose",
-  "nombre": "Bose S1 Pro+",
-  "imagen": "fotos/boses1pp.jpg",
-  "specs": [],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 3250000
    }
   ]
  },
@@ -3626,40 +3355,6 @@
   "linea": "300 W"
  },
  {
-  "id": "xsc6l",
-  "tienda": "mov",
-  "categoria": "movilidad",
-  "marca": "Xiaomi",
-  "nombre": "Patineta eléctrica Xiaomi 6 Lite",
-  "imagen": "fotos/xsc6l.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1400000
-   }
-  ],
-  "linea": "300 W"
- },
- {
-  "id": "xsc6",
-  "tienda": "mov",
-  "categoria": "movilidad",
-  "marca": "Xiaomi",
-  "nombre": "Patineta eléctrica Xiaomi 6",
-  "imagen": "fotos/xsc6.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1750000
-   }
-  ],
-  "linea": "400 W"
- },
- {
   "id": "xsc6pro",
   "tienda": "mov",
   "categoria": "movilidad",
@@ -3826,25 +3521,6 @@
    {
     "nombre": "",
     "precio": 520000
-   }
-  ]
- },
- {
-  "id": "tvkalley55",
-  "tienda": "tv",
-  "categoria": "televisores",
-  "marca": "Kalley",
-  "nombre": "Televisor Kalley 55\"",
-  "imagen": "fotos/tvkalley55.jpg",
-  "specs": [
-   "55\"",
-   "Smart TV Android"
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1200000
    }
   ]
  },
@@ -5882,31 +5558,6 @@
   ]
  },
  {
-  "id": "p51250",
-  "tienda": "pc",
-  "categoria": "escritorio-gamer",
-  "marca": "ASUS",
-  "nombre": "PC Ryzen 7 8700F + RTX 3050 con monitor ASUS 24\"",
-  "imagen": "fotos/p51250.jpg",
-  "estado": "Nuevo",
-  "specs": [
-   "16GB DDR5 RGB",
-   "SSD NVMe 512GB",
-   "RTX 3050 6GB",
-   "Board B650M WiFi",
-   "Fuente 600W 80 Plus Bronze",
-   "Monitor ASUS 24\" IPS FHD (1 ms-146 Hz)",
-   "Teclado y mouse 801 RGB",
-   "Caja Power CLW82"
-  ],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 4800000
-   }
-  ]
- },
- {
   "id": "p2095",
   "tienda": "comp",
   "categoria": "procesadores",
@@ -6546,26 +6197,6 @@
   ]
  },
  {
-  "id": "p34283",
-  "tienda": "comp",
-  "categoria": "madre",
-  "marca": "MSI",
-  "nombre": "MSI B650M Gaming WiFi",
-  "specs": [
-   "Socket AM5",
-   "2 ranuras DDR5",
-   "Micro-ATX"
-  ],
-  "imagen": "fotos/p34283.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 710000
-   }
-  ]
- },
- {
   "id": "p34322",
   "tienda": "comp",
   "categoria": "madre",
@@ -7006,27 +6637,6 @@
    {
     "nombre": "",
     "precio": 790000
-   }
-  ]
- },
- {
-  "id": "p33406",
-  "tienda": "comp",
-  "categoria": "madre",
-  "marca": "ASUS",
-  "nombre": "ASUS Prime B860M-A WiFi 6E",
-  "imagen": "fotos/p33406.jpg",
-  "estado": "Nuevo",
-  "specs": [
-   "LGA 1851",
-   "DDR5",
-   "WiFi 6E",
-   "PCIe 5.0"
-  ],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 970000
    }
   ]
  },
@@ -7940,27 +7550,6 @@
   ]
  },
  {
-  "id": "p13252",
-  "tienda": "comp",
-  "categoria": "almacenamiento",
-  "marca": "Samsung",
-  "nombre": "SSD M.2 NVMe 1TB Samsung 9100 Pro Gen 5",
-  "specs": [
-   "Lectura 14800 MB/s",
-   "M.2 NVMe",
-   "PCIe 5.0"
-  ],
-  "ilustracion": "nvme",
-  "imagen": "fotos/p13252.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1550000
-   }
-  ]
- },
- {
   "id": "p13225",
   "tienda": "comp",
   "categoria": "almacenamiento",
@@ -7981,27 +7570,6 @@
   ]
  },
  {
-  "id": "p13254",
-  "tienda": "comp",
-  "categoria": "almacenamiento",
-  "marca": "Samsung",
-  "nombre": "SSD M.2 NVMe 2TB Samsung 9100 Pro Gen 5",
-  "specs": [
-   "Lectura 14800 MB/s",
-   "M.2 NVMe",
-   "PCIe 5.0"
-  ],
-  "ilustracion": "nvme",
-  "imagen": "fotos/p13254.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2500000
-   }
-  ]
- },
- {
   "id": "p12142",
   "tienda": "comp",
   "categoria": "almacenamiento",
@@ -8016,24 +7584,6 @@
    {
     "nombre": "",
     "precio": 260000
-   }
-  ]
- },
- {
-  "id": "p12144",
-  "tienda": "comp",
-  "categoria": "almacenamiento",
-  "marca": "Lenovo",
-  "nombre": "SSD SATA 480GB Lenovo LS800",
-  "imagen": "fotos/p12144.jpg",
-  "specs": [
-   "SATA 2,5\""
-  ],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 330000
    }
   ]
  },
@@ -8436,23 +7986,6 @@
     "precio": 320000
    }
   ]
- },
- {
-  "id": "p14206",
-  "tienda": "comp",
-  "categoria": "fuentes",
-  "marca": "XPG",
-  "nombre": "Fuente XPG 1600W Fusion 80 Plus Titanium",
-  "imagen": "fotos/p14206.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2300000
-   }
-  ],
-  "linea": "1300 W"
  },
  {
   "id": "p14235",
@@ -9094,22 +8627,6 @@
   ]
  },
  {
-  "id": "p16613",
-  "tienda": "comp",
-  "categoria": "cajas",
-  "marca": "Cougar",
-  "nombre": "Caja Cougar CFV235 Mesh Vision Vidrio Templado + 3 ARGB",
-  "imagen": "fotos/p16613.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1050000
-   }
-  ]
- },
- {
   "id": "p16205",
   "tienda": "comp",
   "categoria": "cajas",
@@ -9143,22 +8660,6 @@
    {
     "nombre": "Blanco",
     "precio": 310000
-   }
-  ]
- },
- {
-  "id": "p16588",
-  "tienda": "comp",
-  "categoria": "cajas",
-  "marca": "XPG",
-  "nombre": "Caja XPG Valor Air Pro Vidrio Templado + 4 ARGB Negro",
-  "imagen": "fotos/p16588.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 350000
    }
   ]
  },
@@ -9645,23 +9146,6 @@
   ]
  },
  {
-  "id": "p11172",
-  "tienda": "comp",
-  "categoria": "refrigeracion",
-  "marca": "ASUS",
-  "nombre": "Refrigeración ASUS ROG Strix LC III 360 ARGB LCD",
-  "imagen": "fotos/p11172.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1300000
-   }
-  ],
-  "linea": "2,1\""
- },
- {
   "id": "p11187",
   "tienda": "comp",
   "categoria": "refrigeracion",
@@ -9802,22 +9286,6 @@
    {
     "nombre": "",
     "precio": 57000
-   }
-  ]
- },
- {
-  "id": "p47039",
-  "tienda": "comp",
-  "categoria": "refrigeracion",
-  "marca": "Arctic",
-  "nombre": "Pasta Refrigerante Arctic MX7 8 g",
-  "imagen": "fotos/p47039.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 72000
    }
   ]
  },
@@ -10006,24 +9474,6 @@
    {
     "nombre": "",
     "precio": 2300000
-   }
-  ]
- },
- {
-  "id": "p3765",
-  "tienda": "comp",
-  "categoria": "video",
-  "marca": "MSI",
-  "nombre": "MSI GeForce RTX 5050 Ventus 2X OC 8GB",
-  "specs": [
-   "8 GB de memoria"
-  ],
-  "imagen": "fotos/p3765.jpg",
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2350000
    }
   ]
  },
@@ -10227,25 +9677,6 @@
   "linea": "7\" · 1 TB · 120 Hz"
  },
  {
-  "id": "switch2",
-  "tienda": "con",
-  "categoria": "consolas",
-  "marca": "Nintendo",
-  "nombre": "Nintendo Switch 2",
-  "nota": "Incluye un juego",
-  "imagen": "fotos/switch2.jpg",
-  "estado": "Nuevo",
-  "specs": [
-   "Con un juego incluido"
-  ],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2550000
-   }
-  ]
- },
- {
   "id": "switch2z",
   "tienda": "con",
   "categoria": "consolas",
@@ -10282,28 +9713,6 @@
    {
     "nombre": "Con lector de discos · 1 TB + Fortnite",
     "precio": 3900000
-   }
-  ]
- },
- {
-  "id": "xboxsx",
-  "tienda": "con",
-  "categoria": "consolas",
-  "marca": "Microsoft",
-  "nombre": "Xbox Series X",
-  "imagen": "fotos/xboxsx.jpg",
-  "estado": "Nuevo",
-  "specs": [
-   "1 TB"
-  ],
-  "opciones": [
-   {
-    "nombre": "Digital · 1 TB",
-    "precio": 3700000
-   },
-   {
-    "nombre": "Con lector de discos · 1 TB",
-    "precio": 4000000
    }
   ]
  },
@@ -11355,22 +10764,6 @@
   ]
  },
  {
-  "id": "p15340",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "ASUS",
-  "nombre": "Monitor ASUS ROG Strix 27\" WOLED QHD 240Hz XG27AQDMG",
-  "imagen": "fotos/p15340.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 2450000
-   }
-  ]
- },
- {
   "id": "p15412",
   "tienda": "per",
   "categoria": "monitores",
@@ -11450,22 +10843,6 @@
    {
     "nombre": "",
     "precio": 5250000
-   }
-  ]
- },
- {
-  "id": "p15443",
-  "tienda": "per",
-  "categoria": "monitores",
-  "marca": "MSI",
-  "nombre": "Monitor MSI 34\" Fast VA UWQHD Curvo 200Hz 346CQDF E20",
-  "imagen": "fotos/p15443.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 1350000
    }
   ]
  },
@@ -12112,23 +11489,6 @@
   "teclado": "Membrana"
  },
  {
-  "id": "p20008",
-  "tienda": "per",
-  "categoria": "teclados",
-  "marca": "Logitech",
-  "nombre": "Teclado Logitech G213 RGB",
-  "imagen": "fotos/p20008.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 220000
-   }
-  ],
-  "teclado": "Membrana"
- },
- {
   "id": "p20160",
   "tienda": "per",
   "categoria": "teclados",
@@ -12534,24 +11894,6 @@
     "precio": 230000
    }
   ],
-  "teclado": "Mecánico"
- },
- {
-  "id": "p20162",
-  "tienda": "per",
-  "categoria": "teclados",
-  "marca": "Redragon",
-  "nombre": "Teclado Redragon K616 Fizz RGB Blanco Rosa",
-  "imagen": "fotos/p20162.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 230000
-   }
-  ],
-  "linea": "1000 Hz",
   "teclado": "Mecánico"
  },
  {
@@ -12972,22 +12314,6 @@
    {
     "nombre": "",
     "precio": 180000
-   }
-  ]
- },
- {
-  "id": "p19200",
-  "tienda": "per",
-  "categoria": "mouse",
-  "marca": "Razer",
-  "nombre": "Mouse Razer DeathAdder V2 X HyperSpeed Inalámbrico",
-  "imagen": "fotos/p19200.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 240000
    }
   ]
  },
@@ -13552,22 +12878,6 @@
   ]
  },
  {
-  "id": "p45569",
-  "tienda": "con",
-  "categoria": "controles",
-  "marca": "MSI",
-  "nombre": "Control MSI Force GC300 Inalámbrico Negro",
-  "imagen": "fotos/p45569.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 240000
-   }
-  ]
- },
- {
   "id": "p45515",
   "tienda": "con",
   "categoria": "controles",
@@ -13727,23 +13037,6 @@
     "precio": 150000
    }
   ]
- },
- {
-  "id": "p30027",
-  "tienda": "par",
-  "categoria": "parlantes-pc",
-  "marca": "Logitech",
-  "nombre": "Logitech Z407 (2.1) 80W Bluetooth",
-  "imagen": "fotos/p30027.jpg",
-  "specs": [],
-  "estado": "Nuevo",
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 510000
-   }
-  ],
-  "linea": "1 mAh · 10 W"
  },
  {
   "id": "p21006",
@@ -14575,22 +13868,6 @@
    {
     "nombre": "",
     "precio": 44000
-   }
-  ]
- },
- {
-  "id": "p19231",
-  "tienda": "per",
-  "categoria": "mouse",
-  "marca": "Trust",
-  "nombre": "Mouse Trust Verto Vertical Ergonomic USB Blanco",
-  "imagen": "fotos/p19231.jpg",
-  "estado": "Nuevo",
-  "specs": [],
-  "opciones": [
-   {
-    "nombre": "",
-    "precio": 96000
    }
   ]
  },
