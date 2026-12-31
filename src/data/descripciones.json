@@ -4959,235 +4959,6 @@
    }
   ]
  },
- "p34320": {
-  "resumen": "La ASUS PRIME B850M-A es una tarjeta madre micro ATX diseñada para procesadores AMD Ryzen™ serie 9000, 8000 y 7000, con soporte para memoria DDR5 de alta velocidad, ranuras PCIe 5.0, conectividad avanzada con Ethernet 2.5Gb y múltiples opciones de expansión, ideal para construir un PC potente, estable y preparado para el futuro.",
-  "secciones": [
-   [
-    "Modelo",
-    [
-     [
-      "Modelo",
-      "PRIME B850M-A"
-     ]
-    ]
-   ],
-   [
-    "CPU y Chipset",
-    [
-     [
-      "Socket",
-      "AMD AM5"
-     ],
-     [
-      "Procesadores soportados",
-      "AMD Ryzen™ Series 9000 / 8000 / 7000"
-     ],
-     [
-      "Chipset",
-      "AMD B850"
-     ]
-    ]
-   ],
-   [
-    "Memoria",
-    [
-     [
-      "Velocidades",
-      "hasta 8000+ MT/s (OC)"
-     ],
-     [
-      "Más",
-      "4 x DIMM DDR5, hasta 256 GB\nArquitectura Dual Channel\nCompatible con ECC y Non-ECC Un-buffered DIMM\nSoporte AMD EXPO™ y ASUS AEMP\nOn-Die ECC en memorias DDR5"
-     ]
-    ]
-   ],
-   [
-    "Gráficos",
-    [
-     [
-      "Gráficos",
-      "2 x DisplayPort 1.4 (máx. 8K @ 30Hz)\n1 x HDMI™ 2.1 (máx. 4K @ 60Hz)\nEspecificaciones dependen del CPU instalado"
-     ]
-    ]
-   ],
-   [
-    "Expansión",
-    [
-     [
-      "Expansión",
-      "1 x PCIe 5.0 x16 (Ryzen™ 9000/7000)\n1 x PCIe 4.0 x16 (Ryzen™ 8000, modo x8/x4)\n1 x PCIe 4.0 x16 (Chipset, modo x1)"
-     ]
-    ]
-   ],
-   [
-    "Almacenamiento",
-    [
-     [
-      "Ryzen™ 9000",
-      "RAID 0/1/5/10"
-     ],
-     [
-      "Ryzen™ 8000",
-      "RAID 0/1"
-     ],
-     [
-      "Ryzen™ 7000",
-      "RAID 0/1/10"
-     ],
-     [
-      "Más",
-      "3 x M.2\nM.2_1: PCIe 5.0 x4 (Ryzen™ 9000/7000) / PCIe 4.0 x4 (Ryzen™ 8000)\nM.2_2: PCIe 4.0 x4 (Ryzen™ 9000/7000) / PCIe 4.0 x4/x2 (Ryzen™ 8000)\nM.2_3: PCIe 4.0 x4 (Chipset)\n4 x SATA 6Gb/s\nRAID soportado:"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Ethernet",
-      "Realtek 2.5Gb con ASUS LANGuard"
-     ]
-    ]
-   ],
-   [
-    "Puertos USB",
-    [
-     [
-      "Traseros (8)",
-      "2 x USB 10 Gbps Type-A, 2 x USB 5 Gbps Type-A, 4 x USB 2.0"
-     ],
-     [
-      "Frontales (7)",
-      "1 x USB 5 Gbps Type-C, 1 x USB 5 Gbps header (2 puertos), 2 x USB 2.0 headers (4 puertos)"
-     ]
-    ]
-   ],
-   [
-    "Audio",
-    [
-     [
-      "Funciones",
-      "Jack-detection, Multi-streaming, Front Panel Jack-retasking"
-     ],
-     [
-      "Más",
-      "Realtek 7.1 Surround HD Audio CODEC\nSoporte hasta 24-bit/192kHz\nAudio Shielding, capacitores premium, PCB dedicado"
-     ]
-    ]
-   ],
-   [
-    "Panel Trasero",
-    [
-     [
-      "Panel Trasero",
-      "2 x USB 10 Gbps Type-A\n2 x USB 5 Gbps Type-A\n4 x USB 2.0\n2 x DisplayPort\n1 x HDMI™\n1 x Ethernet 2.5Gb\n3 x jacks de audio\n1 x BIOS FlashBack™ button"
-     ]
-    ]
-   ],
-   [
-    "Conectores Internos",
-    [
-     [
-      "Ventilación",
-      "1 conector para ventilador de CPU, 1 opcional de CPU, 1 para bomba AIO y 3 para ventiladores de la caja"
-     ],
-     [
-      "Energía",
-      "1 x 24-pin ATX, 1 x 8-pin +12V CPU, 1 x 4-pin +12V CPU"
-     ],
-     [
-      "Almacenamiento",
-      "3 x M.2, 4 x SATA"
-     ],
-     [
-      "USB",
-      "1 x USB 5 Gbps Type-C, 1 x USB 5 Gbps header (2 puertos), 2 x USB 2.0 headers (4 puertos)"
-     ],
-     [
-      "Otros",
-      "3 x RGB Gen 2, Clear CMOS, Chassis Intrusion, COM, Front Audio, S/PDIF Out, TPM, System Panel"
-     ]
-    ]
-   ],
-   [
-    "Características Especiales",
-    [
-     [
-      "Características Especiales",
-      "ASUS 5X PROTECTION III (DIGI+ VRM, LANGuard, SafeSlot, etc.)\nASUS Q-Design (Q-DIMM, Q-LED Core, Q-Slot)\nASUS Thermal Solution (M.2 heatsink, VRM heatsink)\nASUS EZ DIY (BIOS FlashBack™, pre-mounted I/O shield)\nAura Sync RGB"
-     ]
-    ]
-   ],
-   [
-    "Software",
-    [
-     [
-      "Software",
-      "Armoury Crate (Aura Creator, Aura Sync, Fan Xpert 2+)\nASUS AI Advisor, Driver Hub, TurboV Core, ASUS CPU-Z"
-     ]
-    ]
-   ],
-   [
-    "BIOS",
-    [
-     [
-      "ASUS EZ DIY",
-      "CrashFree BIOS 3, EZ Flash 3, EZ Mode, MyHotkey"
-     ],
-     [
-      "Más",
-      "256 Mb Flash ROM, UEFI AMI BIOS"
-     ]
-    ]
-   ],
-   [
-    "Sistema Operativo",
-    [
-     [
-      "Sistema Operativo",
-      "Windows® 11 / Windows® 10 64-bit"
-     ]
-    ]
-   ],
-   [
-    "Formato",
-    [
-     [
-      "Formato",
-      "mATX (24,4 cm x 24,4 cm)"
-     ]
-    ]
-   ]
-  ],
-  "caja": [
-   "2 x cables SATA",
-   "1 x paquete de goma M.2",
-   "2 x paquetes de tornillos M.2",
-   "1 x guía rápida"
-  ],
-  "distintas": [
-   0,
-   2,
-   3,
-   4
-  ],
-  "destacados": [
-   {
-    "titulo": "AMD B850",
-    "texto": "Socket: AMD AM5. Procesadores soportados: AMD Ryzen™ Series 9000 / 8000 / 7000. Chipset: AMD B850. Especificaciones dependen del CPU instalado.",
-    "foto": 3
-   },
-   {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Velocidades: hasta 8000+ MT/s (OC). 4 x DIMM DDR5, hasta 256 GB. Arquitectura Dual Channel. Soporte AMD EXPO™ y ASUS AEMP.",
-    "foto": 4
-   },
-   {
-    "titulo": "Iluminación RGB",
-    "texto": "ASUS Q-Design (Q-DIMM, Q-LED Core, Q-Slot). Aura Sync RGB."
-   }
-  ]
- },
  "p34281": {
   "resumen": "La ASUS TUF X870 GAMING PLUS WIFI es una placa base impresionante diseñada para aprovechar al máximo los procesadores AMD Ryzen.",
   "secciones": [
@@ -7273,373 +7044,6 @@
     "titulo": "Sonido",
     "texto": "Códec: Realtek® 7.1 canales de alta definición. 1× conector para audio frontal."
    }
-  ]
- },
- "p33358": {
-  "resumen": "La placa madre ASUS TUF GAMING B760M-PLUS WIFI II es una excelente opción para tu próximo equipo de batalla Intel.",
-  "secciones": [
-   [
-    "Procesador",
-    [
-     [
-      "Socket de procesador",
-      "LGA 1700"
-     ],
-     [
-      "Procesador compatible",
-      "Intel® Celeron®, Intel® Core™ i3, Intel® Core™ i5, Intel® Core™ i7, Intel® Core™ i9, Intel® Pentium® Gold"
-     ],
-     [
-      "Sockets de procesador soportados",
-      "LGA 1700"
-     ]
-    ]
-   ],
-   [
-    "Memoria",
-    [
-     [
-      "tipos de memoria compatibles",
-      "DDR5-SDRAM"
-     ],
-     [
-      "Número de ranuras de memoria",
-      "4"
-     ],
-     [
-      "Tipo de ranuras de memoria",
-      "DIMM"
-     ],
-     [
-      "Canales de memoria",
-      "Doble canal"
-     ],
-     [
-      "Compatibilidad de ECC",
-      "No-ECC"
-     ],
-     [
-      "Velocidades de reloj de memoria soportadas",
-      "4800,5000,5200,5400,5600,5800,6000,6200,6400,6600,6800,7000,7800 MHz"
-     ],
-     [
-      "Velocidad del reloj de memoria máxima admitida",
-      "7800 MHz"
-     ],
-     [
-      "Memoria interna máxima",
-      "192 GB"
-     ],
-     [
-      "Memoria sin buffer",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Gráficos",
-    [
-     [
-      "Soporte para proceso paralelo",
-      "No compatible"
-     ]
-    ]
-   ],
-   [
-    "Características",
-    [
-     [
-      "Chipset",
-      "Intel B760"
-     ],
-     [
-      "Canales de salida de audio",
-      "7.1 canales"
-     ],
-     [
-      "Componente para",
-      "PC"
-     ],
-     [
-      "Familia del chipset",
-      "Intel"
-     ],
-     [
-      "Tipo de enfriamiento",
-      "Pasivo"
-     ],
-     [
-      "Alimentación",
-      "ATX"
-     ],
-     [
-      "Sistema operativo Windows soportado",
-      "Windows 10, Windows 11"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Tipo de interfaz ethernet",
-      "2.5 Gigabit Ethernet"
-     ],
-     [
-      "Wifi",
-      "Sí"
-     ],
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6E (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 6E (802.11ax)"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.3"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "244 mm"
-     ],
-     [
-      "Profundidad",
-      "244 mm"
-     ]
-    ]
-   ],
-   [
-    "Reguladores del almacenaje",
-    [
-     [
-      "Tipos de unidades de almacenamiento admitidas",
-      "HDD & SSD"
-     ],
-     [
-      "Interfaces de disco de almacenamiento soportados",
-      "M.2, SATA III"
-     ],
-     [
-      "Número de HDDs soportados",
-      "4"
-     ],
-     [
-      "Compatibilidad con RAID",
-      "Sí"
-     ],
-     [
-      "Niveles RAID",
-      "0, 1, 5, 10"
-     ]
-    ]
-   ],
-   [
-    "Interno I/O",
-    [
-     [
-      "USB 2.0, conectores",
-      "3"
-     ],
-     [
-      "Conectores USB 3.2 Gen 1",
-      "1"
-     ],
-     [
-      "Conectores USB 3.2 Gen 2",
-      "1"
-     ],
-     [
-      "Número de conectores SATA III",
-      "4"
-     ],
-     [
-      "Conector de audio en panel frontal",
-      "Sí"
-     ],
-     [
-      "Conector de potencia ATX (24 pines)",
-      "Sí"
-     ],
-     [
-      "Conector de ventilador CPU",
-      "Sí"
-     ],
-     [
-      "Número de conectores a ventilador de chasis",
-      "3"
-     ],
-     [
-      "Conector de instrusión a chasis",
-      "Sí"
-     ],
-     [
-      "Encabezados Thunderbolt",
-      "1"
-     ],
-     [
-      "Conector eléctrico de 12 V",
-      "Sí"
-     ],
-     [
-      "Conector para tiras LED RGB",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Panel trasero Puertos de I/O (entrada/salida)",
-    [
-     [
-      "Cantidad de puertos USB 2.0",
-      "4"
-     ],
-     [
-      "Cantidad de puertos tipo A USB 3.2 Gen 1",
-      "2"
-     ],
-     [
-      "Cantidad de puertos tipo A USB 3.2 Gen 2",
-      "1"
-     ],
-     [
-      "Cantidad de puertos tipo C USB 3.2 Gen 2",
-      "1"
-     ],
-     [
-      "Ethernet LAN (RJ-45) cantidad de puertos",
-      "1"
-     ],
-     [
-      "Número de puertos HDMI",
-      "1"
-     ],
-     [
-      "Versión HDMI",
-      "2.1"
-     ],
-     [
-      "Cantidad de DisplayPorts",
-      "1"
-     ],
-     [
-      "Versión de DisplayPort",
-      "1.4"
-     ],
-     [
-      "Salidas para auriculares",
-      "1"
-     ],
-     [
-      "Entrada de línea",
-      "Sí"
-     ],
-     [
-      "Micrófono, jack de entrada",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Ranuras de expansión",
-    [
-     [
-      "PCI Express x1 (Gen 3.x) ranuras",
-      "1"
-     ],
-     [
-      "Ranuras PCI Express x4 (Gen 4.x)",
-      "1"
-     ],
-     [
-      "Ranuras PCI Express x16 (Gen 5.x)",
-      "1"
-     ],
-     [
-      "Número de ranuras M.2 (M)",
-      "3"
-     ]
-    ]
-   ],
-   [
-    "BIOS",
-    [
-     [
-      "Tipos de BIOS",
-      "UEFI AMI"
-     ],
-     [
-      "BIOS, tamaño de memoria",
-      "128 MB/s"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   3,
-   4,
-   5,
-   6
-  ],
-  "destacados": [
-   {
-    "titulo": "Plataforma",
-    "texto": "Socket LGA 1700 con chipset Intel B760.",
-    "foto": 1
-   },
-   {
-    "titulo": "Memoria",
-    "texto": "4 ranuras DDR5 en doble canal, hasta 192 GB.",
-    "foto": 2
-   },
-   {
-    "titulo": "Conectividad",
-    "texto": "Red 2.5 Gigabit Ethernet y Wi-Fi 6E (802.11ax).",
-    "foto": 3
-   },
-   {
-    "titulo": "Almacenamiento",
-    "texto": "Soporta M.2 y SATA III, con 4 conectores SATA III.",
-    "foto": 4
-   }
-  ],
-  "cifras": [
-   [
-    "192",
-    "GB",
-    "De RAM máxima"
-   ],
-   [
-    "4",
-    "ranuras",
-    "De memoria"
-   ],
-   [
-    "4",
-    "SATA",
-    "Conectores para discos"
-   ],
-   [
-    "3",
-    "M.2",
-    "Ranuras para SSD"
-   ]
   ]
  },
  "p5356": {
@@ -12721,101 +12125,6 @@
    ]
   ]
  },
- "p26137": {
-  "resumen": "El Antec Vision 120 ARGB es un ventilador de alto rendimiento con rodamiento hidráulico, iluminación ARGB avanzada y operación silenciosa. Ofrece flujo de aire eficiente, larga durabilidad y un diseño moderno que mejora tanto la refrigeración como la estética de cualquier PC.",
-  "secciones": [
-   [
-    "Ventiladores",
-    [
-     [
-      "Tipo de ventilador",
-      "ARGB PWM ventilador"
-     ],
-     [
-      "Medidas",
-      "120 × 120 × 25 mm"
-     ],
-     [
-      "Tipo de rodamiento",
-      "Rodamiento hidráulico"
-     ],
-     [
-      "Velocidad del ventilador",
-      "800 ± 10％ ~ 1800 ± 10％ RPM"
-     ],
-     [
-      "Flujo de aire",
-      "44.5 CFM"
-     ],
-     [
-      "Presión de aire",
-      "1.36 mmH₂O"
-     ],
-     [
-      "Nivel de ruido del ventilador",
-      "29 dB(A)"
-     ],
-     [
-      "Vida útil",
-      "30,000 / hrs 25°C"
-     ],
-     [
-      "Conector",
-      "Ventilador: 4-pin PWM | ARGB: 3-pin"
-     ],
-     [
-      "Voltaje nominal",
-      "Ventilador: DC 12V / ARGB: DC 5V"
-     ],
-     [
-      "Voltaje de operación",
-      "Ventilador: DC 6 ~ 13,2V / ARGB: DC 4.5 ~ 5,2V"
-     ],
-     [
-      "Corriente nominal",
-      "Ventilador: 0.22 ± 10%A / ARGB: 0.80 ± 10%A"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5
-  ],
-  "destacados": [
-   {
-    "titulo": "Energía y protección",
-    "texto": "Voltaje nominal: Ventilador : DC 12V / ARGB : DC 5V. Voltaje de operación: Ventilador : DC 6 ~ 13,2V / ARGB : DC 4.5 ~ 5,2V. Corriente nominal: Ventilador : 0.22 ± 10%A / ARGB : 0.80 ± 10%A.",
-    "foto": 1
-   },
-   {
-    "titulo": "Refrigeración",
-    "texto": "Tipo de ventilador: ARGB PWM ventilador. Tipo de rodamiento: Rodamiento hidráulico. Velocidad del ventilador: 800 ± 10％ ~ 1800 ± 10％ RPM. Flujo de aire: 44.5 CFM.",
-    "foto": 2
-   },
-   {
-    "titulo": "Conectividad",
-    "texto": "Conector: Ventilador: 4-pin PWM | ARGB : 3-pin.",
-    "foto": 3
-   }
-  ],
-  "cifras": [
-   [
-    "44,5",
-    "CFM",
-    "De flujo de aire"
-   ],
-   [
-    "29",
-    "dB",
-    "De ruido"
-   ]
-  ]
- },
  "p26136": {
   "resumen": "El Antec Orbit 120 ARGB es un ventilador de alto rendimiento con diseño de efecto espejo infinito y doble aro de iluminación ARGB. Ofrece un flujo de aire potente y silencioso gracias a su control PWM inteligente y rodamientos FDB, asegurando una vida útil prolongada y una estética moderna para cualquier equipo.",
   "secciones": [
@@ -13004,162 +12313,6 @@
     "dB",
     "De ruido"
    ]
-  ]
- },
- "p10109": {
-  "resumen": "El Antec A450 FRGB es un cooler de aire compacto con 4 heat pipes de cobre y aletas de aluminio, capaz de manejar CPUs de hasta 180W. Su ventilador PWM con iluminación FRGB ofrece rendimiento estable, bajo ruido y compatibilidad amplia con Intel y AMD.",
-  "secciones": [
-   [
-    "Ventilador",
-    [
-     [
-      "Modelo",
-      "A450 FRGB"
-     ],
-     [
-      "Tipo de refrigeración",
-      "Aire"
-     ],
-     [
-      "Dimensiones del producto",
-      "120 × 73 × 148 mm (DWH)"
-     ],
-     [
-      "Dimensiones del ventilador",
-      "120 × 120 × 25 mm"
-     ],
-     [
-      "Tipo",
-      "PWM FRGB Fan"
-     ],
-     [
-      "Velocidad",
-      "800–1600 RPM ±10%"
-     ],
-     [
-      "Flujo de aire",
-      "62 CFM máx."
-     ],
-     [
-      "Presión de aire",
-      "1.98 mmH₂O máx."
-     ],
-     [
-      "Ruido",
-      "26 dB(A) máx."
-     ],
-     [
-      "Conector",
-      "Fan: 4-pin"
-     ],
-     [
-      "Durabilidad",
-      "30,000 horas"
-     ],
-     [
-      "Voltaje nominal",
-      "12VDC"
-     ],
-     [
-      "Corriente nominal",
-      "0,25A"
-     ],
-     [
-      "Consumo de energía",
-      "3W"
-     ]
-    ]
-   ],
-   [
-    "Disipador",
-    [
-     [
-      "Heat pipes",
-      "4 × Ø6 mm"
-     ],
-     [
-      "Material",
-      "4 heat pipes de cobre y aletas de aluminio"
-     ],
-     [
-      "TDP soportado",
-      "180W"
-     ]
-    ]
-   ],
-   [
-    "Compatibilidad",
-    [
-     [
-      "Intel",
-      "LGA1156 / 1155 / 1151 / 1150 / 775 / 1700 / 1851 (Core Ultra 5 bajo TDP 180W)"
-     ],
-     [
-      "AMD",
-      "AM4 / AM5"
-     ]
-    ]
-   ],
-   [
-    "Otros",
-    [
-     [
-      "Peso neto",
-      "0.583 kg"
-     ],
-     [
-      "Peso bruto",
-      "0.617 kg"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5
-  ],
-  "cifras": [
-   [
-    "1600",
-    "rpm",
-    "De velocidad máxima del ventilador"
-   ],
-   [
-    "62",
-    "CFM",
-    "De flujo de aire"
-   ],
-   [
-    "0.583",
-    "kg",
-    "De peso"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "Energía y protección",
-    "texto": "Voltaje nominal: 12VDC. Corriente nominal: 0,25A.",
-    "foto": 1
-   },
-   {
-    "titulo": "Refrigeración",
-    "texto": "Tipo de refrigeración: Aire. Tipo: PWM FRGB Fan. Velocidad: 800–1600 RPM ±10%. Flujo de aire: 62 CFM máx.",
-    "foto": 2
-   },
-   {
-    "titulo": "Compatibilidad",
-    "texto": "Intel: LGA1156 / 1155 / 1151 / 1150 / 775 / 1700 / 1851 (Core Ultra 5 bajo TDP 180W). AMD: AM4 / AM5.",
-    "foto": 3
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Dimensiones del producto: 120 × 73 × 148 mm (DWH). Dimensiones del ventilador: 120 × 120 × 25 mm. Peso neto: 0.583 kg. Peso bruto: 0.617 kg.",
-    "foto": 4
-   }
   ]
  },
  "p10079": {
@@ -25464,159 +24617,6 @@
    ]
   ]
  },
- "p19075": {
-  "resumen": "El mouse G502 es todo un icono que ha ocupado las primeras posiciones de las listas generación tras generación. Y es el mouse que eligen quienes juegan en serio.",
-  "secciones": [
-   [
-    "Características",
-    [
-     [
-      "Altura",
-      "132 mm"
-     ],
-     [
-      "Anchura",
-      "75 mm"
-     ],
-     [
-      "Profundidad",
-      "40 mm"
-     ],
-     [
-      "Peso",
-      "114 g, sólo mouse"
-     ],
-     [
-      "Pesas adicionales opcionales",
-      "hasta 16 g"
-     ]
-    ]
-   ],
-   [
-    "Seguimiento",
-    [
-     [
-      "Sensor",
-      "HERO™ 25k"
-     ],
-     [
-      "Resolución",
-      "100 – 25.600 dpi"
-     ],
-     [
-      "Aceleración máx.",
-      ">40 G"
-     ],
-     [
-      "Velocidad máx.",
-      ">400 IPS"
-     ],
-     [
-      "Más",
-      "Sin suavizado/aceleración/filtros"
-     ]
-    ]
-   ],
-   [
-    "Respuesta",
-    [
-     [
-      "Formato de datos USB",
-      "16 bits/eje"
-     ],
-     [
-      "Velocidad de respuesta USB",
-      "1.000 Hz (1 ms)"
-     ],
-     [
-      "Velocidad de respuesta inalámbrica",
-      "1.000 Hz (1 ms)"
-     ],
-     [
-      "Tecnología inalámbrica",
-      "Tecnología inalámbrica LIGHTSPEED"
-     ],
-     [
-      "Microprocesador",
-      "ARM de 32 bits"
-     ]
-    ]
-   ],
-   [
-    "Duración de la batería (uso continuado)",
-    [
-     [
-      "Iluminación predeterminada",
-      "hasta 48 horas"
-     ],
-     [
-      "Sin iluminación",
-      "hasta 60 horas"
-     ]
-    ]
-   ],
-   [
-    "Otras funciones",
-    [
-     [
-      "RGB LIGHTSYNC",
-      "2 zonas"
-     ],
-     [
-      "Más",
-      "Compatible con POWERPLAY\nMemoria integrada\nSistema mecánico de tensión de botones\nMechanical Button Tensioning System"
-     ]
-    ]
-   ],
-   [
-    "REQUISITOS",
-    [
-     [
-      "REQUISITOS",
-      "Windows 7 o posteriores.\nMac OS X 10.11 o posteriores.\nChrome OS.\nPuerto USB.\nAcceso a Internet para descargar el software Logitech G HUB."
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0
-  ],
-  "cifras": [
-   [
-    "48",
-    "horas",
-    "De autonomía, según el fabricante"
-   ],
-   [
-    "1",
-    "ms",
-    "De tiempo de respuesta"
-   ],
-   [
-    "114",
-    "g",
-    "De peso"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "Sensor HERO™ 25k",
-    "texto": "Sensor: HERO™ 25k. Resolución: 100 – 25.600 dpi. Aceleración máx.: >40 G. Velocidad máx.: >400 IPS."
-   },
-   {
-    "titulo": "Teclado y switches",
-    "texto": "Formato de datos USB: 16 bits/eje. Sistema mecánico de tensión de botones."
-   },
-   {
-    "titulo": "Iluminación",
-    "texto": "Iluminación predeterminada: hasta 48 horas. Sin iluminación: hasta 60 horas. RGB LIGHTSYNC: 2 zonas."
-   },
-   {
-    "titulo": "Conectividad",
-    "texto": "Velocidad de respuesta USB: 1.000 Hz (1 ms). Velocidad de respuesta inalámbrica: 1.000 Hz (1 ms). Tecnología inalámbrica: Tecnología inalámbrica LIGHTSPEED."
-   }
-  ]
- },
  "p19266": {
   "resumen": "El Logitech G Pro 2 LIGHTSPEED Wireless Mouse es una de las mejores opciones para gamers que buscan velocidad y precisión.",
   "secciones": [
@@ -26357,111 +25357,6 @@
     "titulo": "Diseño y medidas",
     "texto": "Medidas: 117 × 60 × 39 mm. Peso: 55 g.",
     "foto": 5
-   }
-  ]
- },
- "p19296": {
-  "resumen": "Mouse gamer T-Dagger Imperial T-TGM310-LIT con diseño calado, retroiluminación RGB, sensor óptico de hasta 7200 DPI y 8 botones programables para máximo rendimiento en juego.",
-  "secciones": [
-   [
-    "Características",
-    [
-     [
-      "Botones programables",
-      "8"
-     ],
-     [
-      "Tipo de agarre",
-      "Palm, Claw"
-     ],
-     [
-      "Orientación",
-      "Derecho"
-     ],
-     [
-      "Cable",
-      "Ultraflex USB de 1,0 m"
-     ],
-     [
-      "Conexión",
-      "Cableado USB"
-     ],
-     [
-      "Switches",
-      "Huano (10 millones de clics) – Derecho e izquierdo Huano Blue Dot"
-     ],
-     [
-      "Retroiluminación",
-      "RGB Chroma"
-     ],
-     [
-      "DPI mínimo",
-      "250"
-     ],
-     [
-      "DPI máximo",
-      "200"
-     ],
-     [
-      "Frecuencia de respuesta",
-      "1000 Hz"
-     ],
-     [
-      "Peso",
-      "122 g"
-     ],
-     [
-      "Dimensiones",
-      "130 x 68 x 43 mm"
-     ],
-     [
-      "Extras",
-      "No"
-     ],
-     [
-      "Contenido de la caja",
-      "Manual de uso"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   3,
-   4
-  ],
-  "cifras": [
-   [
-    "250",
-    "DPI",
-    "De resolución máxima del sensor"
-   ],
-   [
-    "122",
-    "g",
-    "De peso"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "Sensor de precisión",
-    "texto": "DPI mínimo: 250. DPI máximo: 200.",
-    "foto": 1
-   },
-   {
-    "titulo": "Conectividad",
-    "texto": "Cable: Ultraflex USB de 1,0 m. Conexión: Cableado USB.",
-    "foto": 3
-   },
-   {
-    "titulo": "Funciones",
-    "texto": "Botones programables: 8. Tipo de agarre: Palm, Claw. Orientación: Derecho. Contenido de la caja: Manual de uso.",
-    "foto": 4
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Peso: 122 g. Dimensiones: 130 x 68 x 43 mm."
    }
   ]
  },
@@ -33452,111 +32347,6 @@
    }
   ]
  },
- "p45099": {
-  "resumen": "Con un diseño impecable para ofrecer la experiencia de manejo perfecta, Driving Force de Logitech G lleva los juegos de carreras más recientes al más alto nivel.",
-  "secciones": [
-   [
-    "Volante",
-    [
-     [
-      "Giro",
-      "900° de tope a tope"
-     ],
-     [
-      "Force feedback",
-      "Doble motor, con engranajes helicoidales"
-     ],
-     [
-      "Materiales",
-      "Aro forrado en cuero cosido a mano, palancas de cambio en acero"
-     ],
-     [
-      "Medidas",
-      "27 × 26 × 27,8 cm"
-     ],
-     [
-      "Peso",
-      "2,25 kg sin cables"
-     ]
-    ]
-   ],
-   [
-    "Pedales",
-    [
-     [
-      "Pedales",
-      "3: acelerador, freno y embrague"
-     ],
-     [
-      "Medidas",
-      "16,7 × 42,85 × 31,1 cm"
-     ],
-     [
-      "Peso",
-      "3,1 kg sin cables"
-     ]
-    ]
-   ],
-   [
-    "Compatibilidad",
-    [
-     [
-      "Consolas",
-      "Xbox Series X|S y Xbox One"
-     ],
-     [
-      "Computador",
-      "Windows"
-     ],
-     [
-      "Conexión",
-      "USB, con cable"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
-     [
-      "Sensor de dirección",
-      "Efecto Hall"
-     ],
-     [
-      "Pedal de freno",
-      "No lineal"
-     ],
-     [
-      "Base de los pedales",
-      "Alfombra antideslizante, autocalibración"
-     ],
-     [
-      "Conexión para palanca",
-      "DB-9 (palanca opcional)"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5
-  ],
-  "destacados": [
-   {
-    "titulo": "Características",
-    "texto": "Xbox OneTM. Windows 10, 8.1, Windows 8 o Windows 7, macOS 10.10+.",
-    "foto": 1
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Altura: 270 mm. Anchura: 260 mm. Profundidad: 278 mm. Peso sin cables: 2,25 kg.",
-    "foto": 2
-   }
-  ]
- },
  "p45131": {
   "resumen": "Presentamos la próxima generación de volantes de carreras. Nueva concepción del galardonado diseño Logitech G para accesar a la física de los juegos y ofrecer un realismo sin precedentes. Siente a tope la energía de los pistones, el crujir de la gravilla, y cada cambio, derrape y curva cerrada.",
   "secciones": [
@@ -33642,167 +32432,6 @@
    {
     "titulo": "Materiales y resistencia",
     "texto": "Brazos y estructuras de pedales: Acero laminado en frío."
-   }
-  ]
- },
- "p45099b": {
-  "resumen": "Con un diseño impecable para ofrecer la experiencia de manejo perfecta, Driving Force de Logitech G lleva los juegos de carreras más recientes al más alto nivel.",
-  "secciones": [
-   [
-    "Medidas y peso",
-    [
-     [
-      "Altura (volante)",
-      "270 mm"
-     ],
-     [
-      "Anchura (volante)",
-      "260 mm"
-     ],
-     [
-      "Profundidad (volante)",
-      "278 mm"
-     ],
-     [
-      "Peso (volante)",
-      "2,25 kg"
-     ],
-     [
-      "Altura (Pedales)",
-      "167 mm"
-     ],
-     [
-      "Anchura (Pedales)",
-      "428,5 mm"
-     ],
-     [
-      "Profundidad (Pedales)",
-      "311 mm"
-     ],
-     [
-      "Peso (Pedales)",
-      "3,1 kg"
-     ]
-    ]
-   ],
-   [
-    "Volante",
-    [
-     [
-      "Giro",
-      "900 grados de giro de bloqueo a bloqueo"
-     ],
-     [
-      "Sensor",
-      "Sensor de manejo tipo sala de juegos"
-     ],
-     [
-      "Respuesta de fuerza",
-      "Force Feedback con dos motores"
-     ],
-     [
-      "Calefacción",
-      "Protección contra sobrecalentamiento"
-     ]
-    ]
-   ],
-   [
-    "Pedales",
-    [
-     [
-      "Frenos",
-      "Pedal del freno no lineal"
-     ],
-     [
-      "Sistema de agarre",
-      "Sistema de alfombrilla antideslizante patentado"
-     ],
-     [
-      "Materiales",
-      "Recubrimiento antideslizante"
-     ],
-     [
-      "Calibración",
-      "Calibración automática"
-     ]
-    ]
-   ],
-   [
-    "Materiales",
-    [
-     [
-      "Radios del volante",
-      "aluminio anodizado"
-     ],
-     [
-      "Cubierta para volante",
-      "Cuero cosido a mano"
-     ],
-     [
-      "Eje de manejo",
-      "Acero"
-     ],
-     [
-      "Palancas de cambio",
-      "acero inoxidable bruñido"
-     ],
-     [
-      "Mordazas de montaje",
-      "nylon relleno de cristal"
-     ],
-     [
-      "Brazos y estructuras de pedales",
-      "acero laminado en frío"
-     ],
-     [
-      "Fundas de pistones de pedales",
-      "termoplástico polioximetileno (POM)"
-     ],
-     [
-      "Superficies de los pedales",
-      "acero inoxidable bruñido"
-     ]
-    ]
-   ],
-   [
-    "Compatibilidad",
-    [
-     [
-      "Requisitos",
-      "Puerto USB con alimentación"
-     ],
-     [
-      "Compatibilidad",
-      "Windows® 11, Windows 10, Windows 8.1, Windows 8, Windows 7 o posterior PlayStation 5, 4, 3 o posterior"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   3
-  ],
-  "destacados": [
-   {
-    "titulo": "Compatibilidad",
-    "texto": "Mordazas de montaje: nylon relleno de cristal. Requisitos: Puerto USB con alimentación. Compatibilidad: Windows® 11, Windows 10, Windows 8.1, Windows 8, Windows 7 o posterior PlayStation 5, 4, 3 o posterior.",
-    "foto": 1
-   },
-   {
-    "titulo": "Materiales y resistencia",
-    "texto": "Materiales: Recubrimiento antideslizante. Radios del volante: aluminio anodizado. Cubierta para volante: Cuero cosido a mano. Eje de manejo: Acero.",
-    "foto": 2
-   },
-   {
-    "titulo": "Sensor de precisión",
-    "texto": "Sensor: Sensor de manejo tipo sala de juegos.",
-    "foto": 3
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Altura (volante): 270 mm. Anchura (volante): 260 mm. Profundidad (volante): 278 mm. Peso (volante): 2,25 kg."
    }
   ]
  },
@@ -34959,141 +33588,6 @@
     "titulo": "Potencia de 300 W",
     "texto": "Potencia nominal: 300 W. Potencia máxima: 500 W. Potencia de salida máxima: 36,3 W. Corriente de entrada: 1,0 A.",
     "foto": 4
-   }
-  ]
- },
- "p45628": {
-  "resumen": "El Redmi Watch 6 Active combina una pantalla AMOLED de gran tamaño, resistencia IP68, funciones avanzadas de salud, más de 140 modos deportivos y batería de larga duración, siendo un smartwatch completo y práctico para quienes buscan rendimiento y estilo en un solo dispositivo.",
-  "secciones": [
-   [
-    "Pantalla",
-    [
-     [
-      "Función",
-      "Always-on Display"
-     ],
-     [
-      "Más",
-      "1,85”\n390 × 450 píxeles\n1200 nits\n322 PPI\n>50 Hz\n71.2 %"
-     ],
-     [
-      "Tipo de pantalla",
-      "AMOLED"
-     ]
-    ]
-   ],
-   [
-    "Diseño",
-    [
-     [
-      "Cristal",
-      "Curvado 2.5D"
-     ],
-     [
-      "Correas",
-      "Liberación rápida"
-     ],
-     [
-      "Más",
-      "9,9 mm\n26 g"
-     ]
-    ]
-   ],
-   [
-    "Deporte y fitness",
-    [
-     [
-      "Deporte y fitness",
-      "140+\nIP68 (agua y polvo)\nSeguimiento preciso para entrenamientos en interiores y exteriores"
-     ]
-    ]
-   ],
-   [
-    "Salud",
-    [
-     [
-      "Salud",
-      "Monitoreo de frecuencia cardiaca durante todo el día\nAlertas de frecuencia cardiaca anómala\nMonitoreo de oxígeno en sangre (SpO₂)\nMonitoreo de sueño y estrés\nGestión de salud femenina\nEjercicios de respiración guiados\nPuntuación de vitalidad"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Conectividad",
-      "Llamadas Bluetooth directamente desde la muñeca\nCompatibilidad con Android y iOS"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Batería",
-      "18 días (uso ligero)\n12 días\n6 días"
-     ]
-    ]
-   ],
-   [
-    "Otras características",
-    [
-     [
-      "Material de la Correa",
-      "Poliuretano"
-     ],
-     [
-      "Resistencia al agua y polvo",
-      "IP68 – Protección contra inmersión prolongada (más de 1 metro)"
-     ],
-     [
-      "Funcionalidad",
-      "Micrófono, Notificaciones, Pantalla touch"
-     ],
-     [
-      "Recepción de llamadas",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Sistema",
-    [
-     [
-      "Sistema operativo compatible",
-      "Android e iOS"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   3,
-   6,
-   7
-  ],
-  "destacados": [
-   {
-    "titulo": "Pantalla de 1,85\"",
-    "texto": "1,85”. 390 × 450 píxeles. 1200 nits. 322 PPI.",
-    "foto": 1
-   },
-   {
-    "titulo": "Batería y carga",
-    "texto": "18 días (uso ligero). 12 días. 6 días.",
-    "foto": 2
-   },
-   {
-    "titulo": "Conectividad",
-    "texto": "Llamadas Bluetooth directamente desde la muñeca.",
-    "foto": 3
-   },
-   {
-    "titulo": "Compatibilidad",
-    "texto": "Compatibilidad con Android y iOS.",
-    "foto": 6
    }
   ]
  },
@@ -43782,406 +42276,6 @@
    ]
   ]
  },
- "p34307": {
-  "resumen": "Tarjeta madre ASUS ROG Strix B850-A Gaming WiFi para procesadores AMD de socket AM5, formato ATX, con 4 ranuras DDR5, WiFi y el diseño blanco de la línea ROG Strix.",
-  "secciones": [
-   [
-    "Procesador",
-    [
-     [
-      "Socket de procesador",
-      "Zócalo AM5"
-     ],
-     [
-      "Procesador compatible",
-      "AMD Ryzen 7000 Series, AMD Ryzen 8000 Series, AMD Ryzen 9000 Series"
-     ],
-     [
-      "Sockets de procesador soportados",
-      "Zócalo AM5"
-     ]
-    ]
-   ],
-   [
-    "Memoria",
-    [
-     [
-      "tipos de memoria compatibles",
-      "DDR5-SDRAM"
-     ],
-     [
-      "Número de ranuras de memoria",
-      "4"
-     ],
-     [
-      "Tipo de ranuras de memoria",
-      "DIMM"
-     ],
-     [
-      "Canales de memoria",
-      "Doble canal"
-     ],
-     [
-      "Compatibilidad de ECC",
-      "ECC y no ECC"
-     ],
-     [
-      "Velocidad del reloj de memoria máxima admitida",
-      "8000 MHz"
-     ],
-     [
-      "Memoria interna máxima",
-      "192 GB"
-     ],
-     [
-      "Memoria sin buffer",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Gráficos",
-    [
-     [
-      "Soporte para proceso paralelo",
-      "No compatible"
-     ],
-     [
-      "Máxima resolución",
-      "7680 x 4320 píxeles"
-     ]
-    ]
-   ],
-   [
-    "Características",
-    [
-     [
-      "Chipset",
-      "AMD B850"
-     ],
-     [
-      "Chip de sonido",
-      "Realtek ALC4080"
-     ],
-     [
-      "Canales de salida de audio",
-      "7.1 canales"
-     ],
-     [
-      "Componente para",
-      "PC"
-     ],
-     [
-      "Familia del chipset",
-      "AMD"
-     ],
-     [
-      "Alimentación",
-      "ATX"
-     ],
-     [
-      "Sistema operativo Windows soportado",
-      "Windows 11"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Ethernet",
-      "Sí"
-     ],
-     [
-      "Tipo de interfaz ethernet",
-      "2.5 Gigabit Ethernet"
-     ],
-     [
-      "Wifi",
-      "Sí"
-     ],
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 7 (802.11be)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "Wi-Fi 7 (802.11be)"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.4"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "305 mm"
-     ],
-     [
-      "Profundidad",
-      "244 mm"
-     ]
-    ]
-   ],
-   [
-    "Reguladores del almacenaje",
-    [
-     [
-      "Tipos de unidades de almacenamiento admitidas",
-      "HDD & SSD"
-     ],
-     [
-      "Interfaces de disco de almacenamiento soportados",
-      "M.2, SATA III"
-     ],
-     [
-      "Número de HDDs soportados",
-      "2"
-     ],
-     [
-      "Compatibilidad con RAID",
-      "Sí"
-     ],
-     [
-      "Niveles RAID",
-      "0, 1, 5, 10"
-     ]
-    ]
-   ],
-   [
-    "Interno I/O",
-    [
-     [
-      "USB 2.0, conectores",
-      "2"
-     ],
-     [
-      "Conectores USB 3.2 Gen 1",
-      "1"
-     ],
-     [
-      "Conectores USB 3.2 Gen 2",
-      "1"
-     ],
-     [
-      "Número de conectores SATA III",
-      "2"
-     ],
-     [
-      "Conector de audio en panel frontal",
-      "Sí"
-     ],
-     [
-      "Conector de panel delantero",
-      "Sí"
-     ],
-     [
-      "Conector de potencia ATX (24 pines)",
-      "Sí"
-     ],
-     [
-      "Conector de ventilador CPU",
-      "Sí"
-     ],
-     [
-      "Número de conectores para ventiladores de CPU",
-      "2"
-     ],
-     [
-      "Número de conectores a ventilador de chasis",
-      "4"
-     ],
-     [
-      "Número de conectores de alimentación EPS (8 pines)",
-      "2"
-     ],
-     [
-      "Encabezados Thunderbolt",
-      "1"
-     ]
-    ]
-   ],
-   [
-    "Panel trasero Puertos de I/O (entrada/salida)",
-    [
-     [
-      "Cantidad de puertos USB 2.0",
-      "2"
-     ],
-     [
-      "Cantidad de puertos tipo A USB 3.2 Gen 1",
-      "4"
-     ],
-     [
-      "Cantidad de puertos tipo A USB 3.2 Gen 2",
-      "2"
-     ],
-     [
-      "Cantidad de puertos tipo C USB 3.2 Gen 2",
-      "1"
-     ],
-     [
-      "Número de puertos USB 3.2 Gen 2x2 Tipo C",
-      "1"
-     ],
-     [
-      "Ethernet LAN (RJ-45) cantidad de puertos",
-      "1"
-     ],
-     [
-      "Número de puertos HDMI",
-      "1"
-     ],
-     [
-      "Versión HDMI",
-      "2.1"
-     ],
-     [
-      "Cantidad de DisplayPorts",
-      "1"
-     ],
-     [
-      "Versión de DisplayPort",
-      "1.4"
-     ],
-     [
-      "Salidas para auriculares",
-      "1"
-     ],
-     [
-      "Entrada de línea",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Ranuras de expansión",
-    [
-     [
-      "Ranuras PCI Express x16 (Gen 4.x)",
-      "1"
-     ],
-     [
-      "Ranuras PCI Express x16 (Gen 5.x)",
-      "1"
-     ],
-     [
-      "Número de ranuras M.2 (M)",
-      "4"
-     ],
-     [
-      "Tamaño más grande de llave de la primera M.2",
-      "2280"
-     ],
-     [
-      "Generación más alta de PCI Express de la primera M.2",
-      "5.0"
-     ],
-     [
-      "Tamaño más grande de llave de la segunda M.2",
-      "22110"
-     ],
-     [
-      "Generación más alta de PCI Express de la segunda M.2",
-      "4.0"
-     ],
-     [
-      "Tamaño más grande de llave de la tercera M.2",
-      "2280"
-     ],
-     [
-      "Generación más alta de PCI Express de la tercera M.2",
-      "4.0"
-     ],
-     [
-      "Tamaño más grande de llave de la cuarta M.2",
-      "2280"
-     ],
-     [
-      "Generación más alta de PCI Express de la cuarta M.2",
-      "4.0"
-     ]
-    ]
-   ],
-   [
-    "BIOS",
-    [
-     [
-      "Tipos de BIOS",
-      "UEFI AMI"
-     ],
-     [
-      "BIOS, tamaño de memoria",
-      "256 MB/s"
-     ],
-     [
-      "Botón de limpieza CMOS",
-      "Sí"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5
-  ],
-  "destacados": [
-   {
-    "titulo": "Plataforma",
-    "texto": "Socket AM5 con chipset AMD B850, para AMD Ryzen 7000, AMD Ryzen 8000 y AMD Ryzen 9000.",
-    "foto": 1
-   },
-   {
-    "titulo": "Memoria",
-    "texto": "4 ranuras DDR5 en doble canal, hasta 192 GB.",
-    "foto": 2
-   },
-   {
-    "titulo": "Conectividad",
-    "texto": "Red 2.5 Gigabit Ethernet y Wi-Fi 7 (802.11be).",
-    "foto": 3
-   },
-   {
-    "titulo": "Almacenamiento",
-    "texto": "Soporta M.2 y SATA III, con 2 conectores SATA III.",
-    "foto": 4
-   }
-  ],
-  "cifras": [
-   [
-    "192",
-    "GB",
-    "De RAM máxima"
-   ],
-   [
-    "4",
-    "ranuras",
-    "De memoria"
-   ],
-   [
-    "2",
-    "SATA",
-    "Conectores para discos"
-   ],
-   [
-    "4",
-    "M.2",
-    "Ranuras para SSD"
-   ]
-  ]
- },
  "p34322": {
   "resumen": "Tarjeta madre MSI X870E Gaming Plus WiFi para socket AM5, formato ATX, con 4 ranuras DDR5 y PCIe 5.0, para procesadores Ryzen de gama alta.",
   "secciones": [
@@ -45670,348 +43764,6 @@
     "texto": "SLC Cache: Sí, para mejorar escrituras rápidas.",
     "foto": 3
    }
-  ]
- },
- "p13199": {
-  "resumen": "Disco sólido Samsung 990 Pro de 1 TB, M.2 NVMe PCIe 4.0, con lectura de hasta 7450 MB/s. De los más rápidos de su generación, ideal para juegos y edición.",
-  "secciones": [
-   [
-    "Características",
-    [
-     [
-      "Versión NVMe",
-      "2.0"
-     ],
-     [
-      "Algoritmos de seguridad soportados",
-      "256-bit AES"
-     ],
-     [
-      "Capacidad del SSD",
-      "1 TB"
-     ],
-     [
-      "Factor de forma de disco SSD",
-      "M.2"
-     ],
-     [
-      "Interfaz",
-      "PCI Express 4.0"
-     ],
-     [
-      "NVMe",
-      "Sí"
-     ],
-     [
-      "Tipo de memoria",
-      "V-NAND MLC"
-     ],
-     [
-      "Componente para",
-      "PC/Consola de videojuegos"
-     ],
-     [
-      "Encriptación de hardware",
-      "Sí"
-     ],
-     [
-      "Tamaño de la unidad SSD M.2",
-      "2280 (22 x 80 mm)"
-     ],
-     [
-      "Velocidad de lectura",
-      "7450 MB/s"
-     ],
-     [
-      "Velocidad de escritura",
-      "6900 MB/s"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "80 mm"
-     ],
-     [
-      "Profundidad",
-      "2,3 mm"
-     ],
-     [
-      "Altura",
-      "22 mm"
-     ],
-     [
-      "Peso",
-      "9 g"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5
-  ],
-  "cifras": [
-   [
-    "1",
-    "TB",
-    "De almacenamiento"
-   ],
-   [
-    "7450",
-    "MB/s",
-    "De velocidad de lectura"
-   ],
-   [
-    "9",
-    "g",
-    "De peso"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Versión NVMe: 2.0. Capacidad del SSD: 1 TB. Factor de forma de disco SSD: M.2. NVMe.",
-    "foto": 1
-   },
-   {
-    "titulo": "Conectividad",
-    "texto": "Interfaz: PCI Express 4.0.",
-    "foto": 2
-   },
-   {
-    "titulo": "Compatibilidad",
-    "texto": "Algoritmos de seguridad soportados: 256-bit AES.",
-    "foto": 3
-   },
-   {
-    "titulo": "Funciones",
-    "texto": "Encriptación de hardware.",
-    "foto": 4
-   }
-  ]
- },
- "p13237": {
-  "resumen": "Disco sólido Samsung 990 EVO Plus de 2 TB, M.2 NVMe, con lectura de hasta 7150 MB/s y mucho espacio para juegos y proyectos.",
-  "secciones": [
-   [
-    "Característica general",
-    [
-     [
-      "Capacidad",
-      "2 TB"
-     ],
-     [
-      "Interfaz",
-      "PCIe® 4.0 x4 / 5.0 x2 NVMe™ 2.0"
-     ],
-     [
-      "Factor de forma",
-      "2 (2280)"
-     ],
-     [
-      "Secuencia de lectura/escritura (MB/s)",
-      "250 / 6.300"
-     ],
-     [
-      "Lectura/escritura (IOPS, QD32)",
-      "000K / 1.350K"
-     ]
-    ]
-   ],
-   [
-    "Fuerza",
-    [
-     [
-      "Activo (lectura/escritura)",
-      "4,6 W / 4,2 W"
-     ],
-     [
-      "Suspensión del dispositivo (L1.2)",
-      "60 mW típicos / 5 mW típicos"
-     ],
-     [
-      "Cifrado de datos",
-      "Clase 0 (AES 256), TCG/Opal v2.0, MS eDrive (IEEE1667)"
-     ],
-     [
-      "Total, de bytes escritos (TBW)",
-      "200"
-     ]
-    ]
-   ],
-   [
-    "Hardware",
-    [
-     [
-      "NAND",
-      "Samsung V NAND TLC (V8)"
-     ],
-     [
-      "Controlador",
-      "Controlador interno"
-     ],
-     [
-      "Memoria caché",
-      "HMB (búfer de memoria del host)"
-     ]
-    ]
-   ],
-   [
-    "Dimensiones",
-    [
-     [
-      "Producto: (An x Al x Pr)",
-      "0,9 x 0,1 x 3,2 (pulgadas)"
-     ],
-     [
-      "Tamaño del paquete",
-      "3,9 x 0,9 x 5,6 (pulgadas)"
-     ],
-     [
-      "Tamaño de la caja interior",
-      "7,2 x 5,4 x 9,4 (pulgadas)"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   4,
-   6
-  ],
-  "destacados": [
-   {
-    "titulo": "Pantalla",
-    "texto": "Tamaño del paquete: 3,9 x 0,9 x 5,6 (pulgadas). Tamaño de la caja interior: 7,2 x 5,4 x 9,4 (pulgadas).",
-    "foto": 1
-   },
-   {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Capacidad: 2 TB. Secuencia de lectura/escritura (MB/s): 250 / 6.300. Lectura/escritura (IOPS, QD32): 000K / 1.350K. Activo (lectura/escritura): 4,6 W / 4,2 W.",
-    "foto": 2
-   },
-   {
-    "titulo": "Rendimiento",
-    "texto": "Memoria caché: HMB (búfer de memoria del host).",
-    "foto": 4
-   },
-   {
-    "titulo": "Sonido",
-    "texto": "Controlador: Controlador interno.",
-    "foto": 6
-   }
-  ]
- },
- "p13264": {
-  "resumen": "Disco sólido MSI Spatium M560 de 2 TB, M.2 NVMe PCIe 5.0, con lectura de hasta 10.300 MB/s. Requiere una tarjeta madre con ranura PCIe 5.0 para dar su máxima velocidad.",
-  "secciones": [
-   [
-    "Características",
-    [
-     [
-      "Marca",
-      "MSI"
-     ],
-     [
-      "Modelo",
-      "SPATIUM M560"
-     ],
-     [
-      "Tipo de almacenamiento",
-      "SSD NVMe"
-     ],
-     [
-      "Interfaz",
-      "PCIe Gen 5 x4"
-     ],
-     [
-      "Protocolo",
-      "NVMe 2.0"
-     ],
-     [
-      "Factor de forma",
-      "M.2 2280"
-     ],
-     [
-      "Tipo de memoria",
-      "3D NAND Flash"
-     ],
-     [
-      "Velocidad de lectura secuencial",
-      "Hasta 10.300 MB/s"
-     ],
-     [
-      "Velocidad de escritura secuencial",
-      "Hasta 8.700 MB/s"
-     ],
-     [
-      "Resistencia",
-      "Hasta 1.200 TBW"
-     ],
-     [
-      "Tecnologías",
-      "TRIM, S.M.A.R.T., ECC y protección de datos E2E"
-     ],
-     [
-      "Compatibilidad",
-      "Computadores de escritorio y portátiles"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   3,
-   4
-  ],
-  "destacados": [
-   {
-    "titulo": "Hasta 10.300 MB/s",
-    "texto": "Tipo de almacenamiento: SSD NVMe. Tipo de memoria: 3D NAND Flash. Velocidad de lectura secuencial: Hasta 10.300 MB/s. Velocidad de escritura secuencial: Hasta 8.700 MB/s.",
-    "foto": 1
-   },
-   {
-    "titulo": "Funciones",
-    "texto": "Protocolo: NVMe 2.0. Factor de forma: M.2 2280. Tecnologías: TRIM, S.M.A.R.T., ECC y protección de datos E2E.",
-    "foto": 3
-   },
-   {
-    "titulo": "Conectividad",
-    "texto": "Interfaz: PCIe Gen 5 x4.",
-    "foto": 4
-   },
-   {
-    "titulo": "Compatibilidad",
-    "texto": "Compatibilidad: Computadores de escritorio y portátiles."
-   }
-  ],
-  "cifras": [
-   [
-    "10.300",
-    "MB/s",
-    "De lectura"
-   ],
-   [
-    "8.700",
-    "MB/s",
-    "De escritura"
-   ],
-   [
-    "1.200",
-    "TBW",
-    "De resistencia"
-   ]
   ]
  },
  "p13254": {
@@ -50624,133 +48376,6 @@
    }
   ]
  },
- "p4189": {
-  "resumen": "Tarjeta de video Gigabyte AMD Radeon RX 9050 Gaming OC de 8 GB, para jugar en Full HD.",
-  "secciones": [
-   [
-    "Características",
-    [
-     [
-      "Procesador gráfico",
-      "Radeon™ RX 9050"
-     ],
-     [
-      "Frecuencia Boost",
-      "Hasta 2760 MHz (tarjeta de referencia: 2600 MHz)"
-     ],
-     [
-      "Frecuencia Game Clock",
-      "Hasta 2260 MHz (tarjeta de referencia: 1920 MHz)"
-     ],
-     [
-      "Frecuencia de memoria",
-      "18 Gbps"
-     ],
-     [
-      "Capacidad de memoria",
-      "8 GB"
-     ],
-     [
-      "Tipo de memoria",
-      "GDDR6"
-     ],
-     [
-      "Interfaz de memoria",
-      "128 bits"
-     ],
-     [
-      "Interfaz de conexión",
-      "PCI-E 5.0"
-     ],
-     [
-      "Resolución digital máxima",
-      "7680 × 4320"
-     ],
-     [
-      "Visualizaciones simultáneas",
-      "3"
-     ],
-     [
-      "Dimensiones de la tarjeta",
-      "280 × 117 × 40 mm"
-     ],
-     [
-      "Formato de PCB",
-      "ATX"
-     ],
-     [
-      "DirectX",
-      "DirectX 12 API"
-     ],
-     [
-      "OpenGL",
-      "4.6"
-     ],
-     [
-      "Fuente de alimentación recomendada",
-      "450 W"
-     ],
-     [
-      "Conectores de alimentación",
-      "1 × 8 pines"
-     ],
-     [
-      "Más",
-      "Procesadores de flujo (Stream Processors): 1024"
-     ]
-    ]
-   ],
-   [
-    "Salidas de video",
-    [
-     [
-      "DisplayPort 2.1a",
-      "2"
-     ],
-     [
-      "HDMI 2.1b",
-      "1"
-     ]
-    ]
-   ],
-   [
-    "Notas sobre las frecuencias",
-    [
-     [
-      "Boost Clock",
-      "Es la frecuencia máxima que puede alcanzar la GPU durante cargas de trabajo breves. Su alcance, frecuencia y duración dependen de factores como las condiciones térmicas, las aplicaciones y las cargas de trabajo."
-     ],
-     [
-      "Game Clock",
-      "Es la frecuencia esperada de la GPU al ejecutar aplicaciones de gaming típicas con un consumo de energía habitual. La frecuencia real puede variar según el juego."
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1
-  ],
-  "destacados": [
-   {
-    "titulo": "Radeon™ RX 9050",
-    "texto": "Procesador gráfico: Radeon™ RX 9050. Frecuencia Boost: Hasta 2760 MHz (tarjeta de referencia: 2600 MHz). Boost Clock: Es la frecuencia máxima que puede alcanzar la GPU durante cargas de trabajo breves. Su alcance, frecuencia y duración dependen de factores como las condiciones térmicas, las aplicaciones y las cargas de trabajo.",
-    "foto": 1
-   },
-   {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Frecuencia de memoria: 18 Gbps. Capacidad de memoria: 8 GB. Tipo de memoria: GDDR6. Interfaz de memoria: 128 bits."
-   },
-   {
-    "titulo": "Batería y carga",
-    "texto": "Fuente de alimentación recomendada: 450 W. Conectores de alimentación: 1 × 8 pines."
-   },
-   {
-    "titulo": "Conectividad",
-    "texto": "Interfaz de conexión: PCI-E 5.0. HDMI 2.1b: 1."
-   }
-  ]
- },
  "p3765": {
   "resumen": "Tarjeta de video MSI GeForce RTX 5050 Ventus 2X OC de 8 GB, con DLSS 4 y trazado de rayos, para jugar en Full HD.",
   "secciones": [
@@ -51794,90 +49419,6 @@
    {
     "titulo": "Diseño y medidas",
     "texto": "Ancho: 67,4 mm. Profundidad: 21,8 mm. Altura: 11,6 mm. Peso: 10 g."
-   }
-  ]
- },
- "p9077": {
-  "resumen": "Disco duro externo Toshiba Canvio Ready de 4 TB, de 2,5\" y USB 3.0, con mucho espacio para copias de seguridad, fotos y videos.",
-  "secciones": [
-   [
-    "Especificaciones",
-    [
-     [
-      "Capacidad",
-      "4 TB"
-     ],
-     [
-      "Formato",
-      "2,5 pulgadas, portátil"
-     ],
-     [
-      "Referencia",
-      "HDTP340XK3CA"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
-     [
-      "Interfaz",
-      "USB 3.2 Gen 1 (USB 3.0), conector USB-A"
-     ],
-     [
-      "Transferencia",
-      "Hasta 5 Gb/s (USB 3.0) · hasta 480 Mb/s (USB 2.0)"
-     ],
-     [
-      "Sistema de archivos",
-      "NTFS para Windows; en Mac hay que reformatearlo"
-     ],
-     [
-      "Medidas",
-      "78 × 109 × 19,5 mm"
-     ],
-     [
-      "Peso",
-      "206 g"
-     ],
-     [
-      "Acabado",
-      "Negro mate"
-     ],
-     [
-      "Compatible con",
-      "PC con Windows 11 y Mac (reformateando)"
-     ],
-     [
-      "Garantía del fabricante",
-      "1 año limitada"
-     ],
-     [
-      "Uso",
-      "Portátiles y computadores de escritorio"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   2
-  ],
-  "destacados": [
-   {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Capacidad: 4 TB.",
-    "foto": 1
-   },
-   {
-    "titulo": "Formato",
-    "texto": "Formato: 2,5 pulgadas, portátil.",
-    "foto": 2
-   },
-   {
-    "titulo": "Conectividad",
-    "texto": "Conexión: USB 3.0."
    }
   ]
  },
@@ -54217,108 +51758,6 @@
     "titulo": "Iluminación",
     "texto": "Iluminación: None.",
     "foto": 4
-   }
-  ]
- },
- "p31338": {
-  "resumen": "Diadema gamer inalámbrica Astro A20 X blanca, con conexión Lightspeed, cómoda para largas sesiones de juego.",
-  "secciones": [
-   [
-    "Audio",
-    [
-     [
-      "Respuesta de frecuencia",
-      "20 Hz – 20 kHz"
-     ],
-     [
-      "Sensibilidad",
-      "97 dB SPL/mW"
-     ],
-     [
-      "Impedancia",
-      "32 ohmios"
-     ],
-     [
-      "Micrófono",
-      "de alta resolución (48 kHz), con tecnología Blue VO!CE para mejorar la claridad de voz"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Tecnología inalámbrica",
-      "Lightspeed de baja latencia"
-     ],
-     [
-      "Interfaz adicional",
-      "Bluetooth"
-     ],
-     [
-      "Compatibilidad",
-      "PS5, Xbox Series XS, PC, Nintendo Switch"
-     ],
-     [
-      "Sistema PlaySync Audio",
-      "permite conectar y alternar entre varias consolas"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Duración",
-      "hasta 90 horas de uso continuo"
-     ],
-     [
-      "Carga",
-      "vía USB-C"
-     ]
-    ]
-   ],
-   [
-    "Diseño",
-    [
-     [
-      "Construcción",
-      "ultraligera y ergonómica para largas sesiones de juego"
-     ],
-     [
-      "Almohadillas",
-      "espuma de alta comodidad"
-     ],
-     [
-      "Iluminación",
-      "personalizable con LIGHTSYNC RGB (16,8 millones de colores)"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5
-  ],
-  "destacados": [
-   {
-    "titulo": "Hasta 90 horas de batería",
-    "texto": "Duración: hasta 90 horas de uso continuo. Carga: vía USB-C.",
-    "foto": 1
-   },
-   {
-    "titulo": "Sonido",
-    "texto": "Respuesta de frecuencia: 20 Hz – 20 kHz. Sensibilidad: 97 dB SPL/mW. Impedancia: 32 ohmios. Micrófono: de alta resolución (48 kHz), con tecnología Blue VO!CE para mejorar la claridad de voz.",
-    "foto": 2
-   },
-   {
-    "titulo": "Conectividad",
-    "texto": "Tecnología inalámbrica: Lightspeed de baja latencia. Interfaz adicional: Bluetooth.",
-    "foto": 3
    }
   ]
  },
@@ -59172,111 +56611,6 @@
    }
   ]
  },
- "p45641": {
-  "resumen": "Control con cable Turtle Beach Rematch Advanced Purple Fade para Xbox y PC, con cable de 3 m.",
-  "secciones": [
-   [
-    "Control",
-    [
-     [
-      "Gatillos",
-      "Hall effect con 2 topes (hair triggers) y vibración en los gatillos"
-     ],
-     [
-      "Botones traseros",
-      "2, programables"
-     ],
-     [
-      "Vibración",
-      "Doble motor"
-     ],
-     [
-      "Audio",
-      "Controles de volumen y mezcla juego/chat en la cruceta · botón para silenciar el micrófono"
-     ],
-     [
-      "App",
-      "Control Hub (Xbox y PC) para configurarlo"
-     ]
-    ]
-   ],
-   [
-    "Conexión",
-    [
-     [
-      "Tipo",
-      "Con cable USB-C desmontable de 2,5 m"
-     ],
-     [
-      "Compatible con",
-      "Xbox Series X|S · Xbox One · PC con Windows 10 y 11"
-     ],
-     [
-      "Licencia",
-      "Oficial de Xbox"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Medidas",
-      "175 × 175 × 71,5 mm"
-     ],
-     [
-      "Peso",
-      "0,39 kg"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
-     [
-      "Gatillos con impulso",
-      "Sí"
-     ],
-     [
-      "Iluminación",
-      "Everglow: el diseño se ilumina al conectarlo"
-     ],
-     [
-      "Incluye",
-      "Control, cable USB-C de 2,5 m y guía rápida"
-     ]
-    ]
-   ]
-  ],
-  "caja": [
-   "Control Rematch Advanced",
-   "Cable USB-C desmontable de 2,5 m",
-   "Guía de inicio rápido"
-  ],
-  "distintas": [
-   0,
-   1
-  ],
-  "destacados": [
-   {
-    "titulo": "Conectividad",
-    "texto": "Tipo: Con cable USB-C desmontable de 2,5 m. Licencia: Oficial de Xbox.",
-    "foto": 1
-   },
-   {
-    "titulo": "Funciones",
-    "texto": "Gatillos: Hall effect con 2 topes (hair triggers) y vibración en los gatillos. Botones traseros: 2, programables. Vibración: Doble motor. App: Control Hub (Xbox y PC) para configurarlo."
-   },
-   {
-    "titulo": "Sonido",
-    "texto": "Audio: Controles de volumen y mezcla juego/chat en la cruceta, botón para silenciar el micrófono."
-   },
-   {
-    "titulo": "Compatibilidad",
-    "texto": "Compatible con: Xbox Series X|S, Xbox One, PC con Windows 10 y 11."
-   }
-  ]
- },
  "p45642": {
   "resumen": "Control con cable Turtle Beach Rematch Advanced Glitch verde para Xbox y PC, con cable de 2,4 m.",
   "secciones": [
@@ -59377,111 +56711,6 @@
    {
     "titulo": "Compatibilidad",
     "texto": "Compatible con: Xbox Series X|S, Xbox One, PC con Windows 10 y 11."
-   }
-  ]
- },
- "p45643": {
-  "resumen": "Control con cable Turtle Beach Afterglow Wave negro para Xbox y PC, con luces RGB programables y cable de 3 m.",
-  "secciones": [
-   [
-    "Control",
-    [
-     [
-      "Gatillos",
-      "Hall effect con 3 topes ajustables"
-     ],
-     [
-      "Iluminación",
-      "RGB personalizable"
-     ]
-    ]
-   ],
-   [
-    "Conexión",
-    [
-     [
-      "Tipo",
-      "Con cable USB de 3 m"
-     ],
-     [
-      "Compatible con",
-      "Xbox Series X|S · Xbox One · Windows 10 y 11"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Medidas",
-      "160 × 120 × 65 mm"
-     ],
-     [
-      "Peso",
-      "0,30 kg"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
-     [
-      "Botones traseros",
-      "2, reasignables"
-     ],
-     [
-      "Audio",
-      "Conector de 3,5 mm con mezcla juego/chat, volumen y silencio del micrófono"
-     ],
-     [
-      "Vibración",
-      "Motores de vibración y gatillos con impulso"
-     ],
-     [
-      "Zonas RGB",
-      "8, con 4 modos"
-     ],
-     [
-      "App",
-      "Control Hub"
-     ],
-     [
-      "Conector",
-      "USB-C"
-     ]
-    ]
-   ]
-  ],
-  "caja": [
-   "Control Afterglow Wave",
-   "Cable USB de 3 m",
-   "Guía de inicio rápido"
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   4
-  ],
-  "destacados": [
-   {
-    "titulo": "Iluminación RGB",
-    "texto": "Iluminación: RGB personalizable.",
-    "foto": 1
-   },
-   {
-    "titulo": "Conectividad",
-    "texto": "Tipo: Con cable USB de 3 m.",
-    "foto": 2
-   },
-   {
-    "titulo": "Compatibilidad",
-    "texto": "Compatible con: Xbox Series X|S, Xbox One, Windows 10 y 11.",
-    "foto": 4
-   },
-   {
-    "titulo": "Funciones",
-    "texto": "Gatillos: Hall effect con 3 topes ajustables."
    }
   ]
  },
@@ -62882,102 +60111,6 @@
    {
     "titulo": "Diseño y medidas",
     "texto": "Altura (BOTÓN RUEDA): 270 mm. Anchura (BOTÓN RUEDA): 260 mm. Profundidad (BOTÓN RUEDA): 278 mm. Peso (BOTÓN RUEDA): 2,25 kg.",
-    "foto": 4
-   }
-  ]
- },
- "p45610": {
-  "resumen": "Timón PXN V10 Ultra con pedales y retroalimentación de fuerza, para simulación de carreras.",
-  "secciones": [
-   [
-    "Características",
-    [
-     [
-      "Modelo",
-      "PXN V10 Ultra"
-     ],
-     [
-      "Tipo de producto",
-      "Timón con pedales para simulación de conducción"
-     ],
-     [
-      "Compatibilidad",
-      "PC, Xbox One, Xbox Series X/S, PS4, PS5"
-     ],
-     [
-      "Conexión",
-      "USB"
-     ],
-     [
-      "Rotación del volante",
-      "270° – 900° ajustable"
-     ],
-     [
-      "Sistema de retroalimentación",
-      "Force Feedback con doble motor"
-     ],
-     [
-      "Pedales",
-      "Conjunto de 3 pedales (embrague, freno, acelerador)"
-     ],
-     [
-      "Materiales",
-      "Base metálica y acabados en plástico ABS de alta resistencia"
-     ],
-     [
-      "Funciones adicionales",
-      "Palanca de cambios independiente, botones programables"
-     ],
-     [
-      "Dimensiones aproximadas",
-      "43 × 35 × 31 cm"
-     ],
-     [
-      "Peso aproximado",
-      "5 kg"
-     ]
-    ]
-   ],
-   [
-    "Sistema",
-    [
-     [
-      "Compatible con",
-      "PC y Xbox"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
-     [
-      "Materiales del volante",
-      "Cuero y metal"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   3,
-   4
-  ],
-  "destacados": [
-   {
-    "titulo": "Funciones",
-    "texto": "Pedales: Conjunto de 3 pedales (embrague, freno, acelerador). Funciones adicionales: Palanca de cambios independiente, botones programables.",
-    "foto": 1
-   },
-   {
-    "titulo": "Batería y carga",
-    "texto": "Sistema de retroalimentación: Force Feedback con doble motor.",
-    "foto": 2
-   },
-   {
-    "titulo": "Compatibilidad",
-    "texto": "Compatibilidad: PC, Xbox One, Xbox Series X/S, PS4, PS5.",
     "foto": 4
    }
   ]
@@ -69091,300 +66224,6 @@
    4
   ]
  },
- "xrn14pro": {
-  "resumen": "Redmi Note 14 Pro (4G): pantalla de 6,67\" a 120 Hz, MediaTek Helio G100-Ultra, cámara de 200 MP, batería de 5.500 mAh con carga de 45 W.",
-  "secciones": [
-   [
-    "Pantalla",
-    [
-     [
-      "Resolución",
-      "2400 × 1080"
-     ],
-     [
-      "Frecuencia de actualización",
-      "hasta 120Hz"
-     ],
-     [
-      "Brillo",
-      "Brillo máximo de 1800 nits"
-     ],
-     [
-      "Brillo típico",
-      "500 nits; modo de alto brillo: 1200 nits"
-     ],
-     [
-      "Profundidad de color",
-      "10 bits"
-     ],
-     [
-      "Relación de contraste",
-      "5.000.000:1"
-     ],
-     [
-      "Pantalla",
-      "Pantalla AMOLED de 6.67''"
-     ],
-     [
-      "Más",
-      "Amplia gama de colores DCI-P3 · Sunlight Display · Modo de lectura"
-     ],
-     [
-      "Protección",
-      "Corning® Gorilla® Glass Victus® 2"
-     ]
-    ]
-   ],
-   [
-    "Procesador y memoria",
-    [
-     [
-      "CPU",
-      "Procesador de ocho núcleos, hasta 2,2 GHz"
-     ],
-     [
-      "GPU",
-      "Mali-G57 MC2"
-     ],
-     [
-      "Procesador",
-      "MediaTek Helio G100-Ultra"
-     ],
-     [
-      "Más",
-      "Proceso de fabricación de 6nm · 8+256 GB · Almacenamiento ampliable hasta 1 TB"
-     ],
-     [
-      "Tipo de memoria",
-      "LPDDR4X + UFS2.2"
-     ],
-     [
-      "Versiones en Rocket Fix",
-      "4G"
-     ]
-    ]
-   ],
-   [
-    "Cámaras traseras",
-    [
-     [
-      "Cámara principal de 200MP",
-      "OIS, Apertura f/1.65"
-     ],
-     [
-      "Cámara ultra gran angular de 8MP",
-      "Apertura f/2.2"
-     ],
-     [
-      "Cámara macro de 2MP",
-      "Apertura f/2.4"
-     ],
-     [
-      "Más",
-      "Agrupamiento 16 en 1 en un gran píxel de 2.24μm · Tamaño del sensor de 1/1,4\" · Lente de 7 elementos"
-     ],
-     [
-      "Video",
-      "1080p a 60fps · 1080p a 30fps · 720p a 30fps"
-     ]
-    ]
-   ],
-   [
-    "Cámara frontal",
-    [
-     [
-      "Cámara delantera de 32MP",
-      "Apertura f/2.2"
-     ],
-     [
-      "Video",
-      "1080p a 30fps · 720p a 30fps"
-     ]
-    ]
-   ],
-   [
-    "Batería y carga",
-    [
-     [
-      "Batería",
-      "5500 mAh (típ)"
-     ],
-     [
-      "Carga rápida",
-      "Carga turbo de 45W"
-     ],
-     [
-      "Cargador",
-      "Cargador de 45W incluido"
-     ],
-     [
-      "Más",
-      "Funciones basadas en AI · Google Gemini, Edición de imágenes con AI"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "2G",
-      "GSM 850, 900, 1800, 1900 MHz"
-     ],
-     [
-      "3G",
-      "WCDMA: 1/2/4/5/8"
-     ],
-     [
-      "4G",
-      "LTE FDD: 1/2/3/4/5/7/8/12/13/17/20/26/28/66"
-     ],
-     [
-      "4G",
-      "LTE TDD: 38/40/41"
-     ],
-     [
-      "Protocolo Wi-Fi",
-      "802.11a/b/g/n/ac"
-     ],
-     [
-      "NFC",
-      "Sí"
-     ],
-     [
-      "Beidou",
-      "B1I | GPS:L1 | Galileo:E1"
-     ],
-     [
-      "GLONASS",
-      "G1 | QZSS:L1"
-     ],
-     [
-      "SIM",
-      "SIM 1 + Híbrido (SIM o microSD)"
-     ],
-     [
-      "Bluetooth",
-      "Bluetooth 5.3"
-     ],
-     [
-      "Más",
-      "Posicionamiento suplementario A-GPS · Red inalámbrica, Red de datos, Posicionamiento asistido por sensores"
-     ]
-    ]
-   ],
-   [
-    "Sonido",
-    [
-     [
-      "Vibración",
-      "Motor de vibración lineal del eje Z"
-     ],
-     [
-      "Más",
-      "Dos altavoces · Sensor · Sensor de proximidad, Sensor de luz ambiental, Acelerómetro, Brújula electrónica, Giroscopio"
-     ],
-     [
-      "Parlantes",
-      "Dolby Atmos®"
-     ],
-     [
-      "Conector de audífonos",
-      "Conector para auriculares de 3,5 mm"
-     ]
-    ]
-   ],
-   [
-    "Diseño y resistencia",
-    [
-     [
-      "Resistencia",
-      "Clasificación IP64"
-     ],
-     [
-      "Medidas",
-      "162,16 × 74,92 × 8,24 mm · 180g"
-     ],
-     [
-      "Colores de la marca",
-      "Azul Océano, Negro Ocaso, Morado Aurora, Dorado Arena"
-     ]
-    ]
-   ],
-   [
-    "Seguridad y sensores",
-    [
-     [
-      "Desbloqueo",
-      "Sensor de huellas dactilares en pantalla · Desbloqueo facial con AI"
-     ]
-    ]
-   ],
-   [
-    "Sistema e inteligencia artificial",
-    [
-     [
-      "Sistema operativo",
-      "Xiaomi HyperOS"
-     ]
-    ]
-   ]
-  ],
-  "caja": [
-   "Celular",
-   "Cargador",
-   "Cable USB tipo C",
-   "Extractor de SIM",
-   "Funda protectora",
-   "Información de seguridad",
-   "Guía de inicio rápido y tarjeta de garantía"
-  ],
-  "cifras": [
-   [
-    "6,67",
-    "pulgadas",
-    "Pantalla a 120 Hz"
-   ],
-   [
-    "200",
-    "MP",
-    "Cámara principal"
-   ],
-   [
-    "5.500",
-    "mAh",
-    "De batería"
-   ],
-   [
-    "45",
-    "W",
-    "Carga rápida"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "Pantalla de 6,67\"",
-    "texto": "Pantalla AMOLED de 6.67''. Resolución: 2400 × 1080. Frecuencia de actualización: hasta 120 Hz.",
-    "foto": 1
-   },
-   {
-    "titulo": "Cámara de 200 MP",
-    "texto": "Cámara principal de 200 MP (OIS, Apertura f/1.65). Cámara ultra gran angular de 8 MP (Apertura f/2.2). Cámara macro de 2 MP (Apertura f/2.4).",
-    "foto": 2
-   },
-   {
-    "titulo": "Batería de 5.500 mAh",
-    "texto": "5.500 mAh (típ). Carga turbo de 45W.",
-    "foto": 3
-   }
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   3,
-   4
-  ]
- },
  "xr15c": {
   "resumen": "Redmi 15C (128 GB, 256 GB · 8 + 8 GB RAM): pantalla de 6,9\" a 120 Hz, Procesador MediaTek Helio G81-Ultra, cámara de 50 MP, batería de 6.000 mAh con carga de 33 W.",
   "secciones": [
@@ -69677,299 +66516,6 @@
    3,
    4,
    5
-  ]
- },
- "xr15": {
-  "resumen": "Redmi 15 (256 GB): pantalla de 6,9\" a 144 Hz, Snapdragon® 685, cámara de 50 MP, batería de 7.000 mAh con carga de 33 W.",
-  "secciones": [
-   [
-    "Pantalla",
-    [
-     [
-      "Resolución",
-      "2340 × 1080"
-     ],
-     [
-      "Tasa de actualización",
-      "hasta 144Hz"
-     ],
-     [
-      "Tasa de muestreo táctil",
-      "hasta 288Hz"
-     ],
-     [
-      "Brillo",
-      "700nits (típ), 850nits HBM"
-     ],
-     [
-      "Relación de contraste",
-      "1400:1"
-     ],
-     [
-      "Gama de color",
-      "85% NTSC"
-     ],
-     [
-      "Pantalla",
-      "Pantalla FHD+ inmersiva de 6,9\""
-     ],
-     [
-      "Más",
-      "374ppi · Modo Lectura"
-     ],
-     [
-      "Certificaciones",
-      "TÜV Rheinland Low Blue Light (Software Solution) Certified · TÜV Rheinland Circadian Friendly Certified · TÜV Rheinland Flicker Free Certified"
-     ]
-    ]
-   ],
-   [
-    "Procesador y memoria",
-    [
-     [
-      "CPU",
-      "Qualcomm® Kryo™, hasta 2,8 GHz"
-     ],
-     [
-      "GPU",
-      "Qualcomm® Adreno™"
-     ],
-     [
-      "Procesador",
-      "Snapdragon® 685"
-     ],
-     [
-      "Más",
-      "Proceso de 6nm, CPU de ocho núcleos · Admite hasta 16 GB RAM con expansión de memoria · Almacenamiento ampliable hasta 2 TB"
-     ],
-     [
-      "Tipo de memoria",
-      "LPDDR4X + UFS2.2"
-     ],
-     [
-      "Versiones en Rocket Fix",
-      "256 GB"
-     ]
-    ]
-   ],
-   [
-    "Cámaras traseras",
-    [
-     [
-      "Lente 5P",
-      "f/1.8"
-     ],
-     [
-      "Cámaras",
-      "Sistema de cámara dual de 50MP con AI"
-     ],
-     [
-      "Más",
-      "Lente auxiliar"
-     ],
-     [
-      "Video",
-      "Cámara trasera grabación de video · Grabación de video HD 1080p (1920x1080) a 30fps · Grabación de video HD 720p (1280x720) a 30fps"
-     ]
-    ]
-   ],
-   [
-    "Cámara frontal",
-    [
-     [
-      "Cámara frontal de 8MP",
-      "f/2"
-     ],
-     [
-      "Más",
-      "filmCamera, Modo HDR, Aro de luz suave, Modo retrato, Time-lapse"
-     ],
-     [
-      "Video",
-      "Grabación de video cámara frontal · Grabación de video HD 1080p (1920x1080) a 30fps · Grabación de video HD 720p (1280x720) a 30fps"
-     ]
-    ]
-   ],
-   [
-    "Batería y carga",
-    [
-     [
-      "Batería",
-      "Batería de 7000 mAh (típ)"
-     ],
-     [
-      "Carga rápida",
-      "Carga rápida de 33W"
-     ],
-     [
-      "Cargador",
-      "Cargador de 33W en la caja"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "2G",
-      "GSM:2/3/5/8"
-     ],
-     [
-      "3G",
-      "WCDMA:1/2/4/5/6/8/19"
-     ],
-     [
-      "4G",
-      "LTE FDD: 1/2/3/4/5/7/8/13/18/19/26/28/66"
-     ],
-     [
-      "4G",
-      "LTE TDD: 38/40/41"
-     ],
-     [
-      "Wi-Fi",
-      "2,4 GHz | 5 GHz"
-     ],
-     [
-      "NFC",
-      "No"
-     ],
-     [
-      "SIM",
-      "SIM1 + híbrida (SIM o microSD)"
-     ],
-     [
-      "Bluetooth",
-      "Bluetooth 5.0"
-     ],
-     [
-      "Más",
-      "GPS, Glonass, Galileo, Beidou"
-     ]
-    ]
-   ],
-   [
-    "Sonido",
-    [
-     [
-      "Audio",
-      "Hi-Res Audio"
-     ],
-     [
-      "Parlantes",
-      "Dolby Atmos®"
-     ]
-    ]
-   ],
-   [
-    "Diseño y resistencia",
-    [
-     [
-      "Alto",
-      "169,48 mm"
-     ],
-     [
-      "Ancho",
-      "80,45 mm"
-     ],
-     [
-      "Grosor",
-      "8,40 mm"
-     ],
-     [
-      "Peso",
-      "214g"
-     ],
-     [
-      "Resistencia",
-      "IP64"
-     ],
-     [
-      "Colores de la marca",
-      "Morado Arena, Gris Titán, Negro Ocaso"
-     ]
-    ]
-   ],
-   [
-    "Seguridad y sensores",
-    [
-     [
-      "Desbloqueo",
-      "Sensor lateral de huellas · Desbloqueo facial con AI"
-     ],
-     [
-      "Sensores",
-      "Sensor de proximidad virtual, Sensor de luz ambiental, Acelerómetro, Brújula electrónica, Emisor infrarrojo (IR blaster)"
-     ]
-    ]
-   ],
-   [
-    "Sistema e inteligencia artificial",
-    [
-     [
-      "Sistema operativo",
-      "Xiaomi HyperOS 2"
-     ]
-    ]
-   ]
-  ],
-  "caja": [
-   "Smartphone",
-   "Cable USB Type-C",
-   "Herramienta para expulsar SIM",
-   "Funda protectora",
-   "Cargador",
-   "Guía de inicio rápido y tarjeta de garantía"
-  ],
-  "cifras": [
-   [
-    "6,9",
-    "pulgadas",
-    "Pantalla a 144 Hz"
-   ],
-   [
-    "50",
-    "MP",
-    "Cámara principal"
-   ],
-   [
-    "7.000",
-    "mAh",
-    "De batería"
-   ],
-   [
-    "33",
-    "W",
-    "Carga rápida"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "Pantalla de 6,9\"",
-    "texto": "Pantalla FHD+ inmersiva de 6,9\". Resolución: 2340 × 1080. 374ppi.",
-    "foto": 1
-   },
-   {
-    "titulo": "Cámara de 50 MP",
-    "texto": "Sistema de cámara dual de 50 MP con AI.",
-    "foto": 2
-   },
-   {
-    "titulo": "Batería de 7.000 mAh",
-    "texto": "Batería de 7.000 mAh (típ). Carga rápida de 33W.",
-    "foto": 3
-   }
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   3,
-   4,
-   5,
-   6,
-   7,
-   8
   ]
  },
  "xr17": {
@@ -71224,374 +67770,6 @@
    6,
    7,
    8
-  ]
- },
- "x17tpro": {
-  "resumen": "Xiaomi 17T Pro (512 GB): pantalla de 6,83\" a 144 Hz, MediaTek Dimensity 9500, cámara de 50 MP, batería de 7.000 mAh con carga de 100 W.",
-  "secciones": [
-   [
-    "Pantalla",
-    [
-     [
-      "Resolución",
-      "1.5K, 2772×1280, 447ppi"
-     ],
-     [
-      "Tasa de actualización",
-      "Hasta 144Hz de frecuencia de actualización"
-     ],
-     [
-      "Velocidad de muestreo táctil",
-      "480Hz de velocidad de muestreo táctil, 3500Hz instantánea"
-     ],
-     [
-      "Gama de colores",
-      "100% DCI-P3"
-     ],
-     [
-      "Profundidad del color",
-      "12bit, 68 billion colores"
-     ],
-     [
-      "Brillo",
-      "600(típ), 2000(HBM)"
-     ],
-     [
-      "Brillo máximo",
-      "3500nits (UHBM) @APL25%"
-     ],
-     [
-      "Pantalla",
-      "Pantalla AMOLED de 6,83\" y 144Hz con cuidado ocular"
-     ],
-     [
-      "Protección",
-      "Corning Gorilla Glass 7i"
-     ],
-     [
-      "Más",
-      "Atenuación DC"
-     ],
-     [
-      "HDR",
-      "Color original PRO, Pro HDR, Wet Touch Technology 2.0, Xiaomi Vision Care · HDR10+, Dolby Vision"
-     ],
-     [
-      "Certificaciones",
-      "Certificación TÜV Rheinland Low Blue Light (Hardware Solution) · Certificación TÜV Rheinland Flicker Free · Certificación TÜV Rheinland Circadian Friendly · Certificación TÜV Rheinland Intelligent Eye Care"
-     ]
-    ]
-   ],
-   [
-    "Procesador y memoria",
-    [
-     [
-      "RAM",
-      "LPDDR5X 9600 Mbps"
-     ],
-     [
-      "Almacenamiento",
-      "UFS 4.1"
-     ],
-     [
-      "GPU",
-      "Mali G1-Ultra"
-     ],
-     [
-      "AI",
-      "NPU 990"
-     ],
-     [
-      "Más",
-      "12+512 GB, 12+1 TB · Proceso de 3nm · CPU: · 1 × C1-Ultra, hasta 4,21 GHz · 3 × C1-Premium, hasta 3,5 GHz · 4 × C1-Pro, hasta 2,7 GHz"
-     ],
-     [
-      "Procesador",
-      "MediaTek Dimensity 9500"
-     ],
-     [
-      "Versiones en Rocket Fix",
-      "512 GB"
-     ]
-    ]
-   ],
-   [
-    "Cámaras traseras",
-    [
-     [
-      "VARIO-SUMMILUX 1",
-      "1.67-3.0/15-115 ASPH."
-     ],
-     [
-      "50MP",
-      "Light Fusion 950, 2.4μm Super Pixel 4 en 1, f/1.67, OIS"
-     ],
-     [
-      "50MP",
-      "f/3.0, OIS"
-     ],
-     [
-      "12MP",
-      "f/2.2"
-     ],
-     [
-      "Modo 50MP (gran angular/telefoto)",
-      "Súper macro, Panorama"
-     ],
-     [
-      "Formatos de imagen admitidos",
-      "HEIF, JPEG"
-     ],
-     [
-      "Más",
-      "Lente óptico Leica Summilux · Distancia focal equivalente a 23 mm · Periscopio telefoto Leica de 115 mm · Distancia focal equivalente a 115 mm · Cámara ultra gran angular Leica de 15 mm · Distancia focal equivalente a 15 mm"
-     ],
-     [
-      "Más (cont.)",
-      "120º Campo de visión · Funciones de fotografía de la cámara trasera · Dos estilos fotográficos de Leica (Leica Authentic look, Leica Vibrant look) · filtros Leica, sonido de obturador clásico Leica, marca de agua Leica"
-     ],
-     [
-      "Más (cont.)",
-      "Enfoque de seguimiento del movimiento · captura del movimiento · Lightning Burst · Zoom digital de hasta 120× con Ultra Zoom AI · HDR · Momento en vivo · Cinematografía en vivo · Detección automática de escenas"
-     ],
-     [
-      "Más (cont.)",
-      "Modo retrato · Sistema de lente maestra (23 mm, 28 mm, 35 mm, 46 mm, 75 mm, 115 mm) · Exposición prolongada · Documentos · Disparo rápido · Modo Pro · Admite RAW en modo Pro · Detección automática de escenas · ShootSteady"
-     ],
-     [
-      "Más (cont.)",
-      "Modo Pro · Parámetros LUT · Arreglo de 3 micrófonos"
-     ],
-     [
-      "Cámaras",
-      "Cámara principal Leica 23 mm"
-     ],
-     [
-      "Video",
-      "Grabación de video en 8K (7680×4320) a 30fps · Grabación de video en 4K a 120fps · Grabación de video en 4K HDR10+ a 60fps, 30fps · Grabación de video en 1080p (1920×1080) HDR10+ a 30fps, 60fps"
-     ],
-     [
-      "Video (cont.)",
-      "Grabación de video en 720p (1280×720) a 30fps · Grabación de video Log hasta 4K a 30fps, 60fps · Grabación de video en cámara lenta: · - 720p a 120fps, 240fps, 480fps, 960fps, 1920fps · - 1080p a 120fps, 240fps, 960fps"
-     ],
-     [
-      "Video (cont.)",
-      "- 4K a 120fps · Grabación de video en modo cine de hasta 4K a 60fps · Grabación de video en cámara rápida de hasta 4K a 30fps · Grabación de video nocturno de hasta 4K a 24fps"
-     ]
-    ]
-   ],
-   [
-    "Cámara frontal",
-    [
-     [
-      "32MP",
-      "f/2.2"
-     ],
-     [
-      "Cámara",
-      "Cámara frontal en pantalla de 32MP · distancia focal equivalente a 21 mm"
-     ],
-     [
-      "Más",
-      "90° Campo de visión · Funciones de fotografía de la cámara frontal · HDR · Momento en vivo · Modo retrato · Obturador con la palma · Obturador por voz · Temporizador de selfie · Luz de relleno"
-     ],
-     [
-      "Video",
-      "Grabación de video en 4K (3840×2160) HDR10+ a 30fps · Grabación de video en 1080p (1920×1080) HDR10+ a 30fps, 60fps · Grabación de video en 720p (1280×720) a 30fps · Grabación de video en cámara lenta hasta 1080p a 120fps"
-     ],
-     [
-      "Video (cont.)",
-      "Grabación de video en cámara rápida de hasta 4K a 30fps · Video dual · Teleprompter de video"
-     ]
-    ]
-   ],
-   [
-    "Batería y carga",
-    [
-     [
-      "Batería",
-      "Batería de 7000 mAh (típ) con silicio-carbono"
-     ],
-     [
-      "Carga rápida",
-      "HyperCharge de 100W con cable · Puerto de carga USB-C"
-     ],
-     [
-      "Más",
-      "Hyper Charge de 50W inalámbrico · Admite 100W PPS · Admite PD3.0 / PD2.0"
-     ],
-     [
-      "Carga inversa",
-      "Admite carga inversa con cable de 22,5 W"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "5G",
-      "SA: n1/2/3/5/7/8/12/20/25/26/28/34/38/39/40/41/48/66/71/75/77/78"
-     ],
-     [
-      "5G",
-      "NSA: n1/2/3/5/7/8/20/28/38/40/41/66/71/75/77/78"
-     ],
-     [
-      "4G",
-      "LTE FDD: B1/2/3/4/5/7/8/12/13/17/18/19/20/25/26/28/32/66/71"
-     ],
-     [
-      "4G",
-      "LTE TDD: B34/38/39/40/41/42/48"
-     ],
-     [
-      "3G",
-      "WCDMA: B1/2/4/5/8"
-     ],
-     [
-      "2G",
-      "GSM: B2/3/5/8"
-     ],
-     [
-      "NFC",
-      "Sí"
-     ],
-     [
-      "GPS",
-      "L1+ L5 | GLONASS: G1 | Beidou: B1I + B1C + B2a + B2b | Galileo: E1 + E5a + E5b | NavIC: L5 | QZSS: L1+L5"
-     ],
-     [
-      "Admite formatos de audio",
-      "MP3, FLAC, APE, AAC, OGG, WAV, AMR, AWB"
-     ],
-     [
-      "Admite formatos de video",
-      "MP4, MKV, WEBM, 3GP, TS"
-     ],
-     [
-      "SIM",
-      "Doble SIM (nano SIM + nano SIM o nano SIM + eSIM o eSIM + eSIM)"
-     ],
-     [
-      "Wi-Fi",
-      "Compatibilidad con Wi-Fi 7"
-     ],
-     [
-      "Más",
-      "Admite 2×2 MIMO, WiFi Direct · Posicionamiento suplementario A-GPS, red inalámbrica, red de datos · Audio y Reproducción de video · Altavoces estéreo duales · Dolby Atmos®, Hi-Res y Hi-Res Wireless"
-     ],
-     [
-      "Más (cont.)",
-      "Admite Pantalla HDR al reproducir contenido de video HDR10, HDR10+ y Dolby Vision®"
-     ],
-     [
-      "Bluetooth",
-      "Bluetooth 6.0, Dual-Bluetooth"
-     ]
-    ]
-   ],
-   [
-    "Diseño y resistencia",
-    [
-     [
-      "Altura",
-      "162,2 mm"
-     ],
-     [
-      "Ancho",
-      "77,5 mm"
-     ],
-     [
-      "Grosor",
-      "8,25 mm"
-     ],
-     [
-      "Peso",
-      "219g"
-     ],
-     [
-      "Resistencia",
-      "IP68"
-     ],
-     [
-      "Colores de la marca",
-      "Negro, Violeta Oscuro, Azul Oscuro"
-     ]
-    ]
-   ],
-   [
-    "Seguridad y sensores",
-    [
-     [
-      "Desbloqueo",
-      "Sensor de huella dactilar en pantalla · Desbloqueo facial AI"
-     ]
-    ]
-   ],
-   [
-    "Sistema e inteligencia artificial",
-    [
-     [
-      "Funciones de IA",
-      "Escritura AI · Reconocimiento de voz AI · Intérprete AI · Búsqueda AI · AI Dynamic Wallpapers · Asistente de creatividad AI · Circle to Search con Google · Google Gemini · Sistema de enfriamiento · Sistema Xiaomi 3D IceLoop"
-     ],
-     [
-      "Más",
-      "Y más."
-     ],
-     [
-      "Sistema operativo",
-      "Xiaomi HyperOS 3"
-     ]
-    ]
-   ]
-  ],
-  "cifras": [
-   [
-    "6,83",
-    "pulgadas",
-    "Pantalla a 144 Hz"
-   ],
-   [
-    "50",
-    "MP",
-    "Cámara principal"
-   ],
-   [
-    "7.000",
-    "mAh",
-    "De batería"
-   ],
-   [
-    "100",
-    "W",
-    "Carga rápida"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "Pantalla de 6,83\"",
-    "texto": "Pantalla AMOLED de 6,83\" y 144 Hz con cuidado ocular. Corning Gorilla Glass 7i. Resolución: 1.5K, 2772×1280, 447ppi.",
-    "foto": 1
-   },
-   {
-    "titulo": "Cámara de 50 MP",
-    "texto": "50 MP (Light Fusion 950, 2.4μm Super Pixel 4 en 1, f/1.67, OIS). 50 MP (f/3.0, OIS). 12 MP (f/2.2). Modo 50 MP (gran angular/telefoto) (Súper macro, Panorama).",
-    "foto": 2
-   },
-   {
-    "titulo": "Batería de 7.000 mAh",
-    "texto": "Batería de 7.000 mAh (típ) con silicio-carbono. HyperCharge de 100W con cable.",
-    "foto": 3
-   }
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   3,
-   4
   ]
  },
  "pocox8pm": {
@@ -78908,256 +75086,6 @@
    1
   ]
  },
- "ipadpro": {
-  "resumen": "iPad Pro de 11\" con chip M5 y pantalla Ultra Retina XDR (OLED en tándem), el iPad más potente y delgado. Compatible con Apple Pencil Pro y Magic Keyboard.",
-  "ficha": [
-   [
-    "Pantalla",
-    "11\" Ultra Retina XDR (OLED en tándem)"
-   ],
-   [
-    "Chip",
-    "Apple M5"
-   ],
-   [
-    "Accesorios compatibles",
-    "Apple Pencil Pro y Magic Keyboard para iPad Pro"
-   ]
-  ],
-  "secciones": [
-   [
-    "Capacidad",
-    [
-     [
-      "Capacidad",
-      "256 GB · 512 GB · 1 TB · 2 TB"
-     ]
-    ]
-   ],
-   [
-    "Tamaño y peso",
-    [
-     [
-      "Tamaño y peso",
-      "Modelos Wi‑Fi: · 444 gramos · Modelos Wi‑Fi + Cellular: · 446 gramos"
-     ]
-    ]
-   ],
-   [
-    "Chip",
-    [
-     [
-      "Chip",
-      "Chip M5 de Apple · Modelos con 256 GB o 512 GB de almacenamiento: · CPU de 9 núcleos con 3 supernúcleos y 6 núcleos de eficiencia · GPU de 10 núcleos · Neural Accelerators · Trazado de rayos acelerado por hardware · Neural Engine de 16 núcleos · 153 GB/s de ancho de banda de memoria"
-     ]
-    ]
-   ],
-   [
-    "Cámara",
-    [
-     [
-      "Cámara",
-      "Cámara gran angular de 12 MP, apertura de ƒ/1.8 · Zoom digital de hasta 5x · Lente de cinco elementos · Flash True Tone adaptativo · Fotos panorámicas (hasta 63 MP) · Cubierta del lente de cristal de zafiro · Autoenfoque con Focus Pixels · HDR Inteligente 4"
-     ]
-    ]
-   ],
-   [
-    "Grabación de video",
-    [
-     [
-      "Grabación de video",
-      "Grabación de video 4K a 24 fps, 25 fps, 30 fps o 60 fps · Grabación de video HD de 1080p a 25 fps, 30 fps o 60 fps · Grabación de video HD de 720p a 30 fps · Grabación de video ProRes hasta 4K a 30 fps (1080p a 30 fps en el modelo de 256 GB) · Zoom de audio · Flash True Tone adaptativo · Video en cámara lenta de 1080p a 120 fps o 240 fps · Video en cámara rápida con estabilización"
-     ]
-    ]
-   ],
-   [
-    "Cámara TrueDepth",
-    [
-     [
-      "Cámara TrueDepth",
-      "Cámara Center Stage de 12 MP en horizontal · Apertura de ƒ/2.0 · Modo Retrato con bokeh avanzado y Control de Profundidad · Iluminación de Retrato con seis efectos (Luz Natural, Luz de Estudio Fotográfico, Luz al Contorno, Reflector, Reflector B y N, Clave Alta en B y N) · Animoji y Memoji · HDR Inteligente 4 · Grabación de video HD de 1080p a 25 fps, 30 fps o 60 fps · Video en cámara rápida con estabilización"
-     ]
-    ]
-   ],
-   [
-    "Llamadas de video",
-    [
-     [
-      "Llamadas de video",
-      "Llamadas de video de FaceTime · Encuadre Centrado · Desde el iPad a cualquier dispositivo con FaceTime a través de Wi‑Fi o red celular · Shareplay para ver películas o programas de TV, escuchar música o usar apps con alguien más durante una llamada de FaceTime · Compartir Pantalla · Modo Retrato en llamadas de video de FaceTime · Audio Espacial · Modos de micrófono: Aislamiento de Voz y Espectro Amplio"
-     ]
-    ]
-   ],
-   [
-    "Parlantes",
-    [
-     [
-      "Parlantes",
-      "Sistema de cuatro parlantes"
-     ]
-    ]
-   ],
-   [
-    "Micrófonos",
-    [
-     [
-      "Micrófonos",
-      "Sistema de cuatro micrófonos con calidad de estudio para llamadas y grabación de audio y video"
-     ]
-    ]
-   ],
-   [
-    "Conexión celular e inalámbrica",
-    [
-     [
-      "Conexión celular e inalámbrica",
-      "Todos los modelos · Chip de conexión inalámbrica N1 de Apple · Wi‑Fi 7 (802.11be) con MIMO 2x2 · Doble banda simultánea · Bluetooth 6 · Tecnología de red Thread · Modelos Wi-Fi + Cellular · Módem de conexión celular C1X de Apple"
-     ]
-    ]
-   ],
-   [
-    "Tarjeta SIM",
-    [
-     [
-      "Tarjeta SIM",
-      "eSIM · El iPad Pro usa tecnología eSIM avanzada para mayor seguridad y comodidad (no es compatible con tarjetas SIM físicas)"
-     ]
-    ]
-   ],
-   [
-    "Ubicación",
-    [
-     [
-      "Ubicación",
-      "Todos los modelos · Brújula digital · Wi‑Fi · Microlocalización iBeacon · Modelos Wi‑Fi + Cellular · GPS/GNSS · Red celular"
-     ]
-    ]
-   ],
-   [
-    "Sensores",
-    [
-     [
-      "Sensores",
-      "Face ID · Escáner LiDAR · Giroscopio de tres ejes · Acelerómetro · Barómetro · Sensores de luz ambiente"
-     ]
-    ]
-   ],
-   [
-    "Carga y expansión",
-    [
-     [
-      "Carga y expansión",
-      "Puerto Thunderbolt/USB 4 compatible con: · Carga · DisplayPort · Thunderbolt 3 (hasta 40 Gb/s) · USB 4 (hasta 40 Gb/s) · USB 3 (hasta 10 GB/s)"
-     ]
-    ]
-   ],
-   [
-    "Compatibilidad con monitores",
-    [
-     [
-      "Compatibilidad con monitores",
-      "Es compatible con la resolución nativa de la pantalla integrada en millones de colores · Admite un monitor externo con resolución hasta 6K a 60 Hz o hasta 5K a 120 Hz · Salida de video digital Thunderbolt 3 · Salida DisplayPort nativa a través de USB‑C · Compatible con salidas VGA, HDMI, DVI y Thunderbolt 2 mediante adaptadores (se venden por separado) · Duplicación de video · AirPlay para duplicación de pantalla y reproducción de fotos y videos hasta 4K a través del Apple TV (2.ª generación o posterior) o de un smart TV compatible con AirPlay · Compatibilidad con duplicación de video y salida de video a través del adaptador multipuerto de USB-C a AV digital y del adaptador multipuerto de USB-C a VGA (los adaptadores se venden por separado)"
-     ]
-    ]
-   ],
-   [
-    "Energía y batería",
-    [
-     [
-      "Energía y batería",
-      "Batería de polímero de litio recargable integrada de 31,29 Wh"
-     ]
-    ]
-   ],
-   [
-    "Requisitos del sistema",
-    [
-     [
-      "Requisitos del sistema",
-      "Cuenta de Apple (se requiere para algunas funcionalidades) · Acceso a internet · La sincronización en un Mac o PC requiere: · macOS Catalina 10.15 o posterior con el Finder · macOS High Sierra 10.13 a macOS Mojave 10.14.6 con iTunes 12.9 o posterior · Windows 10 o posterior con iTunes 12.12.10 o posterior (descarga gratuita desde apple.com/co/itunes/download )"
-     ]
-    ]
-   ],
-   [
-    "Reproducción de video",
-    [
-     [
-      "Reproducción de video",
-      "Los formatos compatibles incluyen HEVC, H.264, AV1 y ProRes · HDR con Dolby Vision, HDR10+/HDR10 y HLG"
-     ]
-    ]
-   ],
-   [
-    "Reproducción de audio",
-    [
-     [
-      "Reproducción de audio",
-      "Los formatos compatibles incluyen AAC, MP3, Apple Lossless, FLAC, Dolby Digital, Dolby Digital Plus y Dolby Atmos · Reproducción de Audio Espacial · Volumen máximo configurable por el usuario"
-     ]
-    ]
-   ]
-  ],
-  "caja": [
-   "iPad Pro",
-   "Cable de carga USB-C (1 m)",
-   "Adaptador de corriente USB-C de 20 W",
-   "Paño de pulido en el modelo con pantalla de vidrio nanotexturizado"
-  ],
-  "cifras": [
-   [
-    "11",
-    "pulgadas",
-    "Pantalla Ultra Retina XDR (OLED)"
-   ],
-   [
-    "10",
-    "núcleos",
-    "De GPU en el chip M5"
-   ],
-   [
-    "444",
-    "g",
-    "De peso (modelo Wi‑Fi)"
-   ],
-   [
-    "40",
-    "Gb/s",
-    "Por su puerto Thunderbolt"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "Pantalla Ultra Retina XDR",
-    "texto": "OLED en tándem: dos capas OLED juntas para más brillo y negros perfectos. Ideal para ver series en HDR, editar fotos o dibujar con el Apple Pencil Pro.",
-    "foto": 1
-   },
-   {
-    "titulo": "Chip M5",
-    "texto": "CPU de 9 núcleos (3 supernúcleos), GPU de 10 núcleos con Neural Accelerators y trazado de rayos, y Neural Engine de 16 núcleos. Rinde como un computador.",
-    "foto": 2
-   },
-   {
-    "titulo": "El iPad más delgado",
-    "texto": "Pesa solo 444 g en el modelo Wi‑Fi. Tiene Face ID, escáner LiDAR y cuatro parlantes con cuatro micrófonos con calidad de estudio.",
-    "foto": 4
-   },
-   {
-    "titulo": "Thunderbolt y Wi‑Fi 7",
-    "texto": "Puerto Thunderbolt/USB 4 de hasta 40 Gb/s para discos y monitores (hasta 6K), y chip N1 con Wi‑Fi 7 y Bluetooth 6.",
-    "foto": 6
-   }
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   4,
-   6,
-   7,
-   8,
-   9
-  ]
- },
  "ipadair": {
   "resumen": "iPad Air de 11\" con chip M4, en 128 GB o 256 GB, potente y liviano, compatible con Apple Pencil Pro.",
   "secciones": [
@@ -79401,562 +75329,6 @@
    6,
    7,
    8
-  ]
- },
- "ipad11": {
-  "resumen": "iPad de 11\" con chip A16, pantalla Liquid Retina y USB-C. Compatible con Apple Pencil (USB-C).",
-  "ficha": [
-   [
-    "Pantalla",
-    "11\" Liquid Retina"
-   ],
-   [
-    "Chip",
-    "Apple A16"
-   ],
-   [
-    "Conector",
-    "USB-C"
-   ],
-   [
-    "Lápiz compatible",
-    "Apple Pencil (USB-C)"
-   ]
-  ],
-  "secciones": [
-   [
-    "Acabado",
-    [
-     [
-      "Acabado",
-      "Color plata · Azul · Rosa · Amarillo"
-     ]
-    ]
-   ],
-   [
-    "Capacidad",
-    [
-     [
-      "Capacidad",
-      "128 GB · 256 GB · 512 GB"
-     ]
-    ]
-   ],
-   [
-    "Pantalla",
-    [
-     [
-      "Pantalla",
-      "Pantalla Liquid Retina · Pantalla Multi-Touch retroiluminada por LED con tecnología IPS · Resolución de 2360 x 1640 a 264 (ppi) · True Tone · Brillo de 500 nits · Revestimiento oleofóbico resistente a huellas dactilares · Compatible con el Apple Pencil (USB-C) · Compatible con el Apple Pencil (1.ª generación)"
-     ]
-    ]
-   ],
-   [
-    "Chip",
-    [
-     [
-      "Chip",
-      "Chip A16 · CPU de 5 núcleos · GPU de 4 núcleos · Neural Engine de 16 núcleos"
-     ]
-    ]
-   ],
-   [
-    "Cámara",
-    [
-     [
-      "Cámara",
-      "Cámara gran angular de 12 MP, apertura de ƒ/1.8 · Zoom digital de hasta 5x · Lente de cinco elementos · Autoenfoque con Focus Pixels · Fotos panorámicas (hasta 63 MP) · HDR Inteligente 4 · Geoetiquetado de fotos · Estabilización automática de imagen"
-     ]
-    ]
-   ],
-   [
-    "Grabación de video",
-    [
-     [
-      "Grabación de video",
-      "Grabación de video 4K a 24 fps, 25 fps, 30 fps o 60 fps · Grabación de video HD de 1080p a 25 fps, 30 fps o 60 fps · Grabación de video HD de 720p a 30 fps o 60 fps · Video en cámara lenta de 1080p a 120 fps o 240 fps · Video en cámara rápida con estabilización · Rango dinámico extendido para grabación de video a un máximo de 30 fps · Estabilización de imagen de video · Estabilización cinemática de video (1080p y 720p)"
-     ]
-    ]
-   ],
-   [
-    "Cámara frontal",
-    [
-     [
-      "Cámara frontal",
-      "Cámara Center Stage de 12 MP en horizontal · Apertura de ƒ/2.4 · HDR Inteligente 4 · Grabación de video HD de 1080p a 25 fps, 30 fps o 60 fps · Video en cámara rápida con estabilización · Rango dinámico extendido para grabación de video a un máximo de 30 fps · Estabilización cinemática de video (1080p y 720p) · Corrección de lente"
-     ]
-    ]
-   ],
-   [
-    "Llamadas de video",
-    [
-     [
-      "Llamadas de video",
-      "Llamadas de video de FaceTime · Encuadre Centrado · Desde el iPad a cualquier dispositivo con FaceTime a través de Wi‑Fi o red celular"
-     ]
-    ]
-   ],
-   [
-    "Parlantes",
-    [
-     [
-      "Parlantes",
-      "Parlantes estéreo en horizontal"
-     ]
-    ]
-   ],
-   [
-    "Micrófonos",
-    [
-     [
-      "Micrófonos",
-      "Dos micrófonos para llamadas y grabación de audio y video"
-     ]
-    ]
-   ],
-   [
-    "Conexión celular e inalámbrica",
-    [
-     [
-      "Conexión celular e inalámbrica",
-      "Todos los modelos · Wi‑Fi 6 (802.11ax) con MIMO 2x2 · Doble banda simultánea · Bluetooth 5.3 · Modelos Wi-Fi + Cellular · 5G (sub-6 GHz) con MIMO 4x4 · Gigabit LTE con MIMO 4x4 · Modelo A3355:"
-     ]
-    ]
-   ],
-   [
-    "Tarjeta SIM",
-    [
-     [
-      "Tarjeta SIM",
-      "eSIM · El iPad usa tecnología eSIM avanzada para mayor seguridad y comodidad (no es compatible con tarjetas SIM físicas)."
-     ]
-    ]
-   ],
-   [
-    "Ubicación",
-    [
-     [
-      "Ubicación",
-      "Todos los modelos · Brújula digital · Wi-Fi · Microlocalización iBeacon · Modelos Wi-Fi + Cellular · GPS/GNSS · Conexión celular"
-     ]
-    ]
-   ],
-   [
-    "Sensores",
-    [
-     [
-      "Sensores",
-      "Touch ID · Giroscopio de tres ejes · Acelerómetro · Barómetro · Sensor de luz ambiente"
-     ]
-    ]
-   ],
-   [
-    "Touch ID",
-    [
-     [
-      "Touch ID",
-      "Desbloquea tu iPad · Protege tus datos personales en las apps · Haz compras en el iTunes Store, App Store y Apple Books"
-     ]
-    ]
-   ],
-   [
-    "Carga y expansión",
-    [
-     [
-      "Carga y expansión",
-      "Puerto USB-C compatible con: · Carga · DisplayPort · USB 2.0 (hasta 480 Mb/s)"
-     ]
-    ]
-   ],
-   [
-    "Compatibilidad con monitores",
-    [
-     [
-      "Compatibilidad con monitores",
-      "Es compatible con la resolución nativa de la pantalla integrada en millones de colores · Admite un monitor externo con resolución de hasta 4K a 60 Hz · Salida de video digital · Salida DisplayPort nativa a través de USB‑C · Compatible con salidas VGA, HDMI y DVI mediante adaptadores (se venden por separado) · Duplicación de video · AirPlay para duplicación de pantalla y reproducción de fotos y videos hasta 4K a través del Apple TV (2.ª generación o posterior) o de una smart TV compatible con AirPlay · Compatibilidad con duplicación de video y salida de video a través del adaptador multipuerto de USB-C a AV digital y del adaptador multipuerto de USB-C a VGA (los adaptadores se venden por separado)"
-     ]
-    ]
-   ],
-   [
-    "Energía y batería",
-    [
-     [
-      "Energía y batería",
-      "Todos los modelos · Batería de polímero de litio recargable integrada de 28,93 Wh · Hasta 10 horas para navegar por internet a través de Wi‑Fi o ver videos · Carga mediante el puerto USB-C con un computador o un adaptador de corriente · Modelos Wi-Fi + Cellular · Hasta 9 horas para navegar por internet usando una red de datos celulares"
-     ]
-    ]
-   ],
-   [
-    "Requisitos del sistema",
-    [
-     [
-      "Requisitos del sistema",
-      "Cuenta de Apple (se requiere para algunas funcionalidades) · Acceso a internet · La sincronización en una Mac o PC requiere: · macOS Catalina 10.15 o posterior con el Finder · macOS High Sierra 10.13 a macOS Mojave 10.14.6 con iTunes 12.9 o posterior · Windows 10 o posterior con iTunes 12.12.10 o posterior (descarga gratuita desde apple.com/co/itunes/download )"
-     ]
-    ]
-   ],
-   [
-    "Reproducción de video",
-    [
-     [
-      "Reproducción de video",
-      "Los formatos compatibles incluyen HEVC y H.264 · Compatible con contenido Dolby Vision y HDR10"
-     ]
-    ]
-   ],
-   [
-    "Reproducción de audio",
-    [
-     [
-      "Reproducción de audio",
-      "Los formatos compatibles incluyen AAC, MP3, Apple Lossless, FLAC, Dolby Digital, Dolby Digital Plus y Dolby Atmos · Volumen máximo configurable por el usuario"
-     ]
-    ]
-   ]
-  ],
-  "caja": [
-   "iPad",
-   "Cable de carga USB-C (1 m)",
-   "Adaptador de corriente USB-C de 20 W"
-  ],
-  "cifras": [
-   [
-    "11",
-    "pulgadas",
-    "Pantalla Liquid Retina"
-   ],
-   [
-    "10",
-    "horas",
-    "De navegación o video"
-   ],
-   [
-    "12",
-    "MP",
-    "Cámaras trasera y frontal"
-   ],
-   [
-    "16",
-    "núcleos",
-    "De Neural Engine en el chip A16"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "Chip A16",
-    "texto": "CPU de 5 núcleos, GPU de 4 núcleos y Neural Engine de 16 núcleos: rápido para clases, apps, juegos y video.",
-    "foto": 1
-   },
-   {
-    "titulo": "Pantalla Liquid Retina de 11\"",
-    "texto": "Resolución de 2360 × 1640, 500 nits de brillo y True Tone. Funciona con el Apple Pencil (USB-C) para tomar notas y dibujar.",
-    "foto": 2
-   },
-   {
-    "titulo": "Cuatro colores",
-    "texto": "Plata, azul, rosa y amarillo, con Touch ID en el botón superior y parlantes estéreo en horizontal.",
-    "foto": 3
-   },
-   {
-    "titulo": "Batería para todo el día",
-    "texto": "Hasta 10 horas navegando por Wi‑Fi o viendo videos, según Apple. Se carga por USB-C con el adaptador de 20 W que viene en la caja.",
-    "foto": 4
-   }
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   3,
-   4
-  ]
- },
- "tabs10l": {
-  "resumen": "Samsung Galaxy Tab S10 Lite de 128 GB con pantalla grande y S Pen incluido, para tomar notas, dibujar y estudiar.",
-  "secciones": [
-   [
-    "Pantalla",
-    [
-     [
-      "Diagonal de la pantalla",
-      "10,9\" (27,7 cm)"
-     ],
-     [
-      "Tipo de pantalla",
-      "TFT"
-     ]
-    ]
-   ],
-   [
-    "Procesador",
-    [
-     [
-      "Número de núcleos de procesador",
-      "8"
-     ],
-     [
-      "Frecuencia del procesador turbo",
-      "2,4 GHz"
-     ],
-     [
-      "Frecuencia del procesador",
-      "2 GHz"
-     ]
-    ]
-   ],
-   [
-    "Almacenamiento",
-    [
-     [
-      "Capacidad de almacenamiento interno",
-      "256 GB"
-     ],
-     [
-      "Tarjeta de lectura integrada",
-      "Sí"
-     ],
-     [
-      "Tarjetas de memoria compatibles",
-      "MicroSD (TransFlash)"
-     ],
-     [
-      "Tamaño máximo de tarjeta de memoria",
-      "2 TB"
-     ],
-     [
-      "Memoria del usuario",
-      "231,5 GB"
-     ]
-    ]
-   ],
-   [
-    "Puertos",
-    [
-     [
-      "Auriculares",
-      "USB"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.3"
-     ],
-     [
-      "Estándar Wi-Fi",
-      "Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi estándares",
-      "802.11a, 802.11b, 802.11g, Wi-Fi 4 (802.11n), Wi-Fi 5 (802.11ac), Wi-Fi 6 (802.11ax)"
-     ],
-     [
-      "Wi-Fi Direct",
-      "Sí"
-     ],
-     [
-      "MIMO",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Cámara",
-    [
-     [
-      "Tipo de cámara trasera",
-      "Cámara única"
-     ],
-     [
-      "Resolución de la cámara trasera (numérica)",
-      "8 MP"
-     ],
-     [
-      "Autoenfoque",
-      "Sí"
-     ],
-     [
-      "Máxima resolución de video",
-      "1920 x 1080 píxeles"
-     ],
-     [
-      "Velocidad de captura de vídeo",
-      "30 pps"
-     ],
-     [
-      "Cámara frontal",
-      "Sí"
-     ],
-     [
-      "Resolución de la cámara frontal (numérica)",
-      "5 MP"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de batería",
-      "8000 mAh"
-     ],
-     [
-      "Resistencia de la batería en ciclos",
-      "2000"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "254,3 mm"
-     ],
-     [
-      "Profundidad",
-      "6,6 mm"
-     ],
-     [
-      "Altura",
-      "165,8 mm"
-     ],
-     [
-      "Peso",
-      "524 g"
-     ]
-    ]
-   ],
-   [
-    "Diseño",
-    [
-     [
-      "Tipo de dispositivo",
-      "Tableta móvil"
-     ]
-    ]
-   ],
-   [
-    "Sensores",
-    [
-     [
-      "Acelerómetro",
-      "Sí"
-     ],
-     [
-      "Sensor de luz ambiental",
-      "Sí"
-     ],
-     [
-      "Giroscopio",
-      "Sí"
-     ],
-     [
-      "Sensor magnetómetro",
-      "Sí"
-     ],
-     [
-      "Sensor geomagnético",
-      "Sí"
-     ],
-     [
-      "Magnetómetro",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Resistencia",
-    [
-     [
-      "Escala de eficiencia energética",
-      "De la A a la G"
-     ],
-     [
-      "Resistencia de la batería por ciclo",
-      "5262 min"
-     ],
-     [
-      "Clase de fiabilidad de caída libre repetida",
-      "E"
-     ],
-     [
-      "Clase de reparabilidad",
-      "C"
-     ],
-     [
-      "Índice de reparabilidad",
-      "2.86"
-     ]
-    ]
-   ],
-   [
-    "Formatos de los medios",
-    [
-     [
-      "Formatos de audio soportados",
-      "3GA, AAC, AMR, AWB, FLAC, IMY, M4A, Semitorre, MIDI, MP3, MXMF, OGA, OGG, OTA, RTTTL, RTX, WAV, XMF"
-     ],
-     [
-      "Formatos de vídeo compatibles",
-      "3G2, 3GP, AVI, FLV, M4V, MKV, MP4, WEBM"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   2
-  ],
-  "cifras": [
-   [
-    "10,9",
-    "pulgadas",
-    "De pantalla"
-   ],
-   [
-    "256",
-    "GB",
-    "De almacenamiento"
-   ],
-   [
-    "8000",
-    "mAh",
-    "De batería"
-   ],
-   [
-    "8",
-    "MP",
-    "Cámara principal"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "Pantalla de 10,9\"",
-    "texto": "Diagonal de la pantalla: 10,9\" (27,7 cm). Tipo de pantalla: TFT.",
-    "foto": 1
-   },
-   {
-    "titulo": "8",
-    "texto": "Número de núcleos de procesador: 8. Frecuencia del procesador turbo: 2,4 GHz. Frecuencia del procesador: 2 GHz.",
-    "foto": 2
-   },
-   {
-    "titulo": "Capacidad y velocidad",
-    "texto": "Capacidad de almacenamiento interno: 256 GB. Tarjeta de lectura integrada. Tarjetas de memoria compatibles: MicroSD (TransFlash). Tamaño máximo de tarjeta de memoria: 2 TB."
-   },
-   {
-    "titulo": "Cámara",
-    "texto": "Tipo de cámara trasera: Cámara única. Resolución de la cámara trasera (numérica): 8 MP. Autoenfoque. Máxima resolución de video: 1920 x 1080 píxeles."
-   }
   ]
  },
  "tabs6l": {
@@ -80720,135 +76092,6 @@
     "titulo": "Teclado y switches",
     "texto": "Formatos de reproducción de video: MP4, M4V, 3GP, 3G2, AVI, FLV, MKV, WEBM. Formato de reproducción de audio: MP3, M4A, 3GA, AAC, OGG, OGA, WAV, AMR, AWB, FLAC, MID, MIDI, XMF, MXMF, IMY, RTTTL, RTX, OTA.",
     "foto": 4
-   }
-  ]
- },
- "rpadpro2": {
-  "resumen": "Xiaomi Redmi Pad Pro 2 de 12\" y 256 GB, con pantalla grande para series, clases y trabajo.",
-  "secciones": [
-   [
-    "Almacenamiento y Procesamiento",
-    [
-     [
-      "Capacidad de Almacenamiento",
-      "256 GB"
-     ],
-     [
-      "Marca del Procesador",
-      "Qualcomm"
-     ],
-     [
-      "Sistema Operativo",
-      "Android"
-     ],
-     [
-      "Versión Sistema Operativo",
-      "15"
-     ],
-     [
-      "Núcleos del Procesador",
-      "8 Nucleos"
-     ],
-     [
-      "Velocidad del Procesador",
-      "Hasta 2,7 GHz"
-     ]
-    ]
-   ],
-   [
-    "Imagen y Pantalla",
-    [
-     [
-      "Tamaño Pantalla",
-      "12 Pulgadas"
-     ],
-     [
-      "Resolucion Pantalla",
-      "2.5K ( 2560 X 1600 )"
-     ]
-    ]
-   ],
-   [
-    "Características Técnicas",
-    [
-     [
-      "Resolucion Camara Frontal",
-      "8 Megapixeles"
-     ],
-     [
-      "Resolucion Camara Posterior",
-      "8 Megapixeles"
-     ],
-     [
-      "Batería",
-      "Unas 16 horas"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Conexion a Datos",
-      "WiFi"
-     ],
-     [
-      "Alimentación",
-      "Batería Recargable Interna"
-     ],
-     [
-      "Puertos",
-      "Puerto USB Tipo C"
-     ],
-     [
-      "Opciones de Conectividad",
-      "Bluetooth · WiFi"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   3
-  ],
-  "cifras": [
-   [
-    "256",
-    "GB",
-    "De almacenamiento"
-   ],
-   [
-    "16",
-    "horas",
-    "De autonomía, según el fabricante"
-   ],
-   [
-    "8",
-    "núcleos",
-    "De procesador"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "Pantalla de 12\"",
-    "texto": "Tamaño Pantalla: 12 Pulgadas. Resolucion Pantalla: 2.5K ( 2560 X 1600 ).",
-    "foto": 1
-   },
-   {
-    "titulo": "Qualcomm",
-    "texto": "Marca del Procesador: Qualcomm. Sistema Operativo: Android. Versión Sistema Operativo: 15. Núcleos del Procesador: 8 Nucleos.",
-    "foto": 2
-   },
-   {
-    "titulo": "Cámara",
-    "texto": "Resolucion Camara Frontal: 8 Megapixeles. Resolucion Camara Posterior: 8 Megapixeles.",
-    "foto": 3
-   },
-   {
-    "titulo": "Hasta 16 horas de batería",
-    "texto": "Duracion de la Bateria: 16 Horas Aproximadas. Fuentes de Alimentacion de Energia: Batería Recargable Interna."
    }
   ]
  },
@@ -86733,187 +81976,6 @@
    }
   ]
  },
- "xcar120": {
-  "resumen": "Cargador Xiaomi HyperCharge de 120 W con cable incluido, para la carga ultrarrápida de los Xiaomi, Redmi y POCO compatibles.",
-  "secciones": [
-   [
-    "Especificaciones",
-    [
-     [
-      "Potencia máxima",
-      "120 W"
-     ],
-     [
-      "Salida",
-      "5 V⎓3 A · 9 V⎓3 A · 11 V⎓6 A · 20 V⎓6 A"
-     ],
-     [
-      "Entrada",
-      "100 – 240 V, 50/60 Hz"
-     ],
-     [
-      "Puerto",
-      "USB-A"
-     ],
-     [
-      "Nota",
-      "La carga rápida necesita el cable original de 6 A"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Conector",
-      "USB-C"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
-     [
-      "Tipo",
-      "Cargador de pared con carga rápida"
-     ],
-     [
-      "Cable",
-      "Incluido"
-     ],
-     [
-      "Modelo",
-      "Xiaomi 120W HyperCharge Combo (Type-A), MDY-14-EE"
-     ],
-     [
-      "Material",
-      "Policarbonato (PC)"
-     ],
-     [
-      "Medidas",
-      "56,1 × 77,2 × 28,8 mm (sin las patas)"
-     ],
-     [
-      "Peso",
-      "170 g"
-     ],
-     [
-      "Temperatura de uso",
-      "-10 a 40 °C"
-     ],
-     [
-      "Incluye",
-      "Cargador, cable USB-C y manual"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   3,
-   4
-  ],
-  "destacados": [
-   {
-    "titulo": "Características",
-    "texto": "Salida: 5 V⎓3 A, 9 V⎓3 A, 11 V⎓6 A, 20 V⎓6 A. Entrada: 100 – 240 V, 50/60 Hz. Nota: La carga rápida necesita el cable original de 6 A.",
-    "foto": 1
-   },
-   {
-    "titulo": "Potencia de 120 W",
-    "texto": "Potencia máxima: 120 W.",
-    "foto": 2
-   }
-  ]
- },
- "xcar67": {
-  "resumen": "Cargador Xiaomi de 67 W con cable incluido, para la carga rápida de los Xiaomi, Redmi y POCO compatibles.",
-  "secciones": [
-   [
-    "Especificaciones",
-    [
-     [
-      "Potencia máxima",
-      "67 W"
-     ],
-     [
-      "Salida",
-      "5 V⎓3 A · 5 – 20 V⎓6,2 – 3,25 A"
-     ],
-     [
-      "Entrada",
-      "100 – 240 V, 50/60 Hz, 1,7 A"
-     ],
-     [
-      "Puerto",
-      "USB-A"
-     ],
-     [
-      "Temperatura de uso",
-      "-10 a 40 °C"
-     ],
-     [
-      "Nota",
-      "La carga rápida necesita el cable original"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
-     [
-      "Peso",
-      "102 g"
-     ],
-     [
-      "Incluye",
-      "Cable USB-C"
-     ],
-     [
-      "Carga normal",
-      "5 V⎓3 A (15 W)"
-     ],
-     [
-      "Control de temperatura",
-      "Ajusta la potencia según la temperatura"
-     ],
-     [
-      "Carcasa",
-      "Material ignífugo UL94-V0"
-     ],
-     [
-      "Modelo",
-      "Xiaomi 67W HyperCharge Combo (Type-A), MDY-12-EH"
-     ],
-     [
-      "Medidas",
-      "49,3 × 73 × 28 mm (sin las patas)"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   3,
-   4
-  ],
-  "destacados": [
-   {
-    "titulo": "Características",
-    "texto": "Salida: 5 V⎓3 A, 5 – 20 V⎓6,2 – 3,25 A. Entrada: 100 – 240 V, 50/60 Hz, 1,7 A. Temperatura de uso: -10 a 40 °C. Nota: La carga rápida necesita el cable original.",
-    "foto": 1
-   },
-   {
-    "titulo": "Potencia de 67 W",
-    "texto": "Potencia máxima: 67 W.",
-    "foto": 2
-   }
-  ]
- },
  "adata35": {
   "resumen": "Cargador ADATA de 35 W con puertos USB-C y USB-A, para cargar dos dispositivos a la vez.",
   "secciones": [
@@ -87399,104 +82461,6 @@
    ]
   ]
  },
- "tecipad11": {
-  "resumen": "Teclado para el iPad de 11\" con chip A16, que convierte la tablet en una herramienta de trabajo y estudio.",
-  "secciones": [
-   [
-    "Características",
-    [
-     [
-      "Nombre oficial",
-      "Magic Keyboard Folio para iPad (A16)"
-     ],
-     [
-      "Tipo de teclado",
-      "Teclas tipo tijera de perfil bajo"
-     ],
-     [
-      "Recorrido de las teclas",
-      "1 mm"
-     ],
-     [
-      "Trackpad",
-      "Grande, se puede hacer clic en cualquier parte; gestos Multi-Touch y cursor de iPadOS"
-     ],
-     [
-      "Teclas de función",
-      "Fila de 14 teclas para atajos"
-     ],
-     [
-      "Diseño",
-      "Dos piezas: teclado desmontable y panel trasero"
-     ],
-     [
-      "Fijación",
-      "Ambas piezas se unen al iPad con imanes"
-     ],
-     [
-      "Soporte",
-      "Ajustable, con ángulo de visión continuo"
-     ],
-     [
-      "Protección",
-      "Frontal y trasera"
-     ],
-     [
-      "Requiere",
-      "iPadOS 18.3 o posterior"
-     ],
-     [
-      "Funciona con",
-      "iPad (A16) e iPad (10.ª generación)"
-     ],
-     [
-      "Garantía del fabricante",
-      "1 año (Apple)"
-     ]
-    ]
-   ]
-  ],
-  "cifras": [
-   [
-    "14",
-    "teclas",
-    "De función en la fila superior"
-   ],
-   [
-    "1",
-    "mm",
-    "De recorrido en cada tecla"
-   ],
-   [
-    "2",
-    "piezas",
-    "Teclado desmontable y funda"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "Dos piezas",
-    "texto": "Funda trasera con base ajustable y teclado desmontable: usa el iPad con teclado para escribir o solo con la funda para ver videos.",
-    "foto": 3
-   },
-   {
-    "titulo": "Teclas de función",
-    "texto": "Fila de 14 teclas de función para los atajos y mecanismo de tijera con 1 mm de recorrido para escribir cómodo.",
-    "foto": 2
-   },
-   {
-    "titulo": "Trackpad amplio",
-    "texto": "Haz clic en cualquier parte del trackpad, que es compatible con gestos Multi-Touch y el cursor de iPadOS.",
-    "foto": 4
-   }
-  ],
-  "distintas": [
-   0,
-   2,
-   3,
-   4
-  ]
- },
  "mmouse": {
   "resumen": "Magic Mouse de Apple con superficie Multi-Touch para gestos y carga por USB-C.",
   "secciones": [
@@ -87758,127 +82722,6 @@
    3,
    4,
    5
-  ]
- },
- "pencilc": {
-  "resumen": "Apple Pencil (USB-C), que se empareja y carga por USB-C y se adhiere magnéticamente al iPad. No tiene sensibilidad a la presión.",
-  "secciones": [
-   [
-    "Funciones",
-    [
-     [
-      "Precisión",
-      "Precisión de píxel, baja latencia y sensibilidad a la inclinación"
-     ],
-     [
-      "Vista previa",
-      "Muestra dónde va a tocar la pantalla antes de apoyarlo (en los iPad compatibles)"
-     ],
-     [
-      "Presión",
-      "No tiene sensibilidad a la presión"
-     ],
-     [
-      "Doble toque, apretar y giro",
-      "No los tiene (son del Apple Pencil Pro)"
-     ]
-    ]
-   ],
-   [
-    "Carga y conexión",
-    [
-     [
-      "Enlace y carga",
-      "Por cable USB-C"
-     ],
-     [
-      "Guardado",
-      "Se adhiere magnéticamente al costado del iPad"
-     ],
-     [
-      "Conexión",
-      "Bluetooth y conector USB-C"
-     ]
-    ]
-   ],
-   [
-    "Tamaño y peso",
-    [
-     [
-      "Diámetro",
-      "8,9 mm"
-     ],
-     [
-      "Largo",
-      "155 mm"
-     ],
-     [
-      "Peso",
-      "20,5 g"
-     ]
-    ]
-   ],
-   [
-    "Requisitos del sistema",
-    [
-     [
-      "Requisitos del sistema",
-      "iPadOS 17.1.1 o posterior"
-     ]
-    ]
-   ],
-   [
-    "Compatibilidad",
-    [
-     [
-      "Funciona con",
-      "iPhone Duo · iPad Pro de 13 pulgadas (M5) · iPad Pro de 13 pulgadas (M4) · iPad Pro de 12,9 pulgadas (6.ª generación) · iPad Pro de 12,9 pulgadas (5.ª generación) · iPad Pro de 12,9 pulgadas (4.ª generación) · iPad Pro de 12,9 pulgadas (3.ª generación) · iPad Pro de 11 pulgadas (M5) · iPad Pro de 11 pulgadas (M4) · iPad Pro de 11 pulgadas (4.ª generación) · iPad Pro de 11 pulgadas (3.ª generación) · iPad Pro de 11 pulgadas (2.ª generación) · iPad Pro de 11 pulgadas (1.ª generación) · iPad Air de 13 pulgadas (M4) · y 12 modelos más"
-     ]
-    ]
-   ]
-  ],
-  "caja": [
-   "Apple Pencil (USB-C)"
-  ],
-  "cifras": [
-   [
-    "155",
-    "mm",
-    "De largo"
-   ],
-   [
-    "20,5",
-    "g",
-    "De peso"
-   ],
-   [
-    "8,9",
-    "mm",
-    "De diámetro"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "Se enlaza y se carga por USB-C",
-    "texto": "Desliza la tapa, conecta el cable USB-C al iPad y queda enlazado y cargando.",
-    "foto": 1
-   },
-   {
-    "titulo": "Se adhiere con imanes",
-    "texto": "Se pega al costado del iPad para guardarlo y no perderlo. Ideal para tomar notas, subrayar y hacer bocetos (no tiene sensibilidad a la presión).",
-    "foto": 2
-   },
-   {
-    "titulo": "Funciona con muchos iPad",
-    "texto": "Compatible con todos los iPad con puerto USB-C: iPad Pro, iPad Air, iPad mini y el iPad de 11\" (A16).",
-    "foto": 4
-   }
-  ],
-  "distintas": [
-   0,
-   1,
-   2,
-   4
   ]
  },
  "airtag4": {
@@ -89166,112 +84009,6 @@
    }
   ]
  },
- "p45551": {
-  "resumen": "Xiaomi Smart Band 9 Active beige, liviana, con pantalla a color, monitoreo de frecuencia cardíaca y sueño, y resistencia al agua 5 ATM.",
-  "secciones": [
-   [
-    "Características",
-    [
-     [
-      "Dimensiones",
-      "9 × 26,94 × 9,99 mm"
-     ],
-     [
-      "Peso",
-      "16,5 g (sin correa)"
-     ],
-     [
-      "Pantalla",
-      "TFT de 1,47″ con resolución de 172 × 320 píxeles (247 PPI)"
-     ],
-     [
-      "Brillo máximo",
-      "450 nits"
-     ],
-     [
-      "Sensores",
-      "Frecuencia cardíaca, SpO₂, acelerómetro, giroscopio"
-     ],
-     [
-      "Batería",
-      "300 mAh, hasta 18 días de uso típico"
-     ],
-     [
-      "Carga",
-      "Magnética, menos de 120 minutos"
-     ],
-     [
-      "Resistencia al agua",
-      "5 ATM"
-     ],
-     [
-      "Conectividad",
-      "Bluetooth 5.3 BLE"
-     ],
-     [
-      "Compatibilidad",
-      "Android 8.0 o superior, iOS 12.0 o superior"
-     ],
-     [
-      "Modos deportivos",
-      "Más de 50"
-     ],
-     [
-      "Esferas de reloj",
-      "Más de 100 opciones"
-     ],
-     [
-      "Funciones adicionales",
-      "Registro del ciclo menstrual, medición del estrés, monitoreo del sueño"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   2,
-   3,
-   4
-  ],
-  "cifras": [
-   [
-    "300",
-    "mAh",
-    "De batería"
-   ],
-   [
-    "450",
-    "nits",
-    "De brillo"
-   ],
-   [
-    "16,5",
-    "g",
-    "De peso"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "Pantalla de 1,47\"",
-    "texto": "Pantalla: TFT de 1,47″ con resolución de 172 × 320 píxeles (247 PPI). Brillo máximo: 450 nits.",
-    "foto": 2
-   },
-   {
-    "titulo": "Batería de 300 mAh",
-    "texto": "Batería: 300 mAh, hasta 18 días de uso típico. Carga: Magnética, menos de 120 minutos.",
-    "foto": 3
-   },
-   {
-    "titulo": "Funciones",
-    "texto": "Modos deportivos: Más de 50. Funciones adicionales: Registro del ciclo menstrual, medición del estrés, monitoreo del sueño.",
-    "foto": 4
-   },
-   {
-    "titulo": "Diseño y medidas",
-    "texto": "Dimensiones: 9 × 26,94 × 9,99 mm. Peso: 16,5 g (sin correa)."
-   }
-  ]
- },
  "p45611": {
   "resumen": "Xiaomi Smart Band 10 en color Mystic Rose, con pantalla AMOLED y monitoreo de actividad, sueño y frecuencia cardíaca.",
   "secciones": [
@@ -89755,147 +84492,6 @@
    {
     "titulo": "Materiales y resistencia",
     "texto": "Material: Polímero."
-   }
-  ]
- },
- "p31280": {
-  "resumen": "Xiaomi Redmi Buds 6 Play blancos, audífonos inalámbricos económicos con estuche compacto.",
-  "secciones": [
-   [
-    "Especificaciones",
-    [
-     [
-      "Forma del producto",
-      "Audífonos con diseño tipo frijol"
-     ],
-     [
-      "Modelo",
-      "M2420E1"
-     ],
-     [
-      "Rango de respuesta en frecuencia",
-      "20Hz ~ 20kHz"
-     ]
-    ]
-   ],
-   [
-    "Dimensiones y peso",
-    [
-     [
-      "Peso de un audífono",
-      "3,6g"
-     ],
-     [
-      "Dimensiones de un audífono",
-      "Largo: 20,6 mm; Ancho: 14,5 mm; Alto: 22 mm"
-     ],
-     [
-      "Peso del estuche de carga",
-      "32,8g"
-     ],
-     [
-      "Dimensiones del estuche de carga",
-      "Largo: 53,9 mm; Ancho: 53,9 mm; Alto: 27,4 mm"
-     ],
-     [
-      "Peso total",
-      "40g"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Capacidad de la batería",
-      "Audífonos · 57 mAh · Estuche de carga · 600 mAh"
-     ],
-     [
-      "Puerto de carga",
-      "Tipo-C"
-     ],
-     [
-      "Parámetros de carga",
-      "Entrada del audífono"
-     ],
-     [
-      "5V ⎓ 170mA",
-      "Entrada del estuche de carga"
-     ],
-     [
-      "5V ⎓ 800mA",
-      "Salida del estuche de carga"
-     ],
-     [
-      "5V ⎓ 340mA",
-      "Duración de la batería con una sola carga · 7,5 horas · Duración de la batería con el estuche de carga · 36 horas"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Conexión inalámbrica",
-      "Bluetooth® 5.4"
-     ],
-     [
-      "Protocolos Bluetooth",
-      "Bluetooth® Low Energy / HFP / A2DP / AVRCP"
-     ],
-     [
-      "Rango de comunicación",
-      "10m (en espacio abierto sin obstáculos)"
-     ],
-     [
-      "Impedancia del altavoz",
-      "16Ω; Potencia nominal 5mW; Potencia máxima 10mW"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   2,
-   3,
-   4
-  ],
-  "cifras": [
-   [
-    "57",
-    "mAh",
-    "De batería"
-   ],
-   [
-    "7,5",
-    "horas",
-    "De autonomía, según el fabricante"
-   ],
-   [
-    "3,6",
-    "g",
-    "De peso"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "Batería y carga",
-    "texto": "Puerto de carga: Tipo-C. Parámetros de carga: Entrada del audífono. 5V ⎓ 170mA: Entrada del estuche de carga. 5V ⎓ 800mA: Salida del estuche de carga.",
-    "foto": 2
-   },
-   {
-    "titulo": "Conectividad",
-    "texto": "Conexión inalámbrica: Bluetooth® 5.4. Protocolos Bluetooth: Bluetooth® Low Energy / HFP / A2DP / AVRCP. Rango de comunicación: 10m (en espacio abierto sin obstáculos).",
-    "foto": 3
-   },
-   {
-    "titulo": "Batería",
-    "texto": "Capacidad de la batería: Audífonos, 57 mAh, Estuche de carga, 600 mAh.",
-    "foto": 4
-   },
-   {
-    "titulo": "Sonido",
-    "texto": "Impedancia del altavoz: 16Ω; Potencia nominal 5mW; Potencia máxima 10mW."
    }
   ]
  },
@@ -110544,306 +105140,6 @@
    }
   ]
  },
- "gwultra": {
-  "resumen": "Samsung Galaxy Watch Ultra 2025 de 47 mm, pensado para deporte y aventura.",
-  "secciones": [
-   [
-    "Pantalla",
-    [
-     [
-      "Diagonal de la pantalla",
-      "1,5\" (3,81 cm)"
-     ],
-     [
-      "Tecnología de visualización",
-      "AMOLED"
-     ],
-     [
-      "Nombre comercial de la tecnología de la pantalla",
-      "Super AMOLED"
-     ],
-     [
-      "Brillo de pantalla",
-      "600 nits"
-     ],
-     [
-      "Densidad del pixel",
-      "327 ppp"
-     ],
-     [
-      "Pantalla con función Always-on",
-      "Sí"
-     ],
-     [
-      "Tipo de visualizador",
-      "Digital"
-     ],
-     [
-      "Resolución de la pantalla",
-      "480 x 480 píxeles"
-     ],
-     [
-      "Pantalla táctil",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Procesador",
-    [
-     [
-      "Frecuencia del procesador",
-      "1600 MHz"
-     ],
-     [
-      "Número de núcleos de procesador",
-      "5"
-     ]
-    ]
-   ],
-   [
-    "Características",
-    [
-     [
-      "Monitor de frecuencia cardíaca",
-      "Sí"
-     ],
-     [
-      "Tipo de sensor de frecuencia cardiaca",
-      "Eléctrico, Óptico"
-     ],
-     [
-      "Tensiómetro",
-      "Sí"
-     ],
-     [
-      "Podómetro",
-      "Sí"
-     ],
-     [
-      "Acelerómetro",
-      "Sí"
-     ],
-     [
-      "Giroscopio",
-      "Sí"
-     ],
-     [
-      "Seguimiento de actividad",
-      "Sí"
-     ],
-     [
-      "Metas personales",
-      "Sí"
-     ],
-     [
-      "Calidad del sueño",
-      "Sí"
-     ],
-     [
-      "Formatos de audio soportados",
-      "3GA, AAC, AMR, AWB, M4A, MP3, OGA, OGG, WAV"
-     ],
-     [
-      "Sensor de luz ambiental",
-      "Sí"
-     ],
-     [
-      "Asistente virtual",
-      "Samsung Bixby"
-     ]
-    ]
-   ],
-   [
-    "Puertos",
-    [
-     [
-      "Wi-Fi estándares",
-      "802.11a, 802.11b, 802.11g, Wi-Fi 4 (802.11n)"
-     ],
-     [
-      "Bluetooth",
-      "Sí"
-     ],
-     [
-      "Perfiles de Bluetooth",
-      "A2DP, AVRCP, HFP, HSP"
-     ],
-     [
-      "Comunicación de Campo Cercano (NFC)",
-      "Sí"
-     ],
-     [
-      "Wifi",
-      "Sí"
-     ],
-     [
-      "Versión de Bluetooth",
-      "5.3"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Conexión a red móvil",
-      "Sí"
-     ],
-     [
-      "Generación de red móvil",
-      "4G"
-     ],
-     [
-      "Estándares 3G",
-      "WCDMA, UMTS"
-     ],
-     [
-      "Estándar 4G",
-      "LTE-TDD & LTE-FDD"
-     ],
-     [
-      "Bandas 3G soportadas",
-      "2100,900,1900,850,1700 MHz"
-     ],
-     [
-      "Admite bandas 4G",
-      "2100,1800,850,2600,900,800,700,1900,2300,600,1700 MHz"
-     ],
-     [
-      "Tipo de tarjeta SIM",
-      "eSIM"
-     ],
-     [
-      "GPS (satélite)",
-      "Sí"
-     ],
-     [
-      "BeiDou",
-      "Sí"
-     ],
-     [
-      "GLONASS",
-      "Sí"
-     ],
-     [
-      "Galileo",
-      "Sí"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Tecnología de batería",
-      "Ión de litio"
-     ],
-     [
-      "Capacidad de batería",
-      "590 mAh"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Ancho",
-      "47,1 mm"
-     ],
-     [
-      "Profundidad",
-      "47,4 mm"
-     ],
-     [
-      "Grosor",
-      "1,21 cm"
-     ],
-     [
-      "Peso",
-      "60,5 g"
-     ]
-    ]
-   ],
-   [
-    "Diseño",
-    [
-     [
-      "Tamaño de banda",
-      "Talla única"
-     ],
-     [
-      "Forma",
-      "Alrededor"
-     ],
-     [
-      "Tamaño del cuerpo del reloj",
-      "47 mm"
-     ],
-     [
-      "Material del cuerpo del reloj",
-      "Titanio"
-     ],
-     [
-      "La resistencia al agua",
-      "10 ATM"
-     ]
-    ]
-   ]
-  ],
-  "distintas": [
-   0,
-   1,
-   3,
-   5,
-   6
-  ],
-  "cifras": [
-   [
-    "1,5",
-    "pulgadas",
-    "De pantalla"
-   ],
-   [
-    "590",
-    "mAh",
-    "De batería"
-   ],
-   [
-    "5",
-    "núcleos",
-    "De procesador"
-   ],
-   [
-    "600",
-    "nits",
-    "De brillo"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "Pantalla de 1,5\"",
-    "texto": "Diagonal de la pantalla: 1,5\" (3,81 cm). Tecnología de visualización: AMOLED. Nombre comercial de la tecnología de la pantalla: Super AMOLED. Brillo de pantalla: 600 nits.",
-    "foto": 1
-   },
-   {
-    "titulo": "1600 MHz",
-    "texto": "Frecuencia del procesador: 1600 MHz. Número de núcleos de procesador: 5. Tamaño del cuerpo del reloj: 47 mm. Material del cuerpo del reloj: Titanio.",
-    "foto": 3
-   },
-   {
-    "titulo": "Sensor de precisión",
-    "texto": "Tipo de sensor de frecuencia cardiaca: Eléctrico, Óptico. Seguimiento de actividad. Sensor de luz ambiental.",
-    "foto": 5
-   },
-   {
-    "titulo": "Conectividad",
-    "texto": "Wi-Fi estándares: 802.11a, 802.11b, 802,11 g, Wi-Fi 4 (802.11n). Bluetooth. Perfiles de Bluetooth: A2DP, AVRCP, HFP, HSP. Comunicación de Campo Cercano (NFC).",
-    "foto": 6
-   }
-  ]
- },
  "x17u": {
   "resumen": "Xiaomi 17 Ultra (512 GB, 1 TB): pantalla de 6,9\" a 120 Hz, Snapdragon® 8 Elite Gen 5, cámara de 50 MP, batería de 6.000 mAh con carga de 90 W.",
   "secciones": [
@@ -122455,143 +116751,6 @@
    0
   ]
  },
- "p3736": {
-  "resumen": "La Gigabyte GeForce RTX 5060 Ti WindForce 8G tiene 8 GB de memoria GDDR7 y 4.608 núcleos CUDA con arquitectura NVIDIA Blackwell, en un tamaño compacto de 208 mm que cabe en casi cualquier caja.",
-  "secciones": [
-   [
-    "Procesador gráfico",
-    [
-     [
-      "GPU",
-      "NVIDIA GeForce RTX 5060 Ti"
-     ],
-     [
-      "Arquitectura",
-      "NVIDIA Blackwell"
-     ],
-     [
-      "Núcleos CUDA",
-      "4608"
-     ],
-     [
-      "Frecuencia",
-      "2587 MHz (referencia: 2572 MHz)"
-     ]
-    ]
-   ],
-   [
-    "Memoria",
-    [
-     [
-      "Capacidad",
-      "8 GB GDDR7"
-     ],
-     [
-      "Velocidad",
-      "28 Gbps"
-     ],
-     [
-      "Bus",
-      "128 bits"
-     ]
-    ]
-   ],
-   [
-    "Conexiones",
-    [
-     [
-      "Interfaz",
-      "PCI Express 5.0"
-     ],
-     [
-      "Salidas",
-      "3 × DisplayPort 2.1b · 1 × HDMI 2.1b"
-     ],
-     [
-      "Pantallas a la vez",
-      "4"
-     ],
-     [
-      "Resolución máxima",
-      "7680 × 4320"
-     ]
-    ]
-   ],
-   [
-    "Compatibilidad",
-    [
-     [
-      "DirectX",
-      "12"
-     ],
-     [
-      "OpenGL",
-      "4.6"
-     ]
-    ]
-   ],
-   [
-    "Energía y tamaño",
-    [
-     [
-      "Fuente recomendada",
-      "650 W"
-     ],
-     [
-      "Conector",
-      "1 × 8 pines"
-     ],
-     [
-      "Medidas",
-      "208 × 120 × 40 mm"
-     ]
-    ]
-   ]
-  ],
-  "cifras": [
-   [
-    "8",
-    "GB",
-    "Memoria GDDR7"
-   ],
-   [
-    "4.608",
-    "núcleos",
-    "CUDA Blackwell"
-   ],
-   [
-    "4",
-    "pantallas",
-    "Al mismo tiempo, hasta 8K"
-   ],
-   [
-    "208",
-    "mm",
-    "De largo"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "Blackwell con GDDR7",
-    "texto": "4.608 núcleos CUDA y 8 GB de GDDR7 a 28 Gbps sobre un bus de 128 bits, con conexión PCIe 5.0.",
-    "foto": 2
-   },
-   {
-    "titulo": "Compacta",
-    "texto": "Mide 208 × 120 × 40 mm, así cabe en cajas pequeñas. Pide una fuente de 650 W y un conector de 8 pines.",
-    "foto": 3
-   },
-   {
-    "titulo": "Cuatro pantallas",
-    "texto": "Tres DisplayPort 2.1b y una HDMI 2.1b, con resolución de hasta 7680 × 4320."
-   }
-  ],
-  "distintas": [
-   0,
-   2,
-   3
-  ]
- },
  "p18031": {
   "resumen": "La UPS Unitec interactiva de 1500 VA y 900 W mantiene encendido tu computador entre 10 y 12 minutos cuando se va la luz, para que guardes tu trabajo y lo apagues sin perder nada.",
   "secciones": [
@@ -125490,130 +119649,6 @@
    }
   ]
  },
- "p51298": {
-  "resumen": "PC armado con AMD Ryzen 7 8700G, 16 GB DDR5, SSD NVMe de 500 GB, board B840M con Wi-Fi y fuente de 750 W en caja ASUS A32 Plus. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
-  "secciones": [
-   [
-    "Equipo",
-    [
-     [
-      "Procesador",
-      "AMD Ryzen 7 8700G"
-     ],
-     [
-      "Gráficos",
-      "AMD Radeon 780M integrados"
-     ],
-     [
-      "Memoria RAM",
-      "16 GB DDR5"
-     ],
-     [
-      "Almacenamiento",
-      "SSD NVMe de 500 GB"
-     ],
-     [
-      "Tarjeta madre",
-      "B840M WiFi"
-     ],
-     [
-      "Wi-Fi",
-      "Integrado en la tarjeta madre"
-     ],
-     [
-      "Fuente de poder",
-      "750 W"
-     ],
-     [
-      "Caja",
-      "ASUS A32 Plus negra con vidrio templado"
-     ],
-     [
-      "Ventiladores",
-      "4 ARGB"
-     ]
-    ]
-   ],
-   [
-    "Monitor",
-    [
-     [
-      "Monitor",
-      "Gigabyte 24,5\""
-     ],
-     [
-      "Panel",
-      "SS IPS"
-     ],
-     [
-      "Resolución",
-      "Full HD (1920 × 1080)"
-     ],
-     [
-      "Tiempo de respuesta",
-      "1 ms"
-     ],
-     [
-      "Frecuencia",
-      "144 Hz"
-     ]
-    ]
-   ],
-   [
-    "Accesorios",
-    [
-     [
-      "Teclado y mouse",
-      "EVC GKM301"
-     ]
-    ]
-   ]
-  ],
-  "cifras": [
-   [
-    "16",
-    "GB",
-    "De RAM"
-   ],
-   [
-    "500",
-    "GB",
-    "De SSD"
-   ],
-   [
-    "24,5",
-    "\"",
-    "Monitor incluido"
-   ],
-   [
-    "750",
-    "W",
-    "De fuente de poder"
-   ]
-  ],
-  "destacados": [
-   {
-    "titulo": "AMD Ryzen 7 8700G",
-    "texto": "16 GB DDR5 de RAM y SSD NVMe de 500 GB. Se entrega armado y probado.",
-    "foto": 1
-   },
-   {
-    "titulo": "Monitor incluido",
-    "texto": "Monitor Gigabyte 24,5\" SS IPS Full HD, 1 ms, 144 Hz.",
-    "foto": 2
-   },
-   {
-    "titulo": "Base del equipo",
-    "texto": "Tarjeta madre B840M WiFi, fuente de 750 W y caja ASUS A32 Plus negra con vidrio templado y 4 ventiladores ARGB.",
-    "foto": 3
-   },
-   {
-    "titulo": "Teclado y mouse",
-    "texto": "Trae teclado y mouse EVC GKM301, listos para conectar.",
-    "foto": 4
-   }
-  ]
- },
  "p51297": {
   "resumen": "PC armado con AMD Ryzen 5 9600X, 16 GB DDR5, SSD NVMe de 500 GB, board B840M con Wi-Fi y fuente de 650 W en caja ASUS A32 Plus. Incluye monitor Gigabyte de 24,5\" a 144 Hz, teclado y mouse.",
   "secciones": [
@@ -127036,114 +121071,6 @@
     "165",
     "mm",
     "Para disipador"
-   ]
-  ]
- },
- "p11129": {
-  "resumen": "Refrigeración líquida Cougar Poseidon Elite ARGB 240 en negro, con placa fría de cobre y bomba a 2700 RPM.",
-  "secciones": [
-   [
-    "Bloque de agua y bomba",
-    [
-     [
-      "Dimensiones (AnxPrxAl)",
-      "82,9 x 73,3 x 50,7 mm"
-     ],
-     [
-      "Material de la placa fría",
-      "Cobre"
-     ],
-     [
-      "Velocidad de la bomba",
-      "2700 ± 10% RPM"
-     ],
-     [
-      "Tensión nominal",
-      "12 VCC"
-     ],
-     [
-      "Corriente nominal",
-      "0,35 A"
-     ],
-     [
-      "Consumo de energía",
-      "4,2W"
-     ],
-     [
-      "Conector Bomba",
-      "2510-3Pin, Luces: 5V-ARGB 3Pin ARGB"
-     ]
-    ]
-   ],
-   [
-    "Radiador",
-    [
-     [
-      "Dimensiones (AnxPrxAl)",
-      "POSEIDON ELITE ARGB 240: 272 x 121 x 27 mm"
-     ],
-     [
-      "Material",
-      "Aleación de aluminio"
-     ]
-    ]
-   ],
-   [
-    "Ventiladores",
-    [
-     [
-      "Dimensiones (AnxPrxAl)",
-      "120x120x25 mm"
-     ],
-     [
-      "Velocidad del ventilador",
-      "500-2200 RPM ±10%"
-     ],
-     [
-      "Flujo de aire",
-      "62,53 CFM"
-     ],
-     [
-      "Presión del aire",
-      "2,4 mmH2O"
-     ],
-     [
-      "Ruido acústico",
-      "33,5dB(A)"
-     ],
-     [
-      "Consumo de energía",
-      "3,6 W (ventilador) / 3 W (LED)"
-     ],
-     [
-      "Corriente nominal",
-      "0,3 A (ventilador) / 0,6 A (LED)"
-     ],
-     [
-      "Tensión nominal",
-      "12 VCC (ventilador) / 5 VCC (LED)"
-     ],
-     [
-      "Conector y control",
-      "Ventilador: 2510-4 pines PWM, Luces: 5 V-3 pines ARGB"
-     ],
-     [
-      "Más",
-      "Cantidad de ventiladores POSEIDON ELITE ARGB 240: 2"
-     ]
-    ]
-   ]
-  ],
-  "cifras": [
-   [
-    "2700",
-    "RPM",
-    "De velocidad máxima"
-   ],
-   [
-    "33,5",
-    "dB",
-    "De ruido"
    ]
   ]
  },
@@ -131834,120 +125761,6 @@
    ]
   ]
  },
- "p3728": {
-  "resumen": "Tarjeta gráfica ASUS Dual GeForce RTX 5060 Ti OC de 16 GB GDDR7, con hasta 2632 MHz en modo OC y PCI Express 5.0.",
-  "secciones": [
-   [
-    "Características",
-    [
-     [
-      "Modelo",
-      "Doble RTX5060TI-O16G"
-     ],
-     [
-      "Motor gráfico",
-      "NVIDIA® GeForce RTXTM 5060 Ti"
-     ],
-     [
-      "Rendimiento de la IA",
-      "767 TOP"
-     ],
-     [
-      "Estándar de autobús",
-      "PCI Express 5.0"
-     ],
-     [
-      "OpenGL",
-      "OpenGL®4.6"
-     ],
-     [
-      "Memoria de vídeo",
-      "16 GB GDDR7"
-     ],
-     [
-      "Reloj del motor: Modo OC",
-      "2632 MHz"
-     ],
-     [
-      "Modo predeterminado",
-      "2602 MHz (Boost Clock)"
-     ],
-     [
-      "Núcleos CUDA",
-      "4608"
-     ],
-     [
-      "Velocidad de la memoria",
-      "28 Gbps"
-     ],
-     [
-      "Interfaz de memoria",
-      "128 bits"
-     ],
-     [
-      "Resolución",
-      "Resolución máxima digital 7680 x 4320"
-     ],
-     [
-      "Interfaz",
-      "Sí x 1 (HDMI 2.1b nativo)\nSí x 3 (DisplayPort 2.1b nativo)\nSí (2.3)"
-     ],
-     [
-      "Compatibilidad máxima con pantalla",
-      "4"
-     ],
-     [
-      "Compatibilidad con NVlink/Crossfire",
-      "No"
-     ],
-     [
-      "Accesorios",
-      "1 x Manual de configuración rápida\n1 x Tarjeta de agradecimiento"
-     ],
-     [
-      "Software",
-      "Controlador ASUS GPU Tweak III y MuseTree y GeForce Game Ready y controlador Studio: descargue todo el software desde el sitio de soporte."
-     ],
-     [
-      "Dimensiones",
-      "229 x 120 x 50 mm"
-     ],
-     [
-      "Fuente de alimentación recomendada",
-      "550 vatios"
-     ],
-     [
-      "Conectores de alimentación",
-      "1 x 8 pinos"
-     ],
-     [
-      "Ranura",
-      "2,5 ranuras"
-     ],
-     [
-      "Listo para SFF",
-      "Compatible"
-     ]
-    ]
-   ]
-  ],
-  "caja": [
-   "1 x Manual de configuración rápida",
-   "1 x Tarjeta de agradecimiento"
-  ],
-  "cifras": [
-   [
-    "4608",
-    "núcleos",
-    "CUDA"
-   ],
-   [
-    "2632",
-    "MHz",
-    "De reloj"
-   ]
-  ]
- },
  "p15340": {
   "resumen": "Monitor gamer ASUS ROG Strix de 26,5\" con panel WOLED QHD (2560 × 1440) a 240 Hz y brillo HDR de hasta 1.300 nits.",
   "secciones": [
@@ -133015,96 +126828,6 @@
     "8",
     "botones",
     "En total"
-   ]
-  ]
- },
- "p31292": {
-  "resumen": "Obtenga la mejor experiencia auditiva en juegos y música con los HS65 SURROUND con SoundID de Sonarworks. Integrado en el software CORSAIR iCUE, SoundID personaliza fácilmente el perfil de audio de los auriculares para juegos con el fin de adaptarse a sus preferencias auditivas únicas.",
-  "secciones": [
-   [
-    "Conectividad",
-    [
-     [
-      "Conector",
-      "3,5 mm"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
-     [
-      "Referencia",
-      "CA-9011270-NA"
-     ],
-     [
-      "Largo del cable",
-      "1,8 m"
-     ],
-     [
-      "Accesorios incluidos",
-      "Adaptador USB"
-     ],
-     [
-      "Controles",
-      "Volumen, llamadas y silenciar"
-     ],
-     [
-      "Micrófono",
-      "Sí, flexible"
-     ],
-     [
-      "Transductores",
-      "50 mm"
-     ],
-     [
-      "Respuesta de frecuencia",
-      "20 Hz – 20 kHz"
-     ],
-     [
-      "Sensibilidad",
-      "114 dB"
-     ],
-     [
-      "Impedancia",
-      "32 kΩ a 1 kHz"
-     ],
-     [
-      "Peso",
-      "282 g"
-     ],
-     [
-      "Sensibilidad del micrófono",
-      "-41 dB ± 3 dB"
-     ],
-     [
-      "Respuesta del micrófono",
-      "100 Hz – 10 kHz"
-     ],
-     [
-      "Patrón del micrófono",
-      "Omnidireccional"
-     ],
-     [
-      "Sonido envolvente",
-      "Dolby Audio 7.1 y SoundID con el adaptador USB e iCUE (PC y Mac)"
-     ]
-    ]
-   ]
-  ],
-  "caja": [
-   "Adaptador USB"
-  ],
-  "cifras": [
-   [
-    "50",
-    "mm",
-    "De transductores"
-   ],
-   [
-    "282",
-    "g",
-    "De peso"
    ]
   ]
  },
@@ -135199,86 +128922,6 @@
    }
   ]
  },
- "p5382": {
-  "resumen": "Memoria RAM Kingston Fury Beast de 16 GB DDR4 a 3200 MHz con latencia CL18 y 1,35 V, para PC de escritorio.",
-  "secciones": [
-   [
-    "Características",
-    [
-     [
-      "Capacidad",
-      "16 GB"
-     ],
-     [
-      "Frecuencias",
-      "3200 MHz"
-     ],
-     [
-      "Voltaje",
-      "1,35 V"
-     ],
-     [
-      "Temperatura de funcionamiento",
-      "De 0 °C a 85 °C"
-     ],
-     [
-      "Dimensiones",
-      "133,35 mm x 34,1 mm x 7,2 mm"
-     ]
-    ]
-   ],
-   [
-    "Más detalles",
-    [
-     [
-      "Tipo",
-      "DDR4 DIMM, para computador de escritorio"
-     ],
-     [
-      "Perfiles",
-      "Intel XMP y listo para AMD Ryzen"
-     ],
-     [
-      "Disipador",
-      "Perfil bajo (34,1 mm de alto)"
-     ],
-     [
-      "Garantía del fabricante",
-      "Limitada de por vida"
-     ],
-     [
-      "Perfil de memoria",
-      "3200 MT/s, 16-18-18, 1,35 V (CL16)"
-     ],
-     [
-      "Formato",
-      "1 módulo de 16 GB"
-     ],
-     [
-      "Color",
-      "Negro"
-     ]
-    ]
-   ]
-  ],
-  "cifras": [
-   [
-    "16",
-    "GB",
-    "De capacidad"
-   ],
-   [
-    "3200",
-    "MHz",
-    "De velocidad"
-   ],
-   [
-    "18",
-    "CL",
-    "De latencia"
-   ]
-  ]
- },
  "p14247": {
   "resumen": "Fuente de poder Corsair RM850e de 850 W, 80 Plus Gold y totalmente modular, con modo de cero revoluciones, 7 conectores SATA y 3 PCIe.",
   "secciones": [
@@ -136309,107 +129952,6 @@
     "77",
     "CFM",
     "De flujo de aire"
-   ]
-  ]
- },
- "p10098": {
-  "resumen": "Disipador Arctic Freezer 36 ARGB en blanco, compatible con Intel LGA1851 y LGA1700 y AMD AM5 y AM4, con 4 tubos de calor de cobre y pasta MX-6 incluida.",
-  "secciones": [
-   [
-    "Compatibilidad",
-    [
-     [
-      "Información",
-      "LGA1851 | LGA1700"
-     ],
-     [
-      "AMD",
-      "AM5 | AM4"
-     ],
-     [
-      "PI | NNPI",
-      "245 | 219"
-     ],
-     [
-      "TIM",
-      "MX-6 (0,8 g)"
-     ],
-     [
-      "Temperatura ambiente de funcionamiento",
-      "0—40 °C"
-     ],
-     [
-      "Dimensiones",
-      "104 (largo) x 126 (ancho) x 159 (alto) mm"
-     ],
-     [
-      "Peso",
-      "917 gramos"
-     ]
-    ]
-   ],
-   [
-    "Disipador de calor",
-    [
-     [
-      "Tubos de calor",
-      "4x Ø6 mm, Cobre"
-     ],
-     [
-      "Pila de aletas",
-      "59 x 0,4 mm, aluminio"
-     ]
-    ]
-   ],
-   [
-    "Fanáticos",
-    [
-     [
-      "Admirador",
-      "2x P12 PWM PST A-RGB"
-     ],
-     [
-      "Velocidad",
-      "200 – 2000 rpm, controlado por PWM (0 rpm por debajo del 5 % PWM)"
-     ],
-     [
-      "Cojinete",
-      "Cojinete fluidodinámico"
-     ],
-     [
-      "Corriente | Voltaje",
-      "0,11 A | 12 V CC"
-     ],
-     [
-      "Longitud del cable",
-      "Cable divisor de 200 mm + 80 mm"
-     ],
-     [
-      "Conector",
-      "Conector PWM de 4 pines + enchufe de 4 pines"
-     ]
-    ]
-   ],
-   [
-    "RGB",
-    [
-     [
-      "LED",
-      "12 LED A-RGB"
-     ],
-     [
-      "Corriente | Voltaje",
-      "0,40 A | 5 V CC"
-     ],
-     [
-      "Longitud del cable",
-      "Cable divisor de 200 mm + 80 mm"
-     ],
-     [
-      "Conector",
-      "Conector A-RGB de 3 pines + enchufe de 3 pines"
-     ]
-    ]
    ]
   ]
  },
@@ -138522,119 +132064,6 @@
     "166",
     "mm",
     "Para disipador"
-   ]
-  ]
- },
- "p10115": {
-  "resumen": "Disipador de torre doble XPG Maestro 62DA con 6 tubos de calor y 2 ventiladores ARGB de 120 mm.",
-  "secciones": [
-   [
-    "General",
-    [
-     [
-      "Tipo",
-      "Disipador por aire de doble torre"
-     ],
-     [
-      "Color",
-      "Negro"
-     ],
-     [
-      "Sockets compatibles",
-      "Intel LGA 1851, 1700, 1200 y 115x · AMD AM5 y AM4"
-     ],
-     [
-      "Medidas",
-      "120 × 117 × 155 mm"
-     ],
-     [
-      "Peso",
-      "1,2 kg"
-     ]
-    ]
-   ],
-   [
-    "Disipación",
-    [
-     [
-      "Tubos de calor",
-      "6, de cobre"
-     ],
-     [
-      "Aletas",
-      "Aluminio"
-     ]
-    ]
-   ],
-   [
-    "Ventiladores",
-    [
-     [
-      "Tamaño",
-      "120 × 120 × 25 mm"
-     ],
-     [
-      "Rodamiento",
-      "Dinámico de fluido (FDB)"
-     ],
-     [
-      "Velocidad",
-      "800 a 2100 rpm"
-     ],
-     [
-      "Flujo de aire máximo",
-      "75,49 CFM"
-     ],
-     [
-      "Presión estática máxima",
-      "0,68 mm H₂O"
-     ],
-     [
-      "Ruido promedio",
-      "21,44 dB(A)"
-     ],
-     [
-      "Conectores",
-      "PWM de 4 pines y ARGB de 3 pines a 5 V"
-     ]
-    ]
-   ],
-   [
-    "Otros datos",
-    [
-     [
-      "Ventiladores",
-      "2 de 120 mm ARGB"
-     ],
-     [
-      "Disipa",
-      "hasta 230 W"
-     ],
-     [
-      "Incluye",
-      "pasta térmica"
-     ]
-    ]
-   ]
-  ],
-  "caja": [
-   "Pasta térmica"
-  ],
-  "cifras": [
-   [
-    "2100",
-    "RPM",
-    "De velocidad máxima"
-   ],
-   [
-    "75,49",
-    "CFM",
-    "De flujo de aire"
-   ],
-   [
-    "21,44",
-    "dB",
-    "De ruido"
    ]
   ]
  },
@@ -143682,96 +137111,6 @@
    ]
   ]
  },
- "dellaw15r5": {
-  "resumen": "Portátil Dell Alienware 15 Ryzen 5 220 con procesador AMD Ryzen 5 220, 16 GB DDR5 de RAM, SSD de 512 GB y pantalla de 15,3\" WUXGA 165 Hz, con gráfica NVIDIA GeForce RTX 4050 6 GB. Color Black.",
-  "ficha": [
-   [
-    "Procesador",
-    "AMD Ryzen 5 220"
-   ],
-   [
-    "Memoria RAM",
-    "16GB DDR5"
-   ],
-   [
-    "Unidad de estado sólido",
-    "512GB"
-   ],
-   [
-    "Pantalla",
-    "15,3\" WUXGA 165 Hz"
-   ],
-   [
-    "Tarjeta gráfica",
-    "NVIDIA GeForce RTX 4050 6GB"
-   ],
-   [
-    "Color",
-    "Black"
-   ],
-   [
-    "Número de parte",
-    "LDA15265-5263BLK-PUS"
-   ]
-  ],
-  "secciones": [
-   [
-    "Características",
-    [
-     [
-      "Procesador",
-      "AMD Ryzen 5 220"
-     ],
-     [
-      "Memoria RAM",
-      "16 GB DDR5"
-     ],
-     [
-      "Unidad de estado sólido",
-      "512 GB"
-     ],
-     [
-      "Pantalla",
-      "15,3\" WUXGA 165 Hz"
-     ],
-     [
-      "Tarjeta gráfica",
-      "NVIDIA GeForce RTX 4050 6 GB"
-     ],
-     [
-      "Color",
-      "Black"
-     ],
-     [
-      "Número de parte",
-      "LDA15265-5263BLK-PUS"
-     ]
-    ]
-   ]
-  ],
-  "cifras": [
-   [
-    "6",
-    "GB",
-    "Gráfica RTX 4050"
-   ],
-   [
-    "16",
-    "GB",
-    "De RAM DDR5"
-   ],
-   [
-    "512",
-    "GB",
-    "De SSD"
-   ],
-   [
-    "15,3",
-    "\"",
-    "De pantalla WUXGA"
-   ]
-  ]
- },
  "hp255rg10a7120": {
   "resumen": "Portátil HP 255R G10 Athlon Silver 7120U con procesador AMD Athlon Silver 7120U, 8 GB LPDDR5 de RAM, SSD de 512 GB y pantalla de 15,6\" FHD. Color Plateado Ceniza.",
   "ficha": [
@@ -143836,185 +137175,6 @@
     "8",
     "GB",
     "De RAM LPDDR5"
-   ],
-   [
-    "512",
-    "GB",
-    "De SSD"
-   ],
-   [
-    "15,6",
-    "\"",
-    "De pantalla FHD"
-   ]
-  ]
- },
- "lnv15g5i5": {
-  "resumen": "Portátil Lenovo V15 G5 IRL Core i5 13420H con procesador Intel Core i5 13420H, 16 GB DDR5 de RAM, SSD de 512 GB y pantalla de 15,6\" FHD. Color Luna Grey.",
-  "ficha": [
-   [
-    "Procesador",
-    "Intel Core i5 13420H"
-   ],
-   [
-    "Memoria RAM",
-    "16GB DDR5"
-   ],
-   [
-    "Unidad de estado sólido",
-    "512GB"
-   ],
-   [
-    "Pantalla",
-    "15,6\" FHD"
-   ],
-   [
-    "Color",
-    "Luna Grey"
-   ],
-   [
-    "Número de parte",
-    "83GW005JLD"
-   ]
-  ],
-  "secciones": [
-   [
-    "Procesador y memoria",
-    [
-     [
-      "Procesador",
-      "Intel Core i5-13420H (8 núcleos: 4P + 4E / 12 hilos, hasta 4,6 GHz, 12 MB de caché)"
-     ],
-     [
-      "Tarjeta gráfica",
-      "Intel UHD integrada"
-     ],
-     [
-      "Memoria RAM",
-      "16 GB (1 × 16 GB SODIMM DDR5-5200)"
-     ],
-     [
-      "Ranuras de memoria",
-      "Dos ranuras DDR5 SODIMM, doble canal; hasta 32 GB"
-     ],
-     [
-      "Almacenamiento",
-      "SSD de 512 GB M.2 2242 PCIe 4.0 x4 NVMe"
-     ],
-     [
-      "Ranuras de almacenamiento",
-      "Una ranura M.2 2242 PCIe 4.0 x4"
-     ]
-    ]
-   ],
-   [
-    "Pantalla",
-    [
-     [
-      "Pantalla",
-      "15,6\" FHD (1920 × 1080) TN, 250 nits, antirreflejo, 60 Hz"
-     ]
-    ]
-   ],
-   [
-    "Teclado, audio y cámara",
-    [
-     [
-      "Teclado",
-      "Sin retroiluminación, en español (Latinoamérica)"
-     ],
-     [
-      "Cámara",
-      "HD 720p con tapa de privacidad"
-     ],
-     [
-      "Parlantes",
-      "Estéreo, 1,5 W × 2"
-     ],
-     [
-      "Micrófono",
-      "Doble micrófono"
-     ],
-     [
-      "Touchpad",
-      "Multitáctil sin botones, Precision TouchPad, 62 × 104 mm"
-     ]
-    ]
-   ],
-   [
-    "Batería",
-    [
-     [
-      "Batería",
-      "47 Wh"
-     ],
-     [
-      "Cargador",
-      "65 W"
-     ]
-    ]
-   ],
-   [
-    "Conectividad",
-    [
-     [
-      "Wi-Fi y Bluetooth",
-      "Wi-Fi 6 (802.11ax 2x2) y Bluetooth 5.2"
-     ],
-     [
-      "Ethernet",
-      "100/1000 Mbps (RJ-45)"
-     ],
-     [
-      "Puertos",
-      "2 × USB-A 5 Gbps, 1 × USB-C 5 Gbps (carga 45-65 W y DisplayPort 1.2), 1 × HDMI 1.4b, 1 × jack de 3,5 mm, 1 × RJ-45"
-     ],
-     [
-      "Lector de tarjetas",
-      "No tiene"
-     ]
-    ]
-   ],
-   [
-    "Sistema",
-    [
-     [
-      "Sistema operativo",
-      "Sin sistema operativo"
-     ],
-     [
-      "Seguridad",
-      "TPM 2.0, ranura de seguridad Kensington Nano"
-     ]
-    ]
-   ],
-   [
-    "Medidas y peso",
-    [
-     [
-      "Medidas",
-      "359,2 × 235,8 × 18,3 mm"
-     ],
-     [
-      "Peso",
-      "Desde 1,61 kg"
-     ],
-     [
-      "Color",
-      "Luna Grey"
-     ],
-     [
-      "Número de parte",
-      "83GW005JLD"
-     ]
-    ]
-   ]
-  ],
-  "cifras": [
-   [
-    "16",
-    "GB",
-    "De RAM DDR5"
    ],
    [
     "512",
@@ -146108,6 +139268,1776 @@
     "100.000",
     "h",
     "MTBF"
+   ]
+  ]
+ },
+ "pocof9u": {
+  "resumen": "POCO F9 Ultra de 512 GB, el modelo más alto de la serie F de POCO.",
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Tipo",
+      "AMOLED de 6,9 pulgadas con Gorilla Glass 7i"
+     ],
+     [
+      "Resolución",
+      "2608 × 1200"
+     ],
+     [
+      "Frecuencia",
+      "Hasta 185 Hz"
+     ],
+     [
+      "Brillo",
+      "2.200 nits en alto brillo y picos de hasta 4.500 nits"
+     ],
+     [
+      "Más",
+      "HDR10+, Dolby Vision, Wet Touch 2.0 y certificaciones TÜV Rheinland"
+     ]
+    ]
+   ],
+   [
+    "Procesador y memoria",
+    [
+     [
+      "Procesador",
+      "Snapdragon 8 Elite Gen 5 (3 nm), hasta 4,6 GHz"
+     ],
+     [
+      "Chip de gráficos",
+      "VisionBoost D8 para juegos y video"
+     ],
+     [
+      "Memoria",
+      "12 GB + 256 GB, 16 GB + 512 GB o 16 GB + 1 TB (LPDDR5X y UFS 4.1)"
+     ],
+     [
+      "Sistema operativo",
+      "Xiaomi HyperOS 3"
+     ]
+    ]
+   ],
+   [
+    "Cámaras",
+    [
+     [
+      "Principal",
+      "200 MP con estabilización óptica (OIS), ƒ/1.68"
+     ],
+     [
+      "Teleobjetivo",
+      "50 MP periscópico, 120 mm, con OIS"
+     ],
+     [
+      "Ultra gran angular",
+      "50 MP, ƒ/2.4"
+     ],
+     [
+      "Frontal",
+      "32 MP, video 4K"
+     ],
+     [
+      "Video",
+      "Hasta 8K a 30 fps, 4K a 60 fps y video Log"
+     ]
+    ]
+   ],
+   [
+    "Batería y carga",
+    [
+     [
+      "Batería",
+      "8.050 mAh (típica)"
+     ],
+     [
+      "Carga con cable",
+      "HyperCharge de 100 W"
+     ],
+     [
+      "Carga inalámbrica",
+      "50 W (cargador inalámbrico aparte)"
+     ],
+     [
+      "Carga inversa",
+      "Hasta 27 W con cable y 22,5 W inalámbrica"
+     ],
+     [
+      "Conector",
+      "USB tipo C 3.2"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Red",
+      "5G"
+     ],
+     [
+      "SIM",
+      "Dual SIM, con opción de eSIM"
+     ],
+     [
+      "NFC",
+      "Sí"
+     ],
+     [
+      "Wi-Fi",
+      "Wi-Fi 7"
+     ],
+     [
+      "Bluetooth",
+      "Bluetooth 6.0"
+     ],
+     [
+      "Infrarrojo",
+      "Sí, sirve de control remoto"
+     ],
+     [
+      "Audio",
+      "Altavoces estéreo con subwoofer, Dolby Atmos y sonido de Bose"
+     ]
+    ]
+   ],
+   [
+    "Diseño y resistencia",
+    [
+     [
+      "Medidas",
+      "163,49 × 77,94 × 8,74 mm"
+     ],
+     [
+      "Peso",
+      "235 g"
+     ],
+     [
+      "Resistencia",
+      "IP68: hasta 1,5 m de agua dulce por 30 minutos"
+     ],
+     [
+      "Desbloqueo",
+      "Huella ultrasónica en pantalla y desbloqueo facial"
+     ]
+    ]
+   ]
+  ],
+  "caja": [
+   "POCO F9 Ultra",
+   "Adaptador de carga",
+   "Cable USB tipo C",
+   "Funda protectora",
+   "Herramienta para sacar la SIM",
+   "Guía de inicio rápido"
+  ],
+  "distintas": [
+   0,
+   2,
+   3,
+   6,
+   7,
+   8,
+   9
+  ],
+  "cifras": [
+   [
+    "12",
+    "GB",
+    "De memoria RAM"
+   ],
+   [
+    "185",
+    "Hz",
+    "De frecuencia de pantalla"
+   ],
+   [
+    "8.050",
+    "mAh",
+    "De batería"
+   ],
+   [
+    "200",
+    "MP",
+    "Cámara principal"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Pantalla de 6,9\"",
+    "texto": "Tipo: AMOLED de 6,9 pulgadas con Gorilla Glass 7i. Resolución: 2608 × 1200. Frecuencia: Hasta 185 Hz. Brillo: 2.200 nits en alto brillo y picos de hasta 4.500 nits.",
+    "foto": 2
+   },
+   {
+    "titulo": "Rendimiento",
+    "texto": "Procesador: Snapdragon 8 Elite Gen 5 (3 nm), hasta 4,6 GHz. Chip de gráficos: VisionBoost D8 para juegos y video. Sistema operativo: Xiaomi HyperOS 3.",
+    "foto": 3
+   },
+   {
+    "titulo": "Cámara",
+    "texto": "Principal: 200 MP con estabilización óptica (OIS), ƒ/1.68. Teleobjetivo: 50 MP periscópico, 120 mm, con OIS. Ultra gran angular: 50 MP, ƒ/2.4. Frontal: 32 MP, video 4K.",
+    "foto": 6
+   },
+   {
+    "titulo": "Batería de 8.050 mAh",
+    "texto": "Batería: 8.050 mAh (típica). Carga con cable: HyperCharge de 100 W. Carga inalámbrica: 50 W (cargador inalámbrico aparte). Carga inversa: Hasta 27 W con cable y 22,5 W inalámbrica.",
+    "foto": 7
+   }
+  ]
+ },
+ "xvacs40c": {
+  "resumen": "Aspiradora robot Xiaomi S40C para la limpieza diaria de la casa.",
+  "distintas": [
+   0,
+   1,
+   2,
+   3,
+   5
+  ]
+ },
+ "p11131": {
+  "resumen": "Refrigeración líquida Cougar Poseidon Elite ARGB 360 blanca, con radiador de 360 mm.",
+  "secciones": [
+   [
+    "Especificaciones técnicas",
+    [
+     [
+      "Socket de CPU",
+      "Intel LGA1851 / LGA1700 / LGA1200 / LGA115X / LGA1366 · AMD AM5 / AM4 / AM3 / AM2 / FM2 / FM1"
+     ],
+     [
+      "Medidas (ancho × fondo × alto)",
+      "82,9 x 73,3 x 50,7 mm"
+     ],
+     [
+      "Material de la placa fría",
+      "Cobre"
+     ],
+     [
+      "Velocidad de la bomba",
+      "2700 ± 10% RPM"
+     ],
+     [
+      "Voltaje nominal",
+      "12 VDC"
+     ],
+     [
+      "Corriente nominal",
+      "0,35 A"
+     ],
+     [
+      "Consumo",
+      "4,2 W"
+     ],
+     [
+      "Conector",
+      "Pump: 2510-3Pin · Lights: 5V-ARGB 3Pin ARGB"
+     ],
+     [
+      "Medidas (ancho × fondo × alto)",
+      "POSEIDON ELITE ARGB 240: · 272 x 121 x 27 mm · POSEIDON ELITE ARGB 360: · 392 x 121 x 27 mm"
+     ],
+     [
+      "Material",
+      "Aluminio Alloy"
+     ],
+     [
+      "Longitud",
+      "400 mm"
+     ],
+     [
+      "Cantidad de ventiladores",
+      "POSEIDON ELITE ARGB 240: 2 · POSEIDON ELITE ARGB 360: 3"
+     ],
+     [
+      "Medidas (ancho × fondo × alto)",
+      "120 x 120 x 25 mm"
+     ],
+     [
+      "Velocidad del ventilador",
+      "500-2200 RPM ±10%"
+     ],
+     [
+      "Flujo de aire",
+      "62.53 CFM"
+     ],
+     [
+      "Presión de aire",
+      "2.4 mmH2O"
+     ],
+     [
+      "Ruido",
+      "33,5 dB(A)"
+     ],
+     [
+      "Consumo",
+      "3,6 W (ventilador) / 3 W (LED)"
+     ],
+     [
+      "Corriente nominal",
+      "0,3 A (ventilador) / 0,6 A (LED)"
+     ],
+     [
+      "Voltaje nominal",
+      "12 VDC (ventilador) / 5 VDC (LED)"
+     ],
+     [
+      "Conector y control",
+      "Ventilador: 2510-4Pin PWM · Lights: 5V-3Pin ARGB"
+     ]
+    ]
+   ]
+  ],
+  "distintas": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "cifras": [
+   [
+    "2200",
+    "rpm",
+    "De velocidad máxima del ventilador"
+   ],
+   [
+    "62,53",
+    "CFM",
+    "De flujo de aire"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Energía y protección",
+    "texto": "Voltaje nominal: 12 VDC. Corriente nominal: 0,35 A. Corriente nominal: 0,3 A (ventilador) / 0,6 A (LED). Voltaje nominal: 12 VDC (ventilador) / 5 VDC (LED).",
+    "foto": 1
+   },
+   {
+    "titulo": "Refrigeración",
+    "texto": "Velocidad de la bomba: 2700 ± 10% RPM. Cantidad de ventiladores: POSEIDON ELITE ARGB 240 : 2, POSEIDON ELITE ARGB 360 : 3. Velocidad del ventilador: 500-2200 RPM ±10%. Flujo de aire: 62.53 CFM.",
+    "foto": 2
+   },
+   {
+    "titulo": "Conectividad",
+    "texto": "Conector: Pump: 2510-3Pin, Lights: 5V-ARGB 3Pin ARGB. Conector y control: Ventilador : 2510-4Pin PWM, Lights : 5V-3Pin ARGB.",
+    "foto": 3
+   },
+   {
+    "titulo": "Materiales y resistencia",
+    "texto": "Material de la placa fría: Cobre. Material: Aluminio Alloy.",
+    "foto": 4
+   }
+  ]
+ },
+ "p51295": {
+  "resumen": "PC de escritorio con AMD Ryzen 5 8500G, que trae gráficos Radeon integrados: no necesita tarjeta de video para estudio, oficina, navegación y juegos livianos. Viene con 16 GB de RAM DDR5 RGB, SSD NVMe de 512 GB y WiFi por adaptador USB ASUS, y se entrega completo con monitor Acer Nitro de 27\" a 180 Hz, teclado y mouse RGB.",
+  "ficha": [
+   [
+    "Procesador",
+    "AMD Ryzen 5 8500G"
+   ],
+   [
+    "Memoria RAM",
+    "16GB DDR5 RGB"
+   ],
+   [
+    "Unidad de estado sólido",
+    "M.2 NVMe 512GB"
+   ],
+   [
+    "Chasis",
+    "POWER CL-W28 V.T. + 5ARGB"
+   ],
+   [
+    "Board",
+    "B840M"
+   ],
+   [
+    "WiFi",
+    "Adaptador USB ASUS USB-AC53 Nano"
+   ],
+   [
+    "Monitor",
+    "Acer Nitro KG270 27″ IPS FHD 1ms-180Hz"
+   ],
+   [
+    "Teclado y Mouse",
+    "Power 801 RGB"
+   ]
+  ],
+  "secciones": [
+   [
+    "Procesador",
+    [
+     [
+      "Modelo",
+      "AMD Ryzen 5 8500G"
+     ],
+     [
+      "° de núcleos de CPU",
+      "6"
+     ],
+     [
+      "Reloj de aumento máx.",
+      "Hasta 5.0GHz"
+     ],
+     [
+      "Reloj base",
+      "3,5 GHz"
+     ],
+     [
+      "Caché L2 total",
+      "6MB"
+     ],
+     [
+      "Caché L3 total",
+      "16MB"
+     ],
+     [
+      "TDP/TDP predeterminado",
+      "65W"
+     ],
+     [
+      "TDP configurable de AMD (cTDP)",
+      "45-65W"
+     ]
+    ]
+   ],
+   [
+    "Memoria y almacenamiento",
+    [
+     [
+      "Memoria RAM",
+      "16GB DDR5 RGB"
+     ],
+     [
+      "Almacenamiento",
+      "SSD NVMe 512GB"
+     ]
+    ]
+   ],
+   [
+    "Placa base y energía",
+    [
+     [
+      "Placa base",
+      "B840M"
+     ],
+     [
+      "WiFi",
+      "WiFi USB ASUS AC53 Nano"
+     ]
+    ]
+   ],
+   [
+    "Monitor incluido",
+    [
+     [
+      "Monitor",
+      "Acer Nitro 27\" IPS FHD (1 ms-180 Hz)"
+     ]
+    ]
+   ],
+   [
+    "Periféricos y caja",
+    [
+     [
+      "Teclado y mouse",
+      "Power 801 RGB"
+     ],
+     [
+      "Caja",
+      "Power CL-W28"
+     ]
+    ]
+   ]
+  ],
+  "distintas": [
+   0
+  ],
+  "cifras": [
+   [
+    "16",
+    "GB",
+    "De memoria RAM"
+   ],
+   [
+    "6",
+    "núcleos",
+    "De procesador"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Rendimiento",
+    "texto": "° de núcleos de CPU: 6. Reloj de aumento máx.: Hasta 5.0GHz. Reloj base: 3,5 GHz. Caché L2 total: 6MB."
+   },
+   {
+    "titulo": "Memoria y almacenamiento",
+    "texto": "Memoria RAM: 16GB DDR5 RGB. Almacenamiento: SSD NVMe 512GB."
+   },
+   {
+    "titulo": "Refrigeración",
+    "texto": "TDP/TDP predeterminado: 65W. TDP configurable de AMD (cTDP): 45-65W."
+   }
+  ]
+ },
+ "hpvic15fb3093dx": {
+  "resumen": "Portátil HP Victus 15-FB3093DX con procesador AMD Ryzen 7 7445HS, 16 GB DDR5 de RAM, SSD de 512 GB y pantalla de 15,6\" FHD 144 Hz, con tarjeta gráfica NVIDIA GeForce RTX 4050 de 6 GB. Trae Windows 11. Color Silver.",
+  "secciones": [
+   [
+    "Especificaciones",
+    [
+     [
+      "Procesador",
+      "Ryzen 7 7445HS"
+     ],
+     [
+      "Memoria RAM",
+      "16GB DDR5"
+     ],
+     [
+      "Almacenamiento",
+      "SSD de 512GB"
+     ],
+     [
+      "Pantalla",
+      "15,6\" FHD 144 Hz"
+     ],
+     [
+      "Tarjeta de video",
+      "RTX 4050 6GB"
+     ],
+     [
+      "Característica",
+      "Windows 11"
+     ]
+    ]
+   ]
+  ],
+  "distintas": [
+   0,
+   1,
+   2,
+   4
+  ],
+  "destacados": [
+   {
+    "titulo": "Ryzen 7 7445HS",
+    "texto": "Procesador: Ryzen 7 7445HS. Tarjeta de video: RTX 4050 6GB.",
+    "foto": 1
+   },
+   {
+    "titulo": "Memoria y almacenamiento",
+    "texto": "Memoria RAM: 16GB DDR5. Almacenamiento: SSD de 512GB.",
+    "foto": 2
+   },
+   {
+    "titulo": "Pantalla de 15,6\" Full HD",
+    "texto": "Pantalla: 15,6\" FHD 144 Hz.",
+    "foto": 4
+   },
+   {
+    "titulo": "Funciones",
+    "texto": "Característica: Windows 11."
+   }
+  ]
+ },
+ "p60001": {
+  "resumen": "Consola PlayStation 5 de 1 TB con control y 2 juegos, para jugar en 4K.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Almacenamiento",
+      "1 TB"
+     ],
+     [
+      "Incluye",
+      "control y 2 juegos"
+     ],
+     [
+      "Resolución",
+      "hasta 4K"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p5400": {
+  "resumen": "Kit de memoria RAM Corsair Vengeance de 32 GB (2 × 16 GB) DDR5 a 6000 MHz para PC de escritorio, en doble canal y con disipador de perfil bajo.",
+  "secciones": [
+   [
+    "Especificaciones técnicas",
+    [
+     [
+      "Capacidad",
+      "32GB (2 x 16GB)"
+     ],
+     [
+      "Latencia probada",
+      "40"
+     ],
+     [
+      "Velocidad probada",
+      "5600 MT/s"
+     ],
+     [
+      "Voltaje probado",
+      "1.25V"
+     ],
+     [
+      "Voltaje SPD",
+      "1.1V"
+     ],
+     [
+      "Velocidad nominal",
+      "PC5-44800 (DDR5-5600)"
+     ],
+     [
+      "Velocidad SPD",
+      "4800MHz"
+     ],
+     [
+      "Latencia SPD",
+      "40"
+     ],
+     [
+      "Perfil de rendimiento",
+      "Intel XMP"
+     ],
+     [
+      "Formato",
+      "UDIMM"
+     ],
+     [
+      "Pines",
+      "288"
+     ],
+     [
+      "Peso",
+      "0kg"
+     ],
+     [
+      "Disipador térmico",
+      "Aluminio"
+     ],
+     [
+      "Ventiladores incluidos",
+      "No"
+     ],
+     [
+      "Color",
+      "Negro"
+     ],
+     [
+      "Compatibilidad",
+      "Intel 600 Series,Intel 700 Series,Intel 800 Series"
+     ],
+     [
+      "Tipo de memoria",
+      "DDR5"
+     ],
+     [
+      "Tipo de PMIC",
+      "Overclock PMIC"
+     ]
+    ]
+   ]
+  ],
+  "distintas": [
+   0,
+   1,
+   2
+  ],
+  "cifras": [
+   [
+    "32",
+    "GB",
+    "De almacenamiento"
+   ],
+   [
+    "0",
+    "kg",
+    "De peso"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Capacidad y velocidad",
+    "texto": "Capacidad: 32GB (2 x 16GB). Latencia probada: 40. Latencia SPD: 40. Tipo de memoria: DDR5.",
+    "foto": 1
+   },
+   {
+    "titulo": "Energía y protección",
+    "texto": "Voltaje probado: 1.25V. Voltaje SPD: 1.1V.",
+    "foto": 2
+   },
+   {
+    "titulo": "Teclado y switches",
+    "texto": "Formato: UDIMM."
+   },
+   {
+    "titulo": "Refrigeración",
+    "texto": "Disipador térmico: Aluminio."
+   }
+  ]
+ },
+ "p15408": {
+  "resumen": "El monitor AOC 27G4H de 27 pulgadas combina velocidad y precisión con su panel Fast IPS Full HD, tasa de refresco de 200 Hz y tiempo de respuesta de 0.3 ms. Ofrece colores vibrantes con cobertura NTSC 100%, sRGB 120% y DCI-P3 92%, además de soporte HDR10 para imágenes más realistas. Su diseño ergonómico permite ajuste de altura, inclinación, giro y pivote, mientras que la conectividad incluye HDMI 2.0, DisplayPort 1.4 y salida de audio.",
+  "secciones": [
+   [
+    "Información del gabinete",
+    [
+     [
+      "Altavoces",
+      "Sí"
+     ],
+     [
+      "Color parte trasera",
+      "Black, Red"
+     ],
+     [
+      "Soporte de pared VESA",
+      "100×100"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "HDCP digital (HDMI)",
+      "HDCP 2.2"
+     ],
+     [
+      "HDMI",
+      "1 × HDMI 2.0"
+     ],
+     [
+      "DisplayPort",
+      "1 × DisplayPort 1.4"
+     ],
+     [
+      "Salida de audio",
+      "Jack 3.5 mm (Headphone out)"
+     ]
+    ]
+   ],
+   [
+    "Pantalla",
+    [
+     [
+      "Tamaño",
+      "27″"
+     ],
+     [
+      "Área de visualización",
+      "597.88 × 336.31 mm"
+     ],
+     [
+      "Pixel pitch",
+      "0.3114 mm"
+     ],
+     [
+      "Resolución",
+      "1920 × 1080 (Full HD)"
+     ],
+     [
+      "Panel",
+      "Fast IPS"
+     ],
+     [
+      "Tiempo de respuesta",
+      "1 ms GtG / 0.3 ms MPRT"
+     ],
+     [
+      "Contraste estático",
+      "1000:1"
+     ],
+     [
+      "Contraste dinámico",
+      "80M:1"
+     ],
+     [
+      "Ángulo de visión",
+      "178°/178°"
+     ],
+     [
+      "Colores",
+      "16.7 millones"
+     ],
+     [
+      "Brillo",
+      "300 nits"
+     ],
+     [
+      "Gama de colores",
+      "NTSC 100% (CIE1976) / sRGB 120% (CIE1931) / DCI-P3 92% (CIE1976)"
+     ]
+    ]
+   ],
+   [
+    "Ergonomía",
+    [
+     [
+      "Inclinación",
+      "-5° ~ 23°"
+     ],
+     [
+      "Ajuste de altura",
+      "130 mm"
+     ],
+     [
+      "Rotación",
+      "-30° ~ 30°"
+     ],
+     [
+      "Pivotación",
+      "-90° ~ 90°"
+     ]
+    ]
+   ],
+   [
+    "Dimensiones y peso",
+    [
+     [
+      "Con base",
+      "613.8 × 386.6~516.6 × 240.0 mm"
+     ],
+     [
+      "Sin base",
+      "613.8 × 366.3 × 51.3 mm"
+     ],
+     [
+      "Embalaje",
+      "822 × 481 × 162 mm"
+     ],
+     [
+      "Peso neto con soporte",
+      "4.76 kg"
+     ],
+     [
+      "Peso sin soporte",
+      "3.37 kg"
+     ],
+     [
+      "Peso bruto con embalaje",
+      "8.42 kg"
+     ]
+    ]
+   ],
+   [
+    "Normativas",
+    [
+     [
+      "Certificaciones",
+      "CB, CE, FCC, BSMI, KC, KCC, e-Standby, PSB"
+     ],
+     [
+      "Sostenibilidad",
+      "Conforme con RoHS"
+     ]
+    ]
+   ],
+   [
+    "Características de video",
+    [
+     [
+      "Espacio de color sRGB (CIE1931)",
+      "120%"
+     ],
+     [
+      "Espacio de color DCI-P3 (CIE1976)",
+      "92%"
+     ],
+     [
+      "Espacio de color NTSC (CIE1976)",
+      "100%"
+     ],
+     [
+      "Precisión de color",
+      "ΔE < 2"
+     ]
+    ]
+   ]
+  ],
+  "distintas": [
+   0,
+   3,
+   5
+  ],
+  "cifras": [
+   [
+    "27",
+    "pulgadas",
+    "De pantalla"
+   ],
+   [
+    "1",
+    "ms",
+    "De tiempo de respuesta"
+   ],
+   [
+    "300",
+    "nits",
+    "De brillo"
+   ],
+   [
+    "4.76",
+    "kg",
+    "De peso"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Pantalla de 27\"",
+    "texto": "DisplayPort: 1 × DisplayPort 1.4. Tamaño: 27″. Área de visualización: 597.88 × 336.31 mm. Pixel pitch: 0.3114 mm.",
+    "foto": 3
+   },
+   {
+    "titulo": "Conectividad",
+    "texto": "HDCP digital (HDMI): HDCP 2.2. HDMI: 1 × HDMI 2.0.",
+    "foto": 5
+   },
+   {
+    "titulo": "Comodidad y ajustes",
+    "texto": "Inclinación: -5° ~ 23°. Ajuste de altura: 130 mm. Rotación: -30° ~ 30°."
+   },
+   {
+    "titulo": "Funciones",
+    "texto": "Espacio de color DCI-P3 (CIE1976): 92%. Espacio de color NTSC (CIE1976): 100%."
+   }
+  ]
+ },
+ "p15467": {
+  "resumen": "Monitor Gigabyte de 24\" Full HD con panel IPS a 144 Hz y 1 ms.",
+  "secciones": [
+   [
+    "Lo principal",
+    [
+     [
+      "Pantalla",
+      "24\" IPS"
+     ],
+     [
+      "Resolución",
+      "Full HD"
+     ],
+     [
+      "Frecuencia",
+      "144 Hz"
+     ],
+     [
+      "Tiempo de respuesta",
+      "1 ms"
+     ]
+    ]
+   ]
+  ]
+ },
+ "astuff17fx707vjb": {
+  "resumen": "Portátil ASUS TUF Gaming F17 FX707VJB con procesador Intel Core i5 210H, 8 GB DDR5 de RAM, SSD de 512 GB y pantalla de 17,3\" FHD 144 Hz, con gráfica NVIDIA GeForce RTX 3050 6 GB.",
+  "ficha": [
+   [
+    "Procesador",
+    "Intel Core i5 210H"
+   ],
+   [
+    "Memoria RAM",
+    "8 GB DDR5"
+   ],
+   [
+    "Unidad de estado sólido",
+    "512 GB"
+   ],
+   [
+    "Pantalla",
+    "17,3\" FHD 144 Hz"
+   ],
+   [
+    "Tarjeta gráfica",
+    "NVIDIA GeForce RTX 3050 6 GB"
+   ],
+   [
+    "Sistema operativo",
+    "Windows 11"
+   ],
+   [
+    "Número de parte",
+    "FX707VJB-OB51"
+   ]
+  ],
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Procesador",
+      "Intel Core i5 210H"
+     ],
+     [
+      "Memoria RAM",
+      "8 GB DDR5"
+     ],
+     [
+      "Unidad de estado sólido",
+      "512 GB"
+     ],
+     [
+      "Pantalla",
+      "17,3\" FHD 144 Hz"
+     ],
+     [
+      "Tarjeta gráfica",
+      "NVIDIA GeForce RTX 3050 6 GB"
+     ],
+     [
+      "Sistema operativo",
+      "Windows 11"
+     ],
+     [
+      "Número de parte",
+      "FX707VJB-OB51"
+     ]
+    ]
+   ]
+  ]
+ },
+ "lnloq15arp11e": {
+  "resumen": "Portátil Lenovo LOQ 15ARP11E con procesador AMD Ryzen 7 170, 16 GB DDR5 de RAM, SSD de 512 GB y pantalla de 15,6\" FHD, con gráfica NVIDIA GeForce RTX 5050 8 GB. Color Eclipse Black.",
+  "ficha": [
+   [
+    "Procesador",
+    "AMD Ryzen 7 170"
+   ],
+   [
+    "Memoria RAM",
+    "16 GB DDR5"
+   ],
+   [
+    "Unidad de estado sólido",
+    "512 GB"
+   ],
+   [
+    "Pantalla",
+    "15,6\" FHD"
+   ],
+   [
+    "Tarjeta gráfica",
+    "NVIDIA GeForce RTX 5050 8 GB"
+   ],
+   [
+    "Sistema operativo",
+    "Windows 11"
+   ],
+   [
+    "Color",
+    "Eclipse Black"
+   ]
+  ],
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Procesador",
+      "AMD Ryzen 7 170"
+     ],
+     [
+      "Memoria RAM",
+      "16 GB DDR5"
+     ],
+     [
+      "Unidad de estado sólido",
+      "512 GB"
+     ],
+     [
+      "Pantalla",
+      "15,6\" FHD"
+     ],
+     [
+      "Tarjeta gráfica",
+      "NVIDIA GeForce RTX 5050 8 GB"
+     ],
+     [
+      "Sistema operativo",
+      "Windows 11"
+     ],
+     [
+      "Color",
+      "Eclipse Black"
+     ]
+    ]
+   ]
+  ]
+ },
+ "hpvic15fa2082": {
+  "resumen": "Portátil HP Victus 15-FA2082 con procesador Intel Core i5 13420H, 16 GB DDR4 de RAM, SSD de 512 GB y pantalla de 15,6\" FHD 144 Hz, con gráfica NVIDIA GeForce RTX 4050 6 GB. Color Mica Silver.",
+  "ficha": [
+   [
+    "Procesador",
+    "Intel Core i5 13420H"
+   ],
+   [
+    "Memoria RAM",
+    "16 GB DDR4"
+   ],
+   [
+    "Unidad de estado sólido",
+    "512 GB"
+   ],
+   [
+    "Pantalla",
+    "15,6\" FHD 144 Hz"
+   ],
+   [
+    "Tarjeta gráfica",
+    "NVIDIA GeForce RTX 4050 6 GB"
+   ],
+   [
+    "Sistema operativo",
+    "Windows 11"
+   ],
+   [
+    "Color",
+    "Mica Silver"
+   ],
+   [
+    "Número de parte",
+    "B8LN4UA#ABA"
+   ]
+  ],
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Procesador",
+      "Intel Core i5 13420H"
+     ],
+     [
+      "Memoria RAM",
+      "16 GB DDR4"
+     ],
+     [
+      "Unidad de estado sólido",
+      "512 GB"
+     ],
+     [
+      "Pantalla",
+      "15,6\" FHD 144 Hz"
+     ],
+     [
+      "Tarjeta gráfica",
+      "NVIDIA GeForce RTX 4050 6 GB"
+     ],
+     [
+      "Sistema operativo",
+      "Windows 11"
+     ],
+     [
+      "Color",
+      "Mica Silver"
+     ],
+     [
+      "Número de parte",
+      "B8LN4UA#ABA"
+     ]
+    ]
+   ]
+  ]
+ },
+ "lnv14g5i3": {
+  "resumen": "Portátil Lenovo V14 G5 IRL Core i3 1315U con procesador Intel Core i3 1315U, 8 GB DDR5 de RAM, SSD de 256 GB y pantalla de 14\" FHD. Color Luna Grey.",
+  "ficha": [
+   [
+    "Procesador",
+    "Intel Core i3 1315U"
+   ],
+   [
+    "Memoria RAM",
+    "8 GB DDR5"
+   ],
+   [
+    "Unidad de estado sólido",
+    "256 GB"
+   ],
+   [
+    "Pantalla",
+    "14\" FHD"
+   ],
+   [
+    "Color",
+    "Luna Grey"
+   ],
+   [
+    "Número de parte",
+    "83GU0050LD"
+   ]
+  ],
+  "secciones": [
+   [
+    "Características",
+    [
+     [
+      "Procesador",
+      "Intel Core i3 1315U"
+     ],
+     [
+      "Memoria RAM",
+      "8 GB DDR5"
+     ],
+     [
+      "Unidad de estado sólido",
+      "256 GB"
+     ],
+     [
+      "Pantalla",
+      "14\" FHD"
+     ],
+     [
+      "Color",
+      "Luna Grey"
+     ],
+     [
+      "Número de parte",
+      "83GU0050LD"
+     ]
+    ]
+   ]
+  ]
+ },
+ "p52414": {
+  "resumen": "Portátil ASUS ROG Strix Scar 18 G835LX-SA137W con procesador Intel Core Ultra 9 275HX, 32 GB DDR5 de RAM, SSD de 2 TB y pantalla de 18\" 2,5K, con tarjeta gráfica NVIDIA GeForce RTX 5090 de 24 GB. Trae Windows 11.",
+  "secciones": [
+   [
+    "Pantalla",
+    [
+     [
+      "Pantalla",
+      "18\" 2,5K"
+     ],
+     [
+      "Diagonal de la pantalla",
+      "18\" (45,7 cm)"
+     ],
+     [
+      "Tipo de pantalla",
+      "Mini LED"
+     ],
+     [
+      "Retroiluminación LED",
+      "Sí"
+     ],
+     [
+      "Relación de aspecto nativa",
+      "16:10"
+     ],
+     [
+      "Pantalla antirreflectante",
+      "Sí"
+     ],
+     [
+      "Alto Rango Dinámico (HDR)",
+      "Sí"
+     ],
+     [
+      "Tecnología HDR (High Dynamic Range, Alto rango dinámico)",
+      "Dolby Vision"
+     ]
+    ]
+   ],
+   [
+    "Procesador",
+    [
+     [
+      "Familia de procesador",
+      "Intel Core Ultra 9"
+     ],
+     [
+      "Generación del procesador",
+      "Intel Core Ultra (Series 2)"
+     ],
+     [
+      "Modelo del procesador",
+      "275HX"
+     ],
+     [
+      "Número de núcleos de procesador",
+      "24"
+     ],
+     [
+      "Número de hilos de ejecución",
+      "24"
+     ],
+     [
+      "Frecuencia del procesador turbo",
+      "5,4 GHz"
+     ],
+     [
+      "Núcleos de rendimiento",
+      "8"
+     ],
+     [
+      "Núcleos de eficiencia",
+      "16"
+     ],
+     [
+      "Frecuencia turbo máxima del núcleo de rendimiento",
+      "5,4 GHz"
+     ],
+     [
+      "Frecuencia turbo máxima del núcleo de eficiencia",
+      "4,6 GHz"
+     ],
+     [
+      "Frecuencia base de núcleo de rendimiento",
+      "2,7 GHz"
+     ],
+     [
+      "Frecuencia base de núcleo eficiente",
+      "2,1 GHz"
+     ]
+    ]
+   ],
+   [
+    "Memoria",
+    [
+     [
+      "Memoria RAM",
+      "32 GB DDR5"
+     ],
+     [
+      "Tipo de RAM",
+      "DDR5-SDRAM"
+     ],
+     [
+      "Velocidad de memoria del reloj",
+      "5600 MHz"
+     ],
+     [
+      "Forma de factor de memoria",
+      "SO-DIMM"
+     ],
+     [
+      "Disposición de la memoria",
+      "2 x 32 GB"
+     ],
+     [
+      "Ranuras de memoria",
+      "2x SO-DIMM"
+     ],
+     [
+      "Memoria interna máxima",
+      "64 GB"
+     ],
+     [
+      "Canales de memoria",
+      "Doble canal"
+     ]
+    ]
+   ],
+   [
+    "Almacenamiento",
+    [
+     [
+      "Almacenamiento",
+      "2 TB SSD"
+     ],
+     [
+      "Interfaces del SDD",
+      "PCI Express 4.0"
+     ],
+     [
+      "NVMe",
+      "Sí"
+     ],
+     [
+      "Factor de forma de disco SSD",
+      "M.2"
+     ]
+    ]
+   ],
+   [
+    "Gráficos",
+    [
+     [
+      "Tarjeta de video",
+      "RTX 5090 24GB"
+     ],
+     [
+      "Capacidad memoria de adaptador gráfico",
+      "24 GB"
+     ],
+     [
+      "NVIDIA G-SYNC",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Puertos",
+    [
+     [
+      "Cantidad de puertos tipo A USB 3.2 Gen 2",
+      "3"
+     ],
+     [
+      "Ethernet LAN (RJ-45) cantidad de puertos",
+      "1"
+     ],
+     [
+      "Número de puertos HDMI",
+      "1"
+     ],
+     [
+      "Versión HDMI",
+      "2.1"
+     ],
+     [
+      "Cantidad de puertos Thunderbolt 5",
+      "2"
+     ],
+     [
+      "Intel® Thunderbolt 5",
+      "Sí"
+     ],
+     [
+      "Entrada de audífonos y micrófono",
+      "Sí"
+     ],
+     [
+      "USB Type-C DisplayPort Alternate Mode",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Conectividad",
+    [
+     [
+      "Estándar Wi-Fi",
+      "Wi-Fi 7 (802.11be)"
+     ],
+     [
+      "Wi-Fi estándares",
+      "Wi-Fi 7 (802.11be)"
+     ],
+     [
+      "Tipo de antena",
+      "2x2"
+     ],
+     [
+      "Ethernet",
+      "Sí"
+     ],
+     [
+      "Ethernet LAN, velocidad de transferencia de datos",
+      "10,100,1000,2500 Mbit/s"
+     ],
+     [
+      "Bluetooth",
+      "Sí"
+     ],
+     [
+      "Versión de Bluetooth",
+      "5.4"
+     ]
+    ]
+   ],
+   [
+    "Cámara",
+    [
+     [
+      "Cámara frontal",
+      "Sí"
+     ],
+     [
+      "Resolución de la cámara delantera",
+      "1920 x 1080 píxeles"
+     ],
+     [
+      "Calidad de la cámara",
+      "Full HD"
+     ],
+     [
+      "Cámara infrarroja (IR)",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Audio",
+    [
+     [
+      "Sistema de audio",
+      "Smart Amp"
+     ],
+     [
+      "Número de altavoces incorporados",
+      "4"
+     ],
+     [
+      "Micrófono incorporado",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Teclado",
+    [
+     [
+      "Dispositivo apuntador",
+      "Touchpad"
+     ],
+     [
+      "Teclado numérico",
+      "Sí"
+     ],
+     [
+      "Retroiluminación de teclado",
+      "Sí"
+     ],
+     [
+      "Zona retroiluminada del teclado",
+      "Iluminación RGB por tecla"
+     ],
+     [
+      "Tecla Copilot",
+      "Sí"
+     ]
+    ]
+   ],
+   [
+    "Batería",
+    [
+     [
+      "Tecnología de batería",
+      "Ión de litio"
+     ],
+     [
+      "Número de celdas de batería",
+      "4"
+     ],
+     [
+      "Capacidad de batería",
+      "90 Wh"
+     ],
+     [
+      "Carga rápida",
+      "Sí"
+     ],
+     [
+      "Tiempo de carga rápida (50%)",
+      "30 min"
+     ]
+    ]
+   ],
+   [
+    "Medidas y peso",
+    [
+     [
+      "Ancho",
+      "399 mm"
+     ],
+     [
+      "Profundidad",
+      "298 mm"
+     ],
+     [
+      "Altura (frente)",
+      "2,35 cm"
+     ],
+     [
+      "Altura (posterior)",
+      "3,2 cm"
+     ],
+     [
+      "Peso",
+      "3,48 kg"
+     ]
+    ]
+   ],
+   [
+    "Diseño",
+    [
+     [
+      "Año de introducción",
+      "2025"
+     ]
+    ]
+   ],
+   [
+    "Seguridad",
+    [
+     [
+      "Reconocimiento de cara",
+      "Sí"
+     ],
+     [
+      "Windows Hello",
+      "Sí"
+     ],
+     [
+      "Módulo de plataforma confiable (TPM)",
+      "Sí"
+     ],
+     [
+      "Protección mediante contraseña",
+      "Sí"
+     ],
+     [
+      "Protección con contraseña",
+      "BIOS, Usuario"
+     ]
+    ]
+   ],
+   [
+    "Inteligencia artificial (NPU)",
+    [
+     [
+      "Unidad de procesamiento neuronal (NPU)",
+      "Intel AI Boost"
+     ],
+     [
+      "Soporte de dispersión",
+      "Sí"
+     ],
+     [
+      "Soporte de efectos de Windows Studio",
+      "Sí"
+     ],
+     [
+      "Entornos de trabajo de software de IA compatibles con el núcleo NPU",
+      "DirectML, OpenVINO, Windows ML, ONNX RT, WebNN"
+     ],
+     [
+      "Rendimiento total del procesador de hasta",
+      "36 TOPs"
+     ],
+     [
+      "Rendimiento del núcleo NPU de hasta",
+      "13 TOPs"
+     ],
+     [
+      "Rendimiento de GPU máximo",
+      "8 TOPs"
+     ]
+    ]
+   ]
+  ],
+  "distintas": [
+   0,
+   2
+  ],
+  "cifras": [
+   [
+    "18",
+    "pulgadas",
+    "De pantalla"
+   ],
+   [
+    "32",
+    "GB",
+    "De memoria RAM"
+   ],
+   [
+    "2",
+    "TB",
+    "De almacenamiento"
+   ],
+   [
+    "24",
+    "núcleos",
+    "De procesador"
+   ]
+  ],
+  "destacados": [
+   {
+    "titulo": "Pantalla de 18\"",
+    "texto": "Pantalla: 18\" 2,5K. Diagonal de la pantalla: 18\" (45,7 cm). Tipo de pantalla: Mini LED. Relación de aspecto nativa: 16:10.",
+    "foto": 2
+   },
+   {
+    "titulo": "Intel Core Ultra",
+    "texto": "Generación del procesador: Intel Core Ultra (Series 2). Modelo del procesador: 275HX. Número de núcleos de procesador: 24. Número de hilos de ejecución: 24."
+   },
+   {
+    "titulo": "Capacidad y velocidad",
+    "texto": "Memoria RAM: 32 GB DDR5. Tipo de RAM: DDR5-SDRAM. Forma de factor de memoria: SO-DIMM. Disposición de la memoria: 2 x 32 GB."
+   },
+   {
+    "titulo": "Cámara",
+    "texto": "Cámara frontal. Resolución de la cámara delantera: 1920 x 1080 píxeles. Calidad de la cámara: Full HD. Cámara infrarroja (IR)."
+   }
+  ]
+ },
+ "p45614": {
+  "resumen": "Brazo articulado NB A5-XE en color blanco para un monitor de 17\" a 32\": se ajusta en altura, inclinación, giro y rotación, y se instala con abrazadera o pasacables en el escritorio.",
+  "secciones": [
+   [
+    "Compatibilidad",
+    [
+     [
+      "Tamaño del monitor",
+      "17\" a 32\""
+     ],
+     [
+      "Carga",
+      "2 a 7 kg"
+     ],
+     [
+      "Montaje VESA",
+      "75 × 75 mm y 100 × 100 mm"
+     ]
+    ]
+   ],
+   [
+    "Ajustes",
+    [
+     [
+      "Altura",
+      "Hasta 419 mm"
+     ],
+     [
+      "Inclinación vertical",
+      "25°"
+     ],
+     [
+      "Giro horizontal",
+      "±90°"
+     ],
+     [
+      "Rotación de la pantalla",
+      "360°"
+     ]
+    ]
+   ],
+   [
+    "Instalación",
+    [
+     [
+      "Fijación",
+      "Abrazadera de escritorio o pasacables"
+     ],
+     [
+      "Manejo de cables",
+      "Integrado"
+     ],
+     [
+      "Color",
+      "Blanco"
+     ],
+     [
+      "Certificaciones",
+      "TÜV, ISO 9001:2008, GS"
+     ]
+    ]
    ]
   ]
  }
