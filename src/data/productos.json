@@ -128,11 +128,11 @@
   "opciones": [
    {
     "nombre": "128 GB · 6 GB RAM",
-    "precio": 640000
+    "precio": 760000
    },
    {
     "nombre": "128 GB · 4 GB RAM",
-    "precio": 570000
+    "precio": 680000
    }
   ]
  },
@@ -150,7 +150,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 560000
+    "precio": 660000
    }
   ]
  },
@@ -165,15 +165,15 @@
   "opciones": [
    {
     "nombre": "128 GB · Duos",
-    "precio": 740000
+    "precio": 870000
    },
    {
     "nombre": "256 GB · 4G · Duos",
-    "precio": 990000
+    "precio": 1150000
    },
    {
     "nombre": "256 GB · 5G · 1 SIM",
-    "precio": 1100000
+    "precio": 1250000
    }
   ],
   "linea": "50 MP · 5.000 mAh"
@@ -190,7 +190,7 @@
   "opciones": [
    {
     "nombre": "128 GB",
-    "precio": 640000
+    "precio": 760000
    }
   ]
  },
@@ -209,11 +209,11 @@
   "opciones": [
    {
     "nombre": "128 GB · 1 SIM",
-    "precio": 930000
+    "precio": 1100000
    },
    {
     "nombre": "128 GB · Duos",
-    "precio": 930000
+    "precio": 1100000
    }
   ]
  },
@@ -233,7 +233,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1250000
+    "precio": 1450000
    }
   ]
  },
@@ -248,7 +248,7 @@
   "opciones": [
    {
     "nombre": "128 GB",
-    "precio": 1100000
+    "precio": 1250000
    },
    {
     "nombre": "256 GB",
@@ -381,11 +381,11 @@
   "opciones": [
    {
     "nombre": "64 GB",
-    "precio": 540000
+    "precio": 630000
    },
    {
     "nombre": "128 GB",
-    "precio": 600000
+    "precio": 710000
    }
   ],
   "linea": "13 MP · 6.000 mAh"
@@ -401,11 +401,11 @@
   "opciones": [
    {
     "nombre": "128 GB",
-    "precio": 620000
+    "precio": 730000
    },
    {
     "nombre": "256 GB · 8 + 8 GB RAM",
-    "precio": 730000
+    "precio": 850000
    }
   ],
   "linea": "50 MP · 6.000 mAh"
@@ -421,15 +421,15 @@
   "opciones": [
    {
     "nombre": "128 GB",
-    "precio": 700000
+    "precio": 830000
    },
    {
     "nombre": "256 GB · 4 + 4 GB RAM",
-    "precio": 810000
+    "precio": 950000
    },
    {
     "nombre": "256 GB · 6 + 6 GB RAM",
-    "precio": 840000
+    "precio": 980000
    }
   ],
   "linea": "50 MP · 7.500 mAh"
@@ -447,7 +447,7 @@
   "opciones": [
    {
     "nombre": "256 GB",
-    "precio": 1300000
+    "precio": 1500000
    }
   ]
  },
@@ -462,23 +462,23 @@
   "opciones": [
    {
     "nombre": "128 GB",
-    "precio": 810000
+    "precio": 950000
    },
    {
     "nombre": "256 GB · 6 + 6 GB RAM",
-    "precio": 1050000
+    "precio": 1250000
    },
    {
     "nombre": "128 GB · 6 + 6 GB RAM",
-    "precio": 800000
+    "precio": 940000
    },
    {
     "nombre": "128 GB · 6 + 6 GB RAM · 5G",
-    "precio": 930000
+    "precio": 1100000
    },
    {
     "nombre": "256 GB · 6 + 6 GB RAM · 5G",
-    "precio": 1100000
+    "precio": 1250000
    }
   ],
   "linea": "50 MP · 7.700 mAh"
@@ -513,7 +513,7 @@
   "opciones": [
    {
     "nombre": "256 GB",
-    "precio": 1350000
+    "precio": 1600000
    },
    {
     "nombre": "512 GB",
@@ -521,7 +521,7 @@
    },
    {
     "nombre": "128 GB · 6 GB RAM",
-    "precio": 1100000
+    "precio": 1300000
    }
   ]
  },
@@ -596,11 +596,11 @@
   "opciones": [
    {
     "nombre": "8 GB RAM",
-    "precio": 1100000
+    "precio": 1300000
    },
    {
     "nombre": "12 GB RAM",
-    "precio": 1250000
+    "precio": 1450000
    }
   ]
  },
@@ -631,7 +631,7 @@
   "opciones": [
    {
     "nombre": "64 GB",
-    "precio": 450000
+    "precio": 530000
    }
   ],
   "linea": "6,88\" · 32 MP · 5.200 mAh"
@@ -650,7 +650,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 620000
+    "precio": 730000
    }
   ]
  },
@@ -665,11 +665,11 @@
   "opciones": [
    {
     "nombre": "256 GB · 8 GB RAM",
-    "precio": 1250000
+    "precio": 1450000
    },
    {
     "nombre": "512 GB · 12 GB RAM",
-    "precio": 1350000
+    "precio": 1550000
    }
   ],
   "linea": "6,83\" · 50 MP · 6.500 mAh"
@@ -685,7 +685,7 @@
   "opciones": [
    {
     "nombre": "128 GB · 8 GB RAM",
-    "precio": 930000
+    "precio": 1100000
    }
   ],
   "linea": "6,7\" · 5200 mAh · 50 MP"
@@ -720,7 +720,7 @@
   "opciones": [
    {
     "nombre": "512 GB",
-    "precio": 1150000
+    "precio": 1350000
    }
   ],
   "linea": "6,7\" · 50 MP · 5.000 mAh"
@@ -738,7 +738,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 940000
+    "precio": 1100000
    }
   ]
  },
@@ -757,7 +757,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1000000
+    "precio": 1200000
    }
   ]
  },
@@ -772,11 +772,11 @@
   "opciones": [
    {
     "nombre": "256 GB",
-    "precio": 580000
+    "precio": 690000
    },
    {
     "nombre": "128 GB",
-    "precio": 490000
+    "precio": 580000
    }
   ],
   "linea": "50 MP · 5.200 mAh"
@@ -795,7 +795,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 730000
+    "precio": 850000
    }
   ]
  },
@@ -813,7 +813,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1300000
+    "precio": 1550000
    }
   ]
  },
@@ -832,7 +832,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1300000
+    "precio": 1500000
    }
   ]
  },
@@ -849,7 +849,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 610000
+    "precio": 720000
    }
   ]
  },
@@ -864,7 +864,7 @@
   "opciones": [
    {
     "nombre": "256 GB",
-    "precio": 660000
+    "precio": 780000
    }
   ],
   "linea": "13 MP · 5.260 mAh"
@@ -882,7 +882,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 540000
+    "precio": 630000
    }
   ]
  },
@@ -899,7 +899,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 400000
+    "precio": 480000
    }
   ]
  },
@@ -916,11 +916,11 @@
   "opciones": [
    {
     "nombre": "64 GB",
-    "precio": 490000
+    "precio": 580000
    },
    {
     "nombre": "128 GB",
-    "precio": 610000
+    "precio": 720000
    }
   ]
  },
@@ -935,7 +935,7 @@
   "opciones": [
    {
     "nombre": "64 GB · 4 + 3 GB RAM",
-    "precio": 390000
+    "precio": 460000
    }
   ]
  },
@@ -970,7 +970,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1100000
+    "precio": 1250000
    }
   ]
  },
@@ -988,7 +988,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1200000
+    "precio": 1450000
    }
   ]
  },
@@ -1024,7 +1024,7 @@
   "opciones": [
    {
     "nombre": "4G",
-    "precio": 840000
+    "precio": 990000
    }
   ]
  },
@@ -1039,11 +1039,11 @@
   "opciones": [
    {
     "nombre": "64 GB",
-    "precio": 500000
+    "precio": 590000
    },
    {
     "nombre": "128 GB",
-    "precio": 600000
+    "precio": 710000
    }
   ],
   "linea": "6,6\" · 13 MP · 5.000 mAh"
@@ -1080,7 +1080,7 @@
   "opciones": [
    {
     "nombre": "A100cs",
-    "precio": 400000
+    "precio": 480000
    }
   ]
  },
@@ -1095,7 +1095,7 @@
   "opciones": [
    {
     "nombre": "64 GB · 3 + 5 GB RAM",
-    "precio": 390000
+    "precio": 460000
    }
   ],
   "linea": "6.75\" · 5000 mAh · 13 MP"
@@ -1131,7 +1131,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1050000
+    "precio": 1200000
    }
   ]
  },
@@ -1149,7 +1149,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 560000
+    "precio": 660000
    }
   ]
  },
@@ -1167,7 +1167,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1250000
+    "precio": 1500000
    }
   ]
  },
@@ -1182,11 +1182,11 @@
   "opciones": [
    {
     "nombre": "64 GB",
-    "precio": 570000
+    "precio": 680000
    },
    {
     "nombre": "128 GB",
-    "precio": 730000
+    "precio": 850000
    }
   ],
   "linea": "4 GB · 120 Hz · 6.600 mAh"
@@ -1223,7 +1223,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1350000
+    "precio": 1600000
    }
   ]
  },
@@ -1241,7 +1241,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1100000
+    "precio": 1300000
    }
   ]
  },
@@ -1256,11 +1256,11 @@
   "opciones": [
    {
     "nombre": "256 GB",
-    "precio": 830000
+    "precio": 970000
    },
    {
     "nombre": "128 GB",
-    "precio": 700000
+    "precio": 830000
    }
   ],
   "linea": "6,78\" · 50 MP · 5.600 mAh"
@@ -1278,15 +1278,15 @@
   "opciones": [
    {
     "nombre": "64 GB",
-    "precio": 500000
+    "precio": 590000
    },
    {
     "nombre": "128 GB",
-    "precio": 580000
+    "precio": 680000
    },
    {
     "nombre": "256 GB",
-    "precio": 720000
+    "precio": 840000
    }
   ]
  },
@@ -1305,7 +1305,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1150000
+    "precio": 1350000
    }
   ]
  },
@@ -1320,7 +1320,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 370000
+    "precio": 430000
    }
   ],
   "linea": "6,5\" · 8 MP"
@@ -1339,7 +1339,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 440000
+    "precio": 520000
    }
   ]
  },
@@ -1357,7 +1357,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 520000
+    "precio": 620000
    }
   ]
  },
@@ -1376,7 +1376,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 490000
+    "precio": 580000
    }
   ]
  },
@@ -1394,7 +1394,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 600000
+    "precio": 710000
    }
   ]
  },
@@ -1412,7 +1412,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 730000
+    "precio": 850000
    }
   ]
  },
@@ -1430,7 +1430,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 450000
+    "precio": 530000
    }
   ]
  },
@@ -1448,7 +1448,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 870000
+    "precio": 1050000
    }
   ]
  },
@@ -1466,7 +1466,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 900000
+    "precio": 1050000
    }
   ]
  },
@@ -1485,7 +1485,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 990000
+    "precio": 1150000
    }
   ]
  },
@@ -1504,7 +1504,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1200000
+    "precio": 1450000
    }
   ]
  },
@@ -1540,7 +1540,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 160000
+    "precio": 190000
    }
   ]
  },
@@ -1555,7 +1555,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 160000
+    "precio": 190000
    }
   ]
  },
@@ -1573,7 +1573,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 590000
+    "precio": 700000
    }
   ]
  },
@@ -1591,7 +1591,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 740000
+    "precio": 870000
    }
   ]
  },
@@ -1609,7 +1609,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 700000
+    "precio": 830000
    }
   ]
  },
@@ -1627,7 +1627,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1050000
+    "precio": 1200000
    }
   ]
  },
@@ -1645,7 +1645,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 460000
+    "precio": 550000
    }
   ]
  },
@@ -1664,7 +1664,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 130000
+    "precio": 150000
    }
   ]
  },
@@ -1683,7 +1683,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 85000
+    "precio": 100000
    }
   ]
  },
@@ -1808,7 +1808,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 490000
+    "precio": 580000
    }
   ]
  },
@@ -1826,7 +1826,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 760000
+    "precio": 890000
    }
   ]
  },
@@ -1844,7 +1844,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 940000
+    "precio": 1100000
    }
   ]
  },
@@ -1862,7 +1862,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1150000
+    "precio": 1400000
    }
   ]
  },
@@ -1880,7 +1880,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1100000
+    "precio": 1300000
    }
   ]
  },
@@ -1952,7 +1952,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 330000
+    "precio": 390000
    }
   ]
  },
@@ -1970,7 +1970,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 390000
+    "precio": 460000
    }
   ]
  },
@@ -1988,7 +1988,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 450000
+    "precio": 530000
    }
   ]
  },
@@ -2006,7 +2006,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 580000
+    "precio": 690000
    }
   ]
  },
@@ -2023,7 +2023,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 760000
+    "precio": 890000
    }
   ]
  },
@@ -2040,7 +2040,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 660000
+    "precio": 770000
    }
   ]
  },
@@ -2090,7 +2090,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 980000
+    "precio": 1150000
    }
   ],
   "linea": "10.4\" · 1 TB"
@@ -2107,7 +2107,7 @@
   "opciones": [
    {
     "nombre": "256 GB",
-    "precio": 940000
+    "precio": 1100000
    }
   ],
   "linea": "11\" · 256 GB · 7040 mAh"
@@ -2128,7 +2128,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 600000
+    "precio": 710000
    }
   ]
  },
@@ -2144,7 +2144,7 @@
   "opciones": [
    {
     "nombre": "128 GB",
-    "precio": 720000
+    "precio": 840000
    }
   ],
   "linea": "4 GB · 9000 mAh · 8 MP"
@@ -2161,11 +2161,11 @@
   "opciones": [
    {
     "nombre": "WiFi",
-    "precio": 620000
+    "precio": 730000
    },
    {
     "nombre": "SE 2 · 4G LTE con SIM",
-    "precio": 750000
+    "precio": 880000
    }
   ],
   "linea": "8000 mAh"
@@ -2185,7 +2185,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 670000
+    "precio": 790000
    }
   ]
  },
@@ -2204,7 +2204,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 910000
+    "precio": 1050000
    }
   ]
  },
@@ -2222,11 +2222,11 @@
   "opciones": [
    {
     "nombre": "64 GB",
-    "precio": 500000
+    "precio": 590000
    },
    {
     "nombre": "128 GB",
-    "precio": 630000
+    "precio": 750000
    }
   ]
  },
@@ -2246,7 +2246,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1100000
+    "precio": 1300000
    }
   ]
  },
@@ -2267,7 +2267,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 740000
+    "precio": 870000
    }
   ]
  },
@@ -3599,7 +3599,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 3000000
+    "precio": 3550000
    }
   ]
  },
@@ -3824,7 +3824,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2200000
+    "precio": 2600000
    }
   ]
  },
@@ -3845,7 +3845,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2550000
+    "precio": 3050000
    }
   ]
  },
@@ -3888,7 +3888,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2200000
+    "precio": 2600000
    }
   ]
  },
@@ -3909,7 +3909,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2150000
+    "precio": 2550000
    }
   ]
  },
@@ -3931,7 +3931,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2500000
+    "precio": 3000000
    }
   ]
  },
@@ -3953,7 +3953,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2200000
+    "precio": 2600000
    }
   ]
  },
@@ -3975,7 +3975,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2150000
+    "precio": 2550000
    }
   ]
  },
@@ -3997,7 +3997,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2250000
+    "precio": 2700000
    }
   ]
  },
@@ -4019,7 +4019,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2750000
+    "precio": 3250000
    }
   ]
  },
@@ -4041,7 +4041,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2800000
+    "precio": 3350000
    }
   ]
  },
@@ -4063,7 +4063,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1500000
+    "precio": 1800000
    }
   ]
  },
@@ -4085,7 +4085,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2750000
+    "precio": 3250000
    }
   ]
  },
@@ -4107,7 +4107,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2750000
+    "precio": 3250000
    }
   ]
  },
@@ -4130,7 +4130,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2800000
+    "precio": 3300000
    }
   ]
  },
@@ -4152,7 +4152,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2700000
+    "precio": 3250000
    }
   ]
  },
@@ -4264,7 +4264,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1500000
+    "precio": 1750000
    }
   ]
  },
@@ -4286,7 +4286,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1450000
+    "precio": 1700000
    }
   ]
  },
@@ -4308,7 +4308,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1650000
+    "precio": 1950000
    }
   ]
  },
@@ -4330,7 +4330,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1900000
+    "precio": 2250000
    }
   ]
  },
@@ -4352,7 +4352,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2000000
+    "precio": 2400000
    }
   ]
  },
@@ -4374,7 +4374,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2200000
+    "precio": 2600000
    }
   ]
  },
@@ -4396,7 +4396,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2200000
+    "precio": 2600000
    }
   ]
  },
@@ -4418,7 +4418,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2550000
+    "precio": 3050000
    }
   ]
  },
@@ -4440,7 +4440,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2600000
+    "precio": 3050000
    }
   ]
  },
@@ -4462,7 +4462,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2600000
+    "precio": 3100000
    }
   ]
  },
@@ -4484,7 +4484,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2750000
+    "precio": 3250000
    }
   ]
  },
@@ -4527,7 +4527,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2600000
+    "precio": 3100000
    }
   ]
  },
@@ -4549,7 +4549,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2650000
+    "precio": 3150000
    }
   ]
  },
@@ -4571,7 +4571,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2300000
+    "precio": 2750000
    }
   ]
  },
@@ -4593,7 +4593,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1850000
+    "precio": 2150000
    }
   ]
  },
@@ -4615,7 +4615,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2600000
+    "precio": 3100000
    }
   ]
  },
@@ -4637,7 +4637,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1450000
+    "precio": 1700000
    }
   ]
  },
@@ -4659,7 +4659,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1950000
+    "precio": 2350000
    }
   ]
  },
@@ -4681,7 +4681,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2050000
+    "precio": 2450000
    }
   ]
  },
@@ -4703,7 +4703,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 1700000
+    "precio": 2000000
    }
   ]
  },
@@ -4746,7 +4746,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2100000
+    "precio": 2500000
    }
   ]
  },
@@ -4768,7 +4768,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2200000
+    "precio": 2600000
    }
   ]
  },
@@ -4790,7 +4790,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2150000
+    "precio": 2550000
    }
   ]
  },
@@ -4812,7 +4812,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2350000
+    "precio": 2800000
    }
   ]
  },
@@ -4834,7 +4834,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2750000
+    "precio": 3250000
    }
   ]
  },
@@ -4856,7 +4856,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2600000
+    "precio": 3100000
    }
   ]
  },
@@ -4900,7 +4900,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2850000
+    "precio": 3400000
    }
   ]
  },
@@ -4944,7 +4944,7 @@
   "opciones": [
    {
     "nombre": "",
-    "precio": 2050000
+    "precio": 2400000
    }
   ]
  },
